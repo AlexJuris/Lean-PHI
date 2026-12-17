@@ -1,6 +1,6 @@
 # 哲学原典研究总览
 
-[首页](README.md) · [AI 研究指南](research/README.md) · [跨体系对读](#routes) · [亚里士多德研究内容](research/aristotle.md) · [休谟研究内容](research/hume.md) · [离线检索页](site/index.html)（下载后用浏览器打开）
+[首页](README.md) · [AI 研究指南](research/README.md) · [跨体系对读](#routes) · [亚里士多德研究内容](research/aristotle.md) · [休谟研究内容](research/hume.md) · [笛卡尔研究内容](research/descartes.md) · [离线检索页](site/index.html)（下载后用浏览器打开）
 
 > **哲学家声称能够从这些前提推出这个结论，他真的推出来了吗？**
 
