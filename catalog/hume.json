@@ -636,6 +636,42 @@
       "summary": "两派各自持械、愿意反抗，总力也超过卫队。若不能同时出动，首领仍可逐一压服。此例只检验用武力反复迫使各派服从的能力。"
     },
     {
+      "id": "hume-exceptions",
+      "title": "宗教的自然史·无宗教民族与无一例外",
+      "author": "休谟",
+      "edition": "Hume Texts Online 英文校订本，1777 年本，按网站段落编号",
+      "url": "https://davidhume.org/texts/n/0#1",
+      "role": "延伸",
+      "location": "N 0.1、1.4，Bea 33–34，对读导言与第一节",
+      "question": "导言有条件地接受无宗教民族的报道，第一节说偶像崇拜无一例外。这两句话是否已经冲突？",
+      "argument": {
+        "premises": [
+          "若旅行者和历史学家的记述可信，就有民族没有任何宗教情感。",
+          "第一节把无一例外的断言用于休谟在美洲、非洲和亚洲点名的一类部族。"
+        ],
+        "conclusion": "两处话是否矛盾是读者的交叉检验。休谟在导言实际要排除的是宗教观念源于遍及所有民族的原初本能。"
+      },
+      "test": "接受报道仍分别测试两种论域。要求给出一个既属于断言范围又没有宗教情感的见证，再判两句冲突。",
+      "terms": [
+        "矛盾",
+        "论域",
+        "量词",
+        "见证"
+      ],
+      "stage": "formal",
+      "study": "studies/hume-exceptions.md",
+      "proofs": {
+        "LeanPhi/Hume/Exceptions.lean": [
+          "compatible",
+          "outside",
+          "overlapConflict",
+          "excludesPrimary"
+        ]
+      },
+      "verdict": "读者追问",
+      "summary": "报道即便可信，无宗教民族也可能在第一节断言的范围外。一个范围内的无宗教见证才足以给出冲突。这是交叉检验，不计为作者的矛盾。"
+    },
+    {
       "id": "hume-abstract-custom",
       "title": "人性论摘要·习惯的唯一性",
       "author": "休谟",

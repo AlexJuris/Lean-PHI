@@ -1,0 +1,61 @@
+[
+  {
+    "id": "hume-n-0-1",
+    "location": "N 0.1 与 1.4，Bea 33–34",
+    "speaker": "研究者",
+    "attribution": "读者追问",
+    "force": "两段能否同时为真",
+    "tags": [
+      "量词",
+      "否定",
+      "存在"
+    ],
+    "premises": {
+      "P1": {
+        "kind": "明说",
+        "text": "@P1"
+      },
+      "P2": {
+        "kind": "明说",
+        "text": "@P2"
+      },
+      "R1": {
+        "kind": "重构",
+        "text": "让出报道可靠，崇拜偶像者有宗教情感。"
+      },
+      "H1": {
+        "kind": "修补",
+        "text": "在点名范围内找到了至少一个没有宗教情感的民族。"
+      }
+    },
+    "conclusion": "两段合在一起自相矛盾。",
+    "tests": [
+      {
+        "id": "main",
+        "kind": "原检",
+        "inputs": [
+          "P1",
+          "P2",
+          "R1"
+        ],
+        "reading": "在范围外安排无宗教者，范围内保留崇拜者。",
+        "result": "可满足",
+        "ref": "LeanPhi/Hume/Exceptions.lean#compatible"
+      },
+      {
+        "id": "overlap",
+        "kind": "修补",
+        "base": "main",
+        "inputs": [
+          "P1",
+          "P2",
+          "R1",
+          "H1"
+        ],
+        "reading": "新增范围内的无宗教见证，才有冲突。",
+        "result": "前提冲突",
+        "ref": "LeanPhi/Hume/Exceptions.lean#overlapConflict"
+      }
+    ]
+  }
+]

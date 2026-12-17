@@ -359,11 +359,11 @@
 
 ## 书目与研究阶段
 
-收录 **16 个分区、141 个哲学体系与专题、1357 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
+收录 **16 个分区、141 个哲学体系与专题、1358 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
 
-**待校读** 1298 · **待形式化** 0 · **待独立复核** 59 · **已复核** 0
+**待校读** 1298 · **待形式化** 0 · **待独立复核** 60 · **已复核** 0
 
-**原文、译本或选集** 1214 · **出版或馆藏记录** 74 · **书目检索** 69
+**原文、译本或选集** 1215 · **出版或馆藏记录** 74 · **书目检索** 69
 
 待校读项只列研究目标，版本、译名和篇章需在研读时复核。书目检索和出版记录用于寻书，全文可能需要另行获取。星级仅沿用首批选题表。有 Lean 证据的单元仍需核对解释。[构建记录](https://github.com/rravvenu-bot/Lean-PHI/actions/workflows/lean.yml)
 
@@ -379,7 +379,7 @@
 | [两河、古埃及、伊朗与犹太及伊斯兰思想](#area-west-asia) | 7 | 59 |
 | [古希腊与罗马](#area-classical) | 12 | 162 |
 | [教父、中世纪、文艺复兴与宗教改革](#area-medieval) | 7 | 93 |
-| [欧洲近代理性主义、经验主义与启蒙](#area-early-modern) | 14 | 160 |
+| [欧洲近代理性主义、经验主义与启蒙](#area-early-modern) | 14 | 161 |
 | [德国古典哲学与十九世纪思潮](#area-nineteenth) | 15 | 148 |
 | [马克思主义与批判理论](#area-marxism) | 4 | 37 |
 | [现象学、存在哲学、解释学与结构主义](#area-continental) | 6 | 40 |
@@ -537,7 +537,7 @@
 | [霍布斯与近代自然法](library/early-modern.md#hobbes) | [《战争与和平法》](library/early-modern.md#hobbes-war)、[《海洋自由论》](library/early-modern.md#hobbes-seas)、[《论物体》](library/early-modern.md#hobbes-body)、[《论公民》](library/early-modern.md#hobbes-citizen)、[《利维坦·自然状态》](library/early-modern.md#hobbes-state)、[《利维坦·契约》](library/early-modern.md#hobbes-covenant)、[《利维坦·人格与授权》](library/early-modern.md#hobbes-authority)、[《利维坦·臣民的自由》](library/early-modern.md#hobbes-liberty)、[《论自由与必然》](library/early-modern.md#hobbes-necessity) | 9 | 0 |
 | [洛克与经验论](library/early-modern.md#locke) | [《人类理解论·天赋原则》](library/early-modern.md#locke-innate)、[《人类理解论·观念来源》](library/early-modern.md#locke-ideas)、[《人类理解论·两类性质》](library/early-modern.md#locke-qualities)、[《人类理解论·同一与差异》](library/early-modern.md#locke-person)、[《人类理解论·种名》](library/early-modern.md#locke-language)、[《人类理解论·概率》](library/early-modern.md#locke-probability)、[《论理解力的指导》](library/early-modern.md#locke-conduct)、[《政府论·财产权》](library/early-modern.md#locke-property)、[《政府论·同意》](library/early-modern.md#locke-consent)、[《论宗教宽容》](library/early-modern.md#locke-toleration) | 10 | 0 |
 | [贝克莱与非物质论](library/early-modern.md#berkeley) | [《视觉新论·距离》](library/early-modern.md#berkeley-vision)、[《视觉新论·可见与可触》](library/early-modern.md#berkeley-touch)、[《人类知识原理·抽象》](library/early-modern.md#berkeley-abstraction)、[《人类知识原理·存在》](library/early-modern.md#berkeley-esse)、[《海拉斯与斐洛诺斯的三篇对话》](library/early-modern.md#berkeley-dialogues)、[《提问者》](library/early-modern.md#berkeley-querist) | 6 | 0 |
-| [休谟](#hume) | [《人性论》](#hume-impressions)、[《人类理解研究》](#hume-dependence)、[《道德原则研究》](#hume-justice)、[《自然宗教对话录》](#hume-dialogues)、[《宗教的自然史》](#hume-preservation)、[《论激情》](#hume-mixture)、[《论灵魂不朽》](#hume-beforebirth)、[《英国史》](#hume-chiefs)、[《人性论摘要》](#hume-abstract-custom)、[《一位绅士给爱丁堡友人的信》](#hume-letter-cause)、[《论趣味的标准》](#hume-taste-judge)、[《论原始契约》](#hume-contract-exit)、[《论贸易平衡》](#hume-trade-balance) | 24 | 16 |
+| [休谟](#hume) | [《人性论》](#hume-impressions)、[《人类理解研究》](#hume-dependence)、[《道德原则研究》](#hume-justice)、[《自然宗教对话录》](#hume-dialogues)、[《宗教的自然史》](#hume-preservation)、[《论激情》](#hume-mixture)、[《论灵魂不朽》](#hume-beforebirth)、[《英国史》](#hume-chiefs)、[《人性论摘要》](#hume-abstract-custom)、[《一位绅士给爱丁堡友人的信》](#hume-letter-cause)、[《论趣味的标准》](#hume-taste-judge)、[《论原始契约》](#hume-contract-exit)、[《论贸易平衡》](#hume-trade-balance) | 25 | 17 |
 | [英国道德感学派与伦理争论](library/early-modern.md#sentiments) | [《德性或功绩研究》](library/early-modern.md#sentiments-virtue)、[《论机智与幽默的自由》](library/early-modern.md#sentiments-wit)、[《蜜蜂的寓言》](library/early-modern.md#sentiments-bees)、[《论人性讲道集》](library/early-modern.md#sentiments-butler)、[《论德性或道德善观念的起源》](library/early-modern.md#sentiments-hutcheson)、[《论美、秩序、和谐与设计观念的起源》](library/early-modern.md#sentiments-beauty)、[《道德主要问题评论》](library/early-modern.md#sentiments-price)、[《道德情操论·同感》](library/early-modern.md#sentiments-smith)、[《道德情操论·自我判断》](library/early-modern.md#sentiments-spectator)、[《论同情书简》](library/early-modern.md#sentiments-grouchy) | 10 | 0 |
 | [苏格兰常识哲学与社会史](library/early-modern.md#commonsense) | [《依常识原理探究人类心灵》](library/early-modern.md#commonsense-mind)、[《人的理智能力论·记忆》](library/early-modern.md#commonsense-memory)、[《人的理智能力论·判断》](library/early-modern.md#commonsense-judgment)、[《人的行动能力论》](library/early-modern.md#commonsense-active)、[《文明社会史论》](library/early-modern.md#commonsense-civil)、[《天文学史》](library/early-modern.md#commonsense-astronomy) | 6 | 0 |
 | [法国启蒙、百科全书派与唯物论](library/early-modern.md#lumieres) | [《论法的精神》](library/early-modern.md#lumieres-laws)、[《波斯人信札》](library/early-modern.md#lumieres-letters)、[《哲学通信》](library/early-modern.md#lumieres-england)、[《论宽容》](library/early-modern.md#lumieres-tolerance)、[《老实人》](library/early-modern.md#lumieres-candide)、[《百科全书·序论》](library/early-modern.md#lumieres-encyclopedia)、[《关于盲人的信》](library/early-modern.md#lumieres-blind)、[《达朗贝尔的梦》](library/early-modern.md#lumieres-dream)、[《布干维尔航行记补篇》](library/early-modern.md#lumieres-tahiti)、[《感觉论》](library/early-modern.md#lumieres-sensation)、[《人是机器》](library/early-modern.md#lumieres-machine)、[《论精神》](library/early-modern.md#lumieres-interest)、[《自然体系》](library/early-modern.md#lumieres-nature)、[《人类精神进步史表纲要》](library/early-modern.md#lumieres-progress) | 14 | 0 |
@@ -2601,6 +2601,30 @@
 **不能推出**　两派各自持械、愿意反抗，总力也超过卫队。若不能同时出动，首领仍可逐一压服。此例只检验用武力反复迫使各派服从的能力。
 
 [研读笔记](studies/hume-chiefs.md) · [separated / armsInsufficient / united](LeanPhi/Hume/Chiefs.lean)
+
+<a id="hume-exceptions"></a>
+
+### 《宗教的自然史·无宗教民族与无一例外》
+
+`hume-exceptions` · 延伸 · **待独立复核**
+
+休谟 · [Hume Texts Online 英文校订本，1777 年本，按网站段落编号](<https://davidhume.org/texts/n/0#1>) · N 0.1、1.4，Bea 33–34，对读导言与第一节
+
+**待核原文推断（节述）**
+
+- P1　若旅行者和历史学家的记述可信，就有民族没有任何宗教情感。
+- P2　第一节把无一例外的断言用于休谟在美洲、非洲和亚洲点名的一类部族。
+- C　两处话是否矛盾是读者的交叉检验。休谟在导言实际要排除的是宗教观念源于遍及所有民族的原初本能。
+
+**导言有条件地接受无宗教民族的报道，第一节说偶像崇拜无一例外。这两句话是否已经冲突？**
+
+接受报道仍分别测试两种论域。要求给出一个既属于断言范围又没有宗教情感的见证，再判两句冲突。
+
+关键词　矛盾、论域、量词、见证
+
+**读者追问**　报道即便可信，无宗教民族也可能在第一节断言的范围外。一个范围内的无宗教见证才足以给出冲突。这是交叉检验，不计为作者的矛盾。
+
+[研读笔记](studies/hume-exceptions.md) · [compatible / outside / overlapConflict / excludesPrimary](LeanPhi/Hume/Exceptions.lean)
 
 <a id="hume-abstract-custom"></a>
 

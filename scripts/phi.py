@@ -7,6 +7,7 @@ import subprocess
 import sys
 from pathlib import Path
 
+import hume
 import mozi
 from library import (ROOT, STAGES, by_author, check_unit, counts, load, read_findings,
                      read_json, require, stage_counts, views)
@@ -161,6 +162,8 @@ def progress(data, group=None, root=ROOT, audit=False, author=None):
         if audit:
             result["pending"] = [dict(w, group=g["id"]) for g in groups
                                  for w in g["works"] if w["stage"] == "source"]
+    if group == "hume" or author == "休谟":
+        result["corpus"] = hume.overview(units.values(), read_json(root / "research/hume-corpus.json"))
     if (group or author) and len(groups) == 1 and groups[0]["id"] == "mozi":
         result["research"] = mozi.overview(units.values(), read_json(root / "research/mozi-chapters.json"))
     if audit:
@@ -224,6 +227,9 @@ def main():
             if "author" in result:
                 print(f"{result['author']} · {result['total']} 个选读单元 · " +
                       " · ".join(f"{STAGES[k]} {n}" for k, n in result["stages"].items()))
+            if "corpus" in result:
+                print(hume.summary(result["corpus"]))
+                print("篇章与研究内容见 research/hume-corpus.md 和 research/hume.md")
             if "research" in result:
                 info = result["research"]
                 print("\n《墨子》研究内容与待办 · research/mozi.md")

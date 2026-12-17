@@ -6,6 +6,8 @@
 
 研究《墨子》时，参照[研究内容与待办](research/mozi.md)或运行 `python scripts/phi.py progress --group mozi`，分别报告未有专题笔记的篇数、待校读问题数及下一题要检验的推断。同篇多题分开报告，避免把一处机验算作全篇完成。
 
+休谟研究以**全集**为完成目标。先查[篇章目录](research/hume-corpus.md)、[补遗与版本](research/hume-supplements.md)和[逐题判定](research/hume.md)。按[指南](research/README.md#休谟全集)登记连续初筛。报告三项发现和研究内容后，区分未列题、仅列题、有专题笔记和连续初筛，另报未核的书信、散篇及异本。首轮 12 题、某段通过 Lean 或待校读清零，都不能代表全篇或全集完成。
+
 ## 研究顺序
 
 1. 忠实提取原典明确给出的前提和结论。
