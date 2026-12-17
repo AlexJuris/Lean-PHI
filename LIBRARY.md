@@ -1,6 +1,6 @@
 # 哲学原典研究总览
 
-[首页](README.md) · [AI 研究指南](research/README.md) · [跨体系对读](#routes) · [离线检索页](site/index.html)（下载后用浏览器打开）
+[首页](README.md) · [AI 研究指南](research/README.md) · [跨体系对读](#routes) · [亚里士多德研究内容](research/aristotle.md) · [离线检索页](site/index.html)（下载后用浏览器打开）
 
 > **哲学家声称能够从这些前提推出这个结论，他真的推出来了吗？**
 
@@ -228,11 +228,11 @@
 
 ## 书目与研究阶段
 
-收录 **16 个分区、141 个哲学体系与专题、1334 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
+收录 **16 个分区、141 个哲学体系与专题、1335 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
 
-**待校读** 1303 · **待形式化** 0 · **待独立复核** 31 · **已复核** 0
+**待校读** 1303 · **待形式化** 0 · **待独立复核** 32 · **已复核** 0
 
-**原文、译本或选集** 1191 · **出版或馆藏记录** 74 · **书目检索** 69
+**原文、译本或选集** 1192 · **出版或馆藏记录** 74 · **书目检索** 69
 
 待校读项只列研究目标，版本、译名和篇章需在研读时复核。书目检索和出版记录用于寻书，全文可能需要另行获取。星级仅沿用首批选题表。有 Lean 证据的单元仍需核对解释。[构建记录](https://github.com/rravvenu-bot/Lean-PHI/actions/workflows/lean.yml)
 
@@ -246,7 +246,7 @@
 | [南亚诸学派与近现代印度](#area-india) | 9 | 65 |
 | [佛教经论与跨地域传承](#area-buddhism) | 13 | 99 |
 | [两河、古埃及、伊朗与犹太及伊斯兰思想](#area-west-asia) | 7 | 59 |
-| [古希腊与罗马](#area-classical) | 12 | 159 |
+| [古希腊与罗马](#area-classical) | 12 | 160 |
 | [教父、中世纪、文艺复兴与宗教改革](#area-medieval) | 7 | 93 |
 | [欧洲近代理性主义、经验主义与启蒙](#area-early-modern) | 14 | 144 |
 | [德国古典哲学与十九世纪思潮](#area-nineteenth) | 15 | 148 |
@@ -370,7 +370,7 @@
 | [毕达哥拉斯学派与数论传统](library/classical.md#pythagorean) | [《克塞诺芬尼诗残篇·小犬》](library/classical.md#pythagorean-soul)、[《名哲言行录·毕达哥拉斯传》](library/classical.md#pythagorean-life)、[《毕达哥拉斯派论数的证言》](library/classical.md#pythagorean-number)、[《名哲言行录·菲洛劳斯传》](library/classical.md#pythagorean-philolaus)、[《名哲言行录·阿尔库塔斯传》](library/classical.md#pythagorean-archytas)、[《名哲言行录·欧多克索斯传》](library/classical.md#pythagorean-eudoxus) | 6 | 0 |
 | [苏格拉底、智者与苏格拉底诸派](library/classical.md#socratic) | [《回忆苏格拉底》](library/classical.md#socratic-memorabilia)、[《苏格拉底的申辩》](library/classical.md#socratic-apology)、[《经济论》](library/classical.md#socratic-economics)、[《会饮》](library/classical.md#socratic-symposium)、[《居鲁士的教育》](library/classical.md#socratic-cyrus)、[《名哲言行录·普罗泰戈拉传》](library/classical.md#socratic-protagoras)、[《名哲言行录·欧几里得传》](library/classical.md#socratic-megara)、[《名哲言行录·阿里斯提卜传》](library/classical.md#socratic-cyrene)、[《名哲言行录·赫格西亚派》](library/classical.md#socratic-hegesias)、[《名哲言行录·安提斯泰尼传》](library/classical.md#socratic-antisthenes)、[《名哲言行录·第欧根尼传》](library/classical.md#socratic-diogenes)、[《名哲言行录·希帕基娅传》](library/classical.md#socratic-hipparchia) | 12 | 0 |
 | [柏拉图与学园对话](library/classical.md#plato) | [《申辩篇》](library/classical.md#plato-apology)、[《游叙弗伦篇》](library/classical.md#plato-euthyphro)、[《克里同篇》](library/classical.md#plato-crito)、[《拉刻斯篇》](library/classical.md#plato-laches)、[《卡尔米德篇》](library/classical.md#plato-charmides)、[《吕西斯篇》](library/classical.md#plato-lysis)、[《伊安篇》](library/classical.md#plato-ion)、[《普罗泰戈拉篇》](library/classical.md#plato-protagoras)、[《高尔吉亚篇》](library/classical.md#plato-gorgias)、[《美诺篇》](library/classical.md#plato-meno)、[《欧绪德谟篇》](library/classical.md#plato-euthydemus)、[《克拉底鲁篇》](library/classical.md#plato-cratylus)、[《斐多篇》](library/classical.md#plato-phaedo)、[《会饮篇》](library/classical.md#plato-symposium)、[《斐德若篇》](library/classical.md#plato-phaedrus)、[《理想国·正义》](library/classical.md#plato-republic)、[《理想国·线喻》](library/classical.md#plato-republic-line)、[《理想国·洞喻》](library/classical.md#plato-republic-cave)、[《巴门尼德篇》](library/classical.md#plato-parmenides)、[《泰阿泰德篇》](library/classical.md#plato-theaetetus)、[《智者篇》](library/classical.md#plato-sophist)、[《政治家篇》](library/classical.md#plato-statesman)、[《斐勒布篇》](library/classical.md#plato-philebus)、[《蒂迈欧篇》](library/classical.md#plato-timaeus)、[《克里提亚篇》](library/classical.md#plato-critias)、[《法律篇》](library/classical.md#plato-laws)、[《第七封信》](library/classical.md#plato-letter)、[《美涅克塞努篇》](library/classical.md#plato-menexenus)、[《小希庇阿斯篇》](library/classical.md#plato-hippias)、[《阿尔基比亚德前篇》](library/classical.md#plato-alcibiades) | 30 | 0 |
-| [亚里士多德](#aristotle) | [《工具论》](#aristotle-categories)、[《尼各马可伦理学（技艺与德性）》](#aristotle-virtue-aim)、[《形而上学》](#aristotle-metaphysics)、[《尼各马可伦理学》](#aristotle-ethics) | 10 | 4 |
+| [亚里士多德](#aristotle) | [《工具论》](#aristotle-categories)、[《尼各马可伦理学（技艺与德性）》](#aristotle-virtue-aim)、[《形而上学》](#aristotle-metaphysics)、[《尼各马可伦理学》](#aristotle-ethics) | 11 | 5 |
 | [逍遥学派与希腊自然研究](library/classical.md#peripatetic) | [《物理学》](library/classical.md#peripatetic-physics)、[《论天》](library/classical.md#peripatetic-heavens)、[《论生成与消灭》](library/classical.md#peripatetic-generation)、[《气象学》](library/classical.md#peripatetic-meteorology)、[《论灵魂》](library/classical.md#peripatetic-soul)、[《论感觉与感觉对象》](library/classical.md#peripatetic-sense)、[《论记忆与回忆》](library/classical.md#peripatetic-memory)、[《论睡眠与清醒》](library/classical.md#peripatetic-sleep)、[《论梦》](library/classical.md#peripatetic-dreams)、[《论动物的部分》](library/classical.md#peripatetic-parts)、[《动物志》](library/classical.md#peripatetic-history)、[《论动物运动》](library/classical.md#peripatetic-motion)、[《政治学》](library/classical.md#peripatetic-politics)、[《雅典政制》](library/classical.md#peripatetic-constitution)、[《修辞学》](library/classical.md#peripatetic-rhetoric)、[《诗学》](library/classical.md#peripatetic-poetics)、[《性格论》](library/classical.md#peripatetic-characters)、[《论古代医学》](library/classical.md#peripatetic-ancient)、[《论神圣病》](library/classical.md#peripatetic-sacred)、[《几何原本》](library/classical.md#peripatetic-elements) | 20 | 0 |
 | [伊壁鸠鲁学派](library/classical.md#epicurean) | [《致美诺伊克斯书》](library/classical.md#epicurean-menoeceus)、[《致希罗多德书》](library/classical.md#epicurean-herodotus)、[《致皮托克勒斯书》](library/classical.md#epicurean-pythocles)、[《主要教说》](library/classical.md#epicurean-doctrines)、[《主要教说·快乐的限度》](library/classical.md#epicurean-limits)、[《物性论·微粒与偏斜》](library/classical.md#epicurean-lucretius)、[《物性论·心灵与死亡》](library/classical.md#epicurean-mortality)、[《物性论·语言的起源》](library/classical.md#epicurean-language)、[《论隐居之训》](library/classical.md#epicurean-obscurity) | 9 | 0 |
 | [早期与罗马斯多亚学派](library/classical.md#stoicism) | [《名哲言行录·芝诺传中的逻辑学》](library/classical.md#stoicism-logic)、[《名哲言行录·芝诺传中的伦理学》](library/classical.md#stoicism-ethics)、[《名哲言行录·芝诺传中的物理学》](library/classical.md#stoicism-physics)、[《名哲言行录·阿里斯顿传》](library/classical.md#stoicism-ariston)、[《论天意》](library/classical.md#stoicism-providence)、[《论愤怒》](library/classical.md#stoicism-anger)、[《论幸福生活》](library/classical.md#stoicism-happy)、[《论生命之短暂》](library/classical.md#stoicism-brevity)、[《论恩惠》](library/classical.md#stoicism-benefits)、[《论仁慈》](library/classical.md#stoicism-clemency)、[《自然问题》](library/classical.md#stoicism-nature)、[《手册》](library/classical.md#stoicism-enchiridion)、[《论说集》](library/classical.md#stoicism-discourses)、[《沉思录》](library/classical.md#stoicism-meditations) | 14 | 0 |
@@ -1572,21 +1572,44 @@
 
 ### A05 《工具论·后分析篇（墙为何不呼吸）》
 
-`aristotle-wall` · 核心 · **待校读**
+`aristotle-wall` · 核心 · **待独立复核**
 
 亚里士多德 · [MIT Internet Classics Archive，G. R. G. Mure 英译](<https://classics.mit.edu/Aristotle/posterior.1.i.html>) · 第一卷第 13 章，78b13–28，行星和月相例之后的墙例
 
 **待核原文推断（节述）**
 
 - P1　若非动物是墙不呼吸的严格原因，动物性就应是呼吸的原因。
-- P2　有动物不呼吸。
+- P2　并非每个动物都呼吸。
 - C　非动物并非墙不呼吸的严格原因。
 
-**从存在不呼吸的动物到排除这个严格原因，用到了关于原因的哪条全称要求？**
+**从“并非每个动物都呼吸”到排除所提的严格原因，用到了哪一条全称要求？**
 
 先检验“呼吸者皆为动物，墙皆非动物，故墙皆不呼吸”。再就排除严格原因的另一步，回查 I.4 和 II.16–17，查明何种原因要求凡具此性者皆有此结果。保留前一判断，勿将第二格推理误判为无效。
 
 关键词　严格原因、第二格、全称条件
+
+**可推出**　墙不呼吸由第二格推出。排除严格原因还需肯定原因在相应范围内保证结果。按 I.13 对整个动物类的检验，结合 II.16 的原因要求，这一步成立。若所限范围排除了全部不呼吸的动物，单凭全域的反例无法排除该原因。
+
+[研读笔记](studies/aristotle-wall.md) · [wallFact / absenceSuffices / weakFlipFails / rejectCause / testIffCoverage / allAnimalsIff / rejectionIff / rejectionCriterion / oneExceptionEnough / fixedFacts / rangeContrast](LeanPhi/Aristotle/Wall.lean)
+
+<a id="aristotle-explanation-denial"></a>
+
+### A06 《工具论·后分析篇（原因的否定）》
+
+`aristotle-explanation-denial` · 核心 · **待校读**
+
+亚里士多德 · [MIT Internet Classics Archive，G. R. G. Mure 英译](<https://classics.mit.edu/Aristotle/posterior.1.i.html>) · 第一卷第 13 章 78b16–23 的冷热例与转换规则，连读第二卷第 16 章 98b25–38 和第 17 章
+
+**待核原文推断（节述）**
+
+- P1　某个肯定条件是一个属性出现的原因。
+- C　该条件的否定就是该属性不出现的原因。
+
+**从有此因便有此果，能否进而要求无此因便无此果，并由此解释结果的缺失？**
+
+核对原段的原因种类和论域。先检验同一适用范围内是否容许另一原因单独产生同一结果。再查 II.16 关于同一结果有不同原因的论述是设问还是定论。即使原因与结果同外延，也要单独检验解释方向。
+
+关键词　正反转换、原因、必要条件、多因一果
 
 <a id="aristotle-topics"></a>
 

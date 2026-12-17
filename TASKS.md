@@ -6,6 +6,8 @@
 
 [全部体系与选读单元](LIBRARY.md) · [AI 任务队列与登记](research/README.md) · [按主题对读](LIBRARY.md#routes)
 
+[亚里士多德研究内容与进度](research/aristotle.md)汇总“亚里士多德”和“逍遥学派与希腊自然研究”两个目录中的本人署名条目，逐题列出段落、待检验的一步或已有判定。
+
 运行 `python scripts/phi.py next --stage source` 可取一条带版本、定位与检验情境的新题。用 `python scripts/phi.py next --recheck` 回查已有笔记中尚缺明确判定的原推断，用 `python scripts/phi.py next --stage formal` 复核已有证明。下面的链接包含本地成果，GitHub 上讨论的开闭状态单独维护。
 
 | 编号 | 本地研究 | 可以继续检验 |
@@ -26,7 +28,8 @@
 | [S08](studies/spinoza-effect-gap.md) | 保留 Joint 的 I.1–35 仍有无结果者，对照 [S06](studies/spinoza-s06.md) 的加强模型 | I.16 证明中由定义推出的性质可否算作 I.36 的结果？ |
 | [S09](studies/spinoza-idea-order.md) | II.7 明引给出前向对应，逆向有三对象反例 | 附释中同一物的两种表达能否独立排除额外依赖？ |
 | [N01](studies/names-white-horse.md) | 《白马论》与《小取》共用两匹马 | 只允许成群牵马，能否判定外延相同？ |
-| [A05](LIBRARY.md#aristotle-wall) | 《后分析篇》I.13，待查从有动物不呼吸到排除严格原因的一步 | 哪一种原因要求凡具此性者都有此结果？与“墙不呼吸”的第二格证明分开 |
+| [A06](LIBRARY.md#aristotle-explanation-denial) | 《后分析篇》I.13，待查从肯定原因到否定原因的反向规则 | II.16 的多因讨论是否容许在同一论域内有另一条途径产生同一结果？ |
+| [A05](studies/aristotle-wall.md) | 墙不呼吸的推断成立。排除严格原因要求不呼吸的动物在所查范围内 | 78b21–23 的全称范围与 II.16 树木落叶例的范围要求是否一致？ |
 | [A04](studies/aristotle-virtue-aim.md) | 《尼各马可伦理学》II.6，两项程度比较没有限定德性的目标 | “更精确”是否已经限定同一种目标？查 1106b16 起的另一组理由 |
 | [A03](studies/aristotle-prior.md) | 《前分析篇》I.2 的空类反例违反《解释篇》7 的反对关系，初判已撤回 | 17b16–26 的对当规则是否适用于这里的全部词项？ |
 | [A02](studies/aristotle-interpretation.md) | 《解释篇》作者已反驳把必然性分给海战与无战的推断 | 另查第 9 章的宿命论证，分清谁从预言为真推到必然发生 |

@@ -28,6 +28,7 @@ import LeanPhi.Aristotle.Categories
 import LeanPhi.Aristotle.SeaBattle
 import LeanPhi.Aristotle.Prior
 import LeanPhi.Aristotle.VirtueAim
+import LeanPhi.Aristotle.Wall
 import LeanPhi.Descartes.Dream
 import LeanPhi.Descartes.WakingSigns
 import LeanPhi.Descartes.Cogito
