@@ -7,14 +7,61 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 BOOK = ROOT / "research" / "meditations.md"
+CORPUS = ROOT / "research" / "descartes-corpus.md"
 
 
 class MeditationsTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.text = BOOK.read_text(encoding="utf-8")
+        cls.corpus = CORPUS.read_text(encoding="utf-8")
         catalogue = json.loads((ROOT / "catalog" / "descartes.json").read_text(encoding="utf-8"))
         cls.cases = {u["case"]: u for u in catalogue["works"] if "case" in u}
+
+    def test_contiguous_article_ranges(self):
+        limits = {"p1": (1, 76), "p2": (1, 64), "p3": (1, 157), "p4": (1, 207),
+                  "a1": (1, 50), "a2": (51, 148), "a3": (149, 212)}
+        for section, (first, last) in limits.items():
+            with self.subTest(section=section):
+                mark = f'<a id="{section}"></a>'
+                self.assertEqual(self.corpus.count(mark), 1)
+                body = self.corpus.split(mark)[1].split('<a id="')[0]
+                numbers = []
+                for line in body.splitlines():
+                    if not re.match(r"^\| \d", line):
+                        continue
+                    label, claim, check = line.split("|")[1:-1]
+                    self.assertTrue(claim.strip() and check.strip())
+                    ends = [int(v) for v in label.split("–")]
+                    self.assertLessEqual(len(ends), 2)
+                    self.assertLessEqual(ends[0], ends[-1])
+                    numbers.extend(range(ends[0], ends[-1] + 1))
+                self.assertEqual(numbers, list(range(first, last + 1)))
+
+    def test_dialogue_and_method_sections(self):
+        self.assertEqual(re.findall(r"^### 第(.)组", self.corpus, re.M), list("一二三四五六七"))
+        for section in re.split(r"^### 第.组", self.corpus, flags=re.M)[1:]:
+            table = section.split('<a id="method">')[0]
+            self.assertIn("| 反驳者追问 | 笛卡尔如何回答 | 审查结果与限制 |", table)
+            rows = [s.split("|")[1:-1] for s in table.splitlines() if s.startswith("| ")][2:]
+            self.assertGreaterEqual(len(rows), 1)
+            for row in rows:
+                self.assertEqual(len(row), 3)
+                self.assertTrue(all(x.strip() for x in row))
+        parts = re.findall(r"^\| \[([IV]+)\]\(<https://fr\.wikisource\.org/", self.corpus, re.M)
+        self.assertEqual(list(dict.fromkeys(parts)), ["I", "II", "III", "IV", "V", "VI"])
+
+    def test_corpus_links_to_studies(self):
+        self.assertIn(CORPUS.name, (BOOK.parent / "descartes.md").read_text(encoding="utf-8"))
+        for path in re.findall(r"\]\((?!<)([^)]+)\)", self.corpus):
+            name, _, fragment = path.partition("#")
+            target = CORPUS.parent / name if name else CORPUS
+            self.assertTrue(target.is_file(), path)
+            if fragment:
+                self.assertIn(f'<a id="{fragment}">', target.read_text(encoding="utf-8"), path)
+        for case, unit in self.cases.items():
+            if "proofs" in unit:
+                self.assertIn("../" + unit["study"], self.corpus + self.text, case)
 
     def test_numbered_paragraphs(self):
         sections = re.split(r'<a id="m(\d+)"></a>', self.text)

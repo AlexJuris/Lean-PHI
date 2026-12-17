@@ -3,7 +3,7 @@
   "name": "笛卡尔",
   "difficulty": 3,
   "potential": 5,
-  "focus": "先逐段审查《第一哲学沉思集》六篇正文。沿跨篇推理回查前提和结论，对读相关反驳与答辩，优先检验会影响后续结论的争议步骤。",
+  "focus": "以六篇《沉思》、七组反驳与答辩及三部著作的系统审查为基础。逐项核对原文、反驳者和作者的答复，优先复查会改变结论的跨篇前提。",
   "works": [
     {
       "id": "descartes-meditations-1",
@@ -573,7 +573,18 @@
         "能力",
         "活动"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/descartes-power.md",
+      "proofs": {
+        "LeanPhi/Descartes/SelfKnowledge.lean": [
+          "byAbsence",
+          "byAttention",
+          "unused",
+          "testWithOutside"
+        ]
+      },
+      "verdict": "可推出",
+      "summary": "若直接接受我没有自存力量且保存必有原因，排除自己后可得他因。若只采信我未觉察这种力量，还要查我有没有准备使用它。"
     },
     {
       "id": "descartes-sensation",
@@ -601,7 +612,17 @@
         "思维",
         "外因"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/descartes-sensation.md",
+      "proofs": {
+        "LeanPhi/Descartes/Sensation.lean": [
+          "outside",
+          "notChosen",
+          "twoRoles"
+        ]
+      },
+      "verdict": "可推出",
+      "summary": "在把我限定为思维者、在我的能力必涉及理智而产生感觉的主动能力不涉及理智时，可以排除内因。单靠不随意则不能。"
     },
     {
       "id": "descartes-wax",
@@ -628,10 +649,218 @@
         "理解",
         "同一性"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/descartes-wax.md",
+      "proofs": {
+        "LeanPhi/Descartes/Wax.lean": [
+          "beyond",
+          "changing",
+          "inspect",
+          "instanceOfInspection"
+        ]
+      },
+      "verdict": "尚未判定",
+      "summary": "一批有限图像不能穷尽蜡的可能变化。若要排除随规则逐次生成的想象，须说明作者说的把握要求什么。"
+    },
+    {
+      "id": "descartes-speech",
+      "case": "D07A",
+      "title": "谈谈方法第五部分（言语与理性）",
+      "book": "谈谈方法",
+      "author": "笛卡尔",
+      "edition": "维基文库法文，Cousin 校订本（1824）",
+      "url": "https://fr.wikisource.org/wiki/Discours_de_la_m%C3%A9thode_%28%C3%A9d._Cousin%29/Cinqui%C3%A8me_partie",
+      "role": "核心",
+      "location": "第五部分末，紧接自动机的两项辨别办法，参照第一部分开头",
+      "question": "各种动物的表现即使有差异，为何最好者只要有一点理性就应达到表意门槛？",
+      "argument": {
+        "premises": [
+          "作者认为人只需很少理性就能通过话语或自创符号表达思想。",
+          "他报告动物不能这样表达，即使某些动物能发音，且同种动物在训练表现上有差异。"
+        ],
+        "conclusion": "动物不只理性更少，而是全无理性。"
+      },
+      "test": "把最低门槛设得很低。保留同种差异、分属不同本性、能发音和人能用手势，检查动物是否仍可有未达门槛的能力。",
+      "terms": [
+        "表意",
+        "能力",
+        "门槛",
+        "种差"
+      ],
+      "stage": "formal",
+      "study": "studies/descartes-speech.md",
+      "proofs": {
+        "LeanPhi/Descartes/Speech.lean": [
+          "exclude",
+          "thresholdIff",
+          "belowThreshold",
+          "reached"
+        ]
+      },
+      "verdict": "不能推出",
+      "summary": "若按程度检验第五部分的比较理由，同种有高下、表意所需很少，仍不能保证最高者跨过门槛。把理性当成不可分的种差时，须另查这一前提。"
+    },
+    {
+      "id": "descartes-mechanism",
+      "case": "D08B",
+      "title": "哲学原理（从现象反推构造）",
+      "book": "哲学原理",
+      "author": "笛卡尔",
+      "edition": "第三部拉丁文与第四部 AT VIII-1、IX-2 法文对读",
+      "url": "https://fr.wikisource.org/wiki/%C5%92uvres_de_Descartes/%C3%89dition_Adam_et_Tannery/Tome_9/Texte_entier",
+      "role": "核心",
+      "location": "第三部 §§43–47，第四部 §§203–206，AT VIII-1 目次及正文第 325–329 页，AT IX-2 第 321–325 页",
+      "question": "两个内部机制能产生同样的外部现象时，哪些性质仍可由现象确定？",
+      "argument": {
+        "premises": [
+          "不同构造的钟表能够使指针给出同样的读数。",
+          "某一候选机制满足所观察的现象，目标性质在该机制中成立。"
+        ],
+        "conclusion": "当前现象足以确定实际构造具备该性质。区分一般性质和特定细节。"
+      },
+      "test": "让两表读数一直相同而内部装置不同。另设一张读数不同的表，检查可辨认的一般性质是否必须由所有同读数的表共享。对照第三部对初态的让步。",
+      "terms": [
+        "假说",
+        "确定性",
+        "同效",
+        "构造"
+      ],
+      "stage": "formal",
+      "study": "studies/descartes-mechanism.md",
+      "proofs": {
+        "LeanPhi/Descartes/Mechanism.lean": [
+          "transferIff",
+          "sameDial",
+          "general",
+          "robust"
+        ]
+      },
+      "verdict": "尚未判定",
+      "summary": "同一组现象可以确定共通性质而不确定具体构造。作者承认多种机制可能同效。能否由光等现象推出他在 §206 所需的普遍构造，尚待另证。"
+    },
+    {
+      "id": "descartes-impact",
+      "case": "D08A",
+      "title": "哲学原理第二部（第六条碰撞规则）",
+      "book": "哲学原理",
+      "author": "笛卡尔",
+      "edition": "Adam 与 Tannery 第九卷第二分册法文，参校第八卷拉丁文",
+      "url": "https://fr.wikisource.org/wiki/%C5%92uvres_de_Descartes/%C3%89dition_Adam_et_Tannery/Tome_9/Texte_entier",
+      "role": "核心",
+      "location": "II §§36、40、43–45、51–53。拉丁本 AT VIII-1，法文增释 AT IX-2，第 92–93 页",
+      "question": "交换等大物体的名称与交换两种效果有相同的对称性吗？",
+      "argument": {
+        "premises": [
+          "两个孤立、完全坚硬、大小相等的物体相遇。B 带四级速率，C 静止。",
+          "作者在法文中把两个可转移的量分给推动与反弹，认为没有更强的理由偏向其中一方。"
+        ],
+        "conclusion": "B 传给 C 一级，自身以三级反弹。"
+      },
+      "test": "以半级为单位。让等量、部分传递、部分反弹和交换两球名字均保持，比较不同分配。再加入两个效果均分。",
+      "terms": [
+        "运动",
+        "对称",
+        "均分",
+        "碰撞"
+      ],
+      "stage": "formal",
+      "study": "studies/descartes-impact.md",
+      "proofs": {
+        "LeanPhi/Descartes/Impact.lean": [
+          "covariance",
+          "conserved",
+          "alternative",
+          "exchangeIff"
+        ]
+      },
+      "verdict": "不能推出",
+      "summary": "在把无偏理解为等大物体交换名称不影响物理结果时，仍定不出四级中的一级。若无偏已要求两种效果等分，原数值随即成立。"
+    },
+    {
+      "id": "descartes-training",
+      "case": "D09A",
+      "title": "论灵魂的激情第一部（训练与支配）",
+      "book": "论灵魂的激情",
+      "author": "笛卡尔",
+      "edition": "维基文库法文，Cousin 校订本（1824）",
+      "url": "https://fr.wikisource.org/wiki/Les_Passions_de_l%E2%80%99%C3%A2me/Premi%C3%A8re_partie",
+      "role": "核心",
+      "location": "第一部 §§45–50，特别是 §50 末。对读 §§148、211–212",
+      "question": "每项分别能练成，是否担保同一个人能保有一套兼顾全部的调节能力？",
+      "argument": {
+        "premises": [
+          "训练可改变狗遇鸟和闻枪声时的习惯动作。",
+          "人可以做得更好。让步承认每个人对每一项激情都能学会一种适当的调节。"
+        ],
+        "conclusion": "即使最弱的人，善加训练也能获得对全部激情的支配。"
+      },
+      "test": "保留动物训练成功、普通人能兼得、较弱者每项能分别学会。考察最后学成一种是否可使另一种失效。",
+      "terms": [
+        "训练",
+        "激情",
+        "量词",
+        "相容"
+      ],
+      "stage": "formal",
+      "study": "studies/descartes-training.md",
+      "proofs": {
+        "LeanPhi/Descartes/Training.lean": [
+          "combineIff",
+          "individual",
+          "interference",
+          "accumulation"
+        ]
+      },
+      "verdict": "不能推出",
+      "summary": "若全部支配指一个人能够保有一套涵盖各项的调节能力，逐项可训练仍未排除后一次学习破坏前一次所得。"
+    },
+    {
+      "id": "descartes-replies",
+      "case": "D10",
+      "title": "第七组反驳与答辩（可疑与假）",
+      "book": "反驳与答辩",
+      "author": "笛卡尔",
+      "edition": "Adam 与 Tannery 第七卷拉丁文，布尔丹质疑与作者批注分读",
+      "url": "https://fr.wikisource.org/wiki/Page:Descartes_-_%C5%92uvres,_%C3%A9d._Adam_et_Tannery,_VII.djvu/511",
+      "role": "核心",
+      "location": "布尔丹第一问与笛卡尔批注 AT VII 454–465、481。参照第一沉思 §§2、11–12",
+      "question": "暂时拒作依据是否等于断定反命题为真，或永远无法重新接纳？",
+      "argument": {
+        "premises": [
+          "求确定时，对可疑与已知假的旧意见一概不予采纳。",
+          "随后逐一检查，只重新采纳得到确证的意见。"
+        ],
+        "conclusion": "求知期间可暂时把可疑意见当假处理，后来仍可依新根据接纳。"
+      },
+      "test": "同一篮里放一真一假，先全取出，再只放回确认完好的。分开检验使用、真值和后续接纳。",
+      "terms": [
+        "方法怀疑",
+        "反驳",
+        "暂缓",
+        "真值"
+      ],
+      "stage": "formal",
+      "study": "studies/descartes-replies.md",
+      "proofs": {
+        "LeanPhi/Descartes/Reply.lean": [
+          "sound",
+          "basket",
+          "later"
+        ]
+      },
+      "verdict": "作者已反驳",
+      "summary": "对寻找确定依据这项用途，暂时不用可疑意见和不用已知假的意见相容。由此断言其反面或断言日后一直不可知，都超出作者的方法。"
     },
     {
       "id": "descartes-method",
+      "case": "D07",
+      "argument": {
+        "premises": [
+          "研究者把选中的困难分成若干小项，按次序求解。",
+          "每个已列出的小项都得到正确解答。"
+        ],
+        "conclusion": "整项研究无遗漏。这里有意抽去第四条以考察它的作用。"
+      },
       "title": "谈谈方法",
       "author": "笛卡尔",
       "edition": "维基文库法文，Cousin 校订本（1824）",
@@ -646,10 +875,28 @@
         "次序",
         "穷尽"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/descartes-method.md",
+      "proofs": {
+        "LeanPhi/Descartes/Method.lean": [
+          "scopeIff",
+          "omission",
+          "review"
+        ]
+      },
+      "verdict": "读者追问",
+      "summary": "一个依次解完已列小题的人仍可能漏题。第四条明确把复查写进方法，删去它产生的反例不归作者。"
     },
     {
       "id": "descartes-principles",
+      "case": "D08",
+      "argument": {
+        "premises": [
+          "分明的知觉按定义先须清楚，还须与其余内容分开。",
+          "人可以清楚地感到疼痛，却把感觉同关于身体的含混判断混在一起。"
+        ],
+        "conclusion": "分明蕴含清楚。反向并非总成立。"
+      },
       "title": "哲学原理",
       "author": "笛卡尔",
       "edition": "维基文库法文，Desrez 版（1838）",
@@ -664,10 +911,28 @@
         "知觉",
         "判断"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/descartes-principles.md",
+      "proofs": {
+        "LeanPhi/Descartes/Clarity.lean": [
+          "clearOfDistinct",
+          "converseIff",
+          "pain"
+        ]
+      },
+      "verdict": "可推出",
+      "summary": "分明须先清楚。清楚的痛感仍可混入一个关于体内事物的判断，逆向失效是作者明举的例子。"
     },
     {
       "id": "descartes-passions",
+      "case": "D09",
+      "argument": {
+        "premises": [
+          "即使知道朋友不会真的击打，眼睑仍会闭上。",
+          "闭眼违背当下意愿。有从刺激到运动的身体通路。"
+        ],
+        "conclusion": "这次闭眼不依赖意愿。另查这是否已经排除心灵的一切介入。"
+      },
       "title": "论灵魂的激情",
       "author": "笛卡尔",
       "edition": "维基文库法文，Cousin 校订本（1824）",
@@ -682,7 +947,17 @@
         "激情",
         "行动"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/descartes-passions.md",
+      "proofs": {
+        "LeanPhi/Descartes/Blink.lean": [
+          "twoClosures",
+          "noInitiation",
+          "concurrent"
+        ]
+      },
+      "verdict": "作者已反驳",
+      "summary": "违背意愿的闭眼已足以排除从身体运动到相应意愿的全称推断。推到心灵没有任何介入则要另分主动发起和伴随的知觉。"
     }
   ]
 }

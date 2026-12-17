@@ -10,7 +10,7 @@
 
 [休谟研究内容与进度](research/hume.md)列出各篇的前提、结论和判定。第一轮的 12 个单元已有 Lean 检验。下表的追问留给复核与后续研究。
 
-笛卡尔先读[《第一哲学沉思集》全书审查](research/meditations.md)，再按[下一轮三项](research/meditations.md#next)深查正文。用 `python scripts/phi.py next --author 笛卡尔 --stage source` 领取本地任务书。[专题记录](research/descartes.md)另列答辩、待独立复核的证明与其他著作。
+笛卡尔先读[五项著作审查](research/descartes-corpus.md)，再看[六篇《沉思》逐段表](research/meditations.md)。用 `python scripts/phi.py next --author 笛卡尔 --stage formal` 取待复核的专题。优先查[三处可能改变反例归属的问题](research/descartes-corpus.md#recheck)，保留能排除模型的原文读法。
 
 运行 `python scripts/phi.py next --stage source` 可取一条带版本、定位与检验情境的新题。用 `python scripts/phi.py next --recheck` 回查已有笔记中尚缺明确判定的原推断，用 `python scripts/phi.py next --stage formal` 复核已有证明。下面的链接包含本地成果，GitHub 上讨论的开闭状态单独维护。
 
@@ -70,6 +70,13 @@
 | [D06](studies/descartes-separation.md) | 《第六沉思》§9，理解分离与神能实现 | 第四组答辩中对完整事物的要求如何排除仅按方面抽象的例子？ |
 | [D06A](studies/descartes-continuity.md) | 《第六沉思》§24，凭经历连续判醒 | 未判定清醒之前，怎样确认记忆中的连接真实？ |
 | [D06B](studies/descartes-parts.md) | 《第六沉思》§19，同一主体与心灵不可分 | 对读《提要》§2，“整全”是否已指直接确知绝对单纯？ |
+| [D02A](studies/descartes-wax.md) | 蜡的图像与变化规则 | 理解生成规则必定要求理智吗？ |
+| [D03D](studies/descartes-power.md) | 自我保存与反省 | 反省是不是一次运用能力的尝试？ |
+| [D06C](studies/descartes-sensation.md) | 不随意与产生感觉的能力 | 概念中有理智和发生前须有理解是否同义？ |
+| [D07](studies/descartes-method.md) · [D07A](studies/descartes-speech.md) | 《谈谈方法》分解与复查、表意能力 | 理性作为种差已排除任何程度模型吗？ |
+| [D08](studies/descartes-principles.md) · [D08A](studies/descartes-impact.md) · [D08B](studies/descartes-mechanism.md) | 《哲学原理》痛感、两球和钟表 | 法文增释把两种作用的对称当作什么地位的前提？ |
+| [D09](studies/descartes-passions.md) · [D09A](studies/descartes-training.md) | 《论灵魂的激情》闭眼与训练 | 全部支配是否要求在不同场合都能调用一套已有能力？ |
+| [D10](studies/descartes-replies.md) | 《第七组反驳与答辩》暂时弃置意见 | 重新接纳时的检查何以可靠？ |
 | [ZL02](studies/madhyamaka-motion.md) | 《中论》第二品第 5、6 偈，从两种去到两个去者，两步能否分别成立？ | 4a21 的“一人有二去”是已排除的前提，还是待说明的过失？ |
 | [D01](studies/descartes-meditations-1.md) | 读者追问。梦醒难分时，哪些判断还有保证？ | 若眼前的题目看起来都是二加三，实际写下的数却不同，“我答对了这道题”还有保证吗？ |
 

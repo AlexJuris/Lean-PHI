@@ -22,7 +22,7 @@
 
 [休谟研究内容与进度](research/hume.md)列出各段的待查问题和已有判定。也可用 `python scripts/phi.py progress --author 休谟 --audit` 核对三项计数、证据和剩余选题。
 
-笛卡尔研究从[《第一哲学沉思集》六篇逐段逻辑审查](research/meditations.md)开始。先读 124 段的推理、限制和跨篇依赖，再到[专题进度](research/descartes.md)核对各步的 Lean 证据。例如，[观念的原因](studies/descartes-adequacy.md)和[存在的保存者](studies/descartes-conservation.md)是两条论证。[心灵不可分](studies/descartes-parts.md)这一步即使有问题，也须另查[心身可分离](studies/descartes-separation.md)的证明。
+笛卡尔研究从[主要著作的系统性逻辑审查](research/descartes-corpus.md)进入。先看[六篇《沉思》逐段表](research/meditations.md)，再按争点对读七组反驳与答辩、《谈谈方法》《哲学原理》和《论灵魂的激情》。[专题进度](research/descartes.md)列出各步的 Lean 证据。例如，[两球等大](studies/descartes-impact.md)为何会决定具体的速度分配，[每项都能训练](studies/descartes-training.md)能否保证长期兼得？
 
 ## 参与研究
 

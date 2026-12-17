@@ -1,17 +1,17 @@
 # 《第一哲学沉思集》六篇逐段逻辑审查
 
-[项目首页](../README.md) · [笛卡尔专题及证明状态](descartes.md) · [逐项发现登记](../LIBRARY.md#findings) · [下一轮要查的三步](#next)
+[五项著作审查](descartes-corpus.md) · [笛卡尔专题及证明状态](descartes.md) · [逐项发现登记](../LIBRARY.md#findings) · [补查的三步](#next)
 
 **先看哪一步支撑了哪一个结论。** 第三篇的保存论证在 §34 要求追问有终点。即使这一要求未获证明，§§13–27 从观念内容出发的那条路仍须另查。第六篇 §19 的心灵不可分论证也有自己的困难，不能因此一并推翻 §9 的分离论证。全书审查要能说出撤去一项理由后，哪些结论还保有别的依据。
 
 | 正文 | 段数 | 这篇要解决什么 | 已有专题 |
 | --- | ---: | --- | --- |
 | [第一沉思](#m1) | 12 | 怀疑能延伸多远 | [D01](../studies/descartes-meditations-1.md) · [D01A](../studies/descartes-waking-signs.md) |
-| [第二沉思](#m2) | 16 | 当下存在与认识自身 | [D02](../studies/descartes-meditations-2.md) |
-| [第三沉思](#m3) | 39 | 上帝存在的两条因果路线 | [D03](../studies/descartes-adequacy.md) · [D03A](../studies/descartes-conservation.md) · [D03B](../studies/descartes-keeper.md) · [D03C](../studies/descartes-perfections.md) |
+| [第二沉思](#m2) | 16 | 当下存在与认识自身 | [D02](../studies/descartes-meditations-2.md) · [D02A](../studies/descartes-wax.md) |
+| [第三沉思](#m3) | 39 | 上帝存在的两条因果路线 | [D03](../studies/descartes-adequacy.md) · [D03A](../studies/descartes-conservation.md) · [D03B](../studies/descartes-keeper.md) · [D03C](../studies/descartes-perfections.md) · [D03D](../studies/descartes-power.md) |
 | [第四沉思](#m4) | 17 | 人会犯错与神不欺骗能否并存 | [D04](../studies/descartes-judgment.md) |
 | [第五沉思](#m5) | 16 | 从本性到存在，从确信到稳定的知识 | [D05](../studies/descartes-essence.md) · [D05A](../studies/descartes-attention.md) |
-| [第六沉思](#m6) | 24 | 物体、心身、感觉与醒梦 | [D06](../studies/descartes-separation.md) · [D06A](../studies/descartes-continuity.md) · [D06B](../studies/descartes-parts.md) |
+| [第六沉思](#m6) | 24 | 物体、心身、感觉与醒梦 | [D06](../studies/descartes-separation.md) · [D06A](../studies/descartes-continuity.md) · [D06B](../studies/descartes-parts.md) · [D06C](../studies/descartes-sensation.md) |
 
 **范围和读法**　正文按 [Adam 与 Tannery 第七卷拉丁文转录](<https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29>) 的本篇段号，共 124 段。AT VII 后的数字是卷内页码。每行第二栏用中文节述原文，第三栏是检验或待查问题。段号仅在本篇内有效。读者可以先查[跨篇依赖](#links)，再回到各段对照。文前材料另读，反驳与答辩只在涉及相应推断处对读，尚未逐段覆盖各组全文。
 
@@ -241,10 +241,10 @@
 
 <a id="next"></a>
 
-## 下一轮先查正文中的三步
+## 补查正文中的三步
 
 1. [D03D　第三沉思 §32](../LIBRARY.md#descartes-power)　自我保存若是正在行使的力量，知晓思维活动是否足以认出这股力量？先核对“未觉察”与“直接体验其不存在”两种读法，再回到 §34 的保存链。
 2. [D06C　第六沉思 §10](../LIBRARY.md#descartes-sensation)　即使感受违背意愿，为何不可能是我内部的未知能力在作用？尤其要查 §9 在第三篇 §10 之后补上什么。
 3. [D02A　第二沉思 §§11–14](../LIBRARY.md#descartes-wax)　想象不能历举无穷多的形状，与想象不能按一条规则把握变化，是否说的是同一件事？
 
-这三项是逐段初审后提出的专门检验，尚无独立专题证明。后续每次补查时，先回到本表这一行及前后段，写清新证据会改变哪条推断、哪些下游结论仍有其他依据。专题阶段和已登记的反例以[笛卡尔研究进度](descartes.md)为准。
+以上三项已登记机验结果。自存能力要区分未觉察与觉察其不存在，感觉来源要区分不随意与不涉及理智。蜡的例子仍要裁定按规则想象是否已经包含理智。见[跨书审查及证据](descartes-corpus.md#med)和[笛卡尔研究进度](descartes.md)。

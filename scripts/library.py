@@ -285,8 +285,9 @@ def author_page(author, groups, unit_links, rows):
              "待校读列的是问题和检验建议，不能据此断定作者用了这一步。Lean 核查所列前提下的推导，"
              "独立复核还要检查原文归属与假设。", ""]
     if author == "笛卡尔":
-        lines += ["先读[《第一哲学沉思集》六篇逐段逻辑审查](meditations.md)，"
-                  "查看跨篇依赖和正文待深查的推断。124 段的初审与下列专题分开统计。", ""]
+        lines += ["先读[五项著作的系统性逻辑审查](descartes-corpus.md)和"
+                  "[《第一哲学沉思集》六篇逐段表](meditations.md)。"
+                  "按篇、条、争点的初审与下列专题分开统计。", ""]
     for studied, heading in [(False, "待校读的原文与问题"), (True, "已有研究的内容与判定")]:
         lines += [f"## {heading}", ""]
         if not studied and totals["source"] == 0:
