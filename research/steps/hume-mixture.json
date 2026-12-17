@@ -1,0 +1,60 @@
+[
+  {
+    "id": "hume-p-1-12",
+    "location": "P 1.8–12、1.21–24，Bea 3–6",
+    "speaker": "研究者",
+    "attribution": "读者追问",
+    "force": "只观察合计感受能否确定喜悲同时在场",
+    "tags": [
+      "观察",
+      "类比",
+      "计数"
+    ],
+    "premises": {
+      "P1": {
+        "kind": "明说",
+        "text": "@P1"
+      },
+      "P2": {
+        "kind": "明说",
+        "text": "@P2"
+      },
+      "R1": {
+        "kind": "重构",
+        "text": "将观察限为一段时间中的喜悲总量。"
+      },
+      "P3": {
+        "kind": "上下文",
+        "text": "第 10 段用弦乐余振说明喜悲会延续到想象转向后。"
+      }
+    },
+    "conclusion": "同一个时刻存在正的喜和悲。",
+    "tests": [
+      {
+        "id": "main",
+        "kind": "原检",
+        "inputs": [
+          "P1",
+          "P2",
+          "R1"
+        ],
+        "reading": "交替与并存的总量报告逐点相同。",
+        "result": "不能推出",
+        "ref": "LeanPhi/Hume/Mixture.lean#indistinguishable"
+      },
+      {
+        "id": "timing",
+        "kind": "回查",
+        "base": "main",
+        "inputs": [
+          "P1",
+          "P2",
+          "P3"
+        ],
+        "reading": "若悲到来时仍有余喜，就有共存。",
+        "result": "可推出",
+        "ref": "LeanPhi/Hume/Mixture.lean#persistence"
+      }
+    ]
+  }
+]
