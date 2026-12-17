@@ -200,9 +200,30 @@
         "证据",
         "因果"
       ],
-      "stage": "text",
+      "stage": "formal",
       "book": "墨经",
-      "study": "studies/mozi-jing-xia.md"
+      "study": "studies/mozi-jing-xia.md",
+      "verdict": "可推出",
+      "summary": "按同一次受伤中的活动比较，伤已发生而观察尚未发生的一例足以排除三者必同。单凭“不必同”还不能指定哪两项不同。石击和树枝撞击都可留下碎片，甲乙能判对窗况，仍无法单凭碎片和转告判定物因。",
+      "proofs": {
+        "LeanPhi/Mozi/JingXia.lean": [
+          "sharedAnswerIff",
+          "oneDifference",
+          "injuryBeforeSeeing",
+          "orderedExample",
+          "injuryExample",
+          "sameResultOtherCause",
+          "columnsWithoutSplit",
+          "splitOnlyAtReport",
+          "notNecessarilyIsNotNever",
+          "throughReport",
+          "distinctActsAccurateContent",
+          "knowWhetherBroken",
+          "distinguishableButFalse",
+          "cannotIdentifyBlow",
+          "reportMayOmit"
+        ]
+      }
     },
     {
       "id": "mozi-jingshuo-shang",

@@ -1,0 +1,89 @@
+[
+  {
+    "id": "mozi-jing-xia",
+    "speaker": "《经下》“物”条与《经说下》释文",
+    "attribution": "原文推断",
+    "force": "以一个可有的事例排除三者在每个事例中都全同",
+    "tags": ["模态", "同一", "因果"],
+    "premises": {
+      "P1": {"kind":"明说","text":"@P1"},
+      "P2": {"kind":"明说","text":"@P2"},
+      "P3": {"kind":"明说","text":"@P3"},
+      "R": {"kind":"解释","text":"就同一次受伤比较致伤、得知、使人知的活动。"},
+      "I": {"kind":"重构","text":"容许一例，在某时致伤已经发生，观察尚未发生。"},
+      "W": {"kind":"重构","text":"石头击破窗，随后甲察看碎片，再口头告知乙。"},
+      "N": {"kind":"重构","text":"只列三个位置各自的填项条件，暂不指定先后或互斥。"},
+      "T": {"kind":"上下文","text":"《经上》《经说上》分说同的不同用法。"}
+    },
+    "conclusion": "@C",
+    "tests": [
+      {"id":"main","kind":"原检","inputs":["P1","P2","P3","R","I"],"reading":"伤已发生而见尚未发生，二者不可能是同一次活动，故不可能事事三者全同。","result":"可推出","ref":"LeanPhi/Mozi/JingXia.lean#injuryBeforeSeeing"},
+      {"id":"window","kind":"对照","base":"main","inputs":["R","W"],"reading":"石击、察看、告知依次发生，三者两两有别。","result":"可满足","ref":"LeanPhi/Mozi/JingXia.lean#injuryExample"},
+      {"id":"time","kind":"对照","base":"window","inputs":["R","W"],"reading":"同一时标下，致事早于得知，得知早于告知，三项两两不同。","result":"可推出","ref":"LeanPhi/Mozi/JingXia.lean#orderedExample"},
+      {"id":"names","kind":"改读","base":"main","inputs":["N"],"reading":"仅按各位置的条件填入同一项，当且仅当有一项满足全部条件。三个名称没有排除这种重合。","result":"可满足","ref":"LeanPhi/Mozi/JingXia.lean#sharedAnswerIff"},
+      {"id":"meaning","kind":"回查","base":"main","inputs":["P1","P2","P3","T"],"reading":"仅依同的分类，不能裁定本条一定比较哪一种同。","result":"尚未判定"}
+    ]
+  },
+  {
+    "id": "mozi-jing-xia-scope",
+    "speaker": "研究者",
+    "attribution": "读者追问",
+    "force": "单凭三者不必全同能否指定具体不同的那一对",
+    "tags": ["否定", "量词", "同一"],
+    "premises": {
+      "C": {"kind":"明说","text":"《经下》说三者不必同。"},
+      "R": {"kind":"解释","text":"只否定每个事例中三项全同。"},
+      "D": {"kind":"重构","text":"另给一个致事活动与得知活动有别的见证。"},
+      "A": {"kind":"重构","text":"有一个事例的三项两两有别。"}
+    },
+    "conclusion": "致事活动与得知活动不必相同。",
+    "tests": [
+      {"id":"main","kind":"原检","inputs":["C","R"],"reading":"若每行前两项相同而第三项有别，三者不必全同仍然成立，差别却不在前两项之间。","result":"不能推出","ref":"LeanPhi/Mozi/JingXia.lean#splitOnlyAtReport"},
+      {"id":"example","kind":"对照","base":"main","inputs":["D"],"reading":"给出前两项有别的一例，即可同时否定前两项必同和三项必同。","result":"可推出","ref":"LeanPhi/Mozi/JingXia.lean#oneDifference"},
+      {"id":"always","kind":"对照","base":"main","inputs":["A"],"reading":"一例三项各异，另一例全同，两例可同时保留，不能推广到每例各异。","result":"可满足","ref":"LeanPhi/Mozi/JingXia.lean#notNecessarilyIsNotNever"}
+    ]
+  },
+  {
+    "id": "mozi-jing-xia-comparison",
+    "speaker": "研究者对照沈有鼎所列读法",
+    "attribution": "读者追问",
+    "location": "《经下》“说在病”与《小取》“其然也同”段",
+    "force": "对比同一事例内的三个位置和同一结果下各例的同一位置",
+    "tags": ["比较", "量词", "因果"],
+    "premises": {
+      "R": {"kind":"解释","text":"有一例的三项活动不全同。"},
+      "P": {"kind":"上下文","text":"《小取》允许结果相同而原因有别。"},
+      "V": {"kind":"重构","text":"固定结果，三列各有不同取值。"}
+    },
+    "conclusion": "固定相同结果，物因、得知方式和使知方式每一列都各自有变化。",
+    "tests": [
+      {"id":"main","kind":"原检","inputs":["R","P"],"reading":"两例窗破原因不同，察看和告知的方式却各自不变。","result":"不能推出","ref":"LeanPhi/Mozi/JingXia.lean#sameResultOtherCause"},
+      {"id":"reverse","kind":"反向","base":"main","inputs":["V"],"reading":"两行各填一个不同的值，各列都变而行内全同。","result":"不能推出","ref":"LeanPhi/Mozi/JingXia.lean#columnsWithoutSplit"}
+    ]
+  },
+  {
+    "id": "mozi-jing-xia-evidence",
+    "speaker": "研究者",
+    "attribution": "读者追问",
+    "location": "并读《经说下》物、疑两条，检验碎片与转告能说明什么",
+    "force": "按同一输入是否允许不同答案检验判别能力，另查听者理解是否符合事实",
+    "tags": ["观察", "因果", "传递", "依赖"],
+    "premises": {
+      "W": {"kind":"重构","text":"石击和树枝撞击都留下碎片，窗完好时见完整窗面。只考虑这三种情形。"},
+      "G": {"kind":"重构","text":"甲依所见如实报告窗况，乙按字面理解。"},
+      "D": {"kind":"重构","text":"转告只依赖所见，所见相同就转告相同。"},
+      "E": {"kind":"让步","text":"转告已足以判别一个给定问题。"},
+      "B": {"kind":"重构","text":"无论甲见到什么，转告都只说看过了。"},
+      "F": {"kind":"重构","text":"把破与没破两种消息对调，乙仍按字面理解。"}
+    },
+    "conclusion": "所见与转告都能判别窗破与否。",
+    "tests": [
+      {"id":"main","kind":"原检","inputs":["W","G"],"reading":"见碎片和听到窗破都能在三个情形中判别窗况。","result":"可推出","ref":"LeanPhi/Mozi/JingXia.lean#knowWhetherBroken"},
+      {"id":"source","kind":"对照","base":"main","inputs":["W","G"],"reading":"改问撞击来源。两种破窗的所见与所闻相同，来源不同。","result":"不能推出","ref":"LeanPhi/Mozi/JingXia.lean#cannotIdentifyBlow"},
+      {"id":"accuracy","kind":"对照","base":"main","inputs":["W","G"],"reading":"活动有别与全部判断、转述正确可以并存。","result":"可满足","ref":"LeanPhi/Mozi/JingXia.lean#distinctActsAccurateContent"},
+      {"id":"dependence","kind":"反向","base":"main","inputs":["D","E"],"reading":"若转告只依所见，凡消息足以区分的问题，所见也足以区分。","result":"可推出","ref":"LeanPhi/Mozi/JingXia.lean#throughReport"},
+      {"id":"omit","kind":"改读","base":"main","inputs":["W","D","B"],"reading":"都说看过了，所见足以判别窗况，消息不足。","result":"不能推出","ref":"LeanPhi/Mozi/JingXia.lean#reportMayOmit"},
+      {"id":"false","kind":"改读","base":"main","inputs":["W","D","F"],"reading":"调换说法后，消息仍保留窗况差别，听者按字面却都判断错。","result":"可满足","ref":"LeanPhi/Mozi/JingXia.lean#distinguishableButFalse"}
+    ]
+  }
+]
