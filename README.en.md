@@ -23,7 +23,9 @@ You can also [compare two readings of negation](https://github.com/rravvenu-bot/
 | [*Mozi*, Xiaoqu](https://zh.wikisource.org/zh-hans/墨子/小取) | The shared reading has models. It conflicts with the test case of loving Huo but not Zang. An existential reading in the first passage and a universal reading in the second admit this case. | [11 theorems](LeanPhi/Mozi/Xiaoqu.lean) · [Notes](studies/mozi-xiaoqu.md) · [3 more results including a three-person countermodel](LeanPhi/Mozi/Coverage.lean) |
 | [Spinoza, *Ethics* I.1–36](https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo) | Each numbered proposition has a local Lean result. Some cover only one implication or one of several arguments. These 100 theorems include witnesses, countermodels and proofs connecting sections. | [Index of all 36](studies/spinoza-e1.md) · [Start with I.1](studies/spinoza-e1p1.md) · [Cross-section proofs](LeanPhi/Spinoza/E1Links.lean) |
 
-An open question is whether a shared interpretation can satisfy the premises across Part I. Other targets include quantification in the later Mohist texts and comparisons across traditions under shared assumptions. We study consistency, satisfiability, derivability, independence, redundancy, implicit assumptions and unexpected consequences.
+A [second study](studies/spinoza-joint.md) checks candidate readings of the eight definitions, seven axioms and 36 propositions in [one explicit model](LeanPhi/Spinoza/Joint/All.lean). The model assumes a single substance. A stronger causal reading of I.36 fails at the end of the finite-mode chain. A [separate integer model](studies/spinoza-two-sided.md) resolves that problem for finite modes. A derivation of the full text from the opening definitions and axioms remains open.
+
+Other targets include quantification in the later Mohist texts and comparisons across traditions under shared assumptions. We study consistency, satisfiability, derivability, independence, redundancy, implicit assumptions and unexpected consequences.
 
 ## Reproduce
 
@@ -37,6 +39,6 @@ lake env lean Audit.lean
 lake env leanchecker -v LeanPhi
 ```
 
-The 114 named results in these two studies have no axiom dependencies. Their explicit hypotheses still matter. The audit also counts compiler-generated theorems and checks that the import tree covers every study module and the 36 indexed results are present.
+The original 114 named results and the 133 results in the second study have no axiom dependencies. Explicit hypotheses and modelling decisions still matter. The audit covers compiler-generated theorems, the import tree, both sets of 36 indexed results and the joint theorem.
 
 For a new formal contribution, add a module under `LeanPhi/`, import it in [LeanPhi.lean](LeanPhi.lean), and add a note under `studies/`. Cite a primary passage, identify interpretive decisions and test cases, state assumptions as parameters, check `#print axioms` and report the commands you ran. Preserve existing readings and give an explicit model where possible. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full review procedure.

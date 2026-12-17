@@ -8,7 +8,8 @@
 | 复查已完成的反例 | [M02 · 第三个人](https://github.com/rravvenu-bot/Lean-PHI/issues/2) | 一条条件证明与一个三人模型 |
 | 找出证明真正需要的条件 | [S01 · 削弱假设](https://github.com/rravvenu-bot/Lean-PHI/issues/3) | 一条更弱的规则和区分强弱的模型 |
 | 复核命题二的读法 | [S02 · 追踪引证](https://github.com/rravvenu-bot/Lean-PHI/issues/4) | 已有原文依赖表和两种候选读法 |
-| 深入因果回溯 | [S03 · 追溯与无环](#s03) | 一条更强的定理及一个无环模型 |
+| 复查因果回溯 | [S03 · 追溯与无环](#s03) | 已有一般定理和两种无环模型 |
+| 检验一种更强的读法 | [S05 · 共同内容与整数链](#s05) | 在整数链上同时检验 I.3、I.28 和 I.36 的因果要求 |
 | 读拉丁文或对照译本 | [S04 · 神存在的另证](#s04) | 区分 I.11 的三条证明路径 |
 
 ## M01　“不乘马”需要检查几匹马？
@@ -33,7 +34,9 @@
 
 <a id="s03"></a>
 
-## S03　回溯无尽是否需要无穷多个不同原因？
+## S03　回溯无尽是否需要无穷多个不同原因？（已完成）
+
+[结果与假设](studies/spinoza-joint.md#s03) · [一般定理与自然数模型](LeanPhi/Spinoza/Joint/Regress.lean) · [整数链](studies/spinoza-two-sided.md)
 
 [I.28](studies/spinoza-e1p27-36.md) 的 `twoCycle` 可以无限次重复同一对对象。请定义沿有限因果路径的无环性，证明在这个补充条件下对任何 n 都能找到 n 个互不相同的先行原因，再用自然数域给出可满足实例。须区分任意长的有限路径与一条选定的无限序列。
 
@@ -42,6 +45,12 @@
 ## S04　I.11 的两段另证还用了什么？
 
 对照[拉丁文 PROPOSITIO XI](https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo)的两段 *Aliter* 与[首证重构](studies/spinoza-e1p09-16.md)。分列每条证明明引的依据、关于理由或能力的补充规则，并挑一个情境说明为什么不能直接复用首证。可以只交文本分析。
+
+<a id="s05"></a>
+
+## S05　把 I.36 加强后，如何保留 I.3 的共同内容要求？
+
+复用[整数链](LeanPhi/Spinoza/Joint/TwoSided.lean)和 [I.3 的两种内容划分](studies/spinoza-joint-early.md)。每个有限者都应有不同于它的直接结果，回溯无环。为所有整数给出概念内容，检查 A4、A5 和 I.3，展示一对确实没有共同内容的对象。另给一项更窄的读法，使 0 到 −1 的新增因果边成为反例。对照[原文](https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo)说明哪些要求是解释者补入的。保留原有共同模型，注明尚未覆盖的命题。
 
 ## 我有自己的题目
 

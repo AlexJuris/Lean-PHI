@@ -20,14 +20,15 @@
 
 ## 已经可以复验的研究
 
-**[斯宾诺莎《伦理学》第一部 · 36 个命题逐条索引](studies/spinoza-e1.md)**　点击编号可以直接定位 Lean 证明。先读 [I.2–8 的实体论证](studies/spinoza-e1p02-08.md)，或查看 [I.28 的两点循环反例](studies/spinoza-e1p27-36.md)。
+**斯宾诺莎《伦理学》第一部**　[第一轮逐条查看 36 个证明](studies/spinoza-e1.md) · [第二轮查看共同模型](studies/spinoza-joint.md) · [从两点循环到整数链](studies/spinoza-two-sided.md)
 
 | 原典 | 问题 | 在当前解释下的结果 | 入口 |
 | --- | --- | --- | --- |
 | 《墨子·小取》 | 两处“爱人”能否同义？ | 同义有模型。加上爱获而不爱臧才有冲突。分作存在和全称时，有二人反例。 | [原文与模型](studies/mozi-xiaoqu.md) · [原 11 条](LeanPhi/Mozi/Xiaoqu.lean) · [三人反例等 3 条](LeanPhi/Mozi/Coverage.lean) |
-| 斯宾诺莎《伦理学》I.1–36 | 证明明引的依据够用吗？ | 36 条核心结果涵盖条件证明、局部读法和等价检验。尚无全书共同模型。 | [I.1 入门](studies/spinoza-e1p1.md) · [100 条定理的研究索引](studies/spinoza-e1.md) · [跨节检验](LeanPhi/Spinoza/E1Links.lean) |
+| 斯宾诺莎《伦理学》I.1–36 | 明引的依据够用吗？ | 逐条列出推理所需的前提，以模型区分不同解释。 | [I.1 入门](studies/spinoza-e1p1.md) · [首轮 100 条定理](studies/spinoza-e1.md) · [跨节检验](LeanPhi/Spinoza/E1Links.lean) |
+| 《伦理学》第一部共同模型 | 这些读法能在同一组对象上成立吗？ | 八个定义、七条公理与 36 个编号各取一组候选读法可以同时成立。I.36 的强因果读法在此有反例。 | [解释与局限](studies/spinoza-joint.md) · [总定理](LeanPhi/Spinoza/Joint/All.lean) · [整数链实验](studies/spinoza-two-sided.md) |
 
-上述两组共 114 条手写定理已通过 Lean 4.33.1，公理依赖为空。定理参数中列出的哲学前提仍然生效。Lean 检查这些前提与结论之间的逻辑关系，哪种读法最忠实于原文仍需人来判断。
+上表首轮 114 条和第二轮 133 条手写定理已通过 Lean 4.33.1，公理依赖为空。哲学前提仍写在参数或模型定义中。这项共同可满足性检验没有从开篇的定义和公理推出全书。读法是否忠实于原文仍需独立复核。
 
 **第三个人改变了什么？** 保留 P1–P4，让获和臧都不被爱，只有第三个人被爱。这时“有人被爱”成立，“人人被爱”不成立。若每个人都是获或臧，推理又能成立。[查看覆盖条件与三人反例](LeanPhi/Mozi/Coverage.lean)。
 

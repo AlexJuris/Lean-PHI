@@ -20,16 +20,24 @@ private def ethicsResult (n : Nat) : Name :=
     let label := if n < 10 then s!"p0{n}" else s!"p{n}"
     Name.str (Name.str `LeanPhi.Spinoza sectionName) label
 
+private def jointResult (n : Nat) : Name :=
+  let sectionName := if n ≤ 16 then "Early" else if n ≤ 26 then "Middle" else "Late"
+  let label := if n < 10 then s!"j0{n}" else s!"j{n}"
+  Name.str (Name.str `LeanPhi.Spinoza.Joint sectionName) label
+
 run_cmd do
   let env ← getEnv
   let modules := env.header.moduleNames
   let mut errors : Nat := 0
   let mut total : Nat := 0
   for i in [1:37] do
-    let result := ethicsResult i
-    unless (env.find? result).any (·.isTheorem) do
-      logError m!"Missing Ethics I.{i} result: {result}"
-      errors := errors + 1
+    for result in [ethicsResult i, jointResult i] do
+      unless (env.find? result).any (·.isTheorem) do
+        logError m!"Missing Ethics I.{i} result: {result}"
+        errors := errors + 1
+  unless (env.find? `LeanPhi.Spinoza.Joint.verified).any (·.isTheorem) do
+    logError "Missing joint model theorem"
+    errors := errors + 1
   for path in (← System.FilePath.walkDir "LeanPhi") do
     if path.extension != some "lean" then continue
     let modName := String.intercalate "." (path.withExtension "").components
@@ -55,4 +63,4 @@ run_cmd do
   if total == 0 then throwError "No theorem declarations found"
   if errors != 0 then throwError "Audit failed with {errors} error(s)"
   logInfo m!"PASS: {total} theorem declarations (including generated ones), no axiom dependencies. All case modules imported."
-  logInfo "Ethics I: 36/36 indexed theorem names present. Interpretations require separate review."
+  logInfo "Ethics I: 36/36 local results, 36/36 model instances and Joint.verified present. Interpretations require separate review."

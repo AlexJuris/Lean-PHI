@@ -7,3 +7,4 @@ import LeanPhi.Spinoza.E1P09_16
 import LeanPhi.Spinoza.E1P17_26
 import LeanPhi.Spinoza.E1P27_36
 import LeanPhi.Spinoza.E1Links
+import LeanPhi.Spinoza.Joint.All
