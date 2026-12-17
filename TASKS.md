@@ -6,6 +6,8 @@
 
 [全部体系与选读单元](LIBRARY.md) · [AI 任务队列与登记](research/README.md) · [按主题对读](LIBRARY.md#routes)
 
+[亚里士多德研究内容与进度](research/aristotle.md)汇总“亚里士多德”和“逍遥学派与希腊自然研究”两个目录中的本人署名条目，逐题列出段落、待检验的一步或已有判定。
+
 运行 `python scripts/phi.py next --stage source` 可取一条带版本、定位与检验情境的新题。用 `python scripts/phi.py next --recheck` 回查已有笔记中尚缺明确判定的原推断，用 `python scripts/phi.py next --stage formal` 复核已有证明。下面的链接包含本地成果，GitHub 上讨论的开闭状态单独维护。
 
 | 编号 | 本地研究 | 可以继续检验 |

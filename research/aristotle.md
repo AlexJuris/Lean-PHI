@@ -1,0 +1,227 @@
+# 亚里士多德研究内容与进度
+
+全库按作者栏“亚里士多德”精确匹配，共 **26 个选读单元**。同一著作可有多个问题。统计仅覆盖已登记的选题，排除学派署名和转述他人论证的条目。
+
+**待校读** 21 · **待形式化** 0 · **待独立复核** 5 · **已复核** 0
+
+待校读列的是问题和检验建议，不能据此断定作者用了这一步。Lean 核查所列前提下的推导，独立复核还要检查原文归属与假设。
+
+## 待校读的原文与问题
+
+### 亚里士多德（6 项）
+
+#### [A06 《工具论·后分析篇（原因的否定）》](../LIBRARY.md#aristotle-explanation-denial)
+
+[第一卷第 13 章 78b16–23 的冷热例与转换规则，连读第二卷第 16 章 98b25–38 和第 17 章](<https://classics.mit.edu/Aristotle/posterior.1.i.html>) · 待校读
+
+**从有此因便有此果，能否进而要求无此因便无此果，并由此解释结果的缺失？**
+
+检验建议　核对原段的原因种类和论域。先检验同一适用范围内是否容许另一原因单独产生同一结果。再查 II.16 关于同一结果有不同原因的论述是设问还是定论。即使原因与结果同外延，也要单独检验解释方向。
+
+#### [《工具论·后分析篇》](../LIBRARY.md#aristotle-posterior)
+
+[第一卷第 13 章，行星远近与闪烁的例子](<https://classics.mit.edu/Aristotle/posterior.1.i.html>) · 待校读
+
+**两个可互换的谓词都能充当中项时，证明事实与说明原因有何差别？**
+
+检验建议　沿用文中的天文学设定，暂取“近”和“不闪烁”同外延且只有前者解释后者。交换中项，检查结论真假与解释方向。
+
+#### [《工具论·论题篇》](../LIBRARY.md#aristotle-topics)
+
+[第一卷第 1 章，证明与辩证推理的前提](<https://classics.mit.edu/Aristotle/topics.1.i.html>) · 待校读
+
+**多数人接受的见解是否一定能取得科学证明所需的前提资格？**
+
+检验建议　让多数人接受一个实际为假的前提，保留有效的推理形式，分别按公认程度和前提的真值评估这段论证。
+
+#### [《工具论·辨谬篇》](../LIBRARY.md#aristotle-refutations)
+
+[第 5 章，与语言无关的谬误中关于后件的一段](<https://classics.mit.edu/Aristotle/sophist_refut.1.1.html>) · 待校读
+
+**从下雨必使地湿和地湿推出下雨，是否需要排除其他湿地原因？**
+
+检验建议　在一个情境中下雨，在另一个情境中只洒水，两地均湿。比较单向蕴含和双向蕴含。
+
+#### [《形而上学》](../LIBRARY.md#aristotle-metaphysics)
+
+[第四卷第 3 章，同一主体、同一时间和同一方面的限定](<https://classics.mit.edu/Aristotle/metaphysics.4.iv.html>) · 待校读
+
+**把时间或考察方面省掉后，不矛盾律会把哪些可以并存的陈述误判为冲突？**
+
+检验建议　同一块板正面白、背面不白，次日又把正面染黑。分别固定和放开时间、板面两个条件。
+
+#### [《尼各马可伦理学》](../LIBRARY.md#aristotle-ethics)
+
+[第二卷第 6 章，训练者分配食物的例子](<https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html>) · 待校读
+
+**相对于人的适量能否定义成两个极端的算术平均？**
+
+检验建议　把上下界固定为 10 和 2，比较同样的 6 份食物对新手和训练有素者是否都适量。
+
+### 逍遥学派与希腊自然研究（15 项）
+
+#### [《物理学》](../library/classical.md#peripatetic-physics)
+
+[卷二第 3 章，原因的分类](<https://classics.mit.edu/Aristotle/physics.html>) · 待校读
+
+**同一件器物可以从哪些角度追问原因？**
+
+检验建议　逐项核对雕像、铜和制作者的例子。设两座铜像材料相同、形状不同。仅凭材料相同，能否推出使它们成为这种雕像的原因相同？先查原文区分了哪几种提问。
+
+#### [《论天》](../library/classical.md#peripatetic-heavens)
+
+[卷一第 2–3 章，简单运动](<https://classics.mit.edu/Aristotle/heavens.html>) · 待校读
+
+**直线运动与圆周运动如何分类？**
+
+检验建议　核对向上、向下和绕中心的定义。核查作者从运动分类转到运动者种类的那一步。若同一物体先直行后转弯，哪些关于简单运动和自然运动的限定能排除这个例子？
+
+#### [《论生成与消灭》](../library/classical.md#peripatetic-generation)
+
+[卷一第 4 章，变化与生成](<https://classics.mit.edu/Aristotle/gener_corr.html>) · 待校读
+
+**何时可以说同一主体仍然保留？**
+
+检验建议　检查物质转变和性质改变的例子。比较同一材料只改变颜色与原物消失两种情境。先说明认定主体仍在的依据，再检查这项依据是否预先假设了变化的类别。
+
+#### [《气象学》](../library/classical.md#peripatetic-meteorology)
+
+[卷一第 1 章，本书的研究对象](<https://classics.mit.edu/Aristotle/meteorology.html>) · 待校读
+
+**作者如何划分既有研究与尚待解释的现象？**
+
+检验建议　列出篇首回顾的学科与随后提出的现象。区分研究范围的列举和现象原因的断言。若篇首只安排研究次序，指出原文没有给出可检验的因果推断。
+
+#### [《论灵魂》](../library/classical.md#peripatetic-soul)
+
+[卷二第 1 章，斧与眼的例子](<https://classics.mit.edu/Aristotle/soul.html>) · 待校读
+
+**谈论灵魂时为何区分两种现实性？**
+
+检验建议　对照知识与运用知识、眼与视觉的例子。比较暂不使用的斧和失去切割能力的斧。对照闭眼与失明，检查从没有活动推到没有能力会在哪一步失败。
+
+#### [《论感觉与感觉对象》](../library/classical.md#peripatetic-sense)
+
+[开篇，动物共同具有的能力](<https://classics.mit.edu/Aristotle/sense.html>) · 待校读
+
+**哪些感觉被分别关联到生存和良好生活？**
+
+检验建议　核对触觉、味觉与远距离感官的列举。试设失去一种感觉的动物仍能存活，却更难避险。查明原文对生存必要和有利于生活分别提出了什么要求。
+
+#### [《论记忆与回忆》](../library/classical.md#peripatetic-memory)
+
+[第 1–2 章，画像与回想的次序](<https://classics.mit.edu/Aristotle/memory.html>) · 待校读
+
+**记住一幅图像和回想它所代表的事物有何差别？**
+
+检验建议　标记谈图像自身和谈图像所指的句子。比较看见同一画像时认得画面和记得所画之人两种情境。核查从有图像到有记忆还要求怎样的时间或对象联系。
+
+#### [《论睡眠与清醒》](../library/classical.md#peripatetic-sleep)
+
+[第 1 章，睡眠所属的能力](<https://classics.mit.edu/Aristotle/sleep.html>) · 待校读
+
+**睡与醒是否涉及同一种能力？**
+
+检验建议　核对关于植物和动物的提问。比较暂时不能感知与本来就没有感觉能力的情境。若仅凭当下无感觉就判断睡眠，会把谁也算进去？
+
+#### [《论梦》](../library/classical.md#peripatetic-dreams)
+
+[第 1 章，梦与感觉、意见](<https://classics.mit.edu/Aristotle/dreams.html>) · 待校读
+
+**作者如何询问人在梦中是否判断？**
+
+检验建议　把梦中显现与醒后回想的例子分开。设某人在梦中看见一物却不相信它存在。分别核对显现、判断和醒后报告能为哪个结论提供证据。
+
+#### [《论动物的部分》](../library/classical.md#peripatetic-parts)
+
+[卷一第 1 章，研究动物的方法](<https://classics.mit.edu/Aristotle/parts_animals.html>) · 待校读
+
+**应先逐种研究还是先论共同特征？**
+
+检验建议　核对呼吸和运动等共有活动的例子。两种动物都有某项活动，能否推出它们适合同一种解释？区分按共同活动分组和断言活动原因相同。
+
+#### [《动物志》](../library/classical.md#peripatetic-history)
+
+[卷一第 1 章，动物各部分的异同](<https://classics.mit.edu/Aristotle/history_anim.html>) · 待校读
+
+**相同、程度不同和类比有何不同用法？**
+
+检验建议　对照羽毛、鳞片等器官的比较。若两种器官功能相似而构造有别，哪些共同属性可以由类比得到？先确认作者是在分类还是据此作出进一步推断。
+
+#### [《论动物运动》](../library/classical.md#peripatetic-motion)
+
+[第 7 章，行动的前提与结论](<https://classics.mit.edu/Aristotle/motion_animals.html>) · 待校读
+
+**衣服和行走的例子各以哪项行动结束？**
+
+检验建议　按条件句顺序记录欲望、判断与动作。保留欲望和手段判断，另设行动受到阻碍。查原文是否已排除这种情境，区分得出实践判断与实际行动。
+
+#### [《政治学》](../library/classical.md#peripatetic-politics)
+
+[卷三第 1–3 章，公民与城邦](<https://classics.mit.edu/Aristotle/politics.html>) · 待校读
+
+**政制变更后如何判定是否仍是同一城邦？**
+
+检验建议　分列居民、城墙和政制三种判准。分别设居民不变而政制改变、居民更替而政制不变。查作者采用哪一判准以及它能否独立决定城邦同一性。
+
+#### [《修辞学》](../library/classical.md#peripatetic-rhetoric)
+
+[卷一第 2 章，言辞提供的说服方式](<https://classics.mit.edu/Aristotle/rhetoric.html>) · 待校读
+
+**演说者、听众和论证各对应什么说服方式？**
+
+检验建议　找出按说话者品格和听者情绪分类的两段。固定同一段推理，只改变说话者的信誉或听者的情绪。查说服力变化是否也会改变该推理的有效性。
+
+#### [《诗学》](../library/classical.md#peripatetic-poetics)
+
+[第 9 章，诗人与历史家的区别](<https://classics.mit.edu/Aristotle/poetics.html>) · 待校读
+
+**已有事件可否成为诗的对象？**
+
+检验建议　对照实际发生、可能发生与韵文的讨论。设诗人和史家叙述同一件真实发生的事。核对作者能否只凭事件实际发生这一点区分诗与历史。
+
+## 已有研究的内容与判定
+
+### 亚里士多德（5 项）
+
+#### [A01 《工具论·范畴篇》](../LIBRARY.md#aristotle-categories)
+
+[第 2 章，按述说主体和存在于主体作四分](<https://classics.mit.edu/Aristotle/categories.1.1.html>) · 待独立复核
+
+**“能用来述说某个主体”与“存在于某个主体中”是否为同一个关系？**
+
+**读者追问**　第 2 章未从两种关系各有主体推出二者共享主体。模型区分了这两个条件，未发现作者在这里作出该推断。 [研究笔记](../studies/aristotle-categories.md)
+
+#### [A02 《工具论·解释篇》](../LIBRARY.md#aristotle-interpretation)
+
+[第 9 章，19a23 起的必然性限定与 19a30 起的明日海战](<https://classics.mit.edu/Aristotle/interpretation.1.1.html>) · 待独立复核
+
+**“必然发生或不发生”能否推出“必然发生，或者必然不发生”？**
+
+**作者已反驳**　19a30 起作者自己否定了把必然性分给两个选项的推断。海战与无战都可能的模型支持这一反驳，不能用来指控作者犯了该错误。 [研究笔记](../studies/aristotle-interpretation.md)
+
+#### [A03 《工具论·前分析篇》](../LIBRARY.md#aristotle-prior)
+
+[第一卷第 2 章 25a17–19 的全称肯定换位，回查 I.1 24b26–30，对照 I.4 25b37–40 及《解释篇》7，17b16–26](<https://classics.mit.edu/Aristotle/prior.1.i.html>) · 待独立复核
+
+**由反设换位得到“没有乙是甲”，凭什么判定它和“每个乙都是甲”矛盾？**
+
+**可推出**　据《解释篇》7 对反对句和矛盾句的要求，反证成立。只按类包含构造的空项模型违反反对句不能同真的规则，已撤回原典缺口初判。I.2 未明引该章，跨篇适用性待独立复核。 [研究笔记](../studies/aristotle-prior.md)
+
+#### [A04 《尼各马可伦理学（技艺与德性）》](../LIBRARY.md#aristotle-virtue-aim)
+
+[第二卷第 6 章，1106b8–16 的条件句，前接训练者例，后接情感和行动段](<https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html>) · 待独立复核
+
+**精确和优良程度的比较，能否把技艺的目标传给德性？**
+
+**不能推出**　仅据 1106b8–16，技艺以适中为目标，加上德性更精确、更好，不能保证德性也以适中为目标。若此处只是类比，结论只限定其证明力。后文关于行动与情感的理由须另查。 [研究笔记](../studies/aristotle-virtue-aim.md)
+
+#### [A05 《工具论·后分析篇（墙为何不呼吸）》](../LIBRARY.md#aristotle-wall)
+
+[第一卷第 13 章，78b13–28，行星和月相例之后的墙例](<https://classics.mit.edu/Aristotle/posterior.1.i.html>) · 待独立复核
+
+**从“并非每个动物都呼吸”到排除所提的严格原因，用到了哪一条全称要求？**
+
+**可推出**　墙不呼吸由第二格推出。排除严格原因还需肯定原因在相应范围内保证结果。按 I.13 对整个动物类的检验，结合 II.16 的原因要求，这一步成立。若所限范围排除了全部不呼吸的动物，单凭全域的反例无法排除该原因。 [研究笔记](../studies/aristotle-wall.md)
+
+由 `python scripts/phi.py build` 从书目生成。用 `python scripts/phi.py progress --author 亚里士多德 --audit` 复查内容与证据。
