@@ -8,7 +8,7 @@
 
 ## 原典推理检验
 
-**可定位的论证缺口** 30 · **机验反例** 35 · **未经证明的隐含前提** 18
+**可定位的论证缺口** 31 · **机验反例** 36 · **未经证明的隐含前提** 19
 
 仅计[逐项登记](research/findings.json)的发现，旧案例尚未全部回查。三项可重叠，作者自己提出的反例也可单列。机验覆盖形式推断，原文归因仍需复核。[统计口径](research/README.md#如何评价研究进度)
 
@@ -106,6 +106,15 @@
 - 论证缺口　即使每个人所得的回助都能减轻负担，剩下的活也可能比每项难事轻、比平常轻松能做的量重。能做到和比较轻仍未排除人人都费力。
 - 机验反例　[effortCounterexample](LeanPhi/Mozi/JianaiEase.lean)
 - 范围　只检验难指费力、反问要求排除困难的读法。若只求可行，逐人同尺度比较就足够。没有把下篇的易为当作中篇的依据，未检验奖惩或未推行的原因。回助量的界限仅是模型内换算。
+
+### 墨家《墨子·兼爱下（孝子的回报）》 · 第十六篇答孝子为亲打算，善待和恶待的设问之后断言必先爱利人之亲，随后援引《大雅》
+
+由两种做法的比较和施德有报，推到要得到惠及自己双亲的回报，就必须先爱利他人的双亲。　[原文](<https://zh.wikisource.org/zh-hans/墨子/兼愛下>) · [笔记](studies/mozi-jianai-parents.md) · [单元](#mozi-jianai-parents)（待独立复核）
+
+- 论证缺口　只在原问两项中选择，排除恶待即可。若要涵盖其他做法，甲只救了乙，乙报答甲并给甲亲送药，仍有先前的善行，却没有先爱利乙亲。
+- 机验反例　[rescueCounterexample](LeanPhi/Mozi/JianaiParents.lean)
+- 未经证明的隐含前提　仅曾救助对方本人，未曾善待或恶待他人双亲时，不能换来对方为报恩而照料我的双亲。限于三项且排除恶待得善报时，这项条件也充分，见 necessityIffExclusion。
+- 范围　限于必先指必要条件且报允许惠及施助者双亲。若只劝人在两项中择优，或报限于对双方双亲的同类照料，则撤去这一缺口。引诗所述的正向回报已保留。
 
 ### 墨家《墨子·兼爱上（交相恶则乱）》 · 第十四篇，从第二、三段的乱源总括和兼爱设问到末段后一判断
 
@@ -283,11 +292,11 @@
 
 ## 书目与研究阶段
 
-收录 **16 个分区、141 个哲学体系与专题、1341 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
+收录 **16 个分区、141 个哲学体系与专题、1342 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
 
-**待校读** 1302 · **待形式化** 0 · **待独立复核** 39 · **已复核** 0
+**待校读** 1302 · **待形式化** 0 · **待独立复核** 40 · **已复核** 0
 
-**原文、译本或选集** 1198 · **出版或馆藏记录** 74 · **书目检索** 69
+**原文、译本或选集** 1199 · **出版或馆藏记录** 74 · **书目检索** 69
 
 待校读项只列研究目标，版本、译名和篇章需在研读时复核。书目检索和出版记录用于寻书，全文可能需要另行获取。星级仅沿用首批选题表。有 Lean 证据的单元仍需核对解释。[构建记录](https://github.com/rravvenu-bot/Lean-PHI/actions/workflows/lean.yml)
 
@@ -295,7 +304,7 @@
 
 | 分区 | 体系与专题 | 单元 |
 | --- | ---: | ---: |
-| [先秦诸子与经传](#area-china) | 12 | 107 |
+| [先秦诸子与经传](#area-china) | 12 | 108 |
 | [两汉至清代的经学、玄学与理学](#area-dynasties) | 10 | 96 |
 | [近现代中国、朝鲜半岛、日本与东南亚](#area-east-asia) | 9 | 99 |
 | [南亚诸学派与近现代印度](#area-india) | 9 | 65 |
@@ -323,7 +332,7 @@
 | [孔门与早期儒家](library/china.md#confucian) | [《论语》](library/china.md#confucian-learning)、[《礼记》](library/china.md#confucian-great)、[《孝经》](library/china.md#confucian-filial) | 9 | 0 |
 | [孟子与思孟传统](library/china.md#mencius) | [《孟子》](library/china.md#mencius-benefit) | 7 | 0 |
 | [荀子与礼法儒学](library/china.md#xunzi) | [《荀子》](library/china.md#xunzi-learning) | 8 | 0 |
-| [墨家](#mozi) | [《小取》](#mozi-xiaoqu)、[《大取》](#mozi-daqu)、[《墨经》](#mozi-jing-shang)、[《兼爱上》](#mozi-jianai)、[《兼爱中》](#mozi-jianai-battle)、[《非攻上》](#mozi-feigong)、[《非命上》](#mozi-feiming) | 15 | 9 |
+| [墨家](#mozi) | [《小取》](#mozi-xiaoqu)、[《大取》](#mozi-daqu)、[《墨经》](#mozi-jing-shang)、[《兼爱上》](#mozi-jianai)、[《兼爱中》](#mozi-jianai-battle)、[《兼爱下》](#mozi-jianai-parents)、[《非攻上》](#mozi-feigong)、[《非命上》](#mozi-feiming) | 16 | 10 |
 | [名家](#names) | [《公孙龙子》](#names-white-horse)、[《尹文子》](#names-yinwen)、[《邓析子》](#names-dengxi)、[《庄子》](#names-huishi) | 9 | 1 |
 | [道家](#daoism) | [《道德经》](#daoism-laozi-2)、[《庄子》](#daoism-qiwulun)、[《老子（帛书乙本）》](#daoism-silk-b)、[《列子》](#daoism-liezi)、[《淮南子》](#daoism-huainanzi) | 9 | 0 |
 | [庄子内篇与注释传统](library/china.md#zhuang) | [《庄子》](library/china.md#zhuang-fast)、[《世说新语》](library/china.md#zhuang-comparison) | 5 | 0 |
@@ -1101,6 +1110,30 @@
 **不能推出**　若逐人比较同一尺度上的负担，能做更难的事可推出有能力实行兼爱。即使人人受到回助，净负担低于各项难事，也可人人都还费力。若反问只求说明可行，前一推断成立。未判定未实行的原因。
 
 [研读笔记](studies/mozi-jianai-ease.md) · [canOfComparison / canOfEasy / easyIffAidCovers / pairGrounds / effortCounterexample / reliefWitness / someWithoutAll](LeanPhi/Mozi/JianaiEase.lean)
+
+<a id="mozi-jianai-parents"></a>
+
+### M09 《墨子·兼爱下（孝子的回报）》
+
+`mozi-jianai-parents` · 核心 · **待独立复核**
+
+墨家 · [维基文库《墨子》简体转换本，版本 2370666。参校《墨子閒詁》卷四，版本 853988，回查《诗经·大雅·抑》版本 10649202](<https://zh.wikisource.org/zh-hans/墨子/兼愛下>) · 第十六篇答兼爱是否妨碍孝道，从孝子为亲打算的设问读到引《大雅》及其解释
+
+**待核原文推断（节述）**
+
+- P1　孝子希望别人爱利自己的双亲。墨子让他在先爱利别人的双亲和先恶贼别人的双亲之间比较。
+- P2　下文引用《大雅》，说施德有报，爱人、恶人也各有相应的回应。
+- C　要得到别人以爱利我亲来回报我，我就必须先爱利别人的双亲。
+
+**孝子若要得到惠及自己双亲的回报，是否只能先帮对方的双亲？**
+
+先限于原问的两种行为，再允许只帮对方本人。保留善恶都有回应，检查回报能否惠及最初施助者的双亲。
+
+关键词　孝子、互惠、先后、必要条件
+
+**不能推出**　给定恶待对方双亲得不到善报，限于原问两项时能选出善待。若声称别无他法，尚可只救对方本人，由对方为报恩给我的双亲送药。若报仅指双方双亲之间同类照料的回报，这一反例不适用。
+
+[研读笔记](studies/mozi-jianai-parents.md) · [withinPair / necessityIffExclusion / priorBenefit / commonGrounds / casesActive / rescueCounterexample / sameBeneficiaryWitness](LeanPhi/Mozi/JianaiParents.lean)
 
 <a id="mozi-feigong"></a>
 
