@@ -1,0 +1,78 @@
+[
+  {
+    "id": "hume-n-1-7",
+    "location": "N 1.7–8，Bea 36 起",
+    "speaker": "休谟",
+    "attribution": "原文推断",
+    "force": "从能保存推出不可能改信",
+    "tags": [
+      "模态",
+      "依赖",
+      "比较"
+    ],
+    "premises": {
+      "P1": {
+        "kind": "明说",
+        "text": "@P1"
+      },
+      "P2": {
+        "kind": "明说",
+        "text": "@P2"
+      },
+      "R1": {
+        "kind": "重构",
+        "text": "两期能力相同，实际投入与可用能力分开，另有竞争性崇拜。"
+      },
+      "P3": {
+        "kind": "上下文",
+        "text": "第 8 段另称浅显论据保全信仰，深奥论据不能普及。"
+      },
+      "H1": {
+        "kind": "修补",
+        "text": "以后继续投入至少相当于最初证明所需的注意。"
+      }
+    },
+    "conclusion": "@C",
+    "tests": [
+      {
+        "id": "main",
+        "kind": "原检",
+        "inputs": [
+          "P1",
+          "P2",
+          "R1"
+        ],
+        "reading": "能保持但未实际投入足够注意。",
+        "result": "不能推出",
+        "ref": "LeanPhi/Hume/Preservation.lean#lapse"
+      },
+      {
+        "id": "dilemma",
+        "kind": "回查",
+        "base": "main",
+        "inputs": [
+          "P1",
+          "P2",
+          "P3"
+        ],
+        "reading": "接受第 8 段两分支，可排除普及后变质。",
+        "result": "可推出",
+        "ref": "LeanPhi/Hume/Preservation.lean#dilemma"
+      },
+      {
+        "id": "keep",
+        "kind": "修补",
+        "base": "main",
+        "inputs": [
+          "P1",
+          "P2",
+          "R1",
+          "H1"
+        ],
+        "reading": "注意下限保证模型中的维持。",
+        "result": "可推出",
+        "ref": "LeanPhi/Hume/Preservation.lean#sustained"
+      }
+    ]
+  }
+]

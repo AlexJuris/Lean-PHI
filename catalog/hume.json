@@ -3,7 +3,7 @@
   "name": "休谟",
   "difficulty": 4,
   "potential": 5,
-  "focus": "逐步检验休谟从经验到因果、预期或规范的推断。区分作者承认的例外、论证缺口和解释者提出的加强。",
+  "focus": "以休谟全集为范围，逐段核对前提能否支持结论。区分作者主张、对话人物、经验报告与读者追问，修补另列。",
   "works": [
     {
       "id": "hume-impressions",
@@ -490,6 +490,322 @@
       },
       "verdict": "不能推出",
       "summary": "保持人工制品经验不变，世界中同一种功能配合对类人原因的支持可以升高、持平或下降。若接受证据方向可跨域保留，方向才确定。检验的是克里安西斯的类推，未计为休谟本人的缺口。"
+    },
+    {
+      "id": "hume-preservation",
+      "title": "宗教的自然史·信仰的保存",
+      "author": "休谟",
+      "edition": "Hume Texts Online 英文校订本，1777 年本，按网站段落编号",
+      "url": "https://davidhume.org/texts/n/1#7",
+      "role": "延伸",
+      "location": "N 1.7–8，Bea 36 起，连读第 5–6 段，参看 N 8.1–2",
+      "question": "一条理由容易理解、保存旧说比创立它容易，足以排除原先信服的人后来放弃它吗？",
+      "argument": {
+        "premises": [
+          "假定最初人们因考察自然秩序而信奉一位至上者，同一论据明白到足以使大众信服。",
+          "创立并证明学说比支持和保留它更难。"
+        ],
+        "conclusion": "在这个起源假设下，人们绝不可能放弃这种信仰而转向多神信仰。"
+      },
+      "test": "比较同一论据反复受到注意和后来不再受到注意的情形。单独查第 8 段是否已断言结果。",
+      "terms": [
+        "保存",
+        "理由",
+        "注意",
+        "模态"
+      ],
+      "stage": "formal",
+      "study": "studies/hume-preservation.md",
+      "proofs": {
+        "LeanPhi/Hume/Preservation.lean": [
+          "canKeep",
+          "lapse",
+          "easeInsufficient",
+          "dilemma",
+          "sustained"
+        ]
+      },
+      "verdict": "不能推出",
+      "summary": "同样的论据足以保留信仰，不能由此排除人们后来改信。第 8 段明确另给浅显论据保证保存的断言，接受它和深奥论据不能普及的分支，条件推理成立。"
+    },
+    {
+      "id": "hume-mixture",
+      "title": "论激情·希望与恐惧的组成",
+      "author": "休谟",
+      "edition": "Hume Texts Online 英文校订本，1777 年本，按网站段落编号",
+      "url": "https://davidhume.org/texts/p/1#12",
+      "role": "延伸",
+      "location": "P 1.8–12、1.21–24，Bea 3–6，尤其第 12 段的棱镜类比",
+      "question": "改变不利机会时，感受从快乐经希望和恐惧转入悲伤，这能单独证明喜悲在同一时刻共存吗？",
+      "argument": {
+        "premises": [
+          "对同一事件，想象在正反两面间摆动，分别激起瞬间的喜与悲。",
+          "增减不利机会时，恐惧和希望的表现随之改变，两端分别趋向纯悲与纯喜。"
+        ],
+        "conclusion": "第 12 段将这种变化作为希望与恐惧由喜悲混合而成的证据，第 23 段明确主张二者同时在场。"
+      },
+      "test": "让同时混合与先后出现的两种过程产生同样的报告，另查第 10 段的余振说明和第 23 段的共存主张。",
+      "terms": [
+        "情感",
+        "混合",
+        "观察",
+        "类比"
+      ],
+      "stage": "formal",
+      "study": "studies/hume-mixture.md",
+      "proofs": {
+        "LeanPhi/Hume/Mixture.lean": [
+          "sameReports",
+          "apart",
+          "indistinguishable",
+          "persistence"
+        ]
+      },
+      "verdict": "读者追问",
+      "summary": "两种过程可以有相同的喜悲合计，一种交替，另一种共存。把观察限为合计是读者所加，第 10 段还诉诸情感消退较慢，本项不计入发现。"
+    },
+    {
+      "id": "hume-beforebirth",
+      "title": "论灵魂不朽·生前与死后的切身关系",
+      "author": "休谟",
+      "edition": "Hume Texts Online 英文校订本，苏格兰国家图书馆藏《四篇论文》校样，按网站段落编号",
+      "url": "https://davidhume.org/texts/is#6",
+      "role": "延伸",
+      "location": "IS 6，Mil 592，连读第 4–7 段",
+      "question": "即使承认不朽的灵魂先于出生就存在，生前状态与我无涉能推出死后也与我无涉吗？",
+      "argument": {
+        "premises": [
+          "按自然常程，不假定新的外力干预，休谟主张不灭者也不生成，因而不朽的灵魂在出生前已经存在。",
+          "假定先前的存在状态与我们毫无关系。"
+        ],
+        "conclusion": "后来的存在状态也与我们毫无关系。"
+      },
+      "test": "保持同一承载者，不改变自然规律，只改变相邻阶段的记忆传递。区分存在与关切。",
+      "terms": [
+        "不朽",
+        "同一",
+        "关切",
+        "时间"
+      ],
+      "stage": "formal",
+      "study": "studies/hume-beforebirth.md",
+      "proofs": {
+        "LeanPhi/Hume/Concern.lean": [
+          "asymmetricTrace",
+          "existenceInsufficient",
+          "matchedResets",
+          "bothDisconnected"
+        ]
+      },
+      "verdict": "不能推出",
+      "summary": "同一灵魂可以始终存在，心理痕迹只在出生时中断。按心理延续理解关切，生前无涉不能排除死后有涉。"
+    },
+    {
+      "id": "hume-chiefs",
+      "title": "英国史·不列颠部族与首领的权力",
+      "author": "休谟",
+      "edition": "Hume Texts Online 英文校订本，1778 年本，按网站段落编号",
+      "url": "https://davidhume.org/texts/h/1#3",
+      "role": "延伸",
+      "location": "H 1.3，连读第 1–5 段，旁参 H App.1 开头",
+      "question": "小部族尚武、财产只有武器和牲畜且喜爱自由，能排除首领建立专制权力的可能吗？",
+      "argument": {
+        "premises": [
+          "不列颠人分成小部族，尚武，财产只有武器和牲畜。",
+          "休谟把结论限在他们已经爱好自由之后，同段还写到各邦内部有派系。"
+        ],
+        "conclusion": "在这些条件下，王公或首领不可能在他们之上建立专制权力。"
+      },
+      "test": "保持总兵力、财产和自由偏好不变，检验派系能否联合反抗对结论的影响。",
+      "terms": [
+        "专制",
+        "自由",
+        "派系",
+        "协调"
+      ],
+      "stage": "formal",
+      "study": "studies/hume-chiefs.md",
+      "proofs": {
+        "LeanPhi/Hume/Chiefs.lean": [
+          "separated",
+          "armsInsufficient",
+          "united"
+        ]
+      },
+      "verdict": "不能推出",
+      "summary": "两派各自持械、愿意反抗，总力也超过卫队。若不能同时出动，首领仍可逐一压服。此例只检验用武力反复迫使各派服从的能力。"
+    },
+    {
+      "id": "hume-exceptions",
+      "title": "宗教的自然史·无宗教民族与无一例外",
+      "author": "休谟",
+      "edition": "Hume Texts Online 英文校订本，1777 年本，按网站段落编号",
+      "url": "https://davidhume.org/texts/n/0#1",
+      "role": "延伸",
+      "location": "N 0.1、1.4，Bea 33–34，对读导言与第一节",
+      "question": "导言有条件地接受无宗教民族的报道，第一节说偶像崇拜无一例外。这两句话是否已经冲突？",
+      "argument": {
+        "premises": [
+          "若旅行者和历史学家的记述可信，就有民族没有任何宗教情感。",
+          "第一节把无一例外的断言用于休谟在美洲、非洲和亚洲点名的一类部族。"
+        ],
+        "conclusion": "两处话是否矛盾是读者的交叉检验。休谟在导言实际要排除的是宗教观念源于遍及所有民族的原初本能。"
+      },
+      "test": "接受报道仍分别测试两种论域。要求给出一个既属于断言范围又没有宗教情感的见证，再判两句冲突。",
+      "terms": [
+        "矛盾",
+        "论域",
+        "量词",
+        "见证"
+      ],
+      "stage": "formal",
+      "study": "studies/hume-exceptions.md",
+      "proofs": {
+        "LeanPhi/Hume/Exceptions.lean": [
+          "compatible",
+          "outside",
+          "overlapConflict",
+          "excludesPrimary"
+        ]
+      },
+      "verdict": "读者追问",
+      "summary": "报道即便可信，无宗教民族也可能在第一节断言的范围外。一个范围内的无宗教见证才足以给出冲突。这是交叉检验，不计为作者的矛盾。"
+    },
+    {
+      "id": "hume-abstract-custom",
+      "title": "人性论摘要·习惯的唯一性",
+      "author": "休谟",
+      "edition": "Hume Texts Online 英文校订本，1740 年本，按网站段落编号",
+      "url": "https://davidhume.org/texts/a#15",
+      "role": "延伸",
+      "location": "A 11–16，SBN 650–652，亚当与台球",
+      "question": "排除演绎和以过去为根据的证明，能排除习惯以外的全部预期来源吗？",
+      "test": "列出实际被排除的机制，检查第 15 段的唯一性。",
+      "terms": [
+        "习惯",
+        "归纳",
+        "排他"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hume-letter-cause",
+      "title": "一位绅士给爱丁堡友人的信·驳第二项指控",
+      "author": "休谟",
+      "edition": "Hume Texts Online 英文校订本，1745 年本，按网站段落编号",
+      "url": "https://davidhume.org/texts/l#26",
+      "role": "延伸",
+      "location": "L 26–29，Nor 426–427",
+      "question": "否认因果原则的某种证明等于否认原则本身吗？这一推断出自谁？",
+      "test": "分开指控与答辩，比较相信原则但不承认其可直观把握的情形。",
+      "terms": [
+        "因果",
+        "证明",
+        "归属"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hume-appendix-unity",
+      "title": "人性论·附录中的知觉联系",
+      "author": "休谟",
+      "edition": "Hume Texts Online 英文校订本，1740 年本，按网站段落编号",
+      "url": "https://davidhume.org/texts/t/app#21",
+      "role": "延伸",
+      "location": "T App.20–21，SBN 635–636",
+      "question": "知觉各自独立和心灵从未察觉实在联系能同时成立吗？休谟还要求解释什么？",
+      "test": "区分两命题相矛盾与两命题不足以说明统一性。",
+      "terms": [
+        "同一",
+        "知觉",
+        "矛盾"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hume-taste-judge",
+      "title": "论趣味的标准·评判者的资格",
+      "author": "休谟",
+      "edition": "Hume Texts Online 英文校订本，1777 年本，按网站段落编号",
+      "url": "https://davidhume.org/texts/empl1/st#23",
+      "role": "延伸",
+      "location": "ST 23–25，Mil 241–242",
+      "question": "识别合格批评家是否必须先接受由他们裁定的标准？",
+      "test": "逐条回查资格的独立依据。只有出现回到原结论的依赖链才报循环。",
+      "terms": [
+        "趣味",
+        "标准",
+        "循环"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hume-contract-exit",
+      "title": "论原始契约·离开的自由",
+      "author": "休谟",
+      "edition": "Hume Texts Online 英文校订本，1777 年本，按网站段落编号",
+      "url": "https://davidhume.org/texts/empl2/oc#24",
+      "role": "延伸",
+      "location": "OC 23–25，Mil 475 附近",
+      "question": "穷工匠留在本国何时才表示默许？休谟在为谁的推断举反例？",
+      "test": "比较有合法离境权和确有条件移居的两位工匠，注明对手立场。",
+      "terms": [
+        "同意",
+        "自由",
+        "反例"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hume-trade-balance",
+      "title": "论贸易平衡·一夜间改变货币量",
+      "author": "休谟",
+      "edition": "Hume Texts Online 英文校订本，1777 年本，按网站段落编号",
+      "url": "https://davidhume.org/texts/empl2/bt#9",
+      "role": "延伸",
+      "location": "BT 9–11，Mil 311–312",
+      "question": "一次剧烈偏差将被纠正，能推出同一机制会预防逐渐累积的偏差吗？",
+      "test": "构造只在偏差越过门槛后才有反应的贸易流，核对第 11 段的限制语。",
+      "terms": [
+        "贸易",
+        "货币",
+        "反事实"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hume-religion-return",
+      "title": "宗教的自然史·信仰的往复",
+      "author": "休谟",
+      "edition": "Hume Texts Online 英文校订本，1777 年本，按网站段落编号",
+      "url": "https://davidhume.org/texts/n/8#1",
+      "role": "延伸",
+      "location": "N 8.1–2，Bea 58 起，对读 N 1.7–8",
+      "question": "从一神信仰回到偶像崇拜的倾向，与第一节的排除判断讨论同一类信仰吗？",
+      "test": "检查从赞颂升格和从自然结构推论两种起源是否重合。",
+      "terms": [
+        "宗教",
+        "论域",
+        "矛盾"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hume-dialogues-remote",
+      "title": "自然宗教对话录·遥远的类比",
+      "author": "休谟",
+      "edition": "Hume Texts Online 英文校订本，1779 年初版，按网站段落编号",
+      "url": "https://davidhume.org/texts/d/12#33",
+      "role": "延伸",
+      "location": "D 12.32–34，KS 226–228",
+      "question": "斐洛附条件承认的相似性足够支持克里安西斯在第二部分的具体推断吗？",
+      "test": "保存说话者与条件句，分别检验相似、设计者属性与实际推论。",
+      "terms": [
+        "类比",
+        "宗教",
+        "条件"
+      ],
+      "stage": "source"
     }
   ]
 }
