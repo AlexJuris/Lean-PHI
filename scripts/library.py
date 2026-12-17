@@ -286,6 +286,9 @@ def author_page(author, groups, unit_links, rows):
              "独立复核还要检查原文归属与假设。", ""]
     for studied, heading in [(False, "待校读的原文与问题"), (True, "已有研究的内容与判定")]:
         lines += [f"## {heading}", ""]
+        if not studied and totals["source"] == 0:
+            lines += ["当前目录的选题均已有研读笔记。独立复核进度另列，"
+                      "后续问题见[任务表](../TASKS.md)。", ""]
         for g in selected:
             items = [w for w in g["works"] if ("study" in w) == studied]
             if not items:

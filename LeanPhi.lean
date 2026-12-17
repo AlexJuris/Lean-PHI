@@ -49,3 +49,8 @@ import LeanPhi.Hume.Necessity
 import LeanPhi.Hume.CommonQuality
 import LeanPhi.Hume.Circles
 import LeanPhi.Hume.Repetition
+import LeanPhi.Hume.Memory
+import LeanPhi.Hume.Motivation
+import LeanPhi.Hume.Ought
+import LeanPhi.Hume.Justice
+import LeanPhi.Hume.Analogy

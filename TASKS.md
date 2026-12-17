@@ -8,13 +8,18 @@
 
 [亚里士多德研究内容与进度](research/aristotle.md)汇总“亚里士多德”和“逍遥学派与希腊自然研究”两个目录中的本人署名条目，逐题列出段落、待检验的一步或已有判定。
 
-[休谟研究内容与进度](research/hume.md)列出待校读的篇章、检验情境，以及已有研究逐项使用的前提、结论和判定。
+[休谟研究内容与进度](research/hume.md)列出各篇的前提、结论和判定。第一轮的 12 个单元已有 Lean 检验。下表的追问留给复核与后续研究。
 
 运行 `python scripts/phi.py next --stage source` 可取一条带版本、定位与检验情境的新题。用 `python scripts/phi.py next --recheck` 回查已有笔记中尚缺明确判定的原推断，用 `python scripts/phi.py next --stage formal` 复核已有证明。下面的链接包含本地成果，GitHub 上讨论的开闭状态单独维护。
 
 | 编号 | 本地研究 | 可以继续检验 |
 | --- | --- | --- |
 | [K01](studies/kant-promise.md) | AA IV 422 中知道准则仍可能误认借款人的处境 | 403 提到的轻率相信并回敬，能独立推出承诺制度无法维持吗？ |
+| [hume-identity](studies/hume-identity.md) | T 1.4.6.20 可以承认发生过遗忘的经历，记忆两端未确定中间的具体事件 | 附录第 20–21 段质疑的联系，能否与第 19 段的因果系统区分？ |
+| [hume-motivation](studies/hume-motivation.md) | T 2.3.3.2–4 明列反向冲动条件。纠正手段判断可以让人停手 | 第 8 段以后，如何独立识别平静的欲求？ |
+| [hume-ought](studies/hume-ought.md) | T 3.1.1.27 的观察不能独自排除比较标准。循注 67 回查理性的能力与职权 | T 2.3.3.4 的职分一词是否已经包含可履行的要求？ |
+| [hume-justice](studies/hume-justice.md) | M 3.3 外物充分丰裕时，守诺仍可能有利于合奏 | 第 2 段的外在便利是否包括别人如约参与的保证？ |
+| [hume-dialogues](studies/hume-dialogues.md) | D 2.5、2.17–18，固定工坊经验仍不能确定世界整体的类比支持方向 | 第十二部分斐洛最后承认的相似性有多强？ |
 | [hume-duty-circle](studies/hume-duty-circle.md) | T 3.1.1.25 中，一般能力、义务适用和实际辨认可按无环次序成立 | 休谟所引答辩须先断定此事有错，才能确认主体具备辨别能力吗？ |
 | [hume-induction](studies/hume-induction.md) | E 4.19 用已预设齐一性的经验论证证明同一原则，确实形成循环 | 仅预设局部稳定时，哪条依据会回到普遍齐一性？ |
 | [hume-repetition](studies/hume-repetition.md) | E 4.20 中规则不变，同值的新证据仍可改变预测的把握 | 第 21 段是否把问题限于没有任何关于产生机制的知识？ |

@@ -181,11 +181,18 @@
       "id": "hume-identity",
       "title": "人性论·第一卷·人格同一性",
       "author": "休谟",
-      "edition": "Hume Texts Online 英文，按网站段落编号",
+      "edition": "Hume Texts Online 英文校订本，第一卷（1739），按网站段落编号",
       "url": "https://davidhume.org/texts/t/1/4/6#20",
       "role": "核心",
-      "location": "T 1.4.6.18–21，记忆、相似与因果联系",
+      "location": "T 1.4.6.18–21，SBN 260–262，记忆、相似与因果联系。对读 T App.20–21",
       "question": "从记忆使人获得因果观念，能否推出人格同一性可以延伸到已完全遗忘的经历？",
+      "argument": {
+        "premises": [
+          "第 18 段说记忆唤起相似意象，促进知觉之间的过渡。第 19 段把心灵描述为有因果联系的知觉系统。",
+          "第 20 段说我们靠记忆获得因果观念，也承认有些完全忘却的日子属于自己的过去。"
+        ],
+        "conclusion": "可以把同一条因果链及人格同一性延伸到记忆以外。在考察因果关系时，记忆主要帮助发现同一性。"
+      },
       "test": "某人记得童年和昨天，忘记中间的一日。区分形成因果观念需要记忆、认出这一条因果链需要记忆、链中每一环都必须记得。再查为何能把遗忘的那一天接入同一条链。",
       "terms": [
         "人格同一性",
@@ -193,17 +200,38 @@
         "记忆",
         "因果链"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/hume-identity.md",
+      "proofs": {
+        "LeanPhi/Hume/Memory.lean": [
+          "followChain",
+          "beyondRecall",
+          "preserves",
+          "eachHistory",
+          "noCommonMiddle",
+          "facultyContrast"
+        ]
+      },
+      "verdict": "可推出",
+      "summary": "若已把遗忘的一日纳入同一知觉系统，逐项记得就不是归属的必要条件。两段历史可以有相同的记忆而中间经历不同。仅凭因果观念不能认定某一件往事。"
     },
     {
       "id": "hume-motivation",
       "title": "人性论·第二卷·意志的动机",
       "author": "休谟",
-      "edition": "Hume Texts Online 英文，按网站段落编号",
+      "edition": "Hume Texts Online 英文校订本，第二卷（1739），按网站段落编号",
       "url": "https://davidhume.org/texts/t/2/3/3#3",
       "role": "核心",
-      "location": "T 2.3.3.2–4，推理如何影响意志，连读第 1 段的两项目标",
+      "location": "T 2.3.3.1–4，SBN 413–415，意志的动机与直接对抗。连读第 5–7 段",
       "question": "人若不在乎手段与结果，知道两者的因果关系也不促使他行动。由此能否推出理性永远不能单独激发行动？",
+      "argument": {
+        "premises": [
+          "第 2 段将推理分为论证与经验推理，并断言抽象论证对行动的影响只经由对因果的判断。",
+          "第 3 段说经验推理发现因果联系。若对象本身都不引起关切，发现联系也不会产生冲动。",
+          "第 4 段说直接对抗激情需要反向冲动，这个冲动若单独作用也能发动意志。"
+        ],
+        "conclusion": "理性单独不能发动意志，因而也不能以自己的反向冲动直接对抗激情。"
+      },
       "test": "两人都知道按下按钮能点亮灯。甲想读书，乙对亮暗和按键均无偏好。先问手段知识是否足够，再查休谟对抽象推理和因果推理的划分能否覆盖所有可能的动机。",
       "terms": [
         "理性",
@@ -211,7 +239,20 @@
         "动机",
         "手段"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/hume-motivation.md",
+      "proofs": {
+        "LeanPhi/Hume/Motivation.lean": [
+          "noIndependentStart",
+          "deletion",
+          "noDirectOpposition",
+          "lamp",
+          "correction",
+          "twoRoutes"
+        ]
+      },
+      "verdict": "可推出",
+      "summary": "在明说的两分和因果判断限制下，两种推理都不能在毫无关切时发动行动。纠正错误的手段判断可以使人停手，无须产生相反欲求。关于理性职权的规范判断另见事实与应当单元。"
     },
     {
       "id": "hume-duty-circle",
@@ -256,11 +297,18 @@
       "id": "hume-ought",
       "title": "人性论·第三卷·道德区分",
       "author": "休谟",
-      "edition": "Hume Texts Online 英文，按网站段落编号",
+      "edition": "Hume Texts Online 英文校订本，第三卷（1740），按网站段落编号",
       "url": "https://davidhume.org/texts/t/3/1/1#27",
       "role": "核心",
-      "location": "T 3.1.1.26–27，从事实陈述到应当的过渡",
+      "location": "T 3.1.1.26–27，SBN 468–470，从事实到应当。循第 8 段注 67 对读 T 2.3.3.4",
       "question": "从一些道德体系没有解释由“是”到“应当”的过渡，能否进一步推出善恶之分不能由理性察知？",
+      "argument": {
+        "premises": [
+          "第 27 段指出所见道德体系往往由事实叙述转入应当判断，没有交代新的关系如何得出。",
+          "休谟要求解释这一过渡，并说明如何从完全不同的关系推出它。"
+        ],
+        "conclusion": "段末说注意这一点将使人看出，善恶之分并非只奠基于对象关系，也不由理性察知。"
+      },
       "test": "区分休谟要求别人给出理由和他在段末作出的判断。用研究者的还书例固定“甲说过明天会还书”及其语境，改变义务的真假。另查“此话构成承诺”和“承诺应履行”各起什么作用，回查前文是否另有依据。",
       "terms": [
         "事实",
@@ -268,7 +316,25 @@
         "规范前提",
         "承诺"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/hume-ought.md",
+      "proofs": {
+        "LeanPhi/Hume/Ought.lean": [
+          "withBoth",
+          "deleteEither",
+          "matchIff",
+          "bareFacts",
+          "balanceFits",
+          "byCancellation",
+          "unspokenStandard",
+          "localCounterexample",
+          "earlierFork",
+          "officeIff",
+          "officeCounterexample"
+        ]
+      },
+      "verdict": "不能推出",
+      "summary": "单凭省略理由不能排除另有比较标准，前文另有论证。沿注 67 回查第二卷，若“应当”限定正当职权，从理性实际只能辅助到理性只应辅助，少了职权受能力限制的依据。只计这一有条件的缺口。"
     },
     {
       "id": "hume-induction",
@@ -352,11 +418,18 @@
       "id": "hume-justice",
       "title": "道德原则研究",
       "author": "休谟",
-      "edition": "Hume Texts Online 英文，按网站段落编号",
+      "edition": "Hume Texts Online 英文校订本，1777 年版，按网站段落编号",
       "url": "https://davidhume.org/texts/m/3#3",
       "role": "延伸",
-      "location": "M 3.1–5，第三节第一部分的丰裕假设",
+      "location": "M 3.1–5，SBN 183–184，普遍丰裕与正义。对读 M 3.6、3.12、附录三第 7–8 段",
       "question": "从一切外物都充分丰裕时无需划分财产，能否推出正义在这种社会里毫无用途？",
+      "argument": {
+        "premises": [
+          "每个人都不费力地取得所欲的外物，别人取走某物也能立即得到等值替代品。",
+          "在这样的条件下，防止取物损失无需划分私人财产。"
+        ],
+        "conclusion": "休谟由此称正义全无用处，不能在德目中占一席之地。"
+      },
       "test": "先保留一切外物都能随取随有、替代物等值的设定，检查正义的所有用途是否已被排除。再只改变村庄水源的稀缺程度，比较私有份额的用途。区分单一资源与全部外物。",
       "terms": [
         "正义",
@@ -364,24 +437,38 @@
         "财产",
         "稀缺"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/hume-justice.md",
+      "proofs": {
+        "LeanPhi/Hume/Justice.lean": [
+          "replacement",
+          "incentives",
+          "plan",
+          "redundantIff",
+          "partitionNeutral",
+          "abundanceCounterexample",
+          "restricted"
+        ]
+      },
+      "verdict": "不能推出",
+      "summary": "外物完全可替代，两人仍可能需要可靠的约定才会合奏。守诺也是休谟列出的正义内容。若把丰裕扩大到保证他人合作，或只讨论财物划分，这个反例不适用。"
     },
     {
       "id": "hume-dialogues",
       "title": "自然宗教对话录",
       "author": "休谟",
-      "edition": "Hume Texts Online 英文，按网站段落编号",
+      "edition": "Hume Texts Online 英文校订本，1779 年初版，按网站段落编号",
       "url": "https://davidhume.org/texts/d/2#5",
       "role": "延伸",
-      "location": "D 2.5、2.17–18，克里安西斯的机器类比与斐洛的回应",
+      "location": "D 2.5、2.17–18，KS 143、147，对读第 7–9、14–16、21–24 段",
+      "question": "克里安西斯从自然与机器都表现出手段和目的的配合，能在多大程度上推出自然的成因类似人的设计心智？",
       "argument": {
         "premises": [
-          "克里安西斯把自然中手段与目的的配合比作人工机器的安排。",
-          "他按经验类比，从相似结果推相似原因。"
+          "克里安西斯认为，自然与人工机器在手段配合目的这一点十分相似。",
+          "他援用从相似结果推相似原因的经验类比，斐洛追问局部经验能否移用于世界整体。"
         ],
-        "conclusion": "世界的成因在某些方面与人的设计心智相似。"
+        "conclusion": "克里安西斯推断，自然的成因在某些方面类似人的设计心智。"
       },
-      "question": "克里安西斯从自然与机器都表现出手段和目的的配合，能在多大程度上推出自然的成因类似人的设计心智？",
       "test": "让人工装置与自发形成的系统具有相同的功能配合。分开类比提供多少支持和能否排除其他成因。对读斐洛关于环境差异的质疑，分别标明两位说话者的主张。",
       "terms": [
         "类比",
@@ -389,7 +476,20 @@
         "经验",
         "推理强度"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/hume-dialogues.md",
+      "proofs": {
+        "LeanPhi/Hume/Analogy.lean": [
+          "direction",
+          "threeExtensions",
+          "notCertain",
+          "notForced",
+          "transport",
+          "weakerThanMatching"
+        ]
+      },
+      "verdict": "不能推出",
+      "summary": "保持人工制品经验不变，世界中同一种功能配合对类人原因的支持可以升高、持平或下降。若接受证据方向可跨域保留，方向才确定。检验的是克里安西斯的类推，未计为休谟本人的缺口。"
     }
   ]
 }

@@ -1,0 +1,74 @@
+[
+  {
+    "id": "hume-m-3-3",
+    "location": "M 3.2–3，SBN 183–184，连读 M 3.6、3.12、M App3.7–8",
+    "speaker": "休谟",
+    "attribution": "原文推断",
+    "force": "外物充分丰裕是否排除正义的一切用途",
+    "tags": ["量词", "分类", "反事实", "依赖"],
+    "premises": {
+      "P1": {
+        "kind": "明说",
+        "text": "@P1"
+      },
+      "I1": {
+        "kind": "中间结论",
+        "text": "@P2"
+      },
+      "P2": {
+        "kind": "上下文",
+        "text": "附录三第 7 段将守诺列入正义。"
+      },
+      "R1": {
+        "kind": "重构",
+        "text": "比较有无可靠的守诺惯例时两人是否赴约，保留各类外物的等值替换。"
+      },
+      "H1": {
+        "kind": "修补",
+        "text": "即使没有守诺惯例也已有同等的其他合作保证。"
+      },
+      "H2": {
+        "kind": "修补",
+        "text": "将用途限于防止取物造成的损失。"
+      }
+    },
+    "conclusion": "@C",
+    "tests": [
+      {
+        "id": "main",
+        "kind": "原检",
+        "inputs": ["P1", "I1", "P2", "R1"],
+        "reading": "财产划分无增益时，守诺仍可能有利于共同活动。",
+        "result": "不能推出",
+        "ref": "LeanPhi/Hume/Justice.lean#abundanceCounterexample"
+      },
+      {
+        "id": "replace",
+        "kind": "对照",
+        "base": "main",
+        "inputs": ["P1", "R1"],
+        "reading": "任意有限次取物后，仍能得到等值替代品。",
+        "result": "可满足",
+        "ref": "LeanPhi/Hume/Justice.lean#replacement"
+      },
+      {
+        "id": "already",
+        "kind": "修补",
+        "base": "main",
+        "inputs": ["P1", "I1", "P2", "R1", "H1"],
+        "reading": "另有同等合作保证时，守诺惯例在合奏模型中没有额外增益。",
+        "result": "可推出",
+        "ref": "LeanPhi/Hume/Justice.lean#redundantIff"
+      },
+      {
+        "id": "narrow",
+        "kind": "修补",
+        "base": "main",
+        "inputs": ["P1", "I1", "H2"],
+        "reading": "只保留防止取物损失的用途时，窄结论成立。",
+        "result": "可推出",
+        "ref": "LeanPhi/Hume/Justice.lean#restricted"
+      }
+    ]
+  }
+]
