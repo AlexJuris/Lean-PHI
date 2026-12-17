@@ -297,8 +297,22 @@
         "互惠",
         "类比"
       ],
-      "stage": "source",
-      "book": "兼爱中"
+      "stage": "formal",
+      "book": "兼爱中",
+      "study": "studies/mozi-jianai-ease.md",
+      "verdict": "不能推出",
+      "summary": "若逐人比较同一尺度上的负担，能做更难的事可推出有能力实行兼爱。即使人人受到回助，净负担低于各项难事，也可人人都还费力。若反问只求说明可行，前一推断成立。未判定未实行的原因。",
+      "proofs": {
+        "LeanPhi/Mozi/JianaiEase.lean": [
+          "canOfComparison",
+          "canOfEasy",
+          "easyIffAidCovers",
+          "pairGrounds",
+          "effortCounterexample",
+          "reliefWitness",
+          "someWithoutAll"
+        ]
+      }
     },
     {
       "id": "mozi-feigong",

@@ -8,7 +8,7 @@
 
 ## 原典推理检验
 
-**可定位的论证缺口** 29 · **机验反例** 34 · **未经证明的隐含前提** 18
+**可定位的论证缺口** 30 · **机验反例** 35 · **未经证明的隐含前提** 18
 
 仅计[逐项登记](research/findings.json)的发现，旧案例尚未全部回查。三项可重叠，作者自己提出的反例也可单列。机验覆盖形式推断，原文归因仍需复核。[统计口径](research/README.md#如何评价研究进度)
 
@@ -98,6 +98,14 @@
 - 未经证明的隐含前提　在诸侯互不关爱的情形下，不惮动兵就至少会实际进攻一次。必要性与范围见 claimIffTwoSteps 的第一项。
 - 未经证明的隐含前提　凡有攻国，这段关系中至少会有一次野外交战。限于攻国均起于不相爱且野战属攻伐的读法，见 claimIffTwoSteps 的第二项。
 - 范围　限于不惮指态度、野战指攻伐中的野外交战、必指无例外。若不惮已指实际举兵，或野战泛指攻国，对应的反例和条件应撤下。上篇相恶则乱只要推出攻国便有一条依据。
+
+### 墨家《墨子·兼爱中（兼爱何难）》 · 第十五篇答士君子以兼为难的异议，三例前后两次以何难作结的反问
+
+君主提倡时，众人能做公认的难事，爱人利人也会得到回应。由此反问行兼有什么难处。　[原文](<https://zh.wikisource.org/zh-hans/墨子/兼愛中>) · [笔记](studies/mozi-jianai-ease.md) · [单元](#mozi-jianai-ease)（待独立复核）
+
+- 论证缺口　即使每个人所得的回助都能减轻负担，剩下的活也可能比每项难事轻、比平常轻松能做的量重。能做到和比较轻仍未排除人人都费力。
+- 机验反例　[effortCounterexample](LeanPhi/Mozi/JianaiEase.lean)
+- 范围　只检验难指费力、反问要求排除困难的读法。若只求可行，逐人同尺度比较就足够。没有把下篇的易为当作中篇的依据，未检验奖惩或未推行的原因。回助量的界限仅是模型内换算。
 
 ### 墨家《墨子·兼爱上（交相恶则乱）》 · 第十四篇，从第二、三段的乱源总括和兼爱设问到末段后一判断
 
@@ -277,7 +285,7 @@
 
 收录 **16 个分区、141 个哲学体系与专题、1341 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
 
-**待校读** 1303 · **待形式化** 0 · **待独立复核** 38 · **已复核** 0
+**待校读** 1302 · **待形式化** 0 · **待独立复核** 39 · **已复核** 0
 
 **原文、译本或选集** 1198 · **出版或馆藏记录** 74 · **书目检索** 69
 
@@ -315,7 +323,7 @@
 | [孔门与早期儒家](library/china.md#confucian) | [《论语》](library/china.md#confucian-learning)、[《礼记》](library/china.md#confucian-great)、[《孝经》](library/china.md#confucian-filial) | 9 | 0 |
 | [孟子与思孟传统](library/china.md#mencius) | [《孟子》](library/china.md#mencius-benefit) | 7 | 0 |
 | [荀子与礼法儒学](library/china.md#xunzi) | [《荀子》](library/china.md#xunzi-learning) | 8 | 0 |
-| [墨家](#mozi) | [《小取》](#mozi-xiaoqu)、[《大取》](#mozi-daqu)、[《墨经》](#mozi-jing-shang)、[《兼爱上》](#mozi-jianai)、[《兼爱中》](#mozi-jianai-battle)、[《非攻上》](#mozi-feigong)、[《非命上》](#mozi-feiming) | 15 | 8 |
+| [墨家](#mozi) | [《小取》](#mozi-xiaoqu)、[《大取》](#mozi-daqu)、[《墨经》](#mozi-jing-shang)、[《兼爱上》](#mozi-jianai)、[《兼爱中》](#mozi-jianai-battle)、[《非攻上》](#mozi-feigong)、[《非命上》](#mozi-feiming) | 15 | 9 |
 | [名家](#names) | [《公孙龙子》](#names-white-horse)、[《尹文子》](#names-yinwen)、[《邓析子》](#names-dengxi)、[《庄子》](#names-huishi) | 9 | 1 |
 | [道家](#daoism) | [《道德经》](#daoism-laozi-2)、[《庄子》](#daoism-qiwulun)、[《老子（帛书乙本）》](#daoism-silk-b)、[《列子》](#daoism-liezi)、[《淮南子》](#daoism-huainanzi) | 9 | 0 |
 | [庄子内篇与注释传统](library/china.md#zhuang) | [《庄子》](library/china.md#zhuang-fast)、[《世说新语》](library/china.md#zhuang-comparison) | 5 | 0 |
@@ -1074,7 +1082,7 @@
 
 ### M08 《墨子·兼爱中（兼爱何难）》
 
-`mozi-jianai-ease` · 核心 · **待校读**
+`mozi-jianai-ease` · 核心 · **待独立复核**
 
 墨家 · [维基文库《墨子》简体转换本，页面版本 2200469。参校《墨子閒詁》卷四，版本 853988](<https://zh.wikisource.org/zh-hans/墨子/兼愛中>) · 第十五篇答士君子以兼为难的异议，连读晋文公、楚灵王、越王三例及其后复述
 
@@ -1089,6 +1097,10 @@
 先查对方质疑的是做不到，还是很难做到。保留君主提倡和互惠两条理由，分别检验有人做得到、众人都能做、实行不难。
 
 关键词　兼爱、能与难、互惠、类比
+
+**不能推出**　若逐人比较同一尺度上的负担，能做更难的事可推出有能力实行兼爱。即使人人受到回助，净负担低于各项难事，也可人人都还费力。若反问只求说明可行，前一推断成立。未判定未实行的原因。
+
+[研读笔记](studies/mozi-jianai-ease.md) · [canOfComparison / canOfEasy / easyIffAidCovers / pairGrounds / effortCounterexample / reliefWitness / someWithoutAll](LeanPhi/Mozi/JianaiEase.lean)
 
 <a id="mozi-feigong"></a>
 

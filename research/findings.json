@@ -127,6 +127,17 @@
     ]
   },
   {
+    "id": "mozi-jianai-ease",
+    "unit": "mozi-jianai-ease",
+    "location": "第十五篇答士君子以兼为难的异议，三例前后两次以何难作结的反问",
+    "step": "君主提倡时，众人能做公认的难事，爱人利人也会得到回应。由此反问行兼有什么难处。",
+    "gap": "即使每个人所得的回助都能减轻负担，剩下的活也可能比每项难事轻、比平常轻松能做的量重。能做到和比较轻仍未排除人人都费力。",
+    "scope": "只检验难指费力、反问要求排除困难的读法。若只求可行，逐人同尺度比较就足够。没有把下篇的易为当作中篇的依据，未检验奖惩或未推行的原因。回助量的界限仅是模型内换算。",
+    "counterexamples": [
+      "LeanPhi/Mozi/JianaiEase.lean#effortCounterexample"
+    ]
+  },
+  {
     "id": "mozi-jianai-hatred",
     "unit": "mozi-jianai-hatred",
     "location": "第十四篇，从第二、三段的乱源总括和兼爱设问到末段后一判断",
