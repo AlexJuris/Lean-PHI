@@ -1,5 +1,16 @@
 [
   {
+    "id": "nencha-alpha-criterion",
+    "unit": "analytic-nencha-criteria",
+    "location": "第 5 节，初评 α 与 δ 后以 This initial analysis shows 起首的小结",
+    "step": "前文认为 α 善于抵御反例却容易循环，δ 相反。小结保留抵御反例的判断，把另一项改成 α 不善避免特设而 δ 相反。",
+    "gap": "四个方案可以都有独立动机，在避免特设上并列高评价。这仍不足以单独选出最佳方案，也保留前文关于循环和反例的全部高低判断，却使小结中 α 在避免特设上的低评价为假。",
+    "scope": "仅检验刊出小结对前文评价的概括。第 6 节开头又讨论循环。是否笔误尚未判定，未据此否定作者的本质论立场。待独立复核。",
+    "counterexamples": [
+      "LeanPhi/Nencha/Criteria.lean#criterionCounterexample"
+    ]
+  },
+  {
     "id": "ethics-ii-6-aim",
     "unit": "aristotle-virtue-aim",
     "location": "II.6，1106b8–16，从比较德性与技艺到断定德性的目标",

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>Lean-PHI · 近期期刊题录</title>
+<style>
+:root{color-scheme:light;--ink:#192f3b;--teal:#006761;--rule:#c9d7d6;--sub:#4d636a;background:#f7f8f5;color:var(--ink);font:15px/1.55 system-ui,'Microsoft YaHei',sans-serif}
+*{box-sizing:border-box}body{max-width:1100px;margin:auto;padding:32px 26px}
+header{border-top:4px solid var(--teal);padding-top:16px}header b{color:var(--teal);letter-spacing:.11em;font-size:13px}
+h1{font:600 clamp(25px,4.5vw,38px)/1.25 Georgia,'SimSun',serif;margin:16px 0 8px}
+p{margin:4px 0 16px;color:var(--sub);font-size:14px}button,input,select{font:inherit;color:inherit;border:1px solid #a8bbba;background:white;border-radius:5px;padding:8px 10px;min-height:43px;max-width:100%}
+button{cursor:pointer;font-weight:500}button:disabled{opacity:.42;cursor:default}button:enabled:hover{background:#e1efea}
+.controls{display:grid;grid-template-columns:1.3fr 1fr .65fr .8fr;gap:12px;margin:24px 0 14px}
+label{min-width:0;color:var(--sub);font-size:13px}select,input{display:block;font-size:15px;color:var(--ink);margin-top:6px;width:100%}
+.tools,nav{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;padding:10px 0 14px}
+.tools{border-bottom:2px solid var(--ink)}output{font-variant-numeric:tabular-nums;font-weight:600}
+article{display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px 20px;padding:16px 0;border-bottom:1px solid var(--rule);overflow-wrap:anywhere}
+article small{font-size:13px;color:var(--sub)}h2{font:600 19px/1.3 Georgia,'Times New Roman',serif;margin:5px 0}
+a{color:var(--teal);text-decoration-thickness:1px;text-underline-offset:3px}h2 a{color:var(--ink);text-decoration:none}a:hover{text-decoration:underline}
+article div:last-child{font-size:14px;text-align:right}nav{padding-top:20px}footer{margin-top:20px;color:var(--sub);font-size:13px}
+@media(max-width:740px){body{padding:16px}.controls{grid-template-columns:repeat(2,minmax(0,1fr))}article{display:block}article div:last-child{text-align:left;margin-top:5px}h2{font-size:18px}}
+</style>
+<header><b>LEAN-PHI　/　论文索引</b><h1>近期分析哲学候选文献</h1>
+<p>2021 年至 2026 年 12 月 17 日　·　20 种期刊　·　OpenAlex 文章记录<br>题名链接指向 DOI 或索引。开放标记、版本和许可均待原站核实。书评、回应及跨学科文章仍需筛选。</p></header>
+<div class="controls">
+<label>题名、作者姓氏、主题或 DOI<input type="search" id="query" placeholder="例如 counterfactual"></label>
+<label>期刊<select id="journal"><option value="">全部期刊</option></select></label>
+<label>出版年<select id="year"><option value="">全部年份</option></select></label>
+<label>开放版本<select id="version"><option value="">全部记录</option><option value="open">全部开放记录</option><option value="publishedVersion">出版版</option><option value="acceptedVersion">接收稿</option><option value="submittedVersion">投稿版</option><option value="unknown">开放版本待核</option><option value="closed">未标开放</option></select></label>
+</div>
+<div class="tools"><output id="count" aria-live="polite"></output><button id="clear">清除筛选</button></div>
+<main id="list"></main>
+<nav aria-label="题录分页"><button id="prev">上一页</button><span id="page"></span><button id="next">下一页</button></nav>
+<footer>年份按 OpenAlex 出版日期。首位作者姓氏仅在 Crossref DOI 匹配后显示。自动主题仅供检索。<a href="https://help.openalex.org/data/works/open-access/">开放标记说明</a></footer>
+<script id="records" type="application/json">__PAPERS__</script>
+<script>
+const $=id=>document.getElementById(id);
+const data=JSON.parse($('records').textContent);
+const labels={publishedVersion:'出版版',acceptedVersion:'接收稿',submittedVersion:'投稿版',unknown:'开放版本待核',closed:'未标开放'};
+const add=(p,tag,txt)=>{const el=document.createElement(tag);el.textContent=txt;p.append(el);return el};
+const link=(p,url,txt)=>{if(!/^https?:\/\//i.test(url))return;const a=add(p,'a',txt);a.href=url;a.target='_blank';a.rel='noopener noreferrer'};
+const fmt=n=>n.toLocaleString('en-US');
+const fields=['query','journal','year','version'];
+for(const j of [...new Set(data.map(r=>r[0]))].sort())$('journal').add(new Option(j,j));
+for(const y of [...new Set(data.map(r=>r[1]))].sort().reverse())$('year').add(new Option(y,y));
+let matches=[],page=0;
+const size=15;
+function filter(){
+ const terms=$('query').value.trim().toLowerCase().split(/\s+/),j=$('journal').value,y=$('year').value,v=$('version').value;
+ matches=data.filter(r=>(!j||r[0]===j)&&(!y||r[1]===y)&&(!v||(v==='open'?r[5]!=='closed':r[5]===v))&&terms.every(t=>r[9].includes(t)));
+ page=0;draw();
+}
+function draw(){
+ const n=matches.length;
+ $('count').textContent=fmt(n)+' 条结果　·　'+fmt(matches.filter(r=>r[5]!=='closed').length)+' 条标为开放';
+ $('list').replaceChildren();
+ if(!n)add($('list'),'p','没有符合条件的题录。');
+ for(const r of matches.slice(page*size,page*size+size)){
+  const [j,y,t,doi,id,v,url,lic,name]=r;
+  const row=add($('list'),'article',''),info=add(row,'div','');
+  add(info,'small',[j,y,name].filter(Boolean).join('　·　'));
+  link(add(info,'h2',''),doi?'https://doi.org/'+doi:id,t||'题名待核');
+  add(info,'small',doi||id);
+  const more=add(row,'div','');
+  if(url)link(more,url,labels[v]+' ↗');else add(more,'span',labels[v]);
+  if(v!=='closed'){add(more,'br','');add(more,'small',lic||'许可待核')}
+ }
+ $('prev').disabled=page===0;$('next').disabled=(page+1)*size>=n;
+ $('page').textContent=n?fmt(page+1)+' / '+fmt(Math.ceil(n/size)):'0 / 0';
+}
+for(const f of fields)$(f).addEventListener('input',filter);
+$('clear').onclick=()=>{for(const f of fields)$(f).value='';filter()};
+for(const [id,d] of [['next',1],['prev',-1]])$(id).onclick=()=>{page+=d;draw();$('count').scrollIntoView()};
+for(const r of data)r[9]=[r[2],r[3],r[8],r[9]].join(' ').toLowerCase();
+filter();
+</script>
+</html>

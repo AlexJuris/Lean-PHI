@@ -8,9 +8,17 @@
 
 ## 原典推理检验
 
-**可定位的论证缺口** 36 · **机验反例** 40 · **未经证明的隐含前提** 21
+**可定位的论证缺口** 37 · **机验反例** 41 · **未经证明的隐含前提** 21
 
 仅计[逐项登记](research/findings.json)的发现，旧案例尚未全部回查。三项可重叠，作者自己提出的反例也可单列。机验覆盖形式推断，原文归因仍需复核。[统计口径](research/README.md#如何评价研究进度)
+
+### Cristina Nencha《回应法恩的模态方案出了什么问题？》 · 第 5 节，初评 α 与 δ 后以 This initial analysis shows 起首的小结
+
+前文认为 α 善于抵御反例却容易循环，δ 相反。小结保留抵御反例的判断，把另一项改成 α 不善避免特设而 δ 相反。　[原文](<https://academic.oup.com/analysis/article/86/1/92/8441972>) · [笔记](studies/analytic-nencha-criteria.md) · [单元](library/logic.md#analytic-nencha-criteria)（待独立复核）
+
+- 论证缺口　四个方案可以都有独立动机，在避免特设上并列高评价。这仍不足以单独选出最佳方案，也保留前文关于循环和反例的全部高低判断，却使小结中 α 在避免特设上的低评价为假。
+- 机验反例　[criterionCounterexample](LeanPhi/Nencha/Criteria.lean)
+- 范围　仅检验刊出小结对前文评价的概括。第 6 节开头又讨论循环。是否笔误尚未判定，未据此否定作者的本质论立场。待独立复核。
 
 ### 亚里士多德《尼各马可伦理学（技艺与德性）》 · II.6，1106b8–16，从比较德性与技艺到断定德性的目标
 
@@ -333,11 +341,11 @@
 
 ## 书目与研究阶段
 
-收录 **16 个分区、141 个哲学体系与专题、1345 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
+收录 **16 个分区、141 个哲学体系与专题、1347 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
 
-**待校读** 1290 · **待形式化** 0 · **待独立复核** 55 · **已复核** 0
+**待校读** 1290 · **待形式化** 0 · **待独立复核** 57 · **已复核** 0
 
-**原文、译本或选集** 1202 · **出版或馆藏记录** 74 · **书目检索** 69
+**原文、译本或选集** 1204 · **出版或馆藏记录** 74 · **书目检索** 69
 
 待校读项只列研究目标，版本、译名和篇章需在研读时复核。书目检索和出版记录用于寻书，全文可能需要另行获取。星级仅沿用首批选题表。有 Lean 证据的单元仍需核对解释。[构建记录](https://github.com/rravvenu-bot/Lean-PHI/actions/workflows/lean.yml)
 
@@ -357,7 +365,7 @@
 | [德国古典哲学与十九世纪思潮](#area-nineteenth) | 15 | 148 |
 | [马克思主义与批判理论](#area-marxism) | 4 | 37 |
 | [现象学、存在哲学、解释学与结构主义](#area-continental) | 6 | 40 |
-| [逻辑、分析哲学与实用主义](#area-logic) | 5 | 44 |
+| [逻辑、分析哲学与实用主义](#area-logic) | 5 | 46 |
 | [科学哲学、心灵与人文科学](#area-science) | 6 | 43 |
 | [伦理、政治、法律与艺术](#area-society) | 7 | 58 |
 | [非洲、美洲、加勒比与大洋洲](#area-world) | 5 | 45 |
@@ -572,7 +580,7 @@
 | --- | --- | ---: | ---: |
 | [实用主义与新实用主义](library/logic.md#pragmatism) | [《信念的确定》](library/logic.md#pragmatism-fix)、[《怎样使我们的观念清楚》](library/logic.md#pragmatism-clear)、[《什么是符号》](library/logic.md#pragmatism-sign)、[《信仰的意志》](library/logic.md#pragmatism-option)、[《实用主义》](library/logic.md#pragmatism-squirrel)、[《我们怎样思维》](library/logic.md#pragmatism-inquiry)、[《民主主义与教育》](library/logic.md#pragmatism-learning)、[《确定性的寻求》](library/logic.md#pragmatism-certainty)、[《科学与视角的客观性》](library/logic.md#pragmatism-perspective)、[《实用主义与社会学》](library/logic.md#pragmatism-truth)、[《实用主义的后果》](library/logic.md#pragmatism-consequences) | 11 | 0 |
 | [数理逻辑、逻辑主义与数学基础](library/logic.md#logicism) | [《思维规律研究》](library/logic.md#logicism-boole)、[《概念文字》](library/logic.md#logicism-frege)、[《算术基础》](library/logic.md#logicism-number)、[《数理逻辑的哲学重要性》](library/logic.md#logicism-russell)、[《数理哲学导论》](library/logic.md#logicism-intro)、[《数学基础》](library/logic.md#logicism-hilbert)、[《直觉主义剑桥讲演》](library/logic.md#logicism-brouwer)、[《论《数学原理》及相关系统中的形式不可判定命题Ⅰ》](library/logic.md#logicism-godel)、[《从哲学观点看数学基础的现代发展》](library/logic.md#logicism-lecture)、[《初等数论的一个不可解问题》](library/logic.md#logicism-church)、[《论可计算数及其在判定问题中的应用》](library/logic.md#logicism-turing) | 11 | 0 |
-| [分析哲学与维特根斯坦](library/logic.md#analytic) | [《论意义与指称》](library/logic.md#analytic-sense)、[《论指称》](library/logic.md#analytic-denote)、[《论指称（On Referring）》](library/logic.md#analytic-referring)、[《哲学问题》](library/logic.md#analytic-table)、[《神秘主义与逻辑》](library/logic.md#analytic-mysticism)、[《逻辑哲学论》](library/logic.md#analytic-tractatus)、[《哲学讲演录》](library/logic.md#analytic-lecture)、[《哲学研究》](library/logic.md#analytic-games)、[《哲学研究·遵守规则》](library/logic.md#analytic-rules)、[《论确定性》](library/logic.md#analytic-hinge) | 10 | 0 |
+| [分析哲学与维特根斯坦](library/logic.md#analytic) | [《论意义与指称》](library/logic.md#analytic-sense)、[《论指称》](library/logic.md#analytic-denote)、[《论指称（On Referring）》](library/logic.md#analytic-referring)、[《哲学问题》](library/logic.md#analytic-table)、[《神秘主义与逻辑》](library/logic.md#analytic-mysticism)、[《逻辑哲学论》](library/logic.md#analytic-tractatus)、[《哲学讲演录》](library/logic.md#analytic-lecture)、[《哲学研究》](library/logic.md#analytic-games)、[《哲学研究·遵守规则》](library/logic.md#analytic-rules)、[《论确定性》](library/logic.md#analytic-hinge)、[《回应法恩的模态方案出了什么问题？》](library/logic.md#analytic-nencha) | 12 | 2 |
 | [语言哲学与语用学](library/logic.md#language) | [《如何以言行事》](library/logic.md#language-actions)、[《意义》](library/logic.md#language-meaning)、[《命名与必然性》](library/logic.md#language-proper)、[《“意义”的意义》](library/logic.md#language-water)、[《个人主义与心灵》](library/logic.md#language-arthritis)、[《行动、理由与原因》](library/logic.md#language-reason) | 6 | 0 |
 | [当代知识论与形而上学](library/logic.md#knowledge) | [《得到辩护的真信念是知识吗》](library/logic.md#knowledge-gettier)、[《认识不正义》](library/logic.md#knowledge-injustice)、[《足够真实（True Enough）》](library/logic.md#knowledge-understanding)、[《克服认识论》](library/logic.md#knowledge-overcome)、[《因果性》](library/logic.md#knowledge-cause)、[《理由与人格》](library/logic.md#knowledge-identity) | 6 | 0 |
 

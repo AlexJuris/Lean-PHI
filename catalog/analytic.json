@@ -178,6 +178,78 @@
       ],
       "stage": "source",
       "access": "search"
+    },
+    {
+      "id": "analytic-nencha",
+      "paper": true,
+      "title": "回应法恩的模态方案出了什么问题？",
+      "author": "Cristina Nencha",
+      "edition": "What went wrong with modal responses to Fine? · Analysis 86(1), 2026, 92–100 · DOI 10.1093/analys/anaf044",
+      "url": "https://academic.oup.com/analysis/article/86/1/92/8441972",
+      "role": "核心",
+      "location": "第 3 节 RMAE 式后的反例分类，对读第 4 节首段",
+      "question": "在必然属性中，误收和漏收能否穷尽已指出方向的偏差？",
+      "test": "固定对象，独立判定本质属性。逐向验证分类，分别给出非空实例。",
+      "terms": [
+        "本质",
+        "必然性",
+        "反例",
+        "分类"
+      ],
+      "argument": {
+        "premises": [
+          "候选方案把必然且通过 C 的属性判为本质属性。",
+          "此处在对象的必然属性中筛选。",
+          "给定一个方向明确的反例，方案收下非本质属性，或漏掉本质属性。"
+        ],
+        "conclusion": "偏差是通过 C 却不属于本质，或未通过 C 却属于本质。"
+      },
+      "stage": "formal",
+      "study": "studies/analytic-nencha.md",
+      "verdict": "可推出",
+      "summary": "限定必然属性，给定偏差方向，误收与漏收穷尽两类反例。",
+      "proofs": {
+        "LeanPhi/Nencha/Essence.lean": [
+          "onNecessary",
+          "bothKinds"
+        ]
+      }
+    },
+    {
+      "id": "analytic-nencha-criteria",
+      "paper": true,
+      "title": "回应法恩的模态方案出了什么问题？",
+      "author": "Cristina Nencha",
+      "edition": "What went wrong with modal responses to Fine? · Analysis 86(1), 2026, 92–100 · DOI 10.1093/analys/anaf044",
+      "url": "https://academic.oup.com/analysis/article/86/1/92/8441972",
+      "role": "核心",
+      "location": "第 5 节初比 α 与 δ 的小结，以 This initial analysis shows 起首",
+      "question": "前文对避免反例和避免循环的评价能否推出小结对避免特设的高下判断？",
+      "test": "固定四个方案和三项标准，逐项核对前文与小结。检查能否保留前文并使小结按字面为假。",
+      "terms": [
+        "本质",
+        "特设",
+        "循环",
+        "比较"
+      ],
+      "argument": {
+        "premises": [
+          "四个方案各有独立于回应法恩反例的动机，避免特设这项要求无法单独选出最佳方案。",
+          "在抵御反例方面，α 表现好而 δ 表现差。",
+          "在避免循环方面，α 表现差而 δ 表现好。"
+        ],
+        "conclusion": "小结称 α 擅长抵御反例却不善避免特设，δ 的表现相反。"
+      },
+      "stage": "formal",
+      "study": "studies/analytic-nencha-criteria.md",
+      "verdict": "不能推出",
+      "summary": "按刊出小结，前文在避免循环上的高低比较无法推出避免特设上的同一高低。是否笔误尚未判定。",
+      "proofs": {
+        "LeanPhi/Nencha/Criteria.lean": [
+          "exampleGrades",
+          "criterionCounterexample"
+        ]
+      }
     }
   ]
 }

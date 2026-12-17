@@ -6,7 +6,7 @@ import re
 from pathlib import Path
 from urllib.parse import urlsplit
 import mozi
-from method import (ACTIONS, FIRST_READ, INSTRUCTIONS, QUESTION, VERDICTS,
+from method import (ACTIONS, FIRST_READ, INSTRUCTIONS, PAPER_ACTIONS, PAPER_INSTRUCTIONS, QUESTION, VERDICTS,
                     argument_text, recheck_reason, review_text)
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -53,7 +53,9 @@ def check_unit(root, group, w):
     require(isinstance(w, dict) and all(isinstance(w.get(k), str) and w[k].strip() for k in keys),
             f"{group} 单元字段缺失或为空")
     uid = w["id"]
-    allowed = set(keys + "terms case issue study proofs review book summary access argument verdict".split())
+    allowed = set(keys + "terms case issue study proofs review book summary access argument verdict paper".split())
+    if "paper" in w:
+        require(type(w["paper"]) is bool, f"{uid} paper 必须是布尔值")
     if group == "mozi":
         allowed.add("chapter")
     require(set(w) <= allowed, f"{uid} 未知字段 {set(w) - allowed}")
@@ -394,6 +396,7 @@ def views(data, root=ROOT, rows=None):
     payload = {"groups": groups, "routes": routes, "stages": STAGES, "repo": REPO,
                "firstRead": FIRST_READ,
                "instructions": INSTRUCTIONS, "actions": ACTIONS, "question": QUESTION,
+               "paperInstructions": PAPER_INSTRUCTIONS, "paperActions": PAPER_ACTIONS,
                "findings": rows, "counts": counts(rows), "verdicts": VERDICTS,
                "arguments": {u: argument_text(w) for u, w in units.items() if "argument" in w},
                "checks": {u: review_text(w, rows) for u, w in units.items() if "study" in w},

@@ -60,3 +60,5 @@ import LeanPhi.Hume.Motivation
 import LeanPhi.Hume.Ought
 import LeanPhi.Hume.Justice
 import LeanPhi.Hume.Analogy
+import LeanPhi.Nencha.Essence
+import LeanPhi.Nencha.Criteria
