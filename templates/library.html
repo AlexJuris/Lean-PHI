@@ -130,7 +130,7 @@ article{margin-top:18px}
 <script type="application/json" id="data"><!--CATALOG--></script>
 <script>
 "use strict";
-const {groups,routes,stages,repo,sections,access,question,instructions,actions,findings,counts,verdicts,arguments:targets,checks,rechecks,locate,firstRead}=JSON.parse(document.getElementById("data").textContent);
+const {groups,routes,stages,repo,sections,access,question,instructions,actions,paperInstructions,paperActions,findings,counts,verdicts,arguments:targets,checks,rechecks,locate,firstRead}=JSON.parse(document.getElementById("data").textContent);
 const $=id=>document.getElementById(id);
 const byId=new Map(groups.map(g=>[g.id,g]));
 const areas=new Map(sections.flatMap(s=>s.groups.map(gid=>[gid,s])));
@@ -216,12 +216,12 @@ function detail(){
   $("study").hidden=!w;
   if(!w)return;
   const g=byId.get(w.gid);
-  const action=(actions[w.stage]||"阅读复核记录后，提出尚未检验的原文推理步骤。")+(rechecks[w.id]||"");
+  const action=((w.paper?paperActions:actions)[w.stage]||"阅读复核记录后，提出尚未检验的原文推理步骤。")+(rechecks[w.id]||"");
   const lookup=w.access==="text"?"":"先取得可核对的原文或译本，注明所用版本。书目入口不能作为原文证据。";
   const reading=$("firstRead").checked;
   const prompt=reading
     ? `${w.id} · ${w.author}《${w.title}》\n${w.edition}，${w.location}\n${w.url}\n${firstRead}`
-    : `请参与 ${repo}，先读 AGENTS.md、TASKS.md 和 research/README.md，核查开放任务与 PR。\n${instructions}\n处理 ${w.id}《${w.title}》。${w.edition}，${w.location}，${w.url}。\n${targets[w.id]||locate}\n问题为“${w.question}” 检验建议为“${w.test}” ${lookup}${action} 分开文本依据、重构和补充假设。若有代码，按贡献指南依次构建、审计、内核重放。说明实测结果和局限。资料无法核查就标待核。只交本地成果和提交草稿，不代发。`+(checks[w.id]?"\n"+checks[w.id]:"");
+    : `请参与 ${repo}，先读 AGENTS.md、TASKS.md 和 research/README.md，核查开放任务与 PR。\n${w.paper?paperInstructions:instructions}\n处理 ${w.id}《${w.title}》。${w.edition}，${w.location}，${w.url}。\n${targets[w.id]||locate}\n问题为“${w.question}” 检验建议为“${w.test}” ${lookup}${action} 分开文本依据和形式表达。若有代码，按贡献指南依次构建、审计、内核重放。说明实测结果和局限。资料无法核查就标待核。只交本地成果和提交草稿，不代发。`+(checks[w.id]?"\n"+checks[w.id]:"");
   const links=[`<a href="${esc(w.url)}" target="_blank" rel="noopener">${esc(access[w.access])} ↗</a>`];
   if(w.study)links.push(`<a href="../${esc(w.study)}">研读笔记</a>`);
   if(w.issue)links.push(`<a href="${esc(repo)}/issues/${w.issue}" target="_blank" rel="noopener">讨论 #${w.issue} ↗</a>`);

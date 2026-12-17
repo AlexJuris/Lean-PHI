@@ -65,3 +65,5 @@ import LeanPhi.Hume.Mixture
 import LeanPhi.Hume.Concern
 import LeanPhi.Hume.Chiefs
 import LeanPhi.Hume.Exceptions
+import LeanPhi.Nencha.Essence
+import LeanPhi.Nencha.Criteria

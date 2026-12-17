@@ -1,0 +1,20 @@
+[
+  {
+    "id": "nencha-alpha-criterion",
+    "speaker": "Cristina Nencha",
+    "attribution": "原文推断",
+    "force": "第 5 节小结对前文定性评价的概括，按刊出文字",
+    "tags": ["比较","分类"],
+    "premises": {
+      "P1": {"kind":"明说","text":"@P1"},
+      "P2": {"kind":"明说","text":"@P2"},
+      "P3": {"kind":"明说","text":"@P3"}
+    },
+    "conclusion": "@C",
+    "tests": [
+      {"id":"main","kind":"原检","inputs":["P1","P2","P3"],"reading":"刊出小结改说避免特设。四个方案在这一项上可并列高评价。","result":"不能推出","ref":"LeanPhi/Nencha/Criteria.lean#criterionCounterexample"},
+      {"id":"old","kind":"旧判","base":"main","inputs":["P1","P2","P3"],"reading":"初读未区分字面推断与作者意图。是否笔误仍未判定。","result":"尚未判定"},
+      {"id":"examples","kind":"对照","base":"main","inputs":["P1","P2","P3"],"reading":"只核对小结中抵御反例的原有评价。","result":"可推出","ref":"LeanPhi/Nencha/Criteria.lean#exampleGrades"}
+    ]
+  }
+]

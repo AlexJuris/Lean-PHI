@@ -1,0 +1,19 @@
+[
+  {
+    "id": "nencha-rmae-types",
+    "speaker": "Cristina Nencha",
+    "attribution": "原文推断",
+    "force": "在必然属性中穷尽已指出方向的偏差",
+    "tags": ["模态","分类","方向","否定"],
+    "premises": {
+      "P1": {"kind":"明说","text":"@P1"},
+      "P2": {"kind":"上下文","text":"@P2"},
+      "P3": {"kind":"解释","text":"@P3"}
+    },
+    "conclusion": "@C",
+    "tests": [
+      {"id":"main","kind":"原检","inputs":["P1","P2","P3"],"reading":"对已指出偏差方向的反例，检验第 3 节列出的两类。","result":"可推出","ref":"LeanPhi/Nencha/Essence.lean#onNecessary"},
+      {"id":"instances","kind":"对照","base":"main","inputs":["P1","P2","P3"],"reading":"同一对象的两个必然属性可分别被误收、漏收。","result":"可满足","ref":"LeanPhi/Nencha/Essence.lean#bothKinds"}
+    ]
+  }
+]

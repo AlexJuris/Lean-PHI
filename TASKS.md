@@ -6,6 +6,8 @@
 
 [全部体系与选读单元](LIBRARY.md) · [AI 任务队列与登记](research/README.md) · [按主题对读](LIBRARY.md#routes)
 
+**[近五十年的分析哲学论文](research/analytic50/README.md)**　以 Lean 形式化原推理，检验并定位逻辑错误。只用原文依据，不补前提，不做修复。[Nencha 第 5 节](studies/analytic-nencha-criteria.md)的字面小结有反例，[第 3 节](studies/analytic-nencha.md)的分类成立。
+
 [亚里士多德研究内容与进度](research/aristotle.md)汇总“亚里士多德”和“逍遥学派与希腊自然研究”两个目录中的本人署名条目，逐题列出段落、待检验的一步或已有判定。
 
 休谟以[全集](research/hume-corpus.md)为目标。首轮 12 题已有 Lean 检验。[逐题研究内容](research/hume.md)列出后续选题、已有判定及复核状态。书信、散篇和异本见[补遗](research/hume-supplements.md)。从[《摘要》A 11–16](https://davidhume.org/texts/a#15)查起，排除几种证明，能否推出只有习惯让人预期未来？用 `python scripts/phi.py next --group hume --stage source` 取得当前待校读题。
