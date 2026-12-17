@@ -1,0 +1,143 @@
+{
+  "id": "transcendentalism",
+  "name": "美国超验主义及其思想背景",
+  "focus": "从爱德华兹的意志论和德性论读到爱默生、梭罗、富勒的自然、个性与公民判断。",
+  "works": [
+    {
+      "id": "transcendentalism-will",
+      "title": "意志自由论",
+      "author": "乔纳森·爱德华兹",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/edwards1754.pdf",
+      "role": "对读",
+      "location": "第一部第1–4节，动机与必然性",
+      "question": "在何种意义上一个人不能做某事？",
+      "test": "核对自然能力不足与动机欠缺的例子。",
+      "terms": [
+        "自由意志",
+        "动机",
+        "道德必然"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "transcendentalism-virtue",
+      "title": "论真正德性的本性",
+      "author": "乔纳森·爱德华兹",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/edwards1765.pdf",
+      "role": "对读",
+      "location": "第一章及第六章，仁爱与近似德性的本能",
+      "question": "偏爱亲近的人是否足以构成德性？",
+      "test": "核对关爱的对象和范围。",
+      "terms": [
+        "德性",
+        "仁爱",
+        "本能"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "transcendentalism-nature",
+      "title": "论自然",
+      "author": "拉尔夫·沃尔多·爱默生",
+      "edition": "Project Gutenberg 英文电子书 № 29433",
+      "url": "https://www.gutenberg.org/ebooks/29433",
+      "role": "核心",
+      "location": "第一章，林中的透明眼球意象",
+      "question": "在林中观看自然时，自我的界限怎样被描述？",
+      "test": "对照叙述者入林之前和置身林中的措辞。",
+      "terms": [
+        "自然",
+        "超验主义",
+        "自我"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "transcendentalism-self",
+      "title": "论自立",
+      "author": "爱默生",
+      "edition": "Project Gutenberg 英文电子书 № 2944",
+      "url": "https://www.gutenberg.org/ebooks/2944",
+      "role": "核心",
+      "location": "《随笔》第一辑 Self-Reliance，关于一致性的段落",
+      "question": "坚持昨天的言论与信任今天的判断何时发生冲突？",
+      "test": "核对作者关于反复改口和随众的两组例子。",
+      "terms": [
+        "自立",
+        "个性",
+        "一致性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "transcendentalism-experience",
+      "title": "经验",
+      "author": "爱默生",
+      "edition": "Project Gutenberg 英文电子书 № 2945",
+      "url": "https://www.gutenberg.org/ebooks/2945",
+      "role": "延伸",
+      "location": "《随笔》第二辑 Experience，关于悲伤的段落",
+      "question": "重大丧失怎样改变对经验深度的期待？",
+      "test": "核对叙述者的预期和事后的自述。",
+      "terms": [
+        "经验",
+        "悲伤",
+        "感受"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "transcendentalism-walden",
+      "title": "瓦尔登湖",
+      "author": "亨利·戴维·梭罗",
+      "edition": "Project Gutenberg 英文电子书 № 205",
+      "url": "https://www.gutenberg.org/ebooks/205",
+      "role": "核心",
+      "location": "首章 Economy，建屋与生活支出",
+      "question": "衡量一件东西的代价需要计入多少生命时间？",
+      "test": "把建屋账目和花在谋生上的时间分别列出。",
+      "terms": [
+        "简朴",
+        "生活成本",
+        "时间"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "transcendentalism-resistance",
+      "title": "论公民的不服从",
+      "author": "梭罗",
+      "edition": "Project Gutenberg 英文电子书 № 71",
+      "url": "https://www.gutenberg.org/ebooks/71",
+      "role": "核心",
+      "location": "关于纳税、监禁和良心的段落",
+      "question": "个人不同意法律时是否仍须协助执行？",
+      "test": "核查拒纳人头税和支持其他公共项目的区别。",
+      "terms": [
+        "公民不服从",
+        "良心",
+        "纳税"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "transcendentalism-woman",
+      "title": "十九世纪的女性",
+      "author": "玛格丽特·富勒",
+      "edition": "Project Gutenberg 英文电子书 № 8642",
+      "url": "https://www.gutenberg.org/ebooks/8642",
+      "role": "核心",
+      "location": "同名长文，论个体发展与职业选择处",
+      "question": "对职业的限制怎样影响女性发展自身能力？",
+      "test": "分录当时的成规和作者列举的例外。",
+      "terms": [
+        "自我发展",
+        "职业",
+        "平等"
+      ],
+      "stage": "source"
+    }
+  ]
+}

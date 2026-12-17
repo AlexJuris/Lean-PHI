@@ -1,0 +1,245 @@
+{
+  "id": "stoicism",
+  "name": "早期与罗马斯多亚学派",
+  "focus": "以古代传记里的学说提要配读塞涅卡、爱比克泰德与马可·奥勒留的原作。",
+  "works": [
+    {
+      "id": "stoicism-logic",
+      "title": "名哲言行录·芝诺传中的逻辑学",
+      "author": "第欧根尼·拉尔修转述斯多亚派",
+      "edition": "Project Gutenberg #57342，英译，C. D. Yonge 译《名哲言行录》",
+      "url": "https://www.gutenberg.org/cache/epub/57342/pg57342-images.html#Page_259",
+      "role": "核心",
+      "location": "卷七，辩证法部分的可说者与命题分类",
+      "question": "哪些句子可以被问及真假？",
+      "test": "逐条比对陈述、命令与问句的例子。",
+      "terms": [
+        "斯多亚逻辑",
+        "命题",
+        "可说者"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "stoicism-ethics",
+      "title": "名哲言行录·芝诺传中的伦理学",
+      "author": "第欧根尼·拉尔修转述斯多亚派",
+      "edition": "Project Gutenberg #57342，英译，C. D. Yonge 译《名哲言行录》",
+      "url": "https://www.gutenberg.org/cache/epub/57342/pg57342-images.html#Page_259",
+      "role": "核心",
+      "location": "卷七，合乎自然的生活与无差别物分类",
+      "question": "首选的事物与善是否归在同一类？",
+      "test": "核对健康、财富与德性在表中的位置。",
+      "terms": [
+        "合乎自然",
+        "善",
+        "无差别物"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "stoicism-physics",
+      "title": "名哲言行录·芝诺传中的物理学",
+      "author": "第欧根尼·拉尔修转述斯多亚派",
+      "edition": "Project Gutenberg #57342，英译，C. D. Yonge 译《名哲言行录》",
+      "url": "https://www.gutenberg.org/cache/epub/57342/pg57342-images.html#Page_259",
+      "role": "延伸",
+      "location": "卷七，主动与被动原则及宇宙构成",
+      "question": "原则与元素各怎样列举？",
+      "test": "分别标明质料、理性和火的归属。",
+      "terms": [
+        "质料",
+        "理性",
+        "原则"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "stoicism-ariston",
+      "title": "名哲言行录·阿里斯顿传",
+      "author": "第欧根尼·拉尔修",
+      "edition": "Project Gutenberg #57342，英译，C. D. Yonge 译《名哲言行录》",
+      "url": "https://www.gutenberg.org/cache/epub/57342/pg57342-images.html#Page_318",
+      "role": "延伸",
+      "location": "卷七，基俄斯的阿里斯顿及演员的比喻",
+      "question": "好演员的例子怎样描述不同角色的选择？",
+      "test": "对照扮演国王与扮演乞丐的情境。",
+      "terms": [
+        "无差别",
+        "角色",
+        "选择"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "stoicism-providence",
+      "title": "论天意",
+      "author": "塞涅卡",
+      "edition": "Project Gutenberg #64576，英译",
+      "url": "https://www.gutenberg.org/cache/epub/64576/pg64576-images.html#p1",
+      "role": "核心",
+      "location": "开篇卢基利乌斯的提问与训练的比喻",
+      "question": "为什么会提出好人遭遇不幸的问题？",
+      "test": "记录父亲、师长和运动员的类比对象。",
+      "terms": [
+        "天意",
+        "不幸",
+        "德性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "stoicism-anger",
+      "title": "论愤怒",
+      "author": "塞涅卡",
+      "edition": "Project Gutenberg #64576，英译",
+      "url": "https://www.gutenberg.org/cache/epub/64576/pg64576-images.html#p76",
+      "role": "核心",
+      "location": "卷二第 1–4 章，最初的冲动",
+      "question": "受惊与发怒各在什么阶段涉及判断？",
+      "test": "逐项核对身体反应、同意与报复的顺序。",
+      "terms": [
+        "愤怒",
+        "同意",
+        "冲动"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "stoicism-happy",
+      "title": "论幸福生活",
+      "author": "塞涅卡",
+      "edition": "Project Gutenberg #64576，英译",
+      "url": "https://www.gutenberg.org/cache/epub/64576/pg64576-images.html#p204",
+      "role": "延伸",
+      "location": "第 1–4 章，道路与向导的比喻",
+      "question": "多数人的行进方向能否用来认路？",
+      "test": "并列现实中的道路和生活目标两种场景。",
+      "terms": [
+        "幸福",
+        "多数",
+        "目标"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "stoicism-brevity",
+      "title": "论生命之短暂",
+      "author": "塞涅卡",
+      "edition": "Project Gutenberg #64576，英译",
+      "url": "https://www.gutenberg.org/cache/epub/64576/pg64576-images.html#p288",
+      "role": "延伸",
+      "location": "第 1–3 章，时间和财产",
+      "question": "对生命短暂的抱怨来自哪些人？",
+      "test": "对照守护财产与分配时间的例子。",
+      "terms": [
+        "时间",
+        "浪费",
+        "生命"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "stoicism-benefits",
+      "title": "论恩惠",
+      "author": "塞涅卡",
+      "edition": "Project Gutenberg #3794，英译",
+      "url": "https://www.gutenberg.org/cache/epub/3794/pg3794-images.html",
+      "role": "延伸",
+      "location": "卷一，赠与物和施惠者心意",
+      "question": "物品损失后恩惠如何计算？",
+      "test": "标明物品、意愿和受惠者三者的称谓。",
+      "terms": [
+        "恩惠",
+        "意愿",
+        "感激"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "stoicism-clemency",
+      "title": "论仁慈",
+      "author": "塞涅卡",
+      "edition": "Project Gutenberg #64576，英译",
+      "url": "https://www.gutenberg.org/cache/epub/64576/pg64576-images.html#p415",
+      "role": "延伸",
+      "location": "卷二，仁慈、怜悯与宽恕的界定",
+      "question": "作者用哪些词区分相近的处置？",
+      "test": "核对减轻处罚与免除处罚的不同例子。",
+      "terms": [
+        "仁慈",
+        "怜悯",
+        "处罚"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "stoicism-nature",
+      "title": "自然问题",
+      "author": "塞涅卡",
+      "edition": "Project Gutenberg #76392，英译",
+      "url": "https://www.gutenberg.org/cache/epub/76392/pg76392-images.html",
+      "role": "延伸",
+      "location": "卷一序言，人的研究与神的研究",
+      "question": "两类哲学研究分别追问什么？",
+      "test": "标记序言由伦理转向观看宇宙的段落。",
+      "terms": [
+        "自然",
+        "哲学",
+        "宇宙"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "stoicism-enchiridion",
+      "title": "手册",
+      "author": "爱比克泰德，阿里安编录",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Epictetus/epicench.html",
+      "role": "核心",
+      "location": "第 1、5、8 节，在我与不在我者",
+      "question": "身体、名声和意见各被列在哪一边？",
+      "test": "对照开头列举和随后关于困扰的短句。",
+      "terms": [
+        "控制",
+        "判断",
+        "自由"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "stoicism-discourses",
+      "title": "论说集",
+      "author": "爱比克泰德，阿里安记录",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Epictetus/discourses.html",
+      "role": "核心",
+      "location": "卷一第 1 章，能力怎样考察自身",
+      "question": "哪一种能力可以评估其他能力的运用？",
+      "test": "核对语法、音乐和判断的例子。",
+      "terms": [
+        "理性",
+        "自省",
+        "能力"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "stoicism-meditations",
+      "title": "沉思录",
+      "author": "马可·奥勒留",
+      "edition": "Project Gutenberg #2680，英译",
+      "url": "https://www.gutenberg.org/cache/epub/2680/pg2680-images.html",
+      "role": "核心",
+      "location": "卷二开篇，早晨对自己的告诫",
+      "question": "面对预想中的冒犯时，作者要求自己记住哪些事？",
+      "test": "列出遇见的人和随后身体各部分的类比。",
+      "terms": [
+        "共同体",
+        "冒犯",
+        "自省"
+      ],
+      "stage": "source"
+    }
+  ]
+}

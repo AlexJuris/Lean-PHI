@@ -1,0 +1,143 @@
+{
+  "id": "psychology",
+  "name": "实验心理学、行为主义与认知发展",
+  "focus": "感知、生理学、完形、发展及社会文化取向的原典。",
+  "works": [
+    {
+      "id": "psychology-perception",
+      "title": "知觉的事实",
+      "author": "亥姆霍兹",
+      "edition": "MIA 英文选读 · Facts of Perception",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/ge/helmholt.htm",
+      "role": "核心",
+      "location": "演讲中关于感觉和符号的部分",
+      "question": "作者怎样引入符号与图像的区分？",
+      "test": "逐项登记感官例子。",
+      "terms": [
+        "感知",
+        "符号",
+        "经验"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "psychology-outline",
+      "title": "心理学纲要",
+      "author": "冯特",
+      "edition": "MIA 英文选读 · Outline of Psychology",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/ge/wundt.htm",
+      "role": "核心",
+      "location": "引言，心理学的任务",
+      "question": "心理学研究对象有哪几种规定？",
+      "test": "核查开头的定义用词。",
+      "terms": [
+        "经验",
+        "意识",
+        "方法"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "psychology-behavior",
+      "title": "行为主义者眼中的心理学",
+      "author": "华生",
+      "edition": "MIA 英文选读 · Psychology as the Behaviorist Views it",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/us/watson.htm",
+      "role": "核心",
+      "location": "1913年论文首段",
+      "question": "文中怎样列出心理学的目标？",
+      "test": "核对关于人和动物的措辞。",
+      "terms": [
+        "行为主义",
+        "内省",
+        "预测"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "psychology-gestalt",
+      "title": "格式塔心理学原理",
+      "author": "考夫卡",
+      "edition": "MIA 英文选读 · Principles of Gestalt Psychology",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/ge/koffka.htm",
+      "role": "核心",
+      "location": "第一章，为什么研究心理学",
+      "question": "第一章怎样排列问题？",
+      "test": "定位与其他科学相比较的段落。",
+      "terms": [
+        "格式塔",
+        "事实",
+        "科学"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "psychology-crisis",
+      "title": "心理学危机的历史意义",
+      "author": "维果茨基",
+      "edition": "MIA 英文选读 · The Crisis in Psychology",
+      "url": "https://www.marxists.org/archive/vygotsky/works/crisis/index.htm",
+      "role": "核心",
+      "location": "开头对学科危机的说明",
+      "question": "哪些不同研究方向被并列？",
+      "test": "查明各自举出的代表工作。",
+      "terms": [
+        "方法论",
+        "学科",
+        "心理学"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "psychology-thought",
+      "title": "思维与语言",
+      "author": "维果茨基",
+      "edition": "MIA 英文选读 · Thought and Language",
+      "url": "https://www.marxists.org/archive/vygotsky/works/words/index.htm",
+      "role": "核心",
+      "location": "第一章，问题与方法",
+      "question": "水的例子如何用于说明分析方法？",
+      "test": "区分举例和方法名称。",
+      "terms": [
+        "意义",
+        "单位",
+        "分析"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "psychology-genetic",
+      "title": "发生认识论",
+      "author": "皮亚杰",
+      "edition": "MIA 英文选读 · Genetic Epistemology",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/fr/piaget.htm",
+      "role": "核心",
+      "location": "首讲，知识的形成",
+      "question": "讲者从哪一项认识问题开始？",
+      "test": "核对所引发展实验的次序。",
+      "terms": [
+        "发生认识论",
+        "发展",
+        "知识"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "psychology-operant",
+      "title": "认知思想的起源",
+      "author": "斯金纳",
+      "edition": "MIA 英文选读 · The Origins of Cognitive Thought",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/us/skinner.htm",
+      "role": "延伸",
+      "location": "开篇，感受与描述感受的词",
+      "question": "感受词与外在条件如何配对？",
+      "test": "列出作者提供的词源例子。",
+      "terms": [
+        "行为",
+        "语言",
+        "认知"
+      ],
+      "stage": "source"
+    }
+  ]
+}

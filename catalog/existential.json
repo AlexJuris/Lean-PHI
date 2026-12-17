@@ -1,0 +1,147 @@
+{
+  "id": "existential",
+  "name": "生存哲学、存在主义及其论争",
+  "focus": "此在、选择、荒诞、自由、他者与历史。",
+  "works": [
+    {
+      "id": "existential-time",
+      "title": "存在与时间",
+      "author": "海德格尔",
+      "edition": "WorldCat 书目检索，版本待选 · Martin Heidegger Sein und Zeit",
+      "url": "https://search.worldcat.org/search?q=Martin+Heidegger+Sein+und+Zeit",
+      "role": "核心",
+      "location": "第15–18节，用具与周围世界",
+      "question": "一件用具怎样在使用中被注意到？",
+      "test": "核对损坏、缺失和妨碍的事例。",
+      "terms": [
+        "上手状态",
+        "此在",
+        "世界性"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "existential-jaspers",
+      "title": "论我的哲学",
+      "author": "雅斯贝尔斯",
+      "edition": "MIA 英文选读 · On My Philosophy",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/ge/jaspers.htm",
+      "role": "核心",
+      "location": "自述中的哲学起点",
+      "question": "作者从哪些个人经历谈到哲学追问？",
+      "test": "按经历与概念分栏。",
+      "terms": [
+        "生存",
+        "交往",
+        "哲学"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "existential-nothing",
+      "title": "存在与虚无",
+      "author": "萨特",
+      "edition": "WorldCat 书目检索，版本待选 · Jean Paul Sartre Being and Nothingness",
+      "url": "https://search.worldcat.org/search?q=Jean+Paul+Sartre+Being+and+Nothingness",
+      "role": "核心",
+      "location": "第一部分第二章，自欺",
+      "question": "咖啡馆侍者的举动有哪些细节？",
+      "test": "分列行为描写与后续追问。",
+      "terms": [
+        "自欺",
+        "角色",
+        "自由"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "existential-humanism",
+      "title": "存在主义是一种人道主义",
+      "author": "萨特",
+      "edition": "MIA 英文选读 · Existentialism is a Humanism",
+      "url": "https://www.marxists.org/reference/archive/sartre/works/exist/sartre.htm",
+      "role": "核心",
+      "location": "学生的抉择与劝告",
+      "question": "青年面临哪两种行动？",
+      "test": "核查所咨询的原则和人物。",
+      "terms": [
+        "选择",
+        "责任",
+        "处境"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "existential-method",
+      "title": "方法问题",
+      "author": "萨特",
+      "edition": "MIA 英文选读 · The Search for Method",
+      "url": "https://www.marxists.org/reference/archive/sartre/works/critic/sartre1.htm",
+      "role": "对读",
+      "location": "开篇关于哲学与时代的讨论",
+      "question": "文中怎样区分哲学与具体的哲学？",
+      "test": "核对被列举的历史时期。",
+      "terms": [
+        "历史",
+        "马克思主义",
+        "存在主义"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "existential-critique",
+      "title": "辩证理性批判",
+      "author": "萨特",
+      "edition": "MIA 英文选读 · The Dogmatic Dialectic & the Critical Dialectic",
+      "url": "https://www.marxists.org/reference/archive/sartre/works/critic/sartre2.htm",
+      "role": "延伸",
+      "location": "教条的辩证法和批判的辩证法选段",
+      "question": "两种称谓分别用于哪些方法？",
+      "test": "定位由问题转为批判的段落。",
+      "terms": [
+        "辩证法",
+        "理性",
+        "实践"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "existential-camus",
+      "title": "西西弗神话",
+      "author": "加缪",
+      "edition": "WorldCat 书目检索，版本待选 · Albert Camus Myth of Sisyphus",
+      "url": "https://search.worldcat.org/search?q=Albert+Camus+Myth+of+Sisyphus",
+      "role": "核心",
+      "location": "荒诞推理起首及同名末篇",
+      "question": "末篇如何叙述西西弗下山的时间？",
+      "test": "回查序篇对生活意义的提问。",
+      "terms": [
+        "荒诞",
+        "意义",
+        "神话"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "existential-face",
+      "title": "总体与无限",
+      "author": "列维纳斯",
+      "edition": "WorldCat 书目检索，版本待选 · Emmanuel Levinas Totality and Infinity",
+      "url": "https://search.worldcat.org/search?q=Emmanuel+Levinas+Totality+and+Infinity",
+      "role": "延伸",
+      "location": "第三部分，面容与外在性",
+      "question": "对言说和注视的讨论各在何处出现？",
+      "test": "核对相关小节的标题与次序。",
+      "terms": [
+        "他者",
+        "面容",
+        "伦理"
+      ],
+      "stage": "source",
+      "access": "search"
+    }
+  ]
+}

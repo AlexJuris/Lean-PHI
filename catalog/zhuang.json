@@ -1,0 +1,98 @@
+{
+  "id": "zhuang",
+  "name": "庄子内篇与注释传统",
+  "focus": "补齐《庄子》其余内篇，另列六朝关于逍遥的转述和注文。",
+  "works": [
+    {
+      "id": "zhuang-fast",
+      "title": "庄子·人间世",
+      "author": "庄子内篇",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/莊子/人間世",
+      "role": "核心",
+      "location": "颜回欲往卫国及心斋问答",
+      "question": "听之以耳、心、气各在何种语境提出？",
+      "test": "按颜回的出行计划和仲尼的回答顺序核读。",
+      "terms": [
+        "心斋",
+        "虚",
+        "听"
+      ],
+      "stage": "source",
+      "book": "庄子"
+    },
+    {
+      "id": "zhuang-virtue",
+      "title": "庄子·德充符",
+      "author": "庄子内篇",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/莊子/德充符",
+      "role": "核心",
+      "location": "常季问王骀、仲尼答语",
+      "question": "王骀不言而有人从游，学生据何评价他？",
+      "test": "区分常季所见和仲尼所举止水之喻。",
+      "terms": [
+        "王骀",
+        "德",
+        "形体"
+      ],
+      "stage": "source",
+      "book": "庄子"
+    },
+    {
+      "id": "zhuang-truth",
+      "title": "庄子·大宗师",
+      "author": "庄子内篇",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/莊子/大宗師",
+      "role": "核心",
+      "location": "首段天之所为、人之所为与真人真知",
+      "question": "知天知人和真人真知之间隔着哪些追问？",
+      "test": "逐一标记两次关于天与人的反问。",
+      "terms": [
+        "真人",
+        "真知",
+        "天人"
+      ],
+      "stage": "source",
+      "book": "庄子"
+    },
+    {
+      "id": "zhuang-chaos",
+      "title": "庄子·应帝王",
+      "author": "庄子内篇",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/莊子/應帝王",
+      "role": "核心",
+      "location": "篇末倏忽为浑沌凿七窍段",
+      "question": "凿窍者如何判断浑沌有所欠缺？",
+      "test": "区分报德的动机、所参照的形体和故事结局。",
+      "terms": [
+        "浑沌",
+        "七窍",
+        "应帝王"
+      ],
+      "stage": "source",
+      "book": "庄子"
+    },
+    {
+      "id": "zhuang-comparison",
+      "title": "世说新语·文学",
+      "author": "刘义庆编，刘孝标注",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/世說新語/文學",
+      "role": "对读",
+      "location": "支道林白马寺论逍遥条及注文",
+      "question": "向郭与支道林解释逍遥时分别以谁为例？",
+      "test": "分列正文与注中引述的鹏、鷃及至人。",
+      "terms": [
+        "逍遥义",
+        "支遁",
+        "郭象",
+        "向秀"
+      ],
+      "stage": "source",
+      "book": "世说新语"
+    }
+  ]
+}

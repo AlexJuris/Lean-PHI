@@ -1,0 +1,126 @@
+{
+  "id": "sankhya",
+  "name": "数论与瑜伽派",
+  "focus": "数论本颂、注释和瑜伽诸支，分列早期与后期文献。",
+  "works": [
+    {
+      "id": "sankhya-karika",
+      "title": "数论颂",
+      "author": "自在黑",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/samkhya/iskar_u.htm",
+      "role": "核心",
+      "location": "第1–9颂",
+      "question": "关于果的理由有几项？",
+      "test": "逐一定位第9颂中的理由。",
+      "terms": [
+        "三苦",
+        "量",
+        "因中有果"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "sankhya-comment",
+      "title": "数论颂注",
+      "author": "传统归于乔荼波陀",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/samkhya/iskgaudu.htm",
+      "role": "延伸",
+      "location": "第17颂及注",
+      "question": "注者补入了哪些日常实例？",
+      "test": "分栏列出本颂和注文。",
+      "terms": [
+        "神我",
+        "复合物",
+        "目的"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "sankhya-light",
+      "title": "推理之灯（Yuktidīpikā）",
+      "author": "佚名数论注家",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/samkhya/yuktdipu.htm",
+      "role": "延伸",
+      "location": "释第4–5颂",
+      "question": "异议者怎样追问量的数目？",
+      "test": "区分问难、答复及所引颂文。",
+      "terms": [
+        "现量",
+        "比量",
+        "圣言"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "sankhya-late",
+      "title": "数论经",
+      "author": "传统归于迦毗罗，后期文献",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/samkhya/samkhsuu.htm",
+      "role": "延伸",
+      "location": "第一章开篇",
+      "question": "首条经文如何规定目标？",
+      "test": "与《数论颂》第1颂逐词对读。",
+      "terms": [
+        "离苦",
+        "解脱",
+        "数论"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "sankhya-sutra",
+      "title": "瑜伽经",
+      "author": "传统归于钵颠阇利",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/yoga/patyog_u.htm",
+      "role": "核心",
+      "location": "第一篇第1–11经",
+      "question": "五类心作用怎样划分？",
+      "test": "核查睡眠与记忆所列条件。",
+      "terms": [
+        "心作用",
+        "止灭",
+        "记忆"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "sankhya-bhasya",
+      "title": "瑜伽经疏",
+      "author": "传统归于毗耶娑",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/yoga/patyogbu.htm",
+      "role": "核心",
+      "location": "第二篇第29–32经及注",
+      "question": "八支中前两支各列哪些实践？",
+      "test": "分清经文清单与疏释。",
+      "terms": [
+        "八支",
+        "禁戒",
+        "戒行"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "sankhya-hatha",
+      "title": "哈他瑜伽之光",
+      "author": "自性喜（Svātmārāma）",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/yoga/hathyopu.htm",
+      "role": "延伸",
+      "location": "第一章开头",
+      "question": "开篇如何说明传授目的？",
+      "test": "按次序记录目标与传承者。",
+      "terms": [
+        "哈他",
+        "王瑜伽",
+        "传承"
+      ],
+      "stage": "source"
+    }
+  ]
+}

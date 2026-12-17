@@ -1,0 +1,144 @@
+{
+  "id": "abolition",
+  "name": "非裔美国思想、废奴与公民权",
+  "focus": "沿呼吁书、逃奴自述、教育论和反私刑记录，整理十九世纪关于自由、证言与公民身份的原典。",
+  "works": [
+    {
+      "id": "abolition-appeal",
+      "title": "沃克的呼吁",
+      "author": "戴维·沃克",
+      "edition": "Project Gutenberg 英文电子书 № 16516",
+      "url": "https://www.gutenberg.org/ebooks/16516",
+      "role": "核心",
+      "location": "合刊中沃克正文第二条，论无知",
+      "question": "教育机会怎样进入对奴役的问责？",
+      "test": "分开沃克原文、传记和加内特附篇。",
+      "terms": [
+        "废奴",
+        "教育",
+        "自由"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "abolition-literacy",
+      "title": "弗雷德里克·道格拉斯自述",
+      "author": "弗雷德里克·道格拉斯",
+      "edition": "Project Gutenberg 英文电子书 № 23",
+      "url": "https://www.gutenberg.org/ebooks/23",
+      "role": "核心",
+      "location": "第六至七章，学习读写的经历",
+      "question": "禁止识字的命令怎样改变叙述者对奴役的理解？",
+      "test": "核对主人给出的理由与作者接下来的行动。",
+      "terms": [
+        "读写",
+        "奴役",
+        "自由"
+      ],
+      "stage": "source",
+      "book": "弗雷德里克·道格拉斯自述"
+    },
+    {
+      "id": "abolition-bondage",
+      "title": "我的奴隶生涯与我的自由",
+      "author": "弗雷德里克·道格拉斯",
+      "edition": "Project Gutenberg 英文电子书 № 202",
+      "url": "https://www.gutenberg.org/ebooks/202",
+      "role": "延伸",
+      "location": "叙述与科维冲突及其后果的章节",
+      "question": "反抗经历怎样改变叙述者对自身处境的判断？",
+      "test": "与较早自述的同一事件核对叙述次序。",
+      "terms": [
+        "抵抗",
+        "主体性",
+        "自述"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "abolition-jacobs",
+      "title": "女奴生平纪事",
+      "author": "哈丽雅特·雅各布斯，以琳达·布伦特名义叙述",
+      "edition": "Project Gutenberg 英文电子书 № 11030",
+      "url": "https://www.gutenberg.org/ebooks/11030",
+      "role": "核心",
+      "location": "第七章，恋人及婚姻选择",
+      "question": "当事人可以自行决定和谁组成家庭吗？",
+      "test": "按叙述核对自由人、被奴役者和奴隶主的权限。",
+      "terms": [
+        "婚姻",
+        "奴役",
+        "女性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "abolition-delany",
+      "title": "美国有色人种的处境、提升、迁徙与命运",
+      "author": "马丁·德拉尼",
+      "edition": "Project Gutenberg 英文电子书 № 17154",
+      "url": "https://www.gutenberg.org/ebooks/17154",
+      "role": "延伸",
+      "location": "开头关于群体处境和公民地位的章节",
+      "question": "居住、出生和公民权各提供什么政治资格？",
+      "test": "查作者如何区分法律身份与实际待遇。",
+      "terms": [
+        "公民权",
+        "迁徙",
+        "身份"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "abolition-cooper",
+      "title": "来自南方的声音",
+      "author": "安娜·朱莉娅·库珀",
+      "edition": "Project Gutenberg 英文电子书 № 61741",
+      "url": "https://www.gutenberg.org/ebooks/61741",
+      "role": "核心",
+      "location": "The Higher Education of Women 一篇",
+      "question": "哪些人有机会获得高等教育，谁决定教育是否合宜？",
+      "test": "核对作者举出的求学费用和性别规范。",
+      "terms": [
+        "高等教育",
+        "性别",
+        "种族"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "abolition-wells",
+      "title": "红色记录",
+      "author": "艾达·B. 威尔斯",
+      "edition": "Project Gutenberg 英文电子书 № 14977",
+      "url": "https://www.gutenberg.org/ebooks/14977",
+      "role": "核心",
+      "location": "Lynch-Law Statistics 一章及相邻案例",
+      "question": "统计表中的指控类别与案件证据怎样对应？",
+      "test": "按年份核对数字来源，区分指控、证言与判决。",
+      "terms": [
+        "私刑",
+        "证言",
+        "统计"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "abolition-southern",
+      "title": "南方恐怖",
+      "author": "艾达·B. 威尔斯",
+      "edition": "Project Gutenberg 英文电子书 № 14975",
+      "url": "https://www.gutenberg.org/ebooks/14975",
+      "role": "对读",
+      "location": "关于孟菲斯事件及报刊报道的段落",
+      "question": "新闻报道中的断言各由何种见证支撑？",
+      "test": "逐条记下所引报纸、报道时间和作者质疑之处。",
+      "terms": [
+        "新闻",
+        "证据",
+        "私刑"
+      ],
+      "stage": "source"
+    }
+  ]
+}

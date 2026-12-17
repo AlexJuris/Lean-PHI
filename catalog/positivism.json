@@ -1,0 +1,228 @@
+{
+  "id": "positivism",
+  "name": "实证主义与十九世纪科学方法",
+  "focus": "并读孔德、穆勒、惠威尔、达尔文、斯宾塞和赫胥黎等人的科学分类、逻辑及演化论著作。",
+  "works": [
+    {
+      "id": "positivism-comte",
+      "title": "实证哲学教程",
+      "author": "奥古斯特·孔德",
+      "edition": "Project Gutenberg 法文电子书 № 31881",
+      "url": "https://www.gutenberg.org/ebooks/31881",
+      "role": "核心",
+      "location": "第一卷第一、二讲，三阶段与科学分类",
+      "question": "分类科学所用的顺序与描述知识发展所用的阶段如何区分？",
+      "test": "分别列出每门科学的位置与三种解释形式。",
+      "terms": [
+        "实证主义",
+        "三阶段",
+        "科学分类"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "positivism-positive",
+      "title": "实证主义概论",
+      "author": "奥古斯特·孔德",
+      "edition": "Project Gutenberg 英文电子书 № 53799（Bridges 译）",
+      "url": "https://www.gutenberg.org/ebooks/53799",
+      "role": "延伸",
+      "location": "第一章，实证主义的思想特征",
+      "question": "不同专门学科怎样形成共同的思想体系？",
+      "test": "核查理论分工与综合教育的对应要求。",
+      "terms": [
+        "实证哲学",
+        "综合",
+        "教育"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "positivism-assessment",
+      "title": "孔德与实证主义",
+      "author": "约翰·斯图亚特·穆勒",
+      "edition": "Project Gutenberg 英文电子书 № 16833",
+      "url": "https://www.gutenberg.org/ebooks/16833",
+      "role": "对读",
+      "location": "第一部分，关于实证观点的一般说明",
+      "question": "穆勒在哪些方面同意孔德对科学解释的限定？",
+      "test": "将引述孔德与作者自行评价的句子分录。",
+      "terms": [
+        "科学解释",
+        "因果",
+        "实证主义"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "positivism-induction",
+      "title": "逻辑体系",
+      "author": "约翰·斯图亚特·穆勒",
+      "edition": "Project Gutenberg 英文电子书 № 27942",
+      "url": "https://www.gutenberg.org/ebooks/27942",
+      "role": "核心",
+      "location": "第三卷第八章，实验研究的四种方法",
+      "question": "求同法与求异法分别需要观察哪些场合？",
+      "test": "在原文的字母表例中标出唯一相同项或差异项。",
+      "terms": [
+        "归纳",
+        "求同法",
+        "求异法"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "positivism-consilience",
+      "title": "更新的新工具",
+      "author": "威廉·惠威尔",
+      "edition": "Project Gutenberg 英文电子书 № 69764",
+      "url": "https://www.gutenberg.org/ebooks/69764",
+      "role": "核心",
+      "location": "Consilience of Inductions 所在节",
+      "question": "独立事实类别共享一个说明时增添了什么证据？",
+      "test": "查找同一理论应用于新类别事实的例证。",
+      "terms": [
+        "归纳",
+        "汇通",
+        "假说"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "positivism-logic",
+      "title": "逻辑的数学分析",
+      "author": "乔治·布尔",
+      "edition": "Project Gutenberg 英文电子书 № 36884",
+      "url": "https://www.gutenberg.org/ebooks/36884",
+      "role": "延伸",
+      "location": "开篇论选择运算及其符号",
+      "question": "用符号选取某类对象时，论域从哪里取得？",
+      "test": "逐项核查全体、空类和补类的写法。",
+      "terms": [
+        "符号逻辑",
+        "论域",
+        "选择运算"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "positivism-species",
+      "title": "物种起源",
+      "author": "查尔斯·达尔文",
+      "edition": "Project Gutenberg 英文电子书 № 1228",
+      "url": "https://www.gutenberg.org/ebooks/1228",
+      "role": "核心",
+      "location": "第一章及第四章，人工选择与自然选择",
+      "question": "育种者的选择和自然选择在哪些方面可以类比？",
+      "test": "按变异、遗传和繁殖逐项对照例子。",
+      "terms": [
+        "自然选择",
+        "变异",
+        "类比"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "positivism-morals",
+      "title": "人类的由来",
+      "author": "查尔斯·达尔文",
+      "edition": "Project Gutenberg 英文电子书 № 34967",
+      "url": "https://www.gutenberg.org/ebooks/34967",
+      "role": "延伸",
+      "location": "上卷，论人与动物心理能力比较中的道德感段",
+      "question": "社会本能与记忆怎样参与道德感的发生？",
+      "test": "标注作者从动物行为转谈人类反省的位置。",
+      "terms": [
+        "道德感",
+        "社会本能",
+        "演化"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "positivism-spencer",
+      "title": "第一原理",
+      "author": "赫伯特·斯宾塞",
+      "edition": "Project Gutenberg 英文电子书 № 55046",
+      "url": "https://www.gutenberg.org/ebooks/55046",
+      "role": "核心",
+      "location": "第一部，不可知者",
+      "question": "科学认识和宗教观念分别在哪些问题上遇到限制？",
+      "test": "核对空间、时间和第一因的例证。",
+      "terms": [
+        "不可知论",
+        "科学",
+        "宗教"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "positivism-ethics",
+      "title": "伦理学资料",
+      "author": "赫伯特·斯宾塞",
+      "edition": "Project Gutenberg 英文电子书 № 46129",
+      "url": "https://www.gutenberg.org/ebooks/46129",
+      "role": "延伸",
+      "location": "第一至三章，行为的演化与好坏",
+      "question": "行为适合目的的程度怎样进入好坏判断？",
+      "test": "区分对器具、动物行动和人的评价。",
+      "terms": [
+        "演化伦理学",
+        "行为",
+        "目的"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "positivism-huxley",
+      "title": "进化论与伦理学",
+      "author": "托马斯·亨利·赫胥黎",
+      "edition": "Project Gutenberg 英文电子书 № 2940",
+      "url": "https://www.gutenberg.org/ebooks/2940",
+      "role": "对读",
+      "location": "同名演讲及导论，园圃比喻",
+      "question": "社会伦理实践与自然过程有何种关系？",
+      "test": "对照园丁干预与任由植物竞争两种情形。",
+      "terms": [
+        "演化",
+        "伦理",
+        "自然过程"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "positivism-belief",
+      "title": "信念伦理学",
+      "author": "威廉·金登·克利福德",
+      "edition": "Project Gutenberg 英文电子书 № 50189",
+      "url": "https://www.gutenberg.org/ebooks/50189",
+      "role": "对读",
+      "location": "论文集所收 The Ethics of Belief，船主故事",
+      "question": "航行结果会改变对船主原有信念的评价吗？",
+      "test": "分列沉船和安然抵达两种结局中的证据。",
+      "terms": [
+        "信念",
+        "证据",
+        "责任"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "positivism-paley",
+      "title": "自然神学",
+      "author": "威廉·佩利",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/paley1802.pdf",
+      "role": "对读",
+      "location": "第一至二章，石头与钟表",
+      "question": "哪些观察被用来推断制作者存在？",
+      "test": "核对钟表损坏与自行复制两种设想。",
+      "terms": [
+        "设计论",
+        "类比",
+        "目的"
+      ],
+      "stage": "source"
+    }
+  ]
+}

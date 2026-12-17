@@ -1,0 +1,234 @@
+{
+  "id": "korea",
+  "name": "朝鲜半岛的佛学、儒学与实学",
+  "focus": "选列新罗佛教论著、高丽史传与禅学、朝鲜王朝的理学论辩和地方治理文献。",
+  "works": [
+    {
+      "id": "korea-awakening",
+      "title": "起信论疏",
+      "author": "元晓",
+      "edition": "CBETA《大正藏》T44n1844_p0202b10",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T44n1844_p0202b10",
+      "role": "核心",
+      "location": "卷上，开二门于一心段",
+      "question": "二门与一心怎样分别用展开和总摄的语句表达？",
+      "test": "将疏文中的一心、二门与后文所引论句一并核对。",
+      "terms": [
+        "元晓",
+        "和诤",
+        "起信论"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "korea-paradise",
+      "title": "游心安乐道",
+      "author": "题元晓撰",
+      "edition": "CBETA《大正藏》T47n1965_p0118a19",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T47n1965_p0118a19",
+      "role": "核心",
+      "location": "第六门往生难易",
+      "question": "比较两处往生时先区分了哪些问题？",
+      "test": "分列二处优劣与往生难易的问答。",
+      "terms": [
+        "新罗",
+        "净土",
+        "往生"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "korea-diagram",
+      "title": "华严一乘法界图",
+      "author": "新罗义湘",
+      "edition": "CBETA《大正藏》T45n1887A_p0711a07",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T45n1887A_p0711a07",
+      "role": "核心",
+      "location": "篇首读图说明与法性偈",
+      "question": "图诗的起讫点与转折如何规定阅读次序？",
+      "test": "核对首尾字、转角及字数，图形缺失时另查影印。",
+      "terms": [
+        "义湘",
+        "法界图",
+        "华严"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "korea-origin",
+      "title": "三国遗事·古朝鲜",
+      "author": "一然编",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/三國遺事/卷第一",
+      "role": "对读",
+      "location": "卷一纪异，古朝鲜条引《古记》段",
+      "question": "弘益人间一语在谁的叙述中提出？",
+      "test": "区分《魏书》和《古记》两处引文及其所述人物。",
+      "terms": [
+        "弘益人间",
+        "桓雄",
+        "檀君"
+      ],
+      "stage": "source",
+      "book": "三国遗事"
+    },
+    {
+      "id": "korea-seon",
+      "title": "真心直说",
+      "author": "旧题知讷，归属待核",
+      "edition": "CBETA《大正藏》T48n2019A_p1000a10",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T48n2019A_p1000a10",
+      "role": "延伸",
+      "location": "真心妙体段",
+      "question": "关于真心名称和体性的提问如何衔接？",
+      "test": "标明问者、答者及所引般若经文。",
+      "terms": [
+        "高丽禅",
+        "知讷",
+        "真心"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "korea-letters",
+      "title": "训民正音·解例",
+      "author": "朝鲜世宗颁，郑麟趾等撰解例",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/訓民正音",
+      "role": "核心",
+      "location": "制字解首段，阴阳五行及五音段",
+      "question": "制字解怎样将字形、发声和自然分类相联系？",
+      "test": "把基本字母的取象与五行配属分列。",
+      "terms": [
+        "文字",
+        "音韵",
+        "阴阳五行"
+      ],
+      "stage": "source",
+      "book": "训民正音"
+    },
+    {
+      "id": "korea-toegye",
+      "title": "圣学十图",
+      "author": "李滉",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/退溪先生文集/卷之七",
+      "role": "核心",
+      "location": "《退溪先生文集》卷七，进圣学十图箚与西铭图说",
+      "question": "编者怎样区分所取旧图与自作图说？",
+      "test": "核对进箚自述与《西铭》下各家引语，图版另核。",
+      "terms": [
+        "退溪",
+        "圣学",
+        "西铭"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "korea-feelings",
+      "title": "退溪先生文集·与奇明彦",
+      "author": "李滉",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/退溪先生文集/卷之十六",
+      "role": "核心",
+      "location": "卷十六，己未书及后续讨论四端七情诸札",
+      "question": "四端和七情各如何用理与气说明？",
+      "test": "依书信次序记录双方异议与李滉改写的用语。",
+      "terms": [
+        "四七之辩",
+        "四端",
+        "七情",
+        "奇大升"
+      ],
+      "stage": "source",
+      "book": "退溪先生文集"
+    },
+    {
+      "id": "korea-yulgok",
+      "title": "栗谷先生全书·上退溪李先生别纸",
+      "author": "李珥",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/栗谷先生全書/卷九",
+      "role": "核心",
+      "location": "卷九首札，定静安虑得问答",
+      "question": "从安到虑再到得，哪些阶段被指为难进？",
+      "test": "分列所引朱子语与李珥自己的追问。",
+      "terms": [
+        "栗谷",
+        "大学",
+        "工夫"
+      ],
+      "stage": "source",
+      "book": "栗谷先生全书"
+    },
+    {
+      "id": "korea-king",
+      "title": "圣学辑要",
+      "author": "李珥",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/栗谷先生全書/卷十九",
+      "role": "延伸",
+      "location": "《栗谷先生全书》卷十九，进箚",
+      "question": "劝君主学习时如何讨论立志和采纳意见？",
+      "test": "列出关于群臣纠谬及君主听取意见的语句。",
+      "terms": [
+        "圣学",
+        "君德",
+        "李珥"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "korea-child",
+      "title": "击蒙要诀",
+      "author": "李珥",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/栗谷先生全書/卷二十七",
+      "role": "延伸",
+      "location": "《栗谷先生全书》卷二十七，序与立志章第一",
+      "question": "初学者的志向如何联系日常人伦？",
+      "test": "将序中父子等例与立志章对照。",
+      "terms": [
+        "蒙学",
+        "立志",
+        "圣人"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "korea-first",
+      "title": "童蒙先习",
+      "author": "旧题朴世茂",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/童蒙先習",
+      "role": "对读",
+      "location": "正文五伦总说与父子一节",
+      "question": "作为启蒙读物，五伦怎样排列并配以史例？",
+      "test": "先区分御制序和正文，再录第一组伦理称谓。",
+      "terms": [
+        "五伦",
+        "蒙学",
+        "父子"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "korea-administration",
+      "title": "牧民心书",
+      "author": "丁若镛",
+      "edition": "WorldCat 书目检索（丁若鏞 牧民心書），待选版本",
+      "url": "https://search.worldcat.org/search?q=%E4%B8%81%E8%8B%A5%E9%8F%9E+%E7%89%A7%E6%B0%91%E5%BF%83%E6%9B%B8",
+      "role": "延伸",
+      "location": "赴任六条，除拜与莅事",
+      "question": "从接受任命到开始处理政务，地方官应考虑哪些职责？",
+      "test": "核对赴任各条标题，并依时间列出相关人物。",
+      "terms": [
+        "实学",
+        "茶山",
+        "地方治理"
+      ],
+      "stage": "source",
+      "access": "search"
+    }
+  ]
+}

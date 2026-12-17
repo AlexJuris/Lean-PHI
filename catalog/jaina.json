@@ -1,0 +1,93 @@
+{
+  "id": "jaina",
+  "name": "耆那教伦理与论理",
+  "focus": "戒律、诸立场、认识手段及与其他学派的论辩。",
+  "works": [
+    {
+      "id": "jaina-discipline",
+      "title": "行经（Ācārāṅga）",
+      "author": "耆那教白衣派传本",
+      "edition": "Sacred Books of the East 第22卷，Jacobi 英译",
+      "url": "https://sacred-texts.com/jai/sbe22/sbe2200.htm",
+      "role": "核心",
+      "location": "第一书第一讲",
+      "question": "开篇按哪些处所讨论生命？",
+      "test": "核对讲次和各节所举行为。",
+      "terms": [
+        "不害",
+        "生命",
+        "戒律"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "jaina-real",
+      "title": "谛义经",
+      "author": "乌摩斯伐蒂／乌摩斯伐弥",
+      "edition": "WorldCat 书目检索，版本待选 · Umasvati Tattvartha Sutra That Which Is",
+      "url": "https://search.worldcat.org/search?q=Umasvati+Tattvartha+Sutra+That+Which+Is",
+      "role": "核心",
+      "location": "第一章第1–6经",
+      "question": "开端如何排列解脱要件？",
+      "test": "核对两派传本的标题和经号。",
+      "terms": [
+        "正见",
+        "正知",
+        "正行"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "jaina-proof",
+      "title": "审察可信者（Āptamīmāṃsā）",
+      "author": "三曼多跋陀罗",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/sbhami_u.htm",
+      "role": "核心",
+      "location": "开头论可信者的诸颂",
+      "question": "哪些可见特征被提作可信的标志？",
+      "test": "标出候选标志和质疑处。",
+      "terms": [
+        "权威",
+        "全知",
+        "多面论"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "jaina-logic",
+      "title": "正理入门（Nyāyāvatāra）",
+      "author": "悉达犀那，附注",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/nyaya/snyayvpu.htm",
+      "role": "核心",
+      "location": "开篇对量的界定",
+      "question": "首颂怎样限定知识？",
+      "test": "核对注者对各限定语的说明。",
+      "terms": [
+        "量",
+        "知识",
+        "认识论"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "jaina-schools",
+      "title": "诸论说集（Śāstravārtāsamuccaya）",
+      "author": "师子贤",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/jaina/hsasvrpu.htm",
+      "role": "延伸",
+      "location": "开卷列举异说处",
+      "question": "哪些主张借他派之口提出？",
+      "test": "核对派名和引述标记。",
+      "terms": [
+        "宗派",
+        "异说",
+        "论辩"
+      ],
+      "stage": "source"
+    }
+  ]
+}

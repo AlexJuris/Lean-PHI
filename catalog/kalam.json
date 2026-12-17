@@ -1,0 +1,161 @@
+{
+  "id": "kalam",
+  "name": "伊斯兰教义学、伦理与历史哲学",
+  "focus": "教义辩难、求知自述、德行和社会组织。",
+  "works": [
+    {
+      "id": "kalam-justice",
+      "title": "五项原则释",
+      "author": "阿卜杜勒·贾巴尔学派传本",
+      "edition": "WorldCat 书目检索，版本待选 · Sharh al usul al khamsa Abd al Jabbar",
+      "url": "https://search.worldcat.org/search?q=Sharh+al+usul+al+khamsa+Abd+al+Jabbar",
+      "role": "核心",
+      "location": "论公正与人的行为",
+      "question": "公正部分涉及哪些行动者？",
+      "test": "核查传本署名及章节标题。",
+      "terms": [
+        "穆尔太齐赖",
+        "公正",
+        "责任"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "kalam-balance",
+      "title": "行为的尺度",
+      "author": "安萨里",
+      "edition": "Ghazali.org 阿拉伯文，Dunyā 编本",
+      "url": "https://www.ghazali.org/books/mizan-amal.pdf",
+      "role": "核心",
+      "location": "卷首论幸福、知识与行为",
+      "question": "卷首分别怎样称说知识和行动？",
+      "test": "摘录次序词及所举技艺。",
+      "terms": [
+        "幸福",
+        "知识",
+        "行动"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "kalam-aims",
+      "title": "哲学家的宗旨",
+      "author": "安萨里",
+      "edition": "Ghazali.org 阿拉伯文，Dunyā 编本",
+      "url": "https://www.ghazali.org/books/maqasid-dun.pdf",
+      "role": "核心",
+      "location": "序言与逻辑部分起首",
+      "question": "序言怎样交代讲述他派观点的任务？",
+      "test": "对照开头各门学问的清单。",
+      "terms": [
+        "逻辑",
+        "概念",
+        "判断"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "kalam-cause",
+      "title": "哲学家的矛盾",
+      "author": "安萨里",
+      "edition": "Ghazali.org 阿拉伯文，Dunyā 编本",
+      "url": "https://www.ghazali.org/works/tahfut.pdf",
+      "role": "核心",
+      "location": "第十七论，火与棉",
+      "question": "火与棉的例子由哪一方提出？",
+      "test": "区分观察、解释和反驳的段落。",
+      "terms": [
+        "必然性",
+        "因果",
+        "可能"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "kalam-doubt",
+      "title": "救迷途者",
+      "author": "安萨里",
+      "edition": "Ghazali.org 阿拉伯文 Bejou 编本",
+      "url": "https://www.ghazali.org/books/munqidh-bejou.pdf",
+      "role": "核心",
+      "location": "起首怀疑与四类求真者",
+      "question": "求真者被分为几类？",
+      "test": "核对自述中的段落标题和转折。",
+      "terms": [
+        "确定性",
+        "感官",
+        "理智"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "kalam-revival",
+      "title": "宗教学科的复兴",
+      "author": "安萨里",
+      "edition": "Ghazali.org 分卷原文及译本目录",
+      "url": "https://www.ghazali.org/site/ihya.htm",
+      "role": "核心",
+      "location": "第一书，论知识",
+      "question": "不同求知义务按何标准分列？",
+      "test": "核对各类的例子及所属分章。",
+      "terms": [
+        "知识",
+        "义务",
+        "学科"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "kalam-medicine",
+      "title": "精神医学",
+      "author": "拉齐（Abū Bakr al-Rāzī）",
+      "edition": "Islamic Philosophy Online 英译",
+      "url": "https://muslimphilosophy.com/books/razi-akhlak.pdf",
+      "role": "核心",
+      "location": "开篇论理智及克制欲望",
+      "question": "首章如何称述理智的用途？",
+      "test": "对照下一章所举冲动。",
+      "terms": [
+        "理性",
+        "欲望",
+        "伦理"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "kalam-ring",
+      "title": "鸽子项圈",
+      "author": "伊本·哈兹姆",
+      "edition": "阿拉伯语维基文库",
+      "url": "https://ar.wikisource.org/wiki/طوق_الحمامة",
+      "role": "延伸",
+      "location": "爱的本质及征象诸章",
+      "question": "举出了哪些可见的征象？",
+      "test": "分列诗句和叙述中的例子。",
+      "terms": [
+        "爱",
+        "符号",
+        "经验"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "kalam-history",
+      "title": "历史绪论",
+      "author": "伊本·赫勒敦",
+      "edition": "阿拉伯语维基文库",
+      "url": "https://ar.wikisource.org/wiki/مقدمة_ابن_خلدون",
+      "role": "核心",
+      "location": "序论史家误谬及第一卷第二章群体团结",
+      "question": "作者列举哪些误信传闻的原因？",
+      "test": "查找相应史例与篇章位置。",
+      "terms": [
+        "史学",
+        "团结",
+        "文明"
+      ],
+      "stage": "source"
+    }
+  ]
+}

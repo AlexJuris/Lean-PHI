@@ -1,0 +1,143 @@
+{
+  "id": "economy",
+  "name": "古典政治经济学与社会批评",
+  "focus": "从斯密、马尔萨斯、李嘉图读到机器生产与财富评价，兼收经济学方法之争。",
+  "works": [
+    {
+      "id": "economy-division",
+      "title": "国富论·分工",
+      "author": "亚当·斯密",
+      "edition": "Project Gutenberg 英文电子书 № 3300",
+      "url": "https://www.gutenberg.org/ebooks/3300",
+      "role": "核心",
+      "location": "第一篇第一至三章，制针工场与交换",
+      "question": "分工的程度为什么要联系市场大小来讨论？",
+      "test": "核对制针与乡村职业的事例各说明哪一环。",
+      "terms": [
+        "分工",
+        "交换",
+        "市场"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "economy-value",
+      "title": "国富论·价值",
+      "author": "亚当·斯密",
+      "edition": "Project Gutenberg 英文电子书 № 3300",
+      "url": "https://www.gutenberg.org/ebooks/3300",
+      "role": "核心",
+      "location": "第一篇第四至五章，水和钻石",
+      "question": "使用和交换两个语境中的价值各怎样比较？",
+      "test": "把物品效用和可换得的劳动分别列出。",
+      "terms": [
+        "使用价值",
+        "交换价值",
+        "劳动"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "economy-trade",
+      "title": "国富论·进口限制",
+      "author": "亚当·斯密",
+      "edition": "Project Gutenberg 英文电子书 № 3300",
+      "url": "https://www.gutenberg.org/ebooks/3300",
+      "role": "延伸",
+      "location": "第四篇第二章，本国投资与进口限制",
+      "question": "商人偏好本国投资的理由和公共收益怎样相连？",
+      "test": "核对安全、利润与无意产生的结果。",
+      "terms": [
+        "看不见的手",
+        "贸易",
+        "投资"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "economy-population",
+      "title": "人口原理",
+      "author": "托马斯·马尔萨斯",
+      "edition": "Project Gutenberg 英文电子书 № 4239",
+      "url": "https://www.gutenberg.org/ebooks/4239",
+      "role": "核心",
+      "location": "开头两章，人口与生活资料的增长",
+      "question": "两种增长序列各在什么假设下提出？",
+      "test": "标出示例中的初始数量和时间间隔。",
+      "terms": [
+        "人口",
+        "增长",
+        "生活资料"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "economy-rent",
+      "title": "政治经济学及赋税原理",
+      "author": "大卫·李嘉图",
+      "edition": "Project Gutenberg 英文电子书 № 33310",
+      "url": "https://www.gutenberg.org/ebooks/33310",
+      "role": "核心",
+      "location": "第二章，论地租",
+      "question": "质量不同的土地相继投入耕作时如何比较地租？",
+      "test": "按地块登记同量劳动和资本的产出。",
+      "terms": [
+        "地租",
+        "土地",
+        "边际"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "economy-method",
+      "title": "政治经济学若干未决问题论文集",
+      "author": "约翰·斯图亚特·穆勒",
+      "edition": "Project Gutenberg 英文电子书 № 12004",
+      "url": "https://www.gutenberg.org/ebooks/12004",
+      "role": "延伸",
+      "location": "第五篇，政治经济学的定义及方法",
+      "question": "研究财富行为时抽去了人的哪些动机？",
+      "test": "分开记录抽象假设和应用到现实所需的修正。",
+      "terms": [
+        "经济人",
+        "抽象",
+        "方法"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "economy-machinery",
+      "title": "论机器和制造业的经济",
+      "author": "查尔斯·巴贝奇",
+      "edition": "Project Gutenberg 英文电子书 № 4238",
+      "url": "https://www.gutenberg.org/ebooks/4238",
+      "role": "延伸",
+      "location": "论劳动分工与脑力劳动分工的相邻章节",
+      "question": "一个计算任务可以按哪些技能拆开？",
+      "test": "对照制造业和编制数表时的任务清单。",
+      "terms": [
+        "机器",
+        "分工",
+        "计算"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "economy-ruskin",
+      "title": "给这最后来的",
+      "author": "约翰·罗斯金",
+      "edition": "Project Gutenberg 英文电子书 № 36541",
+      "url": "https://www.gutenberg.org/ebooks/36541",
+      "role": "对读",
+      "location": "同名组文第四篇 Ad Valorem",
+      "question": "衡量财富时是否需要考虑拥有者的使用能力？",
+      "test": "核对物品、占有者和实际用途的例子。",
+      "terms": [
+        "财富",
+        "价值",
+        "社会批评"
+      ],
+      "stage": "source"
+    }
+  ]
+}

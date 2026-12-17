@@ -1,0 +1,182 @@
+{
+  "id": "indigenous",
+  "name": "美洲原住民与大洋洲思想",
+  "focus": "创世叙事、致谢辞、公共声明、土地关系与当代原住民著作。口述记录需同时核对社区、记录者与译者。",
+  "works": [
+    {
+      "id": "indigenous-creation",
+      "title": "波波尔·乌",
+      "author": "基切玛雅传统",
+      "edition": "西班牙语维基文库，译本及分篇待核",
+      "url": "https://es.wikisource.org/wiki/Popol_Vuh",
+      "role": "核心",
+      "location": "创世叙事与造人各段",
+      "question": "各次造人分别涉及哪些材料？",
+      "test": "核对叙述次序与不同译本的分章。",
+      "terms": [
+        "基切玛雅",
+        "玉米",
+        "创造"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "indigenous-flower",
+      "title": "古纳瓦特尔诗歌",
+      "author": "纳瓦特尔语诸诗人，布林顿编译",
+      "edition": "Project Gutenberg 英文电子书",
+      "url": "https://www.gutenberg.org/ebooks/12219",
+      "role": "核心",
+      "location": "第一首，寻花之歌",
+      "question": "寻花者向谁询问道路？",
+      "test": "对照纳瓦特尔语转写和十九世纪英译。",
+      "terms": [
+        "纳瓦",
+        "花",
+        "歌"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "indigenous-thanks",
+      "title": "向自然世界致意",
+      "author": "豪德诺索尼致谢辞传统",
+      "edition": "史密森尼美洲印第安人国家博物馆英文本",
+      "url": "https://americanindian.si.edu/environment/pdf/01_02_thanksgiving_address.pdf",
+      "role": "核心",
+      "location": "开场及向水、植物等致意的段落",
+      "question": "每段的致谢对象如何转换？",
+      "test": "记录重复句和该英文本的署名。",
+      "terms": [
+        "致谢",
+        "自然",
+        "共同体"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "indigenous-gift",
+      "title": "编结甜草",
+      "author": "罗宾·沃尔·基默尔",
+      "edition": "Milkweed Editions 出版记录",
+      "url": "https://milkweed.org/book/braiding-sweetgrass",
+      "role": "核心",
+      "location": "草莓的馈赠一篇",
+      "question": "野草莓在什么场合被称为礼物？",
+      "test": "对照购买与采集的不同叙述。",
+      "terms": [
+        "礼物",
+        "互惠",
+        "植物"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "indigenous-resurgence",
+      "title": "如我们一直以来所做的",
+      "author": "莉安·贝塔萨莫萨克·辛普森",
+      "edition": "明尼苏达大学出版社出版记录",
+      "url": "https://www.upress.umn.edu/9781517903879/as-we-have-always-done/",
+      "role": "核心",
+      "location": "土地作为教育的相关篇章",
+      "question": "知识在什么地方传递？",
+      "test": "记录故事中的学习者和参与者。",
+      "terms": [
+        "尼什纳贝格",
+        "土地",
+        "教育"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "indigenous-recognition",
+      "title": "红皮肤，白面具",
+      "author": "格伦·肖恩·库尔萨德",
+      "edition": "明尼苏达大学出版社出版记录",
+      "url": "https://www.upress.umn.edu/9781452942438/red-skin-white-masks/",
+      "role": "核心",
+      "location": "第一章，承认政治",
+      "question": "哪些制度被作为承认的事例？",
+      "test": "核对文中转述法农的位置。",
+      "terms": [
+        "定居殖民",
+        "承认",
+        "土地"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "indigenous-maori",
+      "title": "怀唐伊条约·毛利文",
+      "author": "毛利签署者及英国王室代表",
+      "edition": "NZ History 毛利文文本",
+      "url": "https://nzhistory.govt.nz/politics/treaty/read-the-treaty/maori-text",
+      "role": "核心",
+      "location": "第一、二条",
+      "question": "两条分别使用哪些权力称谓？",
+      "test": "与英文本逐条对齐并保留两种原词。",
+      "terms": [
+        "毛利",
+        "治理",
+        "自主"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "indigenous-uluru",
+      "title": "乌鲁鲁发自内心的声明",
+      "author": "澳大利亚第一民族全国制宪大会与会代表",
+      "edition": "Uluru Statement 官方英文本",
+      "url": "https://ulurustatement.org/the-statement/view-the-statement/",
+      "role": "核心",
+      "location": "2017年声明全文",
+      "question": "声明如何串联历史经历与制度请求？",
+      "test": "按段标注说话者与被呼吁者。",
+      "terms": [
+        "主权",
+        "土地",
+        "代表性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "indigenous-ocean",
+      "title": "我们的岛屿之海",
+      "author": "埃佩利·豪奥法",
+      "edition": "WorldCat 书目检索，版本待选 · Epeli Hauofa Our Sea of Islands",
+      "url": "https://search.worldcat.org/search?q=Epeli+Hauofa+Our+Sea+of+Islands",
+      "role": "核心",
+      "location": "讨论海洋和岛屿尺度的段落",
+      "question": "作者比较了哪两种画地图的方式？",
+      "test": "定位旅行、亲属关系和边界的例子。",
+      "terms": [
+        "大洋洲",
+        "海洋",
+        "空间"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "indigenous-research",
+      "title": "去殖民化研究方法",
+      "author": "琳达·图希怀·史密斯",
+      "edition": "WorldCat 书目检索，版本待选 · Linda Tuhiwai Smith Decolonizing Methodologies",
+      "url": "https://search.worldcat.org/search?q=Linda+Tuhiwai+Smith+Decolonizing+Methodologies",
+      "role": "延伸",
+      "location": "第一章，帝国主义、历史、书写与理论",
+      "question": "研究一词由哪些人使用？",
+      "test": "核查作者在章首说明的叙述位置。",
+      "terms": [
+        "研究方法",
+        "原住民",
+        "知识"
+      ],
+      "stage": "source",
+      "access": "search"
+    }
+  ]
+}

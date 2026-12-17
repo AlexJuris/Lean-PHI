@@ -1,0 +1,253 @@
+{
+  "id": "late-qing",
+  "name": "晚清变法、民权与译介",
+  "focus": "选读晚清士人论中西之学、变法、女学、进化、国民与革命的著述。",
+  "works": [
+    {
+      "id": "late-qing-wei",
+      "title": "海国图志·原叙",
+      "author": "魏源",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/海國圖志/原敘",
+      "role": "核心",
+      "location": "原叙开篇，作书所为何事与材料来源段",
+      "question": "本书提出哪些学习外部知识的目的？",
+      "test": "分列所用资料和所拟解决的问题。",
+      "terms": [
+        "师夷长技",
+        "海国",
+        "经世"
+      ],
+      "stage": "source",
+      "book": "海国图志"
+    },
+    {
+      "id": "late-qing-yan",
+      "title": "天演论·导言一",
+      "author": "赫胥黎原著，严复译述",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/天演論/導言一",
+      "role": "核心",
+      "location": "察变，物竞与天择的释名段",
+      "question": "译文和按语各如何引入竞争与选择？",
+      "test": "先标按语起止，再记录说明两词所用的例子。",
+      "terms": [
+        "物竞",
+        "天择",
+        "进化"
+      ],
+      "stage": "source",
+      "book": "天演论"
+    },
+    {
+      "id": "late-qing-translation",
+      "title": "天演论·译例言",
+      "author": "严复",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/天演論/譯例言",
+      "role": "对读",
+      "location": "译例言首段及译名说明",
+      "question": "信、达、雅各针对译文的什么困难？",
+      "test": "将总说与处理语序、词义的例子对读。",
+      "terms": [
+        "翻译",
+        "信达雅",
+        "名词"
+      ],
+      "stage": "source",
+      "book": "天演论"
+    },
+    {
+      "id": "late-qing-zhang",
+      "title": "劝学篇",
+      "author": "张之洞",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/勸學篇_%28張之洞%29",
+      "role": "核心",
+      "location": "序及内篇、外篇总目中的循序与会通条",
+      "question": "中学与西学在求学次序上怎样安排？",
+      "test": "核录内外篇总目和对应篇章的用语。",
+      "terms": [
+        "中学",
+        "西学",
+        "会通"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "late-qing-humanity",
+      "title": "仁学",
+      "author": "谭嗣同",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/仁學",
+      "role": "核心",
+      "location": "仁学界说第一至第七条",
+      "question": "通的四种含义各以什么典籍或术语说明？",
+      "test": "核对以太、电、心力与平等的不同用法。",
+      "terms": [
+        "仁",
+        "通",
+        "平等",
+        "以太"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "late-qing-unity",
+      "title": "大同书",
+      "author": "康有为",
+      "edition": "中文维基文库甲部录文，全书未录完",
+      "url": "https://zh.wikisource.org/wiki/大同書/甲部",
+      "role": "核心",
+      "location": "甲部开篇，自述身世及所见众苦段",
+      "question": "作者从个人感受转向哪些他人的处境？",
+      "test": "按亲见、想象及历史所闻分别找例。",
+      "terms": [
+        "大同",
+        "苦",
+        "仁"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "late-qing-change",
+      "title": "变法通议·自序",
+      "author": "梁启超",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/變法通議",
+      "role": "核心",
+      "location": "自序，法何以必变至论变法之权段",
+      "question": "法的变化和谁能主导这种变化如何分别设问？",
+      "test": "分列关于自然变化与政治决策的比喻。",
+      "terms": [
+        "维新",
+        "变法",
+        "自主"
+      ],
+      "stage": "source",
+      "book": "变法通议"
+    },
+    {
+      "id": "late-qing-women",
+      "title": "变法通议·论女学",
+      "author": "梁启超",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/變法通議",
+      "role": "核心",
+      "location": "论女学开篇，受教者人数与职业分类",
+      "question": "论女学时怎样划定未受教育者的范围？",
+      "test": "核对人口估算、职业分类与关于男女受教的说法。",
+      "terms": [
+        "女学",
+        "教育",
+        "男女"
+      ],
+      "stage": "source",
+      "book": "变法通议"
+    },
+    {
+      "id": "late-qing-ban",
+      "title": "女诫·夫妇",
+      "author": "班昭",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/女誡",
+      "role": "对读",
+      "location": "夫妇第二，只教男而不教女的问语",
+      "question": "夫与妇各自被要求学习什么？",
+      "test": "与梁启超《论女学》对读，分别摘出支持女子受教的理由。",
+      "terms": [
+        "女教",
+        "夫妇",
+        "性别"
+      ],
+      "stage": "source",
+      "book": "女诫"
+    },
+    {
+      "id": "late-qing-public",
+      "title": "新民说·论公德",
+      "author": "梁启超",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/新民說/第五節",
+      "role": "核心",
+      "location": "第五节论公德篇首",
+      "question": "公德与私德各以何种关系为对象？",
+      "test": "逐项记录人与人、人与群的例子。",
+      "terms": [
+        "公德",
+        "私德",
+        "群体"
+      ],
+      "stage": "source",
+      "book": "新民说"
+    },
+    {
+      "id": "late-qing-young",
+      "title": "少年中国说",
+      "author": "梁启超",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/少年中國說",
+      "role": "延伸",
+      "location": "篇首老大与少年之辨及篇末寄语",
+      "question": "人的年齿如何成为叙述国家的比拟？",
+      "test": "对照老年与少年各自的时间取向。",
+      "terms": [
+        "国家",
+        "青年",
+        "比拟"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "late-qing-revolt",
+      "title": "革命军",
+      "author": "邹容",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/革命軍/第1章",
+      "role": "延伸",
+      "location": "第一章绪论，开篇论革命段",
+      "question": "革命一词在开篇同时指向哪些改变？",
+      "test": "按政体、身份和习俗列出原文所举对象。",
+      "terms": [
+        "革命",
+        "自由",
+        "政体"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "late-qing-sun",
+      "title": "民报发刊词",
+      "author": "孙文",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/民報發刊詞",
+      "role": "核心",
+      "location": "首段民族、民权、民生及其历史叙述",
+      "question": "三种主义的提出各对应何种历史情境？",
+      "test": "依次记录欧洲史例，再核本土问题的次序。",
+      "terms": [
+        "三民主义",
+        "民权",
+        "民生"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "late-qing-person",
+      "title": "文化偏至论",
+      "author": "鲁迅",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/文化偏至論",
+      "role": "对读",
+      "location": "篇末论立人、个性与精神段",
+      "question": "比较各国强盛时，作者怎样提出根本与现象之别？",
+      "test": "核对物质、众数、个人与精神几项的前后位置。",
+      "terms": [
+        "立人",
+        "个性",
+        "现代性"
+      ],
+      "stage": "source"
+    }
+  ]
+}

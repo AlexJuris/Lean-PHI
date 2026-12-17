@@ -1,0 +1,211 @@
+{
+  "id": "utilitarianism",
+  "name": "功利主义与英国伦理学",
+  "focus": "选读边沁、穆勒、西季威克和贝恩的原典，涉及效用、自由、惩罚和伦理学方法。",
+  "works": [
+    {
+      "id": "utilitarianism-principle",
+      "title": "道德与立法原理导论·效用",
+      "author": "杰里米·边沁",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/bentham1780.pdf",
+      "role": "核心",
+      "location": "第一章，效用原则",
+      "question": "共同体利益如何从成员利益得到说明？",
+      "test": "核对个人行动与政府措施的评价对象。",
+      "terms": [
+        "效用",
+        "共同体",
+        "幸福"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "utilitarianism-calculus",
+      "title": "道德与立法原理导论·苦乐衡量",
+      "author": "杰里米·边沁",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/bentham1780.pdf",
+      "role": "核心",
+      "location": "第四章，快乐和痛苦的价值",
+      "question": "从一人扩展到多人时需要加入哪些比较项？",
+      "test": "分列强度、持续时间和影响范围。",
+      "terms": [
+        "快乐计算",
+        "价值",
+        "范围"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "utilitarianism-punishment",
+      "title": "道德与立法原理导论·惩罚",
+      "author": "杰里米·边沁",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/bentham1780.pdf",
+      "role": "延伸",
+      "location": "第十三章，不应惩罚的情形",
+      "question": "何时即使行为有害也不宜施罚？",
+      "test": "将无效、代价过高和没有必要的例子分开。",
+      "terms": [
+        "惩罚",
+        "成本",
+        "效用"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "utilitarianism-government",
+      "title": "政府片论",
+      "author": "杰里米·边沁",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/bentham1776.pdf",
+      "role": "延伸",
+      "location": "第一章，政府的形成",
+      "question": "反复服从的习惯怎样进入政治社会的定义？",
+      "test": "核对偶尔抗命和持续拒绝服从的段落。",
+      "terms": [
+        "服从",
+        "习惯",
+        "政治社会"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "utilitarianism-quality",
+      "title": "功利主义·快乐的质",
+      "author": "约翰·斯图亚特·穆勒",
+      "edition": "Project Gutenberg 英文电子书 № 11224",
+      "url": "https://www.gutenberg.org/ebooks/11224",
+      "role": "核心",
+      "location": "第二章，关于较高快乐的讨论",
+      "question": "谁有资格判断两类快乐孰优？",
+      "test": "核对评价者的经验和实际选择是否被分别讨论。",
+      "terms": [
+        "快乐",
+        "质量",
+        "有资格的判断者"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "utilitarianism-proof",
+      "title": "功利主义·证明",
+      "author": "约翰·斯图亚特·穆勒",
+      "edition": "Project Gutenberg 英文电子书 № 11224",
+      "url": "https://www.gutenberg.org/ebooks/11224",
+      "role": "核心",
+      "location": "第四章，关于效用原则的证明",
+      "question": "从个人的欲求转到普遍幸福经过哪些步骤？",
+      "test": "分别登记可见、可欲和实际欲求的用例。",
+      "terms": [
+        "欲求",
+        "幸福",
+        "证明"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "utilitarianism-justice",
+      "title": "功利主义·正义",
+      "author": "约翰·斯图亚特·穆勒",
+      "edition": "Project Gutenberg 英文电子书 № 11224",
+      "url": "https://www.gutenberg.org/ebooks/11224",
+      "role": "延伸",
+      "location": "第五章，正义与权利",
+      "question": "一般可取的行为怎样区别于他人有权要求的行为？",
+      "test": "核对特定义务对象和惩罚感情的作用。",
+      "terms": [
+        "正义",
+        "权利",
+        "义务"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "utilitarianism-speech",
+      "title": "论自由·思想与讨论",
+      "author": "约翰·斯图亚特·穆勒",
+      "edition": "Project Gutenberg 英文电子书 № 34901",
+      "url": "https://www.gutenberg.org/ebooks/34901",
+      "role": "核心",
+      "location": "第二章，压制意见的几种可能",
+      "question": "被压制的意见即使有误也值得听取吗？",
+      "test": "分列意见全真、部分为真和全错三种情况。",
+      "terms": [
+        "言论自由",
+        "异议",
+        "真理"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "utilitarianism-harm",
+      "title": "论自由·社会权力的界限",
+      "author": "约翰·斯图亚特·穆勒",
+      "edition": "Project Gutenberg 英文电子书 № 34901",
+      "url": "https://www.gutenberg.org/ebooks/34901",
+      "role": "核心",
+      "location": "第四至五章，个人与社会的界限及其应用",
+      "question": "何时可以用强制手段干预个人选择？",
+      "test": "核对危桥、出售危险物品和醉酒的例子。",
+      "terms": [
+        "伤害原则",
+        "自由",
+        "强制"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "utilitarianism-representation",
+      "title": "代议制政府",
+      "author": "约翰·斯图亚特·穆勒",
+      "edition": "Project Gutenberg 英文电子书 № 5669",
+      "url": "https://www.gutenberg.org/ebooks/5669",
+      "role": "延伸",
+      "location": "第七章，多数与少数的代表权",
+      "question": "获得多数席位和垄断全部席位怎样区分？",
+      "test": "按作者的设例记录少数选民是否仍有代表。",
+      "terms": [
+        "代表权",
+        "少数",
+        "民主"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "utilitarianism-methods",
+      "title": "伦理学方法",
+      "author": "亨利·西季威克",
+      "edition": "Project Gutenberg 英文电子书 № 46743",
+      "url": "https://www.gutenberg.org/ebooks/46743",
+      "role": "核心",
+      "location": "第四卷结论章，个人幸福与一般幸福",
+      "question": "理性的自利和普遍幸福发生冲突时有何裁决根据？",
+      "test": "查最后几段为调和两者列出的条件。",
+      "terms": [
+        "实践理性二元论",
+        "自利",
+        "功利主义"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "utilitarianism-bain",
+      "title": "道德科学纲要",
+      "author": "亚历山大·贝恩",
+      "edition": "Project Gutenberg 英文电子书 № 12913",
+      "url": "https://www.gutenberg.org/ebooks/12913",
+      "role": "对读",
+      "location": "理论部分，良心与外在制裁",
+      "question": "社会施加的奖惩怎样进入个人道德判断？",
+      "test": "区分作者的论述和后半部转述的伦理学说。",
+      "terms": [
+        "良心",
+        "制裁",
+        "联想主义"
+      ],
+      "stage": "source"
+    }
+  ]
+}

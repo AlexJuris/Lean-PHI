@@ -1,0 +1,112 @@
+{
+  "id": "xuanxue",
+  "name": "魏晋玄学与人物品鉴",
+  "focus": "选读王弼释易、注老，嵇康论声与养生，以及魏晋品人文本。",
+  "works": [
+    {
+      "id": "xuanxue-images",
+      "title": "周易略例·明象",
+      "author": "王弼",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/周易略例/明象",
+      "role": "核心",
+      "location": "开篇言、象、意与筌蹄之喻",
+      "question": "寻言观象和得意忘象分别把什么作为起点？",
+      "test": "并列鱼筌与兔蹄两组比喻中的取舍。",
+      "terms": [
+        "言象意",
+        "得意忘象",
+        "王弼"
+      ],
+      "stage": "source",
+      "book": "周易略例"
+    },
+    {
+      "id": "xuanxue-unity",
+      "title": "周易略例·明彖",
+      "author": "王弼",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/周易略例/明彖",
+      "role": "核心",
+      "location": "篇首统论卦体及众寡段",
+      "question": "一卦中何以选出主爻？",
+      "test": "核读一阴多阳与一阳多阴的举例。",
+      "terms": [
+        "一多",
+        "主爻",
+        "卦体"
+      ],
+      "stage": "source",
+      "book": "周易略例"
+    },
+    {
+      "id": "xuanxue-being",
+      "title": "老子道德经注",
+      "author": "王弼注",
+      "edition": "中文维基文库王弼本",
+      "url": "https://zh.wikisource.org/wiki/道德經_%28王弼本%29",
+      "role": "核心",
+      "location": "第四十章及其注文",
+      "question": "经文论有无，注文如何说明有的根本？",
+      "test": "分录经文与注文中生、本、反的用法。",
+      "terms": [
+        "贵无",
+        "有无",
+        "本末"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "xuanxue-sound",
+      "title": "声无哀乐论",
+      "author": "嵇康",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/聲無哀樂論",
+      "role": "核心",
+      "location": "秦客与东野主人首轮问答",
+      "question": "声音与哀乐的归属如何通过听者的差异来讨论？",
+      "test": "对读秦客所举古事与主人对同声异感的回应。",
+      "terms": [
+        "声",
+        "哀乐",
+        "听者"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "xuanxue-life",
+      "title": "养生论",
+      "author": "嵇康",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/養生論_%28嵇康%29",
+      "role": "延伸",
+      "location": "篇首神仙之说与形神相感段",
+      "question": "两种关于生命长短的通说各被如何追问？",
+      "test": "记录引述的双方立场及其后的情志例证。",
+      "terms": [
+        "形神",
+        "养生",
+        "寿命"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "xuanxue-traits",
+      "title": "人物志·九征",
+      "author": "刘劭",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/人物志/九徵",
+      "role": "对读",
+      "location": "篇首情性、中和与九征段",
+      "question": "品评人物时可见的征象如何排列？",
+      "test": "逐项核录内在品质与外在征象的对应词。",
+      "terms": [
+        "品鉴",
+        "情性",
+        "中和"
+      ],
+      "stage": "source",
+      "book": "人物志"
+    }
+  ]
+}

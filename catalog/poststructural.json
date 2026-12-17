@@ -1,0 +1,128 @@
+{
+  "id": "poststructural",
+  "name": "后结构主义、解构与后现代论争",
+  "focus": "话语、书写、景观、知识与文化生产。",
+  "works": [
+    {
+      "id": "poststructural-archive",
+      "title": "知识考古学",
+      "author": "福柯",
+      "edition": "MIA 英文选读 · The Archæology of Knowledge",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/fr/foucault.htm",
+      "role": "核心",
+      "location": "话语的统一性、话语形成与对象形成",
+      "question": "哪些既有统一体被暂时搁置？",
+      "test": "逐项记录其名称和例子。",
+      "terms": [
+        "话语",
+        "断裂",
+        "对象"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "poststructural-prison",
+      "title": "规训与惩罚",
+      "author": "福柯",
+      "edition": "WorldCat 书目检索，版本待选 · Michel Foucault Discipline and Punish",
+      "url": "https://search.worldcat.org/search?q=Michel+Foucault+Discipline+and+Punish",
+      "role": "核心",
+      "location": "第三部分，全景敞视主义",
+      "question": "瘟疫城市与全景监狱怎样安排观察位置？",
+      "test": "按空间与人物登记。",
+      "terms": [
+        "监视",
+        "规训",
+        "权力"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "poststructural-writing",
+      "title": "论文字学",
+      "author": "德里达",
+      "edition": "MIA 英文选读 · Of Grammatology",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/fr/derrida.htm",
+      "role": "核心",
+      "location": "第二章，语言学与文字学，网页有删节",
+      "question": "何处引用索绪尔说明书写？",
+      "test": "核对原引文及紧接的追问。",
+      "terms": [
+        "书写",
+        "言语",
+        "索绪尔"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "poststructural-rhizome",
+      "title": "千高原",
+      "author": "德勒兹、瓜塔里",
+      "edition": "WorldCat 书目检索，版本待选 · Gilles Deleuze Felix Guattari Thousand Plateaus",
+      "url": "https://search.worldcat.org/search?q=Gilles+Deleuze+Felix+Guattari+Thousand+Plateaus",
+      "role": "核心",
+      "location": "导论，根茎",
+      "question": "列出了哪些根茎原则？",
+      "test": "查明各例在清单中的位置。",
+      "terms": [
+        "根茎",
+        "多样性",
+        "连接"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "poststructural-spectacle",
+      "title": "景观社会",
+      "author": "德波",
+      "edition": "MIA 英文选读 · Society of the Spectacle",
+      "url": "https://www.marxists.org/reference/archive/debord/society.htm",
+      "role": "核心",
+      "location": "第一章第1–10条",
+      "question": "开篇在哪些位置区分图像与关系？",
+      "test": "逐条核对命题号。",
+      "terms": [
+        "景观",
+        "分离",
+        "表象"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "poststructural-condition",
+      "title": "后现代状况",
+      "author": "利奥塔",
+      "edition": "MIA 英文选读 · The Postmodern Condition",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/fr/lyotard.htm",
+      "role": "核心",
+      "location": "第1–5节，知识与语言游戏",
+      "question": "哪些发话方式用作语言游戏的例子？",
+      "test": "分列发送者和接受者。",
+      "terms": [
+        "合法化",
+        "知识",
+        "语言游戏"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "poststructural-culture",
+      "title": "后现代主义，或晚期资本主义的文化逻辑",
+      "author": "詹明信",
+      "edition": "MIA 英文选读 · The Cultural Logic of Late Capitalism",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/us/jameson.htm",
+      "role": "延伸",
+      "location": "书中同名选文起首",
+      "question": "作者用哪些文化对象说明分期问题？",
+      "test": "按艺术门类排列。",
+      "terms": [
+        "文化",
+        "风格",
+        "历史分期"
+      ],
+      "stage": "source"
+    }
+  ]
+}

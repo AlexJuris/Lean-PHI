@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ORDER = "spinoza mozi names descartes aristotle kant hume madhyamaka daoism hegel marx".split()
 STAGES = {"source": "待校读", "text": "待形式化", "formal": "待独立复核", "reviewed": "已复核"}
 ROLES = ("核心", "延伸", "对读")
+ACCESS = {"text": "原文、译本或选集", "record": "出版或馆藏记录", "search": "书目检索"}
 REPO = "https://github.com/rravvenu-bot/Lean-PHI"
 
 
@@ -49,8 +50,9 @@ def check_unit(root, group, w):
     require(isinstance(w, dict) and all(isinstance(w.get(k), str) and w[k].strip() for k in keys),
             f"{group} 单元字段缺失或为空")
     uid = w["id"]
-    allowed = set(keys + "terms case issue study proofs review book summary".split())
+    allowed = set(keys + "terms case issue study proofs review book summary access".split())
     require(set(w) <= allowed, f"{uid} 未知字段 {set(w) - allowed}")
+    require(w.get("access", "text") in ACCESS, f"{uid} 入口类型无效")
     for field in ("book", "summary"):
         if field in w:
             require(isinstance(w[field], str) and w[field].strip(), f"{uid} 缺少 {field}")
@@ -92,9 +94,10 @@ def load(root=ROOT):
     for gid in ORDER + sorted(paths.keys() - set(ORDER)):
         group = read_json(paths[gid])
         require(re.fullmatch("[a-z][a-z0-9-]*", gid) and group["id"] == gid, f"体系编号错误 {gid}")
-        for field in ("difficulty", "potential"):
-            n = group[field]
-            require(type(n) is int and 1 <= n <= 5, f"{gid} 星级无效")
+        if gid in ORDER or "difficulty" in group or "potential" in group:
+            for field in ("difficulty", "potential"):
+                n = group.get(field)
+                require(type(n) is int and 1 <= n <= 5, f"{gid} 星级无效")
         for field in ("name", "focus"):
             require(isinstance(group[field], str) and group[field].strip(), f"{gid} 缺少 {field}")
         require(isinstance(group["works"], list) and group["works"], f"{gid} 缺少单元")
@@ -116,62 +119,121 @@ def load(root=ROOT):
     return groups, units, routes
 
 
-def markdown(groups, units, routes):
+def sections_for(groups, root):
+    sections = read_json(root / "research/sections.json")
+    seen = set()
+    assigned = set()
+    for section in sections:
+        sid = section["id"]
+        require(re.fullmatch(r"[a-z][a-z0-9-]*", sid) and sid not in seen, f"分区编号无效或重复 {sid}")
+        seen.add(sid)
+        require(section["name"].strip(), f"{sid} 缺分区名称")
+        strings(section["groups"], sid)
+        for gid in section["groups"]:
+            require(gid not in assigned, f"体系重复分区 {gid}")
+            assigned.add(gid)
+    missing = assigned ^ {g["id"] for g in groups}
+    require(not missing, f"分区与书目不符 {sorted(missing)}")
+    return sections
+
+
+def group_detail(g, base, back):
+    lines = [f'<a id="{g["id"]}"></a>', "", f"## {g['name']}", "", g["focus"], "",
+             f"[书目数据]({base}catalog/{g['id']}.json) · [回到总览]({back})", ""]
+    if "difficulty" in g:
+        lines += [f"形式化难度 {'★'*g['difficulty']} · 研究潜力 {'★'*g['potential']}", ""]
+    for w in g["works"]:
+        issue = f" · [#{w['issue']}]({REPO}/issues/{w['issue']})" if "issue" in w else ""
+        case = w.get("case", "")
+        lines += [f'<a id="{w["id"]}"></a>', "",
+                  f"### {case} 《{w['title']}》".replace("###  ", "### "), "",
+                  f"`{w['id']}` · {w['role']} · **{STAGES[w['stage']]}**{issue}", "",
+                  f"{w['author']} · [{w['edition']}](<{w['url']}>) · {w['location']}", "",
+                  f"**{w['question']}**", "", w["test"], "", "关键词　" + "、".join(w["terms"]), ""]
+        if "study" in w:
+            if "summary" in w:
+                lines += ["**当前读法下的结果**　" + w["summary"], ""]
+            links = [f"[研读笔记]({base}{w['study']})"]
+            for file, names in w.get("proofs", {}).items():
+                links.append(f"[{' / '.join(names)}]({base}{file})")
+            if "review" in w:
+                links.append(f"[复核记录]({base}{w['review']})")
+            lines += [" · ".join(links), ""]
+    return lines
+
+
+def markdown(groups, units, routes, sections):
+    # Keep the first hundred unit anchors stable and split the expanded catalogue
+    # into browsable chapters below GitHub's Markdown rendering limits.
+    pages = {}
+    targets = {gid: "" if gid in ORDER else f"library/{section['id']}.md"
+               for section in sections for gid in section["groups"]}
+    unit_links = {w["id"]: targets[g["id"]] + "#" + w["id"] for g in groups for w in g["works"]}
+    by_id = {g["id"]: g for g in groups}
+    counts = {k: sum(w.get("access", "text") == k for w in units.values()) for k in ACCESS}
     lines = ["# 哲学原典研究总览", "",
              "[首页](README.md) · [AI 研究指南](research/README.md) · [跨体系对读](#routes) · "
              "[离线检索页](site/index.html)（下载后用浏览器打开）", "",
-             f"收录 **{len(groups)} 个体系、{len(units)} 个选读单元**。每个单元追踪一个问题，"
-             "同一部书可有多条记录。星级沿用项目选题表，表示形式化难度与研究潜力的初步判断。", "",
+             f"收录 **{len(sections)} 个分区、{len(groups)} 个哲学体系与专题、{len(units)} 个选读单元**。"
+             "每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。", "",
              " · ".join(f"**{v}** {sum(w['stage'] == k for w in units.values())}"
                         for k, v in STAGES.items()), "",
-             "进度仅指下列问题。有 Lean 证据的单元仍需核对解释。全库构建结果另见 "
-             f"[CI]({REPO}/actions/workflows/lean.yml)。原文列可能链接译本，版本以各条注明为准。", "",
-             "| 哲学体系 | 所选原典与对读篇目 | 形式化难度 | 研究潜力 | 单元 | 有 Lean 证据 |",
-             "| --- | --- | --- | --- | ---: | ---: |"]
-    for g in groups:
-        works = g["works"]
-        books = {}
-        for w in works:
-            book = w.get("book", w["title"].split("·")[0])
-            books.setdefault(book, w["id"])
-        links = "、".join(f"[《{book}》](#{ref})" for book, ref in books.items())
-        lines.append(f"| [{g['name']}](#{g['id']}) | {links} | {'★'*g['difficulty']} "
-                     f"| {'★'*g['potential']} | {len(works)} | {sum('proofs' in w for w in works)} |")
+             " · ".join(f"**{label}** {counts[k]}" for k, label in ACCESS.items()), "",
+             "待校读项只列研究目标，版本、译名和篇章需在研读时复核。书目检索和出版记录用于寻书，"
+             "全文可能需要另行获取。星级仅沿用首批选题表。"
+             f"有 Lean 证据的单元仍需核对解释。[构建记录]({REPO}/actions/workflows/lean.yml)", "",
+             "## 按分区查找", "", "| 分区 | 体系与专题 | 单元 |", "| --- | ---: | ---: |"]
+    for section in sections:
+        gids = section["groups"]
+        total = sum(len(by_id[gid]["works"]) for gid in gids)
+        lines.append(f"| [{section['name']}](#area-{section['id']}) | {len(gids)} | {total} |")
+    for section in sections:
+        lines += ["", f'<a id="area-{section["id"]}"></a>', "", f"## {section['name']}", "",
+                  "| 体系与专题 | 原典与对读篇目 | 单元 | 有 Lean 证据 |",
+                  "| --- | --- | ---: | ---: |"]
+        back = f"../LIBRARY.md#area-{section['id']}"
+        chapter = [f"# {section['name']}", "", f"[回到本区书目]({back}) · [全部分区](../LIBRARY.md) · "
+                   "[校读指南](../research/README.md)", "",
+                   "点击体系名查找选读目标。书目记录与检索页仅供寻书，原文及版本待核。", "",
+                   " · ".join(f"[{by_id[gid]['name']}]({'../LIBRARY.md' if gid in ORDER else ''}#{gid})"
+                              for gid in section["groups"]), ""]
+        for gid in section["groups"]:
+            g = by_id[gid]
+            works = g["works"]
+            books = {}
+            for w in works:
+                title = w["title"].split("·")[0] if gid in ORDER else w["title"]
+                book = w.get("book", title)
+                books.setdefault(book, w["id"])
+            links = "、".join(f"[《{book}》]({unit_links[ref]})" for book, ref in books.items())
+            lines.append(f"| [{g['name']}]({targets[gid]}#{gid}) | {links} | {len(works)} "
+                         f"| {sum('proofs' in w for w in works)} |")
+            if targets[gid]:
+                chapter.extend(group_detail(g, "../", back))
+        if any(targets[gid] for gid in section["groups"]):
+            pages[f"library/{section['id']}.md"] = chapter
     lines += ["", '<a id="routes"></a>', "", "## 跨体系对读", "",
               "这些路线提供共同的检验情境。先各自重构，再讨论概念能否对齐。", ""]
     for route in routes:
-        links = " → ".join(f"[{units[i]['title']}](#{i})" for i in route["units"])
+        links = " → ".join(f"[{units[i]['title']}]({unit_links[i]})" for i in route["units"])
         lines += [f"### {route['name']}", "", links, "", route["test"], ""]
-    for g in groups:
-        lines += [f'<a id="{g["id"]}"></a>', "", f"## {g['name']}", "", g["focus"], "",
-                  f"[书目数据](catalog/{g['id']}.json) · [回到总览](#哲学原典研究总览)", ""]
-        for w in g["works"]:
-            issue = f" · [#{w['issue']}]({REPO}/issues/{w['issue']})" if "issue" in w else ""
-            case = w.get("case", "")
-            lines += [f'<a id="{w["id"]}"></a>', "",
-                      f"### {case} 《{w['title']}》".replace("###  ", "### "), "",
-                      f"`{w['id']}` · {w['role']} · **{STAGES[w['stage']]}**{issue}", "",
-                      f"{w['author']} · [{w['edition']}](<{w['url']}>) · {w['location']}", "",
-                      f"**{w['question']}**", "", w["test"], "", "关键词　" + "、".join(w["terms"]), ""]
-            if "study" in w:
-                if "summary" in w:
-                    lines += ["**当前读法下的结果**　" + w["summary"], ""]
-                links = [f"[研读笔记]({w['study']})"]
-                for file, names in w.get("proofs", {}).items():
-                    links.append(f"[{' / '.join(names)}]({file})")
-                if "review" in w:
-                    links.append(f"[复核记录]({w['review']})")
-                lines += [" · ".join(links), ""]
-    lines += ["---", "", "请修改 [catalog](catalog) 或 [对读路线](research/routes.json)，"
+    lines += ["## 首批体系的选读详情", "",
+              "首批体系保留原有页内链接。其他体系的详情按分区分册，点击上表中的书名即可跳到选读位置。", ""]
+    for gid in ORDER:
+        lines.extend(group_detail(by_id[gid], "", "#哲学原典研究总览"))
+    lines += ["---", "", "请修改[书目](catalog)、[分区](research/sections.json)或[对读路线](research/routes.json)，"
               "再运行 `python scripts/phi.py build` 更新本页。", ""]
-    return "\n".join(lines)
+    pages["LIBRARY.md"] = lines
+    return {path: "\n".join(body) for path, body in pages.items()}
 
 
 def views(data, root=ROOT):
     groups, units, routes = data
-    payload = {"groups": groups, "routes": routes, "stages": STAGES, "repo": REPO}
+    sections = sections_for(groups, root)
+    payload = {"groups": groups, "routes": routes, "stages": STAGES, "repo": REPO,
+               "sections": sections, "access": ACCESS}
     template = (root / "templates/library.html").read_text(encoding="utf-8")
     require(template.count("<!--CATALOG-->") == 1, "模板需要唯一的数据位置")
     encoded = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
-    return {"LIBRARY.md": markdown(groups, units, routes),
+    return {**markdown(groups, units, routes, sections),
             "site/index.html": template.replace("<!--CATALOG-->", encoded)}

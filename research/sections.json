@@ -1,0 +1,239 @@
+[
+  {
+    "id": "china",
+    "name": "先秦诸子与经传",
+    "groups": [
+      "classics",
+      "annals",
+      "confucian",
+      "mencius",
+      "xunzi",
+      "mozi",
+      "names",
+      "daoism",
+      "zhuang",
+      "legalism",
+      "guanzi",
+      "strategy"
+    ]
+  },
+  {
+    "id": "dynasties",
+    "name": "两汉至清代的经学、玄学与理学",
+    "groups": [
+      "han",
+      "wangchong",
+      "natural-cn",
+      "xuanxue",
+      "daojiao",
+      "tang",
+      "song",
+      "yangming",
+      "qing",
+      "cn-aesthetics"
+    ]
+  },
+  {
+    "id": "east-asia",
+    "name": "近现代中国、朝鲜半岛、日本与东南亚",
+    "groups": [
+      "late-qing",
+      "republic",
+      "modern-cn",
+      "korea",
+      "japan-buddhism",
+      "edo",
+      "japan",
+      "kyoto",
+      "southeast"
+    ]
+  },
+  {
+    "id": "india",
+    "name": "南亚诸学派与近现代印度",
+    "groups": [
+      "upanishads",
+      "dharma",
+      "jaina",
+      "sankhya",
+      "nyaya",
+      "mimamsa",
+      "vedanta",
+      "shaiva",
+      "south-modern"
+    ]
+  },
+  {
+    "id": "buddhism",
+    "name": "佛教经论与跨地域传承",
+    "groups": [
+      "nikaya",
+      "abhidharma",
+      "mahayana",
+      "madhyamaka",
+      "bodhisattva",
+      "yogacara",
+      "pramana",
+      "tibet",
+      "cn-buddhism",
+      "tiantai",
+      "huayan",
+      "chan",
+      "pureland"
+    ]
+  },
+  {
+    "id": "west-asia",
+    "name": "两河、古埃及、伊朗与犹太及伊斯兰思想",
+    "groups": [
+      "sumer",
+      "egypt",
+      "zoroaster",
+      "jewish",
+      "falsafa",
+      "kalam",
+      "sufi"
+    ]
+  },
+  {
+    "id": "classical",
+    "name": "古希腊与罗马",
+    "groups": [
+      "greekcivic",
+      "presocratic",
+      "pythagorean",
+      "socratic",
+      "plato",
+      "aristotle",
+      "peripatetic",
+      "epicurean",
+      "stoicism",
+      "skepticism",
+      "roman",
+      "neoplatonism"
+    ]
+  },
+  {
+    "id": "medieval",
+    "name": "教父、中世纪、文艺复兴与宗教改革",
+    "groups": [
+      "patristic",
+      "augustine",
+      "scholastic",
+      "aquinas",
+      "mysticism",
+      "renaissance",
+      "reformation"
+    ]
+  },
+  {
+    "id": "early-modern",
+    "name": "欧洲近代理性主义、经验主义与启蒙",
+    "groups": [
+      "bacon",
+      "descartes",
+      "cartesians",
+      "spinoza",
+      "leibniz",
+      "hobbes",
+      "locke",
+      "berkeley",
+      "hume",
+      "sentiments",
+      "commonsense",
+      "lumieres",
+      "rousseau",
+      "egalite"
+    ]
+  },
+  {
+    "id": "nineteenth",
+    "name": "德国古典哲学与十九世纪思潮",
+    "groups": [
+      "kant",
+      "idealism",
+      "hegel",
+      "romanticism",
+      "posthegel",
+      "schopenhauer",
+      "nietzsche",
+      "positivism",
+      "utilitarianism",
+      "economy",
+      "liberalism",
+      "socialism",
+      "transcendentalism",
+      "abolition",
+      "russian"
+    ]
+  },
+  {
+    "id": "marxism",
+    "name": "马克思主义与批判理论",
+    "groups": [
+      "marx",
+      "materialism",
+      "western-marxism",
+      "frankfurt"
+    ]
+  },
+  {
+    "id": "continental",
+    "name": "现象学、存在哲学、解释学与结构主义",
+    "groups": [
+      "process",
+      "phenomenology",
+      "existential",
+      "hermeneutics",
+      "structural",
+      "poststructural"
+    ]
+  },
+  {
+    "id": "logic",
+    "name": "逻辑、分析哲学与实用主义",
+    "groups": [
+      "pragmatism",
+      "logicism",
+      "analytic",
+      "language",
+      "knowledge"
+    ]
+  },
+  {
+    "id": "science",
+    "name": "科学哲学、心灵与人文科学",
+    "groups": [
+      "vienna",
+      "science",
+      "mind",
+      "psychology",
+      "psychoanalysis",
+      "sociology"
+    ]
+  },
+  {
+    "id": "society",
+    "name": "伦理、政治、法律与艺术",
+    "groups": [
+      "ethics",
+      "politics",
+      "law",
+      "feminism",
+      "standpoint",
+      "environment",
+      "aesthetics"
+    ]
+  },
+  {
+    "id": "world",
+    "name": "非洲、美洲、加勒比与大洋洲",
+    "groups": [
+      "africa",
+      "pan-africa",
+      "latin",
+      "caribbean",
+      "indigenous"
+    ]
+  }
+]

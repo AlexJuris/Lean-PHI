@@ -1,0 +1,143 @@
+{
+  "id": "western-marxism",
+  "name": "西方马克思主义与实践哲学",
+  "focus": "卢卡奇、柯尔施、葛兰西、阿尔都塞、工人主义和人本主义论著。",
+  "works": [
+    {
+      "id": "western-marxism-class",
+      "title": "历史与阶级意识",
+      "author": "卢卡奇",
+      "edition": "MIA 英文选读 · History & Class Consciousness",
+      "url": "https://www.marxists.org/archive/lukacs/works/history/lukacs2.htm",
+      "role": "核心",
+      "location": "资产阶级思想的二律背反，续段",
+      "question": "这一段如何转入恩格斯对自在之物的讨论？",
+      "test": "标出插论及返回主线的位置。",
+      "terms": [
+        "物化",
+        "自在之物",
+        "二律背反"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "western-marxism-preface",
+      "title": "历史与阶级意识·新版序言",
+      "author": "卢卡奇",
+      "edition": "MIA 英文选读 · Preface to History & Class Consciousness",
+      "url": "https://www.marxists.org/archive/lukacs/works/history/lukacs67.htm",
+      "role": "延伸",
+      "location": "1967年序言",
+      "question": "哪些段落在回顾早先的用语？",
+      "test": "与正文中的相关词组并列。",
+      "terms": [
+        "异化",
+        "对象化",
+        "回顾"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "western-marxism-theory",
+      "title": "马克思主义和哲学",
+      "author": "柯尔施",
+      "edition": "MIA 英文选读 · Marxism & Philosophy",
+      "url": "https://www.marxists.org/archive/korsch/1923/marxism-philosophy.htm",
+      "role": "核心",
+      "location": "起首论马克思主义与哲学的关系",
+      "question": "问题怎样分别向哲学家和马克思主义者提出？",
+      "test": "记录两方的称谓。",
+      "terms": [
+        "哲学",
+        "理论",
+        "革命"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "western-marxism-intellectuals",
+      "title": "狱中札记·知识分子",
+      "author": "葛兰西",
+      "edition": "MIA 英文选读",
+      "url": "https://www.marxists.org/archive/gramsci/prison_notebooks/problems/intellectuals.htm",
+      "role": "核心",
+      "location": "知识分子的形成",
+      "question": "两类知识分子分别以哪些阶层为例？",
+      "test": "核对段首疑问与后续例子。",
+      "terms": [
+        "有机知识分子",
+        "传统知识分子",
+        "组织"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "western-marxism-apparatus",
+      "title": "意识形态和意识形态国家机器",
+      "author": "阿尔都塞",
+      "edition": "MIA 英文选读",
+      "url": "https://www.marxists.org/reference/archive/althusser/1970/ideology.htm",
+      "role": "核心",
+      "location": "再生产及询唤段落",
+      "question": "街头呼喊的例子有哪些参与者？",
+      "test": "逐句核对代词与角色的变化。",
+      "terms": [
+        "意识形态",
+        "主体",
+        "询唤"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "western-marxism-worker",
+      "title": "英国的列宁",
+      "author": "特隆蒂",
+      "edition": "MIA 英文选读 · Lenin in England",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/it/tronti.htm",
+      "role": "核心",
+      "location": "1964年刊文开头",
+      "question": "作者要求重新安排哪两个因素的顺序？",
+      "test": "定位紧接的历史事例。",
+      "terms": [
+        "工人主义",
+        "资本",
+        "工人阶级"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "western-marxism-alien",
+      "title": "马克思的异化理论",
+      "author": "梅萨罗斯",
+      "edition": "MIA 英文选读 · Marx's Theory of Alienation",
+      "url": "https://www.marxists.org/archive/meszaros/works/alien/index.htm",
+      "role": "延伸",
+      "location": "第一部分第一章，异化概念的起源",
+      "question": "第一章分列哪些历史来源？",
+      "test": "按小节标题回查引文。",
+      "terms": [
+        "异化",
+        "历史性",
+        "出售"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "western-marxism-humanism",
+      "title": "哲学与革命",
+      "author": "杜娜叶夫斯卡娅",
+      "edition": "MIA 英文选读 · Philosophy & Revolution (Lenin)",
+      "url": "https://www.marxists.org/archive/dunayevskaya/works/phil-rev/dunayev3.htm",
+      "role": "延伸",
+      "location": "第三章，列宁与黑格尔",
+      "question": "本章引用列宁哪些笔记？",
+      "test": "核对引文与作者回顾的年代。",
+      "terms": [
+        "人本主义",
+        "辩证法",
+        "笔记"
+      ],
+      "stage": "source"
+    }
+  ]
+}

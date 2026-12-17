@@ -1,0 +1,144 @@
+{
+  "id": "pan-africa",
+  "name": "泛非主义与非洲解放思想",
+  "focus": "民族独立、文化、共同生活与社会制度的演讲、论文和宣言。",
+  "works": [
+    {
+      "id": "pan-africa-soul",
+      "title": "黑人的灵魂",
+      "author": "杜波依斯",
+      "edition": "Project Gutenberg 英文电子书",
+      "url": "https://www.gutenberg.org/ebooks/408",
+      "role": "核心",
+      "location": "第一章，精神的追求",
+      "question": "作者在何种经历后谈到双重意识？",
+      "test": "核对叙事与一般论述的连接。",
+      "terms": [
+        "双重意识",
+        "面纱",
+        "肤色线"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pan-africa-neo",
+      "title": "新殖民主义，帝国主义的最后阶段",
+      "author": "恩克鲁玛",
+      "edition": "MIA 英文选读",
+      "url": "https://www.marxists.org/subject/africa/nkrumah/neo-colonialism/introduction.htm",
+      "role": "核心",
+      "location": "导言",
+      "question": "导言列举了哪些控制手段？",
+      "test": "对照国家地位与经济决策的用语。",
+      "terms": [
+        "主权",
+        "控制",
+        "依附"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pan-africa-social",
+      "title": "重新考察非洲社会主义",
+      "author": "恩克鲁玛",
+      "edition": "MIA 英文选读",
+      "url": "https://www.marxists.org/subject/africa/nkrumah/1967/african-socialism-revisited.htm",
+      "role": "核心",
+      "location": "1967年讲话",
+      "question": "传统社会在不同发言者那里如何被描述？",
+      "test": "分开引用与作者的评论。",
+      "terms": [
+        "共同体",
+        "社会主义",
+        "传统"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pan-africa-arusha",
+      "title": "阿鲁沙宣言",
+      "author": "坦噶尼喀非洲民族联盟，尼雷尔相关文本",
+      "edition": "MIA 英文选读",
+      "url": "https://www.marxists.org/subject/africa/nyerere/1967/arusha-declaration.htm",
+      "role": "核心",
+      "location": "信条与自力更生诸节",
+      "question": "哪些条款涉及平等和劳动？",
+      "test": "区分原则清单与实施要求。",
+      "terms": [
+        "平等",
+        "劳动",
+        "自力更生"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pan-africa-theory",
+      "title": "理论的武器",
+      "author": "阿米尔卡·卡布拉尔",
+      "edition": "MIA 英文选读",
+      "url": "https://www.marxists.org/subject/africa/cabral/1966/weapon-theory.htm",
+      "role": "核心",
+      "location": "1966年哈瓦那讲话，历史动力段",
+      "question": "讲话怎样提出没有阶级的历史问题？",
+      "test": "标出转述的命题与后续疑问。",
+      "terms": [
+        "阶级",
+        "历史",
+        "解放"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pan-africa-culture",
+      "title": "民族解放与文化",
+      "author": "阿米尔卡·卡布拉尔",
+      "edition": "MIA 英文选读",
+      "url": "https://www.marxists.org/subject/africa/cabral/1970/cabral-nat-lib-culture.htm",
+      "role": "核心",
+      "location": "1970年纪念讲演",
+      "question": "讲演将哪些文化活动纳入讨论？",
+      "test": "按社会群体核对例子。",
+      "terms": [
+        "文化",
+        "统治",
+        "抵抗"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pan-africa-women",
+      "title": "妇女解放与非洲自由斗争",
+      "author": "托马斯·桑卡拉",
+      "edition": "MIA 西班牙文译本",
+      "url": "https://www.marxists.org/espanol/sankara/1987/marzo08.htm",
+      "role": "核心",
+      "location": "1987年3月8日讲话",
+      "question": "作者怎样描述家务劳动？",
+      "test": "列出讲话涉及的家庭和公共角色。",
+      "terms": [
+        "性别",
+        "劳动",
+        "解放"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pan-africa-development",
+      "title": "欧洲如何使非洲不发达",
+      "author": "沃尔特·罗德尼",
+      "edition": "WorldCat 书目检索，版本待选 · Walter Rodney How Europe Underdeveloped Africa",
+      "url": "https://search.worldcat.org/search?q=Walter+Rodney+How+Europe+Underdeveloped+Africa",
+      "role": "延伸",
+      "location": "第一章，发展与不发达",
+      "question": "章节中如何规定比较对象？",
+      "test": "核对个体、社会和地区三类用法。",
+      "terms": [
+        "发展",
+        "依赖",
+        "殖民"
+      ],
+      "stage": "source",
+      "access": "search"
+    }
+  ]
+}

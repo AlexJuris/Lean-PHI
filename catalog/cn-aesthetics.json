@@ -1,0 +1,186 @@
+{
+  "id": "cn-aesthetics",
+  "name": "中国诗学、文论与画论",
+  "focus": "选读从魏晋文论到近代词话中关于创作、品评、山水和境界的文字。",
+  "works": [
+    {
+      "id": "cn-aesthetics-talent",
+      "title": "典论·论文",
+      "author": "曹丕",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/典論/論文",
+      "role": "核心",
+      "location": "文人相轻、文体差别及文以气为主段",
+      "question": "文体要求与作者之气分别如何影响品评？",
+      "test": "将各体名称、所举作家及其才性分列。",
+      "terms": [
+        "文气",
+        "文体",
+        "评价"
+      ],
+      "stage": "source",
+      "book": "典论"
+    },
+    {
+      "id": "cn-aesthetics-expression",
+      "title": "文赋",
+      "author": "陆机",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/文賦",
+      "role": "核心",
+      "location": "序中意与物、文与意的两重困难",
+      "question": "构思与写成分别以什么作为比较对象？",
+      "test": "核对两处不称意的表述，再看正文创作过程。",
+      "terms": [
+        "意",
+        "物",
+        "文",
+        "创作"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "cn-aesthetics-dao",
+      "title": "文心雕龙·原道",
+      "author": "刘勰",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/文心雕龍/原道",
+      "role": "核心",
+      "location": "第一篇，天地之文与人之文段",
+      "question": "文一词在自然物和言辞中分别指什么？",
+      "test": "逐项抄录天象、地形、动植物及语言的用例。",
+      "terms": [
+        "文",
+        "道",
+        "自然"
+      ],
+      "stage": "source",
+      "book": "文心雕龙"
+    },
+    {
+      "id": "cn-aesthetics-mind",
+      "title": "文心雕龙·神思",
+      "author": "刘勰",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/文心雕龍/神思",
+      "role": "核心",
+      "location": "第二十六篇，形在江海与神与物游段",
+      "question": "身体所在、想象所及与落笔之间如何分说？",
+      "test": "标出空间、时间及语言表达的限制。",
+      "terms": [
+        "神思",
+        "想象",
+        "物"
+      ],
+      "stage": "source",
+      "book": "文心雕龙"
+    },
+    {
+      "id": "cn-aesthetics-reader",
+      "title": "文心雕龙·知音",
+      "author": "刘勰",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/文心雕龍/知音",
+      "role": "核心",
+      "location": "第四十八篇，知音之难及六观段",
+      "question": "读者审文时需要依次考察哪些方面？",
+      "test": "对照评价偏好的例子和六观条目。",
+      "terms": [
+        "知音",
+        "六观",
+        "鉴赏"
+      ],
+      "stage": "source",
+      "book": "文心雕龙"
+    },
+    {
+      "id": "cn-aesthetics-rank",
+      "title": "诗品·序",
+      "author": "钟嵘",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/詩品",
+      "role": "核心",
+      "location": "序，气之动物及五言诗三义段",
+      "question": "为何单独提出五言诗的滋味？",
+      "test": "核对兴、比、赋的释语及诗例。",
+      "terms": [
+        "五言",
+        "滋味",
+        "兴比赋"
+      ],
+      "stage": "source",
+      "book": "诗品"
+    },
+    {
+      "id": "cn-aesthetics-landscape",
+      "title": "林泉高致·山水训",
+      "author": "郭熙述，郭思编",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/林泉高致",
+      "role": "核心",
+      "location": "山水训，高远、深远、平远段",
+      "question": "观看位置如何进入三远的区别？",
+      "test": "按自下而上、由前及后等方向记录观看对象。",
+      "terms": [
+        "三远",
+        "山水",
+        "视点"
+      ],
+      "stage": "source",
+      "book": "林泉高致"
+    },
+    {
+      "id": "cn-aesthetics-enlightenment",
+      "title": "沧浪诗话·诗辨",
+      "author": "严羽",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/滄浪詩話/卷1",
+      "role": "核心",
+      "location": "卷一，诗道妙悟与孟襄阳、韩退之比较段",
+      "question": "评诗时学力与妙悟各以什么为例？",
+      "test": "将两位诗人的学力、诗作评价和禅学用语并列。",
+      "terms": [
+        "妙悟",
+        "诗禅",
+        "学力"
+      ],
+      "stage": "source",
+      "book": "沧浪诗话"
+    },
+    {
+      "id": "cn-aesthetics-sushi",
+      "title": "前赤壁赋",
+      "author": "苏轼",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/前赤壁賦",
+      "role": "对读",
+      "location": "客叹人生须臾及苏子答以水月段",
+      "question": "同一江流与月亮可以从哪些角度看其变化？",
+      "test": "将客与苏子各自的时间尺度列出。",
+      "terms": [
+        "变与不变",
+        "水月",
+        "主客"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "cn-aesthetics-realm",
+      "title": "人间词话",
+      "author": "王国维",
+      "edition": "中文维基文库 1926 年本",
+      "url": "https://zh.wikisource.org/wiki/人間詞話_%281926%29",
+      "role": "核心",
+      "location": "开篇境界、造境写境及有我无我诸则",
+      "question": "造境与写境的区分怎样关联理想和写实？",
+      "test": "将最初数则的定义和所引诗句分开核录。",
+      "terms": [
+        "境界",
+        "有我",
+        "无我",
+        "写实"
+      ],
+      "stage": "source"
+    }
+  ]
+}

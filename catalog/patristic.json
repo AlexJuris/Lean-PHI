@@ -1,0 +1,296 @@
+{
+  "id": "patristic",
+  "name": "早期基督教护教与希腊拉丁教父",
+  "focus": "从护教书、论辩、释经讲道到信仰纲要，选读人的理性、自由、受造与神学语言。",
+  "works": [
+    {
+      "id": "patristic-justin",
+      "title": "第一护教辞",
+      "author": "殉道者游斯丁",
+      "edition": "New Advent，《教父著作》英译本",
+      "url": "https://www.newadvent.org/fathers/0126.htm",
+      "role": "核心",
+      "location": "第 46 章，基督之前的人与逻各斯",
+      "question": "哪些古代人物被列入讨论？",
+      "test": "区分关于出生年代的提问和关于生活方式的答复。",
+      "terms": [
+        "逻各斯",
+        "苏格拉底",
+        "理性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "patristic-justin-seed",
+      "title": "第二护教辞",
+      "author": "殉道者游斯丁",
+      "edition": "New Advent，《教父著作》英译本",
+      "url": "https://www.newadvent.org/fathers/0127.htm",
+      "role": "延伸",
+      "location": "第 13 章，哲学家的言说与逻各斯的种子",
+      "question": "作者如何区分部分与整体？",
+      "test": "核对所举诗人、哲学家与基督徒的不同称谓。",
+      "terms": [
+        "种子",
+        "真理",
+        "部分"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "patristic-athenagoras",
+      "title": "为基督徒申辩",
+      "author": "雅典的阿忒那戈拉",
+      "edition": "New Advent，《教父著作》英译本",
+      "url": "https://www.newadvent.org/fathers/0205.htm",
+      "role": "核心",
+      "location": "第 7–10 章，关于神的数目的答辩",
+      "question": "假定有多个神会引出哪些位置问题？",
+      "test": "标明提出假定、空间追问与反驳的段落。",
+      "terms": [
+        "一神论",
+        "空间",
+        "护教"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "patristic-resurrection",
+      "title": "论死者复活",
+      "author": "传统署名阿忒那戈拉，归属有争议",
+      "edition": "New Advent，《教父著作》英译本",
+      "url": "https://www.newadvent.org/fathers/0206.htm",
+      "role": "延伸",
+      "location": "第 12–15 章，创造目的及人的构成",
+      "question": "考察人的目的时以谁为主体？",
+      "test": "将关于身体、灵魂和二者合成者的句子分开。",
+      "terms": [
+        "身体",
+        "灵魂",
+        "复活"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "patristic-diognetus",
+      "title": "致丢格那妥书",
+      "author": "佚名",
+      "edition": "New Advent，《教父著作》英译本",
+      "url": "https://www.newadvent.org/fathers/0101.htm",
+      "role": "延伸",
+      "location": "第 5–6 章，公民与异乡人、灵魂与身体",
+      "question": "作者以什么身份描述生活在各地的基督徒？",
+      "test": "核对本乡、异乡及灵魂比喻各自的对应项。",
+      "terms": [
+        "公民",
+        "归属",
+        "灵魂"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "patristic-clement",
+      "title": "杂记",
+      "author": "亚历山大的克莱门",
+      "edition": "New Advent，《教父著作》英译本",
+      "url": "https://www.newadvent.org/fathers/0210.htm",
+      "role": "核心",
+      "location": "第一卷第 5 章，哲学与预备教育",
+      "question": "哲学对不同听众分别承担什么任务？",
+      "test": "对读希腊人的哲学与希伯来人的律法。",
+      "terms": [
+        "哲学",
+        "律法",
+        "教育"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "patristic-instructor",
+      "title": "导师",
+      "author": "亚历山大的克莱门",
+      "edition": "New Advent，《教父著作》英译本",
+      "url": "https://www.newadvent.org/fathers/0209.htm",
+      "role": "延伸",
+      "location": "第一卷第 1 章，劝勉、教导和医治",
+      "question": "论述怎样区分行动、情感与知识？",
+      "test": "核查三类对象各与何种教育活动相连。",
+      "terms": [
+        "教育",
+        "情感",
+        "行动"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "patristic-origen",
+      "title": "论原理",
+      "author": "奥利金",
+      "edition": "New Advent，《教父著作》英译本",
+      "url": "https://www.newadvent.org/fathers/0412.htm",
+      "role": "核心",
+      "location": "卷三第 1 章，意志自由与外部推动",
+      "question": "哪些运动可被归于行动者自身？",
+      "test": "依次查找无生命物、动物和理性者的例子。",
+      "terms": [
+        "自由意志",
+        "运动",
+        "责任"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "patristic-celsus",
+      "title": "驳凯尔苏斯",
+      "author": "奥利金",
+      "edition": "New Advent，《教父著作》英译本",
+      "url": "https://www.newadvent.org/fathers/0416.htm",
+      "role": "延伸",
+      "location": "卷一第 9–13 章，信与理由的质问",
+      "question": "批评者如何质疑未经考察的相信？",
+      "test": "先标出凯尔苏斯的引语，再核查答辩列举的学派。",
+      "terms": [
+        "信念",
+        "理由",
+        "论辩"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "patristic-tertullian",
+      "title": "论灵魂",
+      "author": "德尔图良",
+      "edition": "New Advent，《教父著作》英译本",
+      "url": "https://www.newadvent.org/fathers/0310.htm",
+      "role": "核心",
+      "location": "第 5–9 章，灵魂有无形体",
+      "question": "作者诉诸哪些感觉或受动的例子？",
+      "test": "区分所引斯多亚派论据与作者自己的补述。",
+      "terms": [
+        "灵魂",
+        "形体",
+        "受动"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "patristic-apology",
+      "title": "护教篇",
+      "author": "德尔图良",
+      "edition": "New Advent，《教父著作》英译本",
+      "url": "https://www.newadvent.org/fathers/0301.htm",
+      "role": "延伸",
+      "location": "第 2 章，审问与认罪的程序",
+      "question": "作者用哪些案件比较审讯的目的？",
+      "test": "逐项记录被问及的是名称还是行为。",
+      "terms": [
+        "审判",
+        "名称",
+        "证据"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "patristic-athanasius",
+      "title": "论道成肉身",
+      "author": "亚他那修",
+      "edition": "New Advent，《教父著作》英译本",
+      "url": "https://www.newadvent.org/fathers/2802.htm",
+      "role": "核心",
+      "location": "第 2–5 节，关于世界起源的不同说法",
+      "question": "各说如何描述质料与造物者的关系？",
+      "test": "按作者点名的对手分别摘录其主张。",
+      "terms": [
+        "创造",
+        "质料",
+        "起源"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "patristic-basil",
+      "title": "创世六日讲道",
+      "author": "凯撒利亚的巴西尔",
+      "edition": "New Advent，《教父著作》英译本",
+      "url": "https://www.newadvent.org/fathers/3201.htm",
+      "role": "核心",
+      "location": "第一讲，开端及时间的说明",
+      "question": "“起初”一词有哪些不同用法？",
+      "test": "并列道路的起点与世界的开端两例。",
+      "terms": [
+        "时间",
+        "开端",
+        "创造"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "patristic-nyssa",
+      "title": "论人的受造",
+      "author": "尼撒的格列高利",
+      "edition": "New Advent，《教父著作》英译本",
+      "url": "https://www.newadvent.org/fathers/2914.htm",
+      "role": "核心",
+      "location": "第 8 章，直立、手与言语",
+      "question": "双手的用途如何与语言问题联系起来？",
+      "test": "记录对口、手与其他动物身体构造的比较。",
+      "terms": [
+        "身体",
+        "言语",
+        "理性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "patristic-macrina",
+      "title": "论灵魂与复活",
+      "author": "尼撒的格列高利，玛克丽娜为对话者",
+      "edition": "New Advent，《教父著作》英译本",
+      "url": "https://www.newadvent.org/fathers/2915.htm",
+      "role": "延伸",
+      "location": "开篇哀悼及对不可见灵魂的追问",
+      "question": "玛克丽娜怎样回应灵魂不可见的疑问？",
+      "test": "分清发问者、回答者和对自然现象的举例。",
+      "terms": [
+        "玛克丽娜",
+        "灵魂",
+        "不可见"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "patristic-ambrose",
+      "title": "论教士的义务",
+      "author": "安布罗斯",
+      "edition": "New Advent，《教父著作》英译本",
+      "url": "https://www.newadvent.org/fathers/3401.htm",
+      "role": "延伸",
+      "location": "卷一开头，沉默和言语的时机",
+      "question": "教师何时应当发言或保持沉默？",
+      "test": "核对关于学习、教导与倾听的次序。",
+      "terms": [
+        "义务",
+        "沉默",
+        "教导"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "patristic-damascus",
+      "title": "正统信仰阐释",
+      "author": "大马士革的约翰",
+      "edition": "New Advent，《教父著作》英译本",
+      "url": "https://www.newadvent.org/fathers/3304.htm",
+      "role": "延伸",
+      "location": "卷二第 25–27 章，取决于我们的事",
+      "question": "选择、行动和结果分别受哪些条件限制？",
+      "test": "列出关于商议对象及其范围的用语。",
+      "terms": [
+        "自由",
+        "选择",
+        "商议"
+      ],
+      "stage": "source"
+    }
+  ]
+}

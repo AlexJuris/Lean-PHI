@@ -1,0 +1,143 @@
+{
+  "id": "mahayana",
+  "name": "般若与大乘经论",
+  "focus": "般若经群、法华、维摩、楞伽及如来藏论典的梵本选读。",
+  "works": [
+    {
+      "id": "mahayana-eight",
+      "title": "八千颂般若",
+      "author": "大乘佛经传统",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/bsu049_u.htm",
+      "role": "核心",
+      "location": "第一品，须菩提受命说法",
+      "question": "受命后先追问哪几个词？",
+      "test": "核对发问对象和段落转换。",
+      "terms": [
+        "般若",
+        "菩萨",
+        "名称"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "mahayana-diamond",
+      "title": "金刚般若波罗蜜经",
+      "author": "大乘佛经传统",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/bsu051_u.htm",
+      "role": "核心",
+      "location": "开端发心、布施问答",
+      "question": "问者对发心提出几项要求？",
+      "test": "对照梵本的问句与答复。",
+      "terms": [
+        "布施",
+        "相",
+        "住"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "mahayana-heart",
+      "title": "般若心经·略本",
+      "author": "般若经传本",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/bsu054_u.htm",
+      "role": "核心",
+      "location": "色与空的对句",
+      "question": "成对句式怎样延伸到其余诸蕴？",
+      "test": "与广本逐项核对。",
+      "terms": [
+        "五蕴",
+        "空",
+        "色"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "mahayana-long",
+      "title": "般若心经·广本",
+      "author": "般若经传本",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/bsu053_u.htm",
+      "role": "延伸",
+      "location": "起首会众及末尾印可",
+      "question": "广本怎样交代说法的场合？",
+      "test": "标记略本缺少的叙事框架。",
+      "terms": [
+        "广本",
+        "略本",
+        "发言者"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "mahayana-lotus",
+      "title": "妙法莲华经",
+      "author": "大乘佛经传统",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/bsu036_u.htm",
+      "role": "核心",
+      "location": "第三品，火宅喻",
+      "question": "许诺、出宅和给车如何排序？",
+      "test": "核对譬喻后的问难。",
+      "terms": [
+        "方便",
+        "三车",
+        "一乘"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "mahayana-silence",
+      "title": "维摩诘所说经",
+      "author": "大乘佛经传统",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/vimkn_u.htm",
+      "role": "核心",
+      "location": "入不二法门一段",
+      "question": "文殊与维摩诘的答复以何形式出现？",
+      "test": "区分引语与叙述语。",
+      "terms": [
+        "不二",
+        "言说",
+        "沉默"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "mahayana-lanka",
+      "title": "楞伽经",
+      "author": "大乘佛经传统",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/bsu021_u.htm",
+      "role": "核心",
+      "location": "第二章，识的生灭问答",
+      "question": "大慧先问何种生灭？",
+      "test": "核实回答中并列的种类。",
+      "terms": [
+        "识",
+        "生灭",
+        "大慧"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "mahayana-lineage",
+      "title": "究竟一乘宝性论",
+      "author": "作者归属依传承有别",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/bsa073_u.htm",
+      "role": "延伸",
+      "location": "第一章开头，七金刚句",
+      "question": "七项按何顺序开列？",
+      "test": "逐项查找释文的对应位置。",
+      "terms": [
+        "如来藏",
+        "佛性",
+        "种姓"
+      ],
+      "stage": "source"
+    }
+  ]
+}

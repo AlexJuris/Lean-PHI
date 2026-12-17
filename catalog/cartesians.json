@@ -1,0 +1,194 @@
+{
+  "id": "cartesians",
+  "name": "笛卡尔时代的身心、自然与信仰",
+  "focus": "并列伊丽莎白、卡文迪许、康韦、马沙姆、马勒伯朗士等人的书信、论著和论辩。",
+  "works": [
+    {
+      "id": "cartesians-elisabeth",
+      "title": "伊丽莎白与笛卡尔通信",
+      "author": "波希米亚的伊丽莎白、笛卡尔",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/descartes1643.pdf",
+      "role": "核心",
+      "location": "1643年5月至6月，最初几封往返书信",
+      "question": "心灵怎样使身体改变运动方向？",
+      "test": "按日期并列公主的追问与笛卡尔对原始概念的说明。",
+      "terms": [
+        "身心交互",
+        "广延",
+        "联合"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "cartesians-letters",
+      "title": "哲学书简",
+      "author": "玛格丽特·卡文迪许",
+      "edition": "Project Gutenberg 英文电子书 № 53679",
+      "url": "https://www.gutenberg.org/ebooks/53679",
+      "role": "核心",
+      "location": "第一部分，评霍布斯的运动与感觉说",
+      "question": "物体之间究竟传递了什么？",
+      "test": "查找彼此碰撞与模仿运动的例子。",
+      "terms": [
+        "物质",
+        "自运动",
+        "感觉"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "cartesians-nature",
+      "title": "自然哲学的基础",
+      "author": "玛格丽特·卡文迪许",
+      "edition": "Project Gutenberg 英文电子书 № 58404",
+      "url": "https://www.gutenberg.org/ebooks/58404",
+      "role": "核心",
+      "location": "第一部分，物质的层次与运动",
+      "question": "理性、感性和无生命物质可以单独存在吗？",
+      "test": "核对划分物质层次与分开具体事物时所用的动词。",
+      "terms": [
+        "物质",
+        "理性",
+        "感性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "cartesians-world",
+      "title": "炽焰世界",
+      "author": "玛格丽特·卡文迪许",
+      "edition": "Project Gutenberg 英文电子书 № 51783",
+      "url": "https://www.gutenberg.org/ebooks/51783",
+      "role": "延伸",
+      "location": "第一部，女皇与熊人讨论望远镜和显微镜处",
+      "question": "不同仪器给出相异图像时怎样裁决？",
+      "test": "对照观察者报告和女皇提出的异议。",
+      "terms": [
+        "仪器",
+        "观察",
+        "自然哲学"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "cartesians-conway",
+      "title": "古今哲学原理",
+      "author": "安妮·康韦",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/conway1692.pdf",
+      "role": "核心",
+      "location": "第六至八章，变化与精神、身体",
+      "question": "受造物从身体到精神的变化有哪些限度？",
+      "test": "按章查找实体种类与程度差异的表述。",
+      "terms": [
+        "受造物",
+        "精神",
+        "身体"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "cartesians-masham",
+      "title": "论爱上帝",
+      "author": "达马里斯·马沙姆",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/masham1696.pdf",
+      "role": "核心",
+      "location": "论爱受造物与爱邻人的段落",
+      "question": "对受造物的爱可以与爱上帝并存吗？",
+      "test": "对照邻人和亲属的例子，分清作者与论敌的话。",
+      "terms": [
+        "爱",
+        "邻人",
+        "受造物"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "cartesians-education",
+      "title": "关于德行或基督徒生活的随想",
+      "author": "达马里斯·马沙姆",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/masham1705.pdf",
+      "role": "延伸",
+      "location": "家庭教育与母亲所受教育部分",
+      "question": "教育者本人的受教程度何以成为德育问题？",
+      "test": "追踪母亲和子女各自的学习条件。",
+      "terms": [
+        "妇女教育",
+        "德行",
+        "家庭"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "cartesians-malebranche",
+      "title": "形而上学与宗教对话录",
+      "author": "马勒伯朗士",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/malebranche1688.pdf",
+      "role": "核心",
+      "location": "第七篇对话，受造物的因果能力",
+      "question": "碰撞中的物体具有使另一物体运动的能力吗？",
+      "test": "逐段标明说话人如何使用原因与机缘二词。",
+      "terms": [
+        "偶因论",
+        "机缘",
+        "因果"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "cartesians-gassendi",
+      "title": "论幸福",
+      "author": "伽桑狄",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/gassendihap.pdf",
+      "role": "对读",
+      "location": "第一章，幸福的含义与心灵宁静",
+      "question": "对幸福的定义和产生幸福的条件有何不同？",
+      "test": "核查开篇列举的古代意见及其归属。",
+      "terms": [
+        "伊壁鸠鲁主义",
+        "快乐",
+        "宁静"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "cartesians-pascal",
+      "title": "思想录",
+      "author": "帕斯卡尔",
+      "edition": "Project Gutenberg 英文电子书 № 18269",
+      "url": "https://www.gutenberg.org/ebooks/18269",
+      "role": "对读",
+      "location": "第三节，关于无限与虚无的赌注片段",
+      "question": "赌注中的选项、收益和风险各是什么？",
+      "test": "按双方发言拆开拒绝下注和不得不选的段落。",
+      "terms": [
+        "赌注",
+        "信仰",
+        "无限"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "cartesians-provincial",
+      "title": "致外省人书简",
+      "author": "帕斯卡尔",
+      "edition": "Project Gutenberg 英文电子书 № 73959（M'Crie 译）",
+      "url": "https://www.gutenberg.org/ebooks/73959",
+      "role": "延伸",
+      "location": "第五封信，或然意见的辩论",
+      "question": "权威认可一种意见时，它何以可供行动者采纳？",
+      "test": "核对转述的学说与写信人的评论。",
+      "terms": [
+        "或然论",
+        "良心",
+        "权威"
+      ],
+      "stage": "source"
+    }
+  ]
+}

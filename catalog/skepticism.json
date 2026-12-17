@@ -1,0 +1,160 @@
+{
+  "id": "skepticism",
+  "name": "皮浪派与学园怀疑论",
+  "focus": "从皮浪及学园后继者的证言读至塞克斯都的第一卷总论和西塞罗的论争。",
+  "works": [
+    {
+      "id": "skepticism-pyrrho",
+      "title": "名哲言行录·皮浪传",
+      "author": "第欧根尼·拉尔修",
+      "edition": "Project Gutenberg #57342，英译，C. D. Yonge 译《名哲言行录》",
+      "url": "https://www.gutenberg.org/cache/epub/57342/pg57342-images.html#Page_402",
+      "role": "核心",
+      "location": "卷九，皮浪的生活轶事与后学提出的异议",
+      "question": "皮浪如何行动的记载有哪些分歧？",
+      "test": "核对传记中出行的轶事与埃奈西德穆的说法。",
+      "terms": [
+        "皮浪",
+        "行动",
+        "证言"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "skepticism-timon",
+      "title": "名哲言行录·蒂蒙传",
+      "author": "第欧根尼·拉尔修",
+      "edition": "Project Gutenberg #57342，英译，C. D. Yonge 译《名哲言行录》",
+      "url": "https://www.gutenberg.org/cache/epub/57342/pg57342-images.html#Page_420",
+      "role": "延伸",
+      "location": "卷九末，讽刺诗的叙事安排",
+      "question": "蒂蒙让谁来回答关于哲学家的问题？",
+      "test": "区分作品提要、人物问答和传记者评价。",
+      "terms": [
+        "讽刺诗",
+        "蒂蒙",
+        "传述"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "skepticism-academy",
+      "title": "名哲言行录·阿尔克西拉奥斯传",
+      "author": "第欧根尼·拉尔修",
+      "edition": "Project Gutenberg #57342，英译，C. D. Yonge 译《名哲言行录》",
+      "url": "https://www.gutenberg.org/cache/epub/57342/pg57342-images.html#Page_163",
+      "role": "核心",
+      "location": "卷四，争论方式与悬搁判断的记载",
+      "question": "传记怎样描述辩论双方的立场？",
+      "test": "分列为相反意见辩护与拒绝断言的叙述。",
+      "terms": [
+        "学园派",
+        "辩证法",
+        "悬搁"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "skepticism-academica",
+      "title": "学园派问题",
+      "author": "西塞罗",
+      "edition": "Project Gutenberg #29247，英译",
+      "url": "https://www.gutenberg.org/cache/epub/29247/pg29247-images.html#toc7",
+      "role": "核心",
+      "location": "第二卷，卢库鲁斯与西塞罗关于印象的争论",
+      "question": "怎样识别不能与假象混淆的印象？",
+      "test": "查找双胞胎和相似物的例子并标明发言人。",
+      "terms": [
+        "印象",
+        "把握",
+        "相似"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "skepticism-outlines",
+      "title": "皮浪主义纲要·探究",
+      "author": "塞克斯都·恩披里柯",
+      "edition": "Project Gutenberg #17556，英译，M. M. Patrick 书末所附第一卷",
+      "url": "https://www.gutenberg.org/cache/epub/17556/pg17556-images.html#PYRRHONIC_SKETCHES",
+      "role": "核心",
+      "location": "卷一 §§1–12，探究者的分类及怀疑能力",
+      "question": "继续探究与否定知识怎样区分？",
+      "test": "摘出各类探究者采取的动词。",
+      "terms": [
+        "怀疑",
+        "探究",
+        "独断"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "skepticism-appearances",
+      "title": "皮浪主义纲要·显现",
+      "author": "塞克斯都·恩披里柯",
+      "edition": "Project Gutenberg #17556，英译，M. M. Patrick 书末所附第一卷",
+      "url": "https://www.gutenberg.org/cache/epub/17556/pg17556-images.html#PYRRHONIC_SKETCHES",
+      "role": "延伸",
+      "location": "卷一 §§19–24，蜂蜜和日常生活的准则",
+      "question": "蜂蜜显得甜与蜂蜜本身甜的说法如何出现？",
+      "test": "核对显现的对象与跟随生活常规的四项说明。",
+      "terms": [
+        "显现",
+        "生活准则",
+        "断言"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "skepticism-ten",
+      "title": "皮浪主义纲要·十式",
+      "author": "塞克斯都·恩披里柯",
+      "edition": "Project Gutenberg #17556，英译，M. M. Patrick 书末所附第一卷",
+      "url": "https://www.gutenberg.org/cache/epub/17556/pg17556-images.html#PYRRHONIC_SKETCHES",
+      "role": "延伸",
+      "location": "卷一 §§36–163，十种方式中的第一、第五式",
+      "question": "感知者与观察位置分别怎样改变显现？",
+      "test": "各取动物差异、远近差异的一组例子。",
+      "terms": [
+        "十式",
+        "感知",
+        "相对"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "skepticism-five",
+      "title": "皮浪主义纲要·五式",
+      "author": "塞克斯都·恩披里柯",
+      "edition": "Project Gutenberg #17556，英译，M. M. Patrick 书末所附第一卷",
+      "url": "https://www.gutenberg.org/cache/epub/17556/pg17556-images.html#PYRRHONIC_SKETCHES",
+      "role": "核心",
+      "location": "卷一 §§164–177，较晚怀疑者的五式",
+      "question": "面对要求给出根据的质疑有哪些应答路径？",
+      "test": "从分歧起逐条记录无穷后退、假定和循环的条件。",
+      "terms": [
+        "五式",
+        "循环",
+        "无穷后退"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "skepticism-phrases",
+      "title": "皮浪主义纲要·怀疑用语",
+      "author": "塞克斯都·恩披里柯",
+      "edition": "Project Gutenberg #17556，英译，M. M. Patrick 书末所附第一卷",
+      "url": "https://www.gutenberg.org/cache/epub/17556/pg17556-images.html#PYRRHONIC_SKETCHES",
+      "role": "延伸",
+      "location": "卷一 §§187–209，关于“不多于”等用语的说明",
+      "question": "怀疑用语是否也适用于这句话自身？",
+      "test": "核对用语举例与结尾关于药物的比喻。",
+      "terms": [
+        "自指",
+        "怀疑用语",
+        "悬搁"
+      ],
+      "stage": "source"
+    }
+  ]
+}

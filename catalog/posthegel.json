@@ -1,0 +1,126 @@
+{
+  "id": "posthegel",
+  "name": "黑格尔之后的宗教与个体问题",
+  "focus": "选读费尔巴哈、施蒂纳与克尔凯郭尔，分别查阅哲学批判、宗教论著和化名作品。",
+  "works": [
+    {
+      "id": "posthegel-essence",
+      "title": "基督教的本质",
+      "author": "费尔巴哈",
+      "edition": "Project Gutenberg 英文电子书 № 47025（Eliot 译）",
+      "url": "https://www.gutenberg.org/ebooks/47025",
+      "role": "核心",
+      "location": "导论第一至二章，人与宗教的本质",
+      "question": "人把哪些类的规定当作宗教对象？",
+      "test": "对照理性、意志与爱的列举及其归属。",
+      "terms": [
+        "类本质",
+        "宗教",
+        "人本学"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "posthegel-future",
+      "title": "未来哲学原理",
+      "author": "费尔巴哈",
+      "edition": "MIA 英译本，Zawar Hanfi 译",
+      "url": "https://www.marxists.org/reference/archive/feuerbach/works/future/index.htm",
+      "role": "核心",
+      "location": "第31–65节，感性与我、你",
+      "question": "他者如何进入对现实性的判定？",
+      "test": "核对感性对象与人际关系的两组论述。",
+      "terms": [
+        "感性",
+        "现实",
+        "我与你"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "posthegel-critique",
+      "title": "黑格尔哲学批判",
+      "author": "费尔巴哈",
+      "edition": "MIA 英译本，Zawar Hanfi 译",
+      "url": "https://www.marxists.org/reference/archive/feuerbach/works/critique/index.htm",
+      "role": "延伸",
+      "location": "1839年文章开篇，哲学体系与时代",
+      "question": "一个体系自称为哲学终点要面对什么历史问题？",
+      "test": "查明作者怎样比较不同哲学的时间位置。",
+      "terms": [
+        "黑格尔",
+        "体系",
+        "历史"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "posthegel-ego",
+      "title": "唯一者及其所有物",
+      "author": "麦克斯·施蒂纳",
+      "edition": "Project Gutenberg 英文电子书 № 34580（Byington 译）",
+      "url": "https://www.gutenberg.org/ebooks/34580",
+      "role": "核心",
+      "location": "第二部开头，关于自身性的一节",
+      "question": "获得自由与成为自己的主人有什么分别？",
+      "test": "对照摆脱限制和支配自身能力的叙述。",
+      "terms": [
+        "自身性",
+        "自由",
+        "唯一者"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "posthegel-faith",
+      "title": "恐惧与战栗",
+      "author": "克尔凯郭尔，署名沉默者约翰内斯",
+      "edition": "Project Gutenberg 英文电子书 № 60333（Hollander 译）",
+      "url": "https://www.gutenberg.org/ebooks/60333",
+      "role": "核心",
+      "location": "Hollander 英译选集所收亚伯拉罕故事",
+      "question": "叙述者在亚伯拉罕的行动中想理解什么？",
+      "test": "对照亚伯拉罕的信念与旁观者能说出的理由。",
+      "terms": [
+        "信仰",
+        "亚伯拉罕",
+        "个体"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "posthegel-aphorisms",
+      "title": "非此即彼·间奏曲",
+      "author": "克尔凯郭尔，化名编者维克多·艾雷米塔辑",
+      "edition": "Project Gutenberg 英文电子书 № 60333（Hollander 译）",
+      "url": "https://www.gutenberg.org/ebooks/60333",
+      "role": "延伸",
+      "location": "英译选集 Diapsalmata，诗人与痛苦的开篇片段",
+      "question": "听者如何理解诗人表达的痛苦？",
+      "test": "核对听者、诗人和批评者各自的描述。",
+      "terms": [
+        "审美生活",
+        "痛苦",
+        "诗人"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "posthegel-practice",
+      "title": "基督教的操练",
+      "author": "克尔凯郭尔，署名反克利马库斯",
+      "edition": "Project Gutenberg 英文电子书 № 60333（Hollander 译）",
+      "url": "https://www.gutenberg.org/ebooks/60333",
+      "role": "延伸",
+      "location": "英译选集 Preparation for a Christian Life",
+      "question": "后世读者怎样才能与基督成为同时代人？",
+      "test": "分列作者所说的历史知识和当下选择。",
+      "terms": [
+        "信仰",
+        "历史",
+        "同时代性"
+      ],
+      "stage": "source"
+    }
+  ]
+}

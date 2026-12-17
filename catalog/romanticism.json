@@ -1,0 +1,143 @@
+{
+  "id": "romanticism",
+  "name": "德语启蒙与浪漫主义",
+  "focus": "选读莱辛、赫尔德、席勒、诺瓦利斯、施莱尔马赫和施莱格尔的诗学、语言、宗教与历史哲学。",
+  "works": [
+    {
+      "id": "romanticism-laocoon",
+      "title": "拉奥孔",
+      "author": "莱辛",
+      "edition": "Project Gutenberg 德文电子书 № 6889",
+      "url": "https://www.gutenberg.org/ebooks/6889",
+      "role": "核心",
+      "location": "第十六章，绘画与诗的媒介",
+      "question": "描绘并列对象与叙述连续动作各有哪些限制？",
+      "test": "核对诗歌怎样经由动作呈现身体。",
+      "terms": [
+        "空间",
+        "时间",
+        "诗画"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "romanticism-education",
+      "title": "人类的教育",
+      "author": "莱辛",
+      "edition": "Project Gutenberg 德文电子书 № 9160",
+      "url": "https://www.gutenberg.org/ebooks/9160",
+      "role": "延伸",
+      "location": "第1–10节，启示与教育的类比",
+      "question": "个人教育和人类启示有哪些对应项？",
+      "test": "核查类比中时间长短与能力发展的说法。",
+      "terms": [
+        "启蒙",
+        "启示",
+        "教育"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "romanticism-rings",
+      "title": "智者纳坦",
+      "author": "莱辛",
+      "edition": "Project Gutenberg 德文电子书 № 9186",
+      "url": "https://www.gutenberg.org/ebooks/9186",
+      "role": "对读",
+      "location": "第三幕第七场，三枚戒指的寓言",
+      "question": "当戒指无法辨真伪时，法官要求继承人做什么？",
+      "test": "区分认定来源的证据和此后行动的要求。",
+      "terms": [
+        "宗教宽容",
+        "戒指",
+        "判断"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "romanticism-origin",
+      "title": "论语言的起源",
+      "author": "赫尔德",
+      "edition": "德国文本档案馆，1772年德文版",
+      "url": "https://www.deutschestextarchiv.de/herder_abhandlung_1772",
+      "role": "核心",
+      "location": "第一部分，绵羊叫声与标记的例子",
+      "question": "听见声音怎样成为给事物命名的条件？",
+      "test": "依次核查注意、辨认和重复声音。",
+      "terms": [
+        "语言",
+        "反思",
+        "标记"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "romanticism-play",
+      "title": "审美教育书简",
+      "author": "席勒",
+      "edition": "Project Gutenberg 英文电子书 № 70669",
+      "url": "https://www.gutenberg.org/ebooks/70669",
+      "role": "核心",
+      "location": "英译论文集所收第14–15封信",
+      "question": "游戏冲动与感性冲动、形式冲动各有什么关系？",
+      "test": "列出三种冲动各自的对象。",
+      "terms": [
+        "游戏冲动",
+        "审美",
+        "自由"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "romanticism-religion",
+      "title": "论宗教",
+      "author": "施莱尔马赫",
+      "edition": "Internet Archive 德文集本扫描件",
+      "url": "https://archive.org/details/friedrichschlei47schlgoog",
+      "role": "延伸",
+      "location": "德文集本中第二篇演说，宗教的本质",
+      "question": "对宇宙的直观和情感怎样与道德要求相区分？",
+      "test": "分列形而上学、道德、宗教的任务。",
+      "terms": [
+        "宗教",
+        "直观",
+        "情感"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "romanticism-europe",
+      "title": "基督教世界或欧洲",
+      "author": "诺瓦利斯",
+      "edition": "Project Gutenberg 德文电子书 № 43821",
+      "url": "https://www.gutenberg.org/ebooks/43821",
+      "role": "延伸",
+      "location": "合刊后篇，开头对欧洲往昔的描写与结尾展望",
+      "question": "叙述过去与期待未来时分别诉诸哪种统一？",
+      "test": "核对两个时期中宗教和政治的角色。",
+      "terms": [
+        "浪漫主义",
+        "历史",
+        "欧洲"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "romanticism-history",
+      "title": "历史哲学",
+      "author": "弗里德里希·施莱格尔",
+      "edition": "Project Gutenberg 英文电子书 № 38365（Robertson 译）",
+      "url": "https://www.gutenberg.org/ebooks/38365",
+      "role": "延伸",
+      "location": "第一卷第一讲，历史哲学的对象",
+      "question": "一部人类历史应以何者为统一的叙述对象？",
+      "test": "区分讲稿对个别民族和整个人类的表述。",
+      "terms": [
+        "历史哲学",
+        "人类",
+        "发展"
+      ],
+      "stage": "source"
+    }
+  ]
+}

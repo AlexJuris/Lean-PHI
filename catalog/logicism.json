@@ -1,0 +1,200 @@
+{
+  "id": "logicism",
+  "name": "数理逻辑、逻辑主义与数学基础",
+  "focus": "从布尔代数到形式主义、直觉主义、不完备性和可计算性。",
+  "works": [
+    {
+      "id": "logicism-boole",
+      "title": "思维规律研究",
+      "author": "乔治·布尔",
+      "edition": "Project Gutenberg 英文电子书",
+      "url": "https://www.gutenberg.org/ebooks/15114",
+      "role": "核心",
+      "location": "第二章，符号及其规律",
+      "question": "类符号与普通代数符号有哪些并列规则？",
+      "test": "逐项查明特殊条件。",
+      "terms": [
+        "布尔代数",
+        "类",
+        "演算",
+        "符号"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "logicism-frege",
+      "title": "概念文字",
+      "author": "弗雷格",
+      "edition": "WorldCat 书目检索，版本待选 · Gottlob Frege Begriffsschrift 1879",
+      "url": "https://search.worldcat.org/search?q=Gottlob+Frege+Begriffsschrift+1879",
+      "role": "核心",
+      "location": "第一部分第1–5节",
+      "question": "不同横线和竖线各标记什么？",
+      "test": "核对原版图式与现代转写。",
+      "terms": [
+        "判断线",
+        "内容线",
+        "条件"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "logicism-number",
+      "title": "算术基础",
+      "author": "弗雷格",
+      "edition": "WorldCat 书目检索，版本待选 · Gottlob Frege Grundlagen der Arithmetik 1884",
+      "url": "https://search.worldcat.org/search?q=Gottlob+Frege+Grundlagen+der+Arithmetik+1884",
+      "role": "核心",
+      "location": "第55–68节",
+      "question": "凯撒的例子追问什么同一性条件？",
+      "test": "对照方向与平行线的说明。",
+      "terms": [
+        "数",
+        "概念",
+        "同一性"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "logicism-russell",
+      "title": "数理逻辑的哲学重要性",
+      "author": "罗素",
+      "edition": "MIA 英文选读 · Philosophical Importance of Mathematical Logic",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/en/russell.htm",
+      "role": "核心",
+      "location": "第一文开头",
+      "question": "演算和方法怎样分别引入？",
+      "test": "核对作者对数理逻辑范围的限定。",
+      "terms": [
+        "逻辑主义",
+        "数理逻辑",
+        "数学"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "logicism-intro",
+      "title": "数理哲学导论",
+      "author": "罗素",
+      "edition": "Project Gutenberg 英文电子书",
+      "url": "https://www.gutenberg.org/ebooks/41654",
+      "role": "核心",
+      "location": "第一、二章，自然数与数的定义",
+      "question": "计数前如何比较两类？",
+      "test": "记录配对例和空类例。",
+      "terms": [
+        "后继",
+        "等数",
+        "类"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "logicism-hilbert",
+      "title": "数学基础",
+      "author": "希尔伯特",
+      "edition": "MIA 英文选读 · Foundations of Mathematics",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/ge/hilbert.htm",
+      "role": "核心",
+      "location": "1927年讲演英译节录",
+      "question": "作者区分了哪些数学陈述？",
+      "test": "核实在线节本省去了哪些公式。",
+      "terms": [
+        "形式主义",
+        "有限性",
+        "证明"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "logicism-brouwer",
+      "title": "直觉主义剑桥讲演",
+      "author": "布劳威尔",
+      "edition": "MIA 英文选读 · Lectures on Intuitionism",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/ne/brouwer.htm",
+      "role": "核心",
+      "location": "第一讲，历史导言与基本概念",
+      "question": "时间经验如何进入基本概念的介绍？",
+      "test": "标记讲稿与附录的分界。",
+      "terms": [
+        "直觉主义",
+        "时间",
+        "构造"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "logicism-godel",
+      "title": "论《数学原理》及相关系统中的形式不可判定命题Ⅰ",
+      "author": "哥德尔",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1007/BF01700692",
+      "role": "核心",
+      "location": "1931年论文，定理VI",
+      "question": "定理的前提用了哪种一致性？",
+      "test": "逐一核对原文中的系统和量词。",
+      "terms": [
+        "可证明性",
+        "不完备性",
+        "一致性"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "logicism-lecture",
+      "title": "从哲学观点看数学基础的现代发展",
+      "author": "哥德尔",
+      "edition": "MIA 英文选读 · Foundations of Mathematics in the light of Philosophy",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/at/godel.htm",
+      "role": "延伸",
+      "location": "1961年讲演开篇",
+      "question": "讲者用哪些方向描述基础研究？",
+      "test": "对照各方向所列哲学家。",
+      "terms": [
+        "数学实在论",
+        "直觉",
+        "基础"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "logicism-church",
+      "title": "初等数论的一个不可解问题",
+      "author": "丘奇",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.2307/2371045",
+      "role": "核心",
+      "location": "有效可计算性定义及结论段",
+      "question": "文中给出了哪些可计算性的表述？",
+      "test": "核对定义和等价性说明。",
+      "terms": [
+        "递归",
+        "可计算",
+        "有效性"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "logicism-turing",
+      "title": "论可计算数及其在判定问题中的应用",
+      "author": "图灵",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1112/plms/s2-42.1.230",
+      "role": "核心",
+      "location": "第1–2节，计算机器",
+      "question": "描述一台机器需要哪些数据？",
+      "test": "按原文核对带、符号和状态。",
+      "terms": [
+        "机器",
+        "判定",
+        "计算"
+      ],
+      "stage": "source",
+      "access": "record"
+    }
+  ]
+}

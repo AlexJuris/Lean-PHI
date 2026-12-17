@@ -1,0 +1,92 @@
+{
+  "id": "pureland",
+  "name": "净土宗与往生论辩",
+  "focus": "从道绰、善导及净土问答书选读教时、信心、愿行和净土分类。",
+  "works": [
+    {
+      "id": "pureland-age",
+      "title": "安乐集",
+      "author": "道绰",
+      "edition": "CBETA《大正藏》T47n1958_p0004a11",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T47n1958_p0004a11",
+      "role": "核心",
+      "location": "卷上第一大门，教兴所由段",
+      "question": "时代与众生根机如何共同进入教法选择？",
+      "test": "核对第一门列出的时代区分和引经处。",
+      "terms": [
+        "时机",
+        "净土",
+        "道绰"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pureland-faith",
+      "title": "观无量寿佛经疏",
+      "author": "善导",
+      "edition": "CBETA《大正藏》T37n1753_p0271a27",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T37n1753_p0271a27",
+      "role": "核心",
+      "location": "散善义，深心段",
+      "question": "两种决定深信分别指向自己和谁？",
+      "test": "分列两项深信的宾语与引经说明。",
+      "terms": [
+        "深心",
+        "三心",
+        "信愿"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pureland-road",
+      "title": "观无量寿佛经疏（二河白道）",
+      "author": "善导",
+      "edition": "CBETA《大正藏》T37n1753_p0272c18",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T37n1753_p0272c18",
+      "role": "延伸",
+      "location": "散善义，二河白道譬喻",
+      "question": "水火、白道及两岸呼声各如何得到说明？",
+      "test": "先按叙事绘出方位，再核对合喻段。",
+      "terms": [
+        "二河白道",
+        "回向",
+        "发愿"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pureland-doubts",
+      "title": "释净土群疑论",
+      "author": "怀感",
+      "edition": "CBETA《大正藏》T47n1960_p0030c23",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T47n1960_p0030c23",
+      "role": "核心",
+      "location": "卷一首问，佛身与净土种数",
+      "question": "三身和三土的分类能否逐项对应？",
+      "test": "核对各项名称及第一问之后所引经论。",
+      "terms": [
+        "三身",
+        "三土",
+        "净土"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pureland-compassion",
+      "title": "净土十疑论",
+      "author": "旧题智顗",
+      "edition": "CBETA《大正藏》T47n1961_p0077b23",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T47n1961_p0077b23",
+      "role": "对读",
+      "location": "第一疑，救度众生与求生净土",
+      "question": "大悲救度和愿生净土之间提出了哪一疑问？",
+      "test": "分列问者的要求及答者列举的两类菩萨。",
+      "terms": [
+        "大悲",
+        "往生",
+        "菩萨"
+      ],
+      "stage": "source"
+    }
+  ]
+}

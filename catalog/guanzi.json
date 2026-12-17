@@ -1,0 +1,151 @@
+{
+  "id": "guanzi",
+  "name": "稷下、黄老与杂家",
+  "focus": "以《管子》诸篇、《吕氏春秋》《淮南子》及《韩非子》释老篇为选读范围。",
+  "works": [
+    {
+      "id": "guanzi-people",
+      "title": "管子·牧民",
+      "author": "旧题管仲",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/管子/第01篇牧民",
+      "role": "核心",
+      "location": "第一篇，仓廪衣食与四维段",
+      "question": "民生与礼义在治国条目中如何排列？",
+      "test": "核对仓廪、衣食两句及四维各项。",
+      "terms": [
+        "牧民",
+        "仓廪",
+        "礼义廉耻"
+      ],
+      "stage": "source",
+      "book": "管子"
+    },
+    {
+      "id": "guanzi-mind",
+      "title": "管子·心术上",
+      "author": "旧题管仲",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/管子/第36篇心術上",
+      "role": "核心",
+      "location": "第三十六篇首，心与九窍段",
+      "question": "心、九窍各用君臣关系中的什么位置作比？",
+      "test": "核对心处其道与嗜欲充益两种情形。",
+      "terms": [
+        "心术",
+        "九窍",
+        "君臣"
+      ],
+      "stage": "source",
+      "book": "管子"
+    },
+    {
+      "id": "guanzi-inner",
+      "title": "管子·内业",
+      "author": "旧题管仲",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/管子/第49篇內業",
+      "role": "核心",
+      "location": "第四十九篇，凡物之精起至敬守段",
+      "question": "精与气各在哪些自然、人身例子中出现？",
+      "test": "分列五谷、列星及胸中三处的动词。",
+      "terms": [
+        "内业",
+        "精气",
+        "正心"
+      ],
+      "stage": "source",
+      "book": "管子"
+    },
+    {
+      "id": "guanzi-store",
+      "title": "管子·国蓄",
+      "author": "旧题管仲",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/管子/第73篇國蓄",
+      "role": "延伸",
+      "location": "第七十三篇，国有余蓄、民不足食段",
+      "question": "国家储藏与民间可得之物如何分别计量？",
+      "test": "核对五谷食米与黄金刀币各自的称谓。",
+      "terms": [
+        "国蓄",
+        "轻重",
+        "贫富"
+      ],
+      "stage": "source",
+      "book": "管子"
+    },
+    {
+      "id": "guanzi-public",
+      "title": "吕氏春秋·贵公",
+      "author": "吕不韦门客编",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/呂氏春秋/卷一",
+      "role": "延伸",
+      "location": "孟春纪，贵公与去私两篇",
+      "question": "任人时亲疏与公私如何成为不同标准？",
+      "test": "找出荐举仇人与亲属的故事并记录问答者。",
+      "terms": [
+        "贵公",
+        "去私",
+        "任贤"
+      ],
+      "stage": "source",
+      "book": "吕氏春秋"
+    },
+    {
+      "id": "guanzi-time",
+      "title": "吕氏春秋·察今",
+      "author": "吕不韦门客编",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/呂氏春秋/卷十五",
+      "role": "核心",
+      "location": "慎大览末，涉水旧标与契舟求剑段",
+      "question": "标记原本有效，在何种变化下会失效？",
+      "test": "分别核对水位、船与剑的位置变化。",
+      "terms": [
+        "察今",
+        "变法",
+        "刻舟求剑"
+      ],
+      "stage": "source",
+      "book": "吕氏春秋"
+    },
+    {
+      "id": "guanzi-huainan",
+      "title": "淮南子·原道训",
+      "author": "刘安及其宾客",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/淮南子/原道訓",
+      "role": "对读",
+      "location": "卷一开篇，道与天地万物段",
+      "question": "原文用哪些空间尺度和变化描写道？",
+      "test": "按上下、内外、大小整理成对用词。",
+      "terms": [
+        "道",
+        "天地",
+        "万物"
+      ],
+      "stage": "source",
+      "book": "淮南子"
+    },
+    {
+      "id": "guanzi-lao",
+      "title": "韩非子·解老",
+      "author": "韩非及后学",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/韓非子/解老",
+      "role": "对读",
+      "location": "论道为万物之所然及理为成物之文段",
+      "question": "道与理各指向万物的哪些方面？",
+      "test": "对照各物之理与统摄诸理的表述。",
+      "terms": [
+        "解老",
+        "道理",
+        "黄老"
+      ],
+      "stage": "source",
+      "book": "韩非子"
+    }
+  ]
+}

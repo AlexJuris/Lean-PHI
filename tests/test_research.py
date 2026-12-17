@@ -2,6 +2,7 @@
 import io
 import json
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import sys
@@ -57,6 +58,46 @@ class Research(unittest.TestCase):
         phi.write(self.root / "research/routes.json", json.dumps(self.data[2]))
         with self.assertRaisesRegex(ValueError, "对读引用缺失"):
             library.load(self.root)
+
+    def test_section_coverage_and_anchors(self):
+        pages = library.views(self.data, self.root)
+        sections = library.sections_for(self.groups, self.root)
+        by_id = {g["id"]: g for g in self.groups}
+        for section in sections:
+            for gid in section["groups"]:
+                dest = "" if gid in library.ORDER else f"library/{section['id']}.md"
+                self.assertIn(f"]({dest}#{gid})", pages["LIBRARY.md"])
+                detail = pages[dest or "LIBRARY.md"]
+                for uid in [gid, *(w["id"] for w in by_id[gid]["works"])]:
+                    self.assertEqual(detail.count(f'<a id="{uid}"></a>'), 1, uid)
+        for path, body in pages.items():
+            if not path.endswith(".md"):
+                continue
+            for link, anchor in re.findall(r"\]\(([^()#\s:]*?)#([a-z0-9-]+)\)", body):
+                target = ((self.root / path).parent / link).resolve() if link else self.root / path
+                self.assertIn(f'<a id="{anchor}">', pages[target.relative_to(self.root).as_posix()])
+
+    def test_missing_and_duplicate_sections(self):
+        path = self.root / "research/sections.json"
+        sections = library.read_json(path)
+        group = sections[0]["groups"].pop()
+        phi.write(path, json.dumps(sections))
+        with self.assertRaisesRegex(ValueError, "分区与书目不符"):
+            library.views(self.data, self.root)
+        sections[0]["groups"].append(group)
+        sections[1]["groups"].append(group)
+        phi.write(path, json.dumps(sections))
+        with self.assertRaisesRegex(ValueError, "重复分区"):
+            library.views(self.data, self.root)
+
+    def test_bibliographic_targets_require_text(self):
+        w = self.units["mozi-test-only"]
+        for access in ("record", "search"):
+            entry = dict(w, access=access)
+            library.check_unit(self.root, "mozi", entry)
+            self.assertIn("书目入口不能作为原文证据", worker.brief(entry, self.root))
+        with self.assertRaisesRegex(ValueError, "入口类型"):
+            library.check_unit(self.root, "mozi", dict(w, access="invalid"))
 
     def test_missing_proof_and_unsafe_paths(self):
         unit = dict(self.units["spinoza-ethics"])

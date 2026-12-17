@@ -1,0 +1,150 @@
+{
+  "id": "ethics",
+  "name": "当代规范伦理与应用伦理",
+  "focus": "元伦理学、德性、权利、援助与平等的代表篇目。",
+  "works": [
+    {
+      "id": "ethics-good",
+      "title": "伦理学原理",
+      "author": "摩尔",
+      "edition": "Project Gutenberg 英文电子书",
+      "url": "https://www.gutenberg.org/ebooks/53430",
+      "role": "核心",
+      "location": "第一章第5–14节",
+      "question": "作者用什么例子讨论定义？",
+      "test": "核对提问时替换的词项。",
+      "terms": [
+        "善",
+        "定义",
+        "自然主义"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "ethics-modern",
+      "title": "现代道德哲学（Modern Moral Philosophy）",
+      "author": "安斯康姆",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1017/S0031819100037943",
+      "role": "核心",
+      "location": "开篇三项主张",
+      "question": "三项主张分别涉及哪些工作？",
+      "test": "逐一查找后文展开处。",
+      "terms": [
+        "德性",
+        "义务",
+        "道德心理学"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "ethics-justice",
+      "title": "作为公平的正义",
+      "author": "罗尔斯",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.2307/2182612",
+      "role": "核心",
+      "location": "1958年论文，两项原则",
+      "question": "首版论文如何列举两项原则？",
+      "test": "与后来书本的排序及措辞分开记录。",
+      "terms": [
+        "公平",
+        "实践",
+        "正义"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "ethics-effect",
+      "title": "堕胎问题与双重效果原则",
+      "author": "菲利帕·富特",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1093/0199252866.003.0002",
+      "role": "核心",
+      "location": "比较数个救助情境的段落",
+      "question": "情境中的决策者分别是谁？",
+      "test": "列出每例的可选行动和受影响者。",
+      "terms": [
+        "双重效果",
+        "意向",
+        "义务"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "ethics-rights",
+      "title": "为堕胎辩护",
+      "author": "朱迪思·贾维斯·汤姆森",
+      "edition": "JSTOR 出版记录，全文权限另核",
+      "url": "https://www.jstor.org/stable/2265091",
+      "role": "核心",
+      "location": "开篇，小提琴家设想",
+      "question": "小提琴家事例在后文有哪些变式？",
+      "test": "核对时间与同意条件。",
+      "terms": [
+        "权利",
+        "身体自主",
+        "同意"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "ethics-aid",
+      "title": "饥荒、富裕与道德",
+      "author": "彼得·辛格",
+      "edition": "JSTOR 出版记录，全文权限另核",
+      "url": "https://www.jstor.org/stable/2265052",
+      "role": "核心",
+      "location": "浅水池例及两种原则表述",
+      "question": "作者如何限定援助的代价？",
+      "test": "逐字核对强弱两种表述。",
+      "terms": [
+        "援助",
+        "距离",
+        "义务"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "ethics-equality",
+      "title": "什么的平等",
+      "author": "阿马蒂亚·森",
+      "edition": "WorldCat 书目检索，版本待选 · Amartya Sen Equality of What Tanner Lecture",
+      "url": "https://search.worldcat.org/search?q=Amartya+Sen+Equality+of+What+Tanner+Lecture",
+      "role": "核心",
+      "location": "坦纳讲演，基本能力平等一节",
+      "question": "文中比较的平等标准有哪些？",
+      "test": "查明同一人物在各标准下采用的资料。",
+      "terms": [
+        "能力",
+        "福利",
+        "平等"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "ethics-virtue",
+      "title": "追寻美德",
+      "author": "麦金太尔",
+      "edition": "WorldCat 书目检索，版本待选 · Alasdair MacIntyre After Virtue",
+      "url": "https://search.worldcat.org/search?q=Alasdair+MacIntyre+After+Virtue",
+      "role": "核心",
+      "location": "第十四章，德性的性质",
+      "question": "棋局实例中学棋者的目的怎样改变？",
+      "test": "对照有关实践的定义。",
+      "terms": [
+        "实践",
+        "内在善",
+        "德性"
+      ],
+      "stage": "source",
+      "access": "search"
+    }
+  ]
+}

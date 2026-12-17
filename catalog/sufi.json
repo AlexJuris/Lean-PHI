@@ -1,0 +1,163 @@
+{
+  "id": "sufi",
+  "name": "波斯哲学、苏菲思想与诗教",
+  "focus": "光照学派、神秘主义论著、寓言与诗歌。",
+  "works": [
+    {
+      "id": "sufi-light",
+      "title": "光的壁龛",
+      "author": "安萨里",
+      "edition": "Ghazali.org 英译本",
+      "url": "https://www.ghazali.org/books/mishkat/index.html",
+      "role": "核心",
+      "location": "第一部分，光的诸义",
+      "question": "何处从可见的光谈到能见的能力？",
+      "test": "标出各层用词和譬喻。",
+      "terms": [
+        "光",
+        "视觉",
+        "理性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "sufi-alchemy",
+      "title": "幸福的炼金术",
+      "author": "安萨里",
+      "edition": "Ghazali.org 英译选本",
+      "url": "https://www.ghazali.org/books/alchemy/index.htm",
+      "role": "核心",
+      "location": "第一章，自我认识",
+      "question": "开篇提出哪些关于自身的问题？",
+      "test": "按问答次序定位心与身体之喻。",
+      "terms": [
+        "自知",
+        "心",
+        "幸福"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "sufi-dawn",
+      "title": "照明哲学",
+      "author": "苏赫拉瓦迪",
+      "edition": "WorldCat 书目检索，版本待选 · Suhrawardi The Philosophy of Illumination Walbridge",
+      "url": "https://search.worldcat.org/search?q=Suhrawardi+The+Philosophy+of+Illumination+Walbridge",
+      "role": "核心",
+      "location": "第二部首篇，光与暗",
+      "question": "光的分类使用了哪些限定语？",
+      "test": "分列自明者和借他者显现的事例。",
+      "terms": [
+        "照明",
+        "光",
+        "自显"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "sufi-wisdom",
+      "title": "智慧珍宝",
+      "author": "伊本·阿拉比",
+      "edition": "WorldCat 书目检索，版本待选 · Ibn Arabi Fusus al Hikam Bezels of Wisdom",
+      "url": "https://search.worldcat.org/search?q=Ibn+Arabi+Fusus+al+Hikam+Bezels+of+Wisdom",
+      "role": "核心",
+      "location": "亚当篇，镜喻",
+      "question": "镜喻涉及哪些观察位置？",
+      "test": "对照篇首与譬喻后的称谓。",
+      "terms": [
+        "镜像",
+        "人",
+        "智慧"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "sufi-journeys",
+      "title": "四次旅行",
+      "author": "穆拉·萨德拉",
+      "edition": "WorldCat 书目检索，版本待选 · Mulla Sadra Asfar Four Journeys",
+      "url": "https://search.worldcat.org/search?q=Mulla+Sadra+Asfar+Four+Journeys",
+      "role": "核心",
+      "location": "第一旅程，存在论开篇",
+      "question": "作者怎样给四次旅程命名？",
+      "test": "核对第一旅程首组问题的标题。",
+      "terms": [
+        "存在",
+        "本质",
+        "旅行"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "sufi-birds",
+      "title": "群鸟会",
+      "author": "阿塔尔",
+      "edition": "Ganjoor 波斯文",
+      "url": "https://ganjoor.net/attar/manteghotteyr/",
+      "role": "核心",
+      "location": "戴胜召集众鸟及七谷段",
+      "question": "众鸟提出哪些推辞？",
+      "test": "将每次推辞与戴胜的答复配对。",
+      "terms": [
+        "旅行",
+        "鸟王",
+        "七谷"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "sufi-reed",
+      "title": "玛斯纳维",
+      "author": "鲁米",
+      "edition": "Ganjoor 波斯文",
+      "url": "https://ganjoor.net/moulavi/masnavi/daftar1/sh1/",
+      "role": "核心",
+      "location": "第一卷开篇，芦笛之歌",
+      "question": "开篇谁在讲述离别？",
+      "test": "逐联追踪第一人称和听者。",
+      "terms": [
+        "分离",
+        "聆听",
+        "爱"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "sufi-garden",
+      "title": "蔷薇园",
+      "author": "萨迪",
+      "edition": "Ganjoor 波斯文",
+      "url": "https://ganjoor.net/saadi/golestan/gbab1",
+      "role": "核心",
+      "location": "第一章，诸王行止",
+      "question": "开头的故事如何安排进言者？",
+      "test": "分别查找散文和诗句的发言人。",
+      "terms": [
+        "统治",
+        "宽恕",
+        "言辞"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "sufi-time",
+      "title": "鲁拜集",
+      "author": "传统归于欧玛尔·海亚姆，单首归属待核",
+      "edition": "Ganjoor 波斯文",
+      "url": "https://ganjoor.net/khayyam/robaee",
+      "role": "延伸",
+      "location": "以陶土、陶器为意象的四行诗",
+      "question": "陶器在何处成为说话者？",
+      "test": "选两首先记录站内编号和首句再校版本。",
+      "terms": [
+        "时间",
+        "命运",
+        "陶器"
+      ],
+      "stage": "source"
+    }
+  ]
+}

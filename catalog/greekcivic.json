@@ -1,0 +1,177 @@
+{
+  "id": "greekcivic",
+  "name": "希腊诗教与城邦思想",
+  "focus": "从史诗、戏剧、历史叙事中选取关于正义、命运、法律与政治判断的对话和引述。",
+  "works": [
+    {
+      "id": "greekcivic-iliad",
+      "title": "伊利亚特",
+      "author": "传为荷马",
+      "edition": "Project Gutenberg #6130，英译",
+      "url": "https://www.gutenberg.org/cache/epub/6130/pg6130-images.html",
+      "role": "延伸",
+      "location": "卷九，使团与阿基里斯的交谈",
+      "question": "阿基里斯怎样描述面前的两种命运？",
+      "test": "将使者提出的礼物和两种人生选择分列。",
+      "terms": [
+        "荣誉",
+        "命运",
+        "选择"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "greekcivic-odyssey",
+      "title": "奥德赛",
+      "author": "传为荷马",
+      "edition": "Project Gutenberg #1727，英译",
+      "url": "https://www.gutenberg.org/cache/epub/1727/pg1727-images.html",
+      "role": "延伸",
+      "location": "卷九，独眼巨人与“无人”的故事",
+      "question": "邻居们如何理解独眼巨人的呼救？",
+      "test": "依说话次序记录自报名号、求助和答话。",
+      "terms": [
+        "命名",
+        "指称",
+        "歧义"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "greekcivic-theogony",
+      "title": "神谱",
+      "author": "赫西俄德",
+      "edition": "Project Gutenberg #348，英译",
+      "url": "https://www.gutenberg.org/cache/epub/348/pg348-images.html",
+      "role": "核心",
+      "location": "开篇缪斯的自述与混沌初生段",
+      "question": "缪斯怎样谈论真假叙述？",
+      "test": "分开核对诗人自述和女神说话的部分。",
+      "terms": [
+        "缪斯",
+        "真言",
+        "起源"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "greekcivic-works",
+      "title": "工作与时日",
+      "author": "赫西俄德",
+      "edition": "Project Gutenberg #348，英译",
+      "url": "https://www.gutenberg.org/cache/epub/348/pg348-images.html",
+      "role": "核心",
+      "location": "两种纷争及鹰与夜莺的寓言",
+      "question": "两种纷争各引出何种行动？",
+      "test": "对读规劝兄弟和规劝裁判者的段落。",
+      "terms": [
+        "正义",
+        "竞争",
+        "劳作"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "greekcivic-furies",
+      "title": "复仇女神",
+      "author": "埃斯库罗斯",
+      "edition": "Project Gutenberg #8604，英译",
+      "url": "https://www.gutenberg.org/cache/epub/8604/pg8604-images.html",
+      "role": "核心",
+      "location": "雅典娜设立法庭及投票审判场景",
+      "question": "当票数相等时按什么规则裁决？",
+      "test": "区分设庭时的说明、投票时的发言和最终宣告。",
+      "terms": [
+        "裁判",
+        "复仇",
+        "票决"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "greekcivic-antigone",
+      "title": "安提戈涅",
+      "author": "索福克勒斯",
+      "edition": "Project Gutenberg #31，英译",
+      "url": "https://www.gutenberg.org/cache/epub/31/pg31-images.html",
+      "role": "核心",
+      "location": "克瑞翁质问安提戈涅安葬兄长的场景",
+      "question": "交锋双方各向谁诉诸权威？",
+      "test": "找出谈论城邦禁令与不成文法的相邻台词。",
+      "terms": [
+        "法律",
+        "亲属",
+        "义务"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "greekcivic-oedipus",
+      "title": "俄狄浦斯王",
+      "author": "索福克勒斯",
+      "edition": "Project Gutenberg #31，英译",
+      "url": "https://www.gutenberg.org/cache/epub/31/pg31-images.html",
+      "role": "延伸",
+      "location": "科林斯信使到来至牧人作证",
+      "question": "两份证词各为身世追问补充了什么？",
+      "test": "依次记录报信、追问和辨认的对象。",
+      "terms": [
+        "证言",
+        "身份",
+        "命运"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "greekcivic-clouds",
+      "title": "云",
+      "author": "阿里斯托芬",
+      "edition": "Project Gutenberg #2562，英译",
+      "url": "https://www.gutenberg.org/cache/epub/2562/pg2562-images.html",
+      "role": "对读",
+      "location": "正论与歪论争辩教育方式的场景",
+      "question": "两位辩者怎样描述受教育者的一天？",
+      "test": "摘录各自给出的训练与奖赏，保留喜剧语境。",
+      "terms": [
+        "教育",
+        "修辞",
+        "苏格拉底"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "greekcivic-melos",
+      "title": "伯罗奔尼撒战争史·米洛斯对话",
+      "author": "修昔底德",
+      "edition": "Project Gutenberg #7142，英译",
+      "url": "https://www.gutenberg.org/cache/epub/7142/pg7142-images.html",
+      "role": "核心",
+      "location": "卷五 84–116 节，雅典人与米洛斯人的交涉",
+      "question": "双方各在什么条件下诉诸正义？",
+      "test": "标记力量差距、盟友与中立三项条件的发言人。",
+      "terms": [
+        "强力",
+        "正义",
+        "中立"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "greekcivic-mitylene",
+      "title": "伯罗奔尼撒战争史·米提列涅辩论",
+      "author": "修昔底德",
+      "edition": "Project Gutenberg #7142，英译",
+      "url": "https://www.gutenberg.org/cache/epub/7142/pg7142-images.html",
+      "role": "延伸",
+      "location": "卷三 36–49 节，两次决议之间",
+      "question": "克里昂和狄奥多托斯各怎样讨论惩罚的效果？",
+      "test": "分列两人对过去责任与未来威慑的发言。",
+      "terms": [
+        "惩罚",
+        "威慑",
+        "审议"
+      ],
+      "stage": "source"
+    }
+  ]
+}

@@ -2,7 +2,9 @@
 
 [研究总览](../LIBRARY.md) · [离线检索页](../site/index.html) · [首批任务](../TASKS.md) · [案例模板](../templates/study.md)
 
-想按兴趣阅读，下载整个项目后双击 `site/index.html`。可以输入“白马”“必要条件”或定理名，按体系、阶段、类型筛选，也能选择一条跨体系对读路线。选中条目后，点“复制 AI 任务”。目录可离线搜索，原文和 GitHub 讨论需要联网，笔记与源码链接依赖仓库相对路径。
+在 GitHub 上，从[分区索引](../LIBRARY.md#按分区查找)进入书目表，点击书名即可查看篇章和待查问题。下载整个项目后双击 `site/index.html`，可以按分区、体系、资料入口、阶段和类型筛选。搜索支持用空格组合作者、书名、关键词、编号或定理名，如“皮尔士 信念”。也能选择一条跨体系对读路线。选中条目后，点“复制 AI 任务”。目录可离线搜索，原文和 GitHub 讨论需要联网，笔记与源码链接依赖仓库相对路径。
+
+**找书时先看入口类型。** “原文、译本或选集”可能只提供节本、残篇、转录、改写译本或分卷目录。“出版或馆藏记录”给出特定版本或论文的线索，可能需要另取全文。“书目检索”保留作品和作者的查找条件，尚待选定版本。资料入口与研究阶段分别记录。列入目录只代表选题，不能代替校读或证明。
 
 本项目借鉴 [lean-cn-law](https://github.com/lean-cn-law/lean-cn-law) 把原文、解释、形式验证和复核分开记录的做法。哲学原典允许同一段保留多种解释。目录按**可单独检验的问题**计数。《伦理学》第一部的 [36 个编号](../studies/spinoza-e1.md)有专门索引，这里只为列出的研究问题记进度。
 
@@ -61,7 +63,11 @@ python scripts/phi.py advance --id aristotle-prior --review reviews/aristotle-pr
 
 ## 扩展书目与复验
 
-每个 `catalog/<体系>.json` 存体系编号、名称、两项 1–5 星评级、主线和 `works`。每个选读单元须有稳定编号、书名、作者或传统、所链版本、HTTPS 地址、核心或延伸或对读类型、定位、问题、情境、关键词和阶段。参考[名家](../catalog/names.json)。新增单元从 `source` 开始，未建 GitHub 任务无需填 `issue`。可用 `book` 指定总览显示的合并书名。登记笔记后可填 `summary`，简述当前读法的结论。跨体系路线在 [routes.json](routes.json) 中引用单元编号，给出共同检验情境，术语对齐另作假设。
+每个 `catalog/<体系>.json` 存体系编号、名称、选读范围和 `works`。首批体系保留两项 1–5 星评级，新增体系可同时省略。新增文件时，将文件名去掉后缀填入 [sections.json](sections.json) 中一个分区的 `groups` 数组。每个体系只登记一次，排列次序用于总览和离线导航，任务队列仍按原优先级交错选题。
+
+每个选读单元须有稳定编号、书名、作者或传统、版本或检索说明、HTTPS 地址、选读类型、定位、问题、校读或检验提示、关键词和阶段。参考[名家](../catalog/names.json)和[非洲哲学](../catalog/africa.json)。资料入口 `access` 省略时为 `text`，出版或馆藏记录填 `record`，检索页填 `search`。找到可靠文本后更新地址、版本和入口类型。不要把检索页用作引文出处。
+
+新增单元从 `source` 开始，未建 GitHub 任务无需填 `issue`。可用 `book` 指定总览显示的合并书名。登记笔记后可填 `summary`，简述当前读法的结论。跨体系路线在 [routes.json](routes.json) 中引用单元编号，给出共同检验情境，术语对齐另作假设。
 
 ```sh
 python scripts/phi.py build
@@ -70,8 +76,8 @@ python -m unittest discover -s tests -v
 python scripts/phi.py verify
 ```
 
-- `build` 从书目、路线和 [HTML 模板](../templates/library.html) 重新生成 `LIBRARY.md` 和 `site/index.html`。直接改这两个文件的内容会被覆盖。
-- `check` 离线检查编号、阶段、证据文件、简单顶层定理声明、对应的 `#print axioms` 以及两个生成文件是否同步。链接可访问性、译名、页面内容与版本准确性须在校读时另核。
+- `build` 从书目、分区、路线和 [HTML 模板](../templates/library.html) 重新生成 `LIBRARY.md`、`library/*.md` 分册和 `site/index.html`。直接改这些生成文件会被覆盖。首批体系的详情保留在总览页，已有页内链接继续有效。
+- `check` 离线检查分区归属、编号、入口类型、阶段、证据文件、简单顶层定理声明、对应的 `#print axioms` 以及全部生成文件是否同步。链接可访问性、译名、页面内容与版本准确性须在校读时另核。
 - `verify` 先检查书目同步，再运行 `lake env lean --version`、`lake build`、`lake env lean Audit.lean`、`lake env leanchecker -v LeanPhi`。随后用 `evidence` 在已编译环境逐条核对所列定理及其定义模块。命名空间须与模块路径一致。内核通过说明所给前提能推出相应形式结论。更换前提、关系含义或论域后，应重新检验。
 
 [贡献指南](../CONTRIBUTING.md) · [PR 模板](../.github/PULL_REQUEST_TEMPLATE.md) · [回到首页](../README.md)

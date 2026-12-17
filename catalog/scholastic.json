@@ -1,0 +1,262 @@
+{
+  "id": "scholastic",
+  "name": "中世纪拉丁哲学与经院论辩",
+  "focus": "沿波爱修、安瑟尔谟、阿伯拉尔、司各脱和奥卡姆选读逻辑、神学论证、解释与书信。",
+  "works": [
+    {
+      "id": "scholastic-consolation",
+      "title": "哲学的慰藉",
+      "author": "波爱修",
+      "edition": "Project Gutenberg #14328，英译",
+      "url": "https://www.gutenberg.org/cache/epub/14328/pg14328-images.html",
+      "role": "核心",
+      "location": "卷五散文 3–6，预知与必然",
+      "question": "观察某人行走与预知其行走有何可比之处？",
+      "test": "核对两种必然性分别出现的语境。",
+      "terms": [
+        "预知",
+        "必然",
+        "自由"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "scholastic-hebdomadibus",
+      "title": "论实体如何因其存在而为善",
+      "author": "波爱修",
+      "edition": "Project Gutenberg #13316，拉丁文与英译",
+      "url": "https://www.gutenberg.org/cache/epub/13316/pg13316-images.html#id00168",
+      "role": "核心",
+      "location": "神学短论 De hebdomadibus，公理表与随后的问题",
+      "question": "存在与存在者在哪些地方分开使用？",
+      "test": "将拉丁文 esse、id quod est 与英译逐项对齐。",
+      "terms": [
+        "存在",
+        "善",
+        "参与"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "scholastic-person",
+      "title": "驳欧提刻与聂斯脱里",
+      "author": "波爱修",
+      "edition": "Project Gutenberg #13316，拉丁文与英译",
+      "url": "https://www.gutenberg.org/cache/epub/13316/pg13316-images.html#id00243",
+      "role": "延伸",
+      "location": "神学短论 Contra Eutychen et Nestorium，第 1–3 章",
+      "question": "定义位格时对本性加了哪些限定？",
+      "test": "检查普遍者、个别者以及理性的例子。",
+      "terms": [
+        "位格",
+        "个体",
+        "本性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "scholastic-monologion",
+      "title": "独白篇",
+      "author": "坎特伯雷的安瑟尔谟",
+      "edition": "福坦莫大学 Internet History Sourcebooks 英译",
+      "url": "https://sourcebooks.fordham.edu/basis/anselm-monologium.asp",
+      "role": "核心",
+      "location": "第 1–4 章，诸善与最高者",
+      "question": "比较种种善时诉诸什么共同尺度？",
+      "test": "将按善比较和按存在追问的两段并列。",
+      "terms": [
+        "最高善",
+        "程度",
+        "存在"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "scholastic-proslogion",
+      "title": "宣讲篇",
+      "author": "坎特伯雷的安瑟尔谟",
+      "edition": "福坦莫大学 Internet History Sourcebooks 英译",
+      "url": "https://www.fordham.edu/halsall/basis/anselm-proslogium.asp",
+      "role": "核心",
+      "location": "第 2–4 章，理解中的存在与实际存在",
+      "question": "愚人听到描述时已经理解了什么？",
+      "test": "核对画家作画前、作画后的比喻及否定语。",
+      "terms": [
+        "存在",
+        "理解",
+        "可设想"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "scholastic-island",
+      "title": "为愚人辩护",
+      "author": "高尼罗",
+      "edition": "福坦莫大学 Internet History Sourcebooks 英译",
+      "url": "https://sourcebooks.fordham.edu/basis/anselm-gaunilo.asp",
+      "role": "对读",
+      "location": "失落之岛一段及前面的听闻例",
+      "question": "海岛的例子怎样套用原先的推论？",
+      "test": "标出描述海岛时增加的比较词。",
+      "terms": [
+        "反驳",
+        "海岛",
+        "可设想"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "scholastic-reply",
+      "title": "答高尼罗",
+      "author": "坎特伯雷的安瑟尔谟",
+      "edition": "福坦莫大学 Internet History Sourcebooks 英译",
+      "url": "https://sourcebooks.fordham.edu/basis/anselm-gaunilo.asp",
+      "role": "对读",
+      "location": "合刊后半 Reply，回应失落之岛的段落",
+      "question": "答辩把推论对象限定到什么范围？",
+      "test": "对读“比一切都大”与“不能设想有更大者”的说法。",
+      "terms": [
+        "答辩",
+        "比较",
+        "存在"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "scholastic-incarnation",
+      "title": "上帝为何成人",
+      "author": "坎特伯雷的安瑟尔谟",
+      "edition": "福坦莫大学 Internet History Sourcebooks 英译",
+      "url": "https://sourcebooks.fordham.edu/basis/anselm-curdeus.asp",
+      "role": "延伸",
+      "location": "第一卷第 11–15 章，罪、补偿与秩序",
+      "question": "偿还所欠为何涉及补偿问题？",
+      "test": "依波索与安瑟尔谟的问答列出债务比喻的对应项。",
+      "terms": [
+        "补偿",
+        "义务",
+        "秩序"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "scholastic-abelard",
+      "title": "是与否",
+      "author": "彼得·阿伯拉尔",
+      "edition": "福坦莫大学 Internet History Sourcebooks 英译",
+      "url": "https://sourcebooks.fordham.edu/source/abelard-sicetnon-prologue.asp",
+      "role": "核心",
+      "location": "序言，权威文献看似相互抵触时的核查方法",
+      "question": "两处引文何时才构成真正的冲突？",
+      "test": "分别记录作者、词义、语境和传抄方面的检查项。",
+      "terms": [
+        "诠释",
+        "矛盾",
+        "权威"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "scholastic-letters",
+      "title": "致阿伯拉尔第一封信",
+      "author": "埃洛伊兹，书信传本",
+      "edition": "福坦莫大学 Internet History Sourcebooks 英译",
+      "url": "https://sourcebooks.fordham.edu/source/heloise1.asp",
+      "role": "延伸",
+      "location": "福坦莫本 First Letter 正文，谈婚姻与爱称的段落",
+      "question": "书信中如何比较称谓、动机和婚姻地位？",
+      "test": "对照说话者采用和拒绝的称谓，另记传本说明。",
+      "terms": [
+        "埃洛伊兹",
+        "婚姻",
+        "动机"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "scholastic-history",
+      "title": "我的苦难史",
+      "author": "彼得·阿伯拉尔",
+      "edition": "Project Gutenberg #14268，英译",
+      "url": "https://www.gutenberg.org/cache/epub/14268/pg14268-images.html",
+      "role": "延伸",
+      "location": "开篇求学历程，与香浦的威廉的争论",
+      "question": "作者怎样追述共相问题上的交锋？",
+      "test": "将自传中的论敌说法与作者的自评分开。",
+      "terms": [
+        "共相",
+        "师承",
+        "论争"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "scholastic-scotus",
+      "title": "〈箴言集〉笺注定本·启示的需要",
+      "author": "邓斯·司各脱",
+      "edition": "Franciscan Archive 拉丁文与英译，序论第一部分",
+      "url": "https://franciscan-archive.org/scotus/opera/dun01001.html",
+      "role": "核心",
+      "location": "Ordinatio 序论第一部分，唯一问题的正反理由",
+      "question": "自然知识的范围由哪些论据界定？",
+      "test": "核对哲学家一方与神学家一方的引文归属。",
+      "terms": [
+        "自然理性",
+        "启示",
+        "知识"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "scholastic-scripture",
+      "title": "〈箴言集〉笺注定本·经文的充分性",
+      "author": "邓斯·司各脱",
+      "edition": "Franciscan Archive 拉丁文与英译，序论第二部分",
+      "url": "https://franciscan-archive.org/scotus/opera/dun01059.html",
+      "role": "延伸",
+      "location": "Ordinatio 序论第二部分，起首的异议与回应",
+      "question": "讨论经文充分性时预设了什么目的？",
+      "test": "逐项标明必要性和充分性所修饰的对象。",
+      "terms": [
+        "充分性",
+        "经文",
+        "目的"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "scholastic-ockham",
+      "title": "逻辑大全·共相",
+      "author": "奥卡姆的威廉",
+      "edition": "The Logic Museum 第一卷章节目录与分章文本",
+      "url": "https://www.logicmuseum.com/wiki/Authors/Ockham/Summa_Logicae/Book_I",
+      "role": "核心",
+      "location": "第一卷第 14–17 章，普遍与单称",
+      "question": "普遍这个词适用于怎样的记号？",
+      "test": "对读第 14 章的划分和第 16 章对司各脱的讨论。",
+      "terms": [
+        "唯名论",
+        "共相",
+        "记号"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "scholastic-terms",
+      "title": "逻辑大全·词项",
+      "author": "奥卡姆的威廉",
+      "edition": "The Logic Museum 第一卷章节目录与分章文本",
+      "url": "https://www.logicmuseum.com/wiki/Authors/Ockham/Summa_Logicae/Book_I",
+      "role": "延伸",
+      "location": "第一卷第 1–4 章，书写、口说与心灵词项",
+      "question": "三类词项怎样建立指称关系？",
+      "test": "把每类的例子与随后实义词和助义词的区分对照。",
+      "terms": [
+        "词项",
+        "心灵语言",
+        "指称"
+      ],
+      "stage": "source"
+    }
+  ]
+}

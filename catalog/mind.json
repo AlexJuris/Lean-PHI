@@ -1,0 +1,151 @@
+{
+  "id": "mind",
+  "name": "心灵哲学与计算观",
+  "focus": "意识经验、功能主义、机器智能和模拟论证。",
+  "works": [
+    {
+      "id": "mind-machine",
+      "title": "计算机器与智能",
+      "author": "图灵",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1093/mind/LIX.236.433",
+      "role": "核心",
+      "location": "第1–2节，模仿游戏",
+      "question": "替换参与者前后各自的任务是什么？",
+      "test": "记录询问者可见的信息。",
+      "terms": [
+        "机器思维",
+        "询问者",
+        "模仿"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "mind-chinese",
+      "title": "心灵、大脑与程序",
+      "author": "塞尔",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1017/S0140525X00005756",
+      "role": "核心",
+      "location": "中文房间及系统答复",
+      "question": "房间里的人能查阅哪些材料？",
+      "test": "核对系统答复引入的新主语。",
+      "terms": [
+        "意向性",
+        "程序",
+        "中文房间"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "mind-bat",
+      "title": "成为一只蝙蝠是什么样",
+      "author": "内格尔",
+      "edition": "JSTOR 出版记录，全文权限另核",
+      "url": "https://www.jstor.org/stable/2183914",
+      "role": "核心",
+      "location": "1974年论文，蝙蝠的感知",
+      "question": "作者先后要求想象哪些活动？",
+      "test": "区分代入者和被想象者的视角。",
+      "terms": [
+        "主观性",
+        "经验",
+        "视角"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "mind-mary",
+      "title": "副现象的感质",
+      "author": "弗兰克·杰克逊",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.2307/2960077",
+      "role": "核心",
+      "location": "弗雷德和玛丽两个案例",
+      "question": "两人分别能辨认哪些颜色？",
+      "test": "按获取信息的时点记录差别。",
+      "terms": [
+        "感质",
+        "物理知识",
+        "颜色"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "mind-function",
+      "title": "功能主义的难题",
+      "author": "内德·布洛克",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.7551/mitpress/2111.003.0006",
+      "role": "核心",
+      "location": "功能模拟与群体例",
+      "question": "设想中的集体如何分配角色？",
+      "test": "核对所模拟的输入和输出。",
+      "terms": [
+        "功能主义",
+        "模拟",
+        "意识"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "mind-pain",
+      "title": "疯人的痛和火星人的痛",
+      "author": "戴维·刘易斯",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.4159/harvard.9780674594623.c24",
+      "role": "核心",
+      "location": "两种疼痛设想",
+      "question": "哪个设想更改反应方式？",
+      "test": "把内部机制与外部行为分栏。",
+      "terms": [
+        "疼痛",
+        "功能",
+        "实现"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "mind-hard",
+      "title": "直面意识难题",
+      "author": "查尔默斯",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1093/acprof:oso/9780195311105.003.0001",
+      "role": "核心",
+      "location": "开篇的两类问题",
+      "question": "作者把哪些任务列作容易的问题？",
+      "test": "核对分类之后的例子。",
+      "terms": [
+        "意识",
+        "功能",
+        "体验"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "mind-simulation",
+      "title": "我们活在计算机模拟之中吗",
+      "author": "博斯特罗姆",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1111/1467-9213.00309",
+      "role": "延伸",
+      "location": "摘要与模拟论证",
+      "question": "三项选言各涉及哪个比例？",
+      "test": "逐个核查所用的参照群体。",
+      "terms": [
+        "模拟",
+        "观察者",
+        "概率"
+      ],
+      "stage": "source",
+      "access": "record"
+    }
+  ]
+}

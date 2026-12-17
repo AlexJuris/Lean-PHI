@@ -1,0 +1,163 @@
+{
+  "id": "daojiao",
+  "name": "道教思想与修养论",
+  "focus": "选列《太平经》、葛洪内篇、道藏经文、唐宋修养论与劝善书。",
+  "works": [
+    {
+      "id": "daojiao-peace",
+      "title": "太平经",
+      "author": "《太平经》传本",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/太平經/02",
+      "role": "核心",
+      "location": "乙部，合阴阳顺道法及录身正神法",
+      "question": "阴阳与四时怎样对应治道和人身？",
+      "test": "核对顺天地、顺四时及身体上下的例句。",
+      "terms": [
+        "太平",
+        "阴阳",
+        "治道"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "daojiao-dark",
+      "title": "抱朴子·畅玄",
+      "author": "葛洪",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/抱朴子/卷01",
+      "role": "核心",
+      "location": "内篇卷一首段对玄的描述",
+      "question": "玄的远近、明暗等相对说法各在什么语境出现？",
+      "test": "依原文次序摘出成对描写。",
+      "terms": [
+        "玄",
+        "本始",
+        "道"
+      ],
+      "stage": "source",
+      "book": "抱朴子"
+    },
+    {
+      "id": "daojiao-immortals",
+      "title": "抱朴子·论仙",
+      "author": "葛洪",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/抱朴子/卷02",
+      "role": "对读",
+      "location": "内篇卷二，首轮设问与答语",
+      "question": "传闻和未曾亲见在神仙有无之辩中各有什么地位？",
+      "test": "将或问者的疑点与答者的异物举例配对。",
+      "terms": [
+        "神仙",
+        "见闻",
+        "证据"
+      ],
+      "stage": "source",
+      "book": "抱朴子"
+    },
+    {
+      "id": "daojiao-contract",
+      "title": "周易参同契",
+      "author": "旧题魏伯阳",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/周易參同契/01章",
+      "role": "核心",
+      "location": "大易总叙章第一",
+      "question": "乾坤与坎离在篇首先后用何种器物作比？",
+      "test": "对照门户、匡廓和轴的用语。",
+      "terms": [
+        "参同契",
+        "乾坤",
+        "坎离"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "daojiao-yinfu",
+      "title": "黄帝阴符经",
+      "author": "佚名",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/黃帝陰符經",
+      "role": "延伸",
+      "location": "篇首观天之道与五贼段",
+      "question": "天、心与五贼各在何处相互关联？",
+      "test": "把五贼在天、在人心的两处表述并列。",
+      "terms": [
+        "阴符",
+        "天道",
+        "五贼"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "daojiao-still",
+      "title": "太上老君说常清静经",
+      "author": "道教传本",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/太上老君說常清靜經",
+      "role": "核心",
+      "location": "大道无形起至清浊动静段",
+      "question": "清浊、动静如何分别对应天地与人心？",
+      "test": "标明论道、论天地和论人的段落边界。",
+      "terms": [
+        "清静",
+        "动静",
+        "清浊"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "daojiao-forget",
+      "title": "坐忘论",
+      "author": "司马承祯",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/坐忘論",
+      "role": "核心",
+      "location": "开篇论道与生及敬信、断缘两节",
+      "question": "道与生的关系怎样引入坐忘的次第？",
+      "test": "核对水鱼之喻和开篇之后前两节题名。",
+      "terms": [
+        "坐忘",
+        "敬信",
+        "断缘"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "daojiao-awakening",
+      "title": "悟真篇·序",
+      "author": "张伯端",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/悟真篇",
+      "role": "延伸",
+      "location": "悟真篇序，老释性命之学段",
+      "question": "序中分别怎样表述老、释两家的目标与不足？",
+      "test": "把谈空寂和炼养的两组条件句对照。",
+      "terms": [
+        "性命",
+        "内丹",
+        "三教"
+      ],
+      "stage": "source",
+      "book": "悟真篇"
+    },
+    {
+      "id": "daojiao-response",
+      "title": "太上感应篇",
+      "author": "道教劝善书",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/太上感應篇",
+      "role": "延伸",
+      "location": "首段祸福、报应与司过之神",
+      "question": "善恶及后果的记录涉及哪些行为主体？",
+      "test": "分列人的行为、司过者和报应所及对象。",
+      "terms": [
+        "善恶",
+        "报应",
+        "劝善"
+      ],
+      "stage": "source"
+    }
+  ]
+}

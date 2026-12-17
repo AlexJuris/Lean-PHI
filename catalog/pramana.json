@@ -1,0 +1,160 @@
+{
+  "id": "pramana",
+  "name": "佛教因明与量论",
+  "focus": "法称及后续注家论量、论因、论辩与遮诠。",
+  "works": [
+    {
+      "id": "pramana-drop",
+      "title": "正理滴论",
+      "author": "法称",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/dhknyayu.htm",
+      "role": "核心",
+      "location": "第一章，现量",
+      "question": "现量的限定词有几个？",
+      "test": "比对各类现量的示例。",
+      "terms": [
+        "现量",
+        "分别",
+        "错乱"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pramana-reason",
+      "title": "因滴论",
+      "author": "法称",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/dhkhetuu.htm",
+      "role": "核心",
+      "location": "开篇因的三相",
+      "question": "列举因相时用了哪些限制词？",
+      "test": "定位紧接的正例与反例。",
+      "terms": [
+        "因三相",
+        "推理",
+        "周遍"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pramana-verse",
+      "title": "释量论颂",
+      "author": "法称",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/dhkprvku.htm",
+      "role": "核心",
+      "location": "自比量品开篇",
+      "question": "首组颂怎样分类因？",
+      "test": "与自注开头对应编号。",
+      "terms": [
+        "自比量",
+        "正因",
+        "量"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pramana-auto",
+      "title": "释量论自注",
+      "author": "法称",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/dhkpvsvu.htm",
+      "role": "延伸",
+      "location": "自比量品首颂释",
+      "question": "注释先回应什么异议？",
+      "test": "分列引颂与自注的例证。",
+      "terms": [
+        "自注",
+        "关系",
+        "比量"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pramana-relation",
+      "title": "观相属论",
+      "author": "法称，附注",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/bsa063_u.htm",
+      "role": "核心",
+      "location": "开篇论相属",
+      "question": "关系的候选解释按何顺序提出？",
+      "test": "划出反诘的起止处。",
+      "terms": [
+        "相属",
+        "依存",
+        "关系"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pramana-debate",
+      "title": "诤正理论",
+      "author": "法称",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/dhkvadnu.htm",
+      "role": "延伸",
+      "location": "开头，负处的陈述",
+      "question": "立论者和答辩者分别可能怎样失误？",
+      "test": "按角色摘录术语。",
+      "terms": [
+        "论辩",
+        "负处",
+        "证成"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pramana-other",
+      "title": "成他相续论",
+      "author": "法称",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/bsa059_u.htm",
+      "role": "延伸",
+      "location": "他心之推理",
+      "question": "如何从行动谈到他心？",
+      "test": "标出梦中行为的例子及其提出者。",
+      "terms": [
+        "他心",
+        "相续",
+        "行为"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pramana-exclusion",
+      "title": "遮诠成立论",
+      "author": "宝称",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/bsa0551u.htm",
+      "role": "核心",
+      "location": "卷首论语词所指",
+      "question": "语词的肯定和排除如何被发问？",
+      "test": "核对论敌提出的备选项。",
+      "terms": [
+        "遮诠",
+        "语义",
+        "共相"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pramana-moment",
+      "title": "刹那灭成立论",
+      "author": "宝称",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/bsa0552u.htm",
+      "role": "延伸",
+      "location": "开篇的论式",
+      "question": "以什么为所证和理由？",
+      "test": "查明本篇所用论证方向。",
+      "terms": [
+        "刹那灭",
+        "遍充",
+        "存在"
+      ],
+      "stage": "source"
+    }
+  ]
+}

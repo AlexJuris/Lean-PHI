@@ -1,0 +1,194 @@
+{
+  "id": "materialism",
+  "name": "历史唯物主义与辩证唯物主义",
+  "focus": "普列汉诺夫、卢森堡、列宁等人的方法论文献和苏联哲学选读。",
+  "works": [
+    {
+      "id": "materialism-history",
+      "title": "唯物史观",
+      "author": "普列汉诺夫",
+      "edition": "MIA 英文选读 · The Materialist Conception of History",
+      "url": "https://www.marxists.org/archive/plekhanov/1897/history/part1.htm",
+      "role": "核心",
+      "location": "第一部分开篇",
+      "question": "作者怎样介绍争论的对象？",
+      "test": "查明引用的反对意见出自何人。",
+      "terms": [
+        "历史",
+        "环境",
+        "唯物主义"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "materialism-dialectic",
+      "title": "唯物史观·辩证法",
+      "author": "考茨基",
+      "edition": "MIA 英文选读 · The Dialectic",
+      "url": "https://www.marxists.org/archive/kautsky/1927/abstract/mch-abs.htm",
+      "role": "核心",
+      "location": "第五节",
+      "question": "本节提到哪些不同的辩证法用法？",
+      "test": "核对自然和社会实例。",
+      "terms": [
+        "辩证法",
+        "历史",
+        "方法"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "materialism-progress",
+      "title": "马克思主义的停滞和进步",
+      "author": "罗莎·卢森堡",
+      "edition": "MIA 英文选读 · Stagnation & Progress of Marxism",
+      "url": "https://www.marxists.org/archive/luxemburg/1903/misc/stagnation.htm",
+      "role": "核心",
+      "location": "1903年短文",
+      "question": "开篇以哪些学说作比较？",
+      "test": "追踪标题中的两个词各在何处使用。",
+      "terms": [
+        "理论发展",
+        "实践",
+        "继承"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "materialism-matter",
+      "title": "唯物主义和经验批判主义",
+      "author": "列宁",
+      "edition": "MIA 英文选读 · The \"Thing-in-Itself\" and Dialectical Materialism",
+      "url": "https://www.marxists.org/archive/lenin/works/1908/mec/02.htm",
+      "role": "核心",
+      "location": "第二章第一节，自在之物",
+      "question": "谁在引述恩格斯的例子？",
+      "test": "核对原引、转引和作者的反问。",
+      "terms": [
+        "认识",
+        "自在之物",
+        "恩格斯"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "materialism-physics",
+      "title": "唯物主义和经验批判主义·自然科学革命",
+      "author": "列宁",
+      "edition": "MIA 英文选读 · The Recent Revolution in Natural Science",
+      "url": "https://www.marxists.org/archive/lenin/works/1908/mec/05.htm",
+      "role": "延伸",
+      "location": "第五章第一节，近代物理学的危机",
+      "question": "本节列举了哪些科学发现？",
+      "test": "分列原作者说明及哲学评论。",
+      "terms": [
+        "物理学",
+        "危机",
+        "物质"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "materialism-notes",
+      "title": "哲学笔记·辩证法摘要",
+      "author": "列宁",
+      "edition": "MIA 英文选读 · Summary of Dialectics",
+      "url": "https://www.marxists.org/archive/lenin/works/1914/cons-logic/summary.htm",
+      "role": "核心",
+      "location": "辩证法要素清单",
+      "question": "简要表述和条目表各提出哪些项目？",
+      "test": "按原序号核对。",
+      "terms": [
+        "对立",
+        "发展",
+        "要素"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "materialism-journal",
+      "title": "论战斗唯物主义的意义",
+      "author": "列宁",
+      "edition": "MIA 英文选读 · On the Significance of Militant Materialism",
+      "url": "https://www.marxists.org/archive/lenin/works/1922/mar/12.htm",
+      "role": "延伸",
+      "location": "1922年文章关于期刊任务的段落",
+      "question": "作者提出哪些合作对象？",
+      "test": "按人群分列所建议的工作。",
+      "terms": [
+        "唯物主义",
+        "科学",
+        "联盟"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "materialism-culture",
+      "title": "什么是无产阶级文化及其是否可能",
+      "author": "托洛茨基",
+      "edition": "MIA 英文选读 · What is Proletarian Culture?",
+      "url": "https://www.marxists.org/archive/trotsky/1923/art/tia23c.htm",
+      "role": "延伸",
+      "location": "1923年论文",
+      "question": "论述比较哪些历史时期？",
+      "test": "核查各时期与文化形成之间的时间词。",
+      "terms": [
+        "文化",
+        "阶级",
+        "时间"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "materialism-manual",
+      "title": "论辩证唯物主义和历史唯物主义",
+      "author": "斯大林",
+      "edition": "MIA 英文选读 · Dialectical and Historical Materialism",
+      "url": "https://www.marxists.org/reference/archive/stalin/works/1938/09.htm",
+      "role": "延伸",
+      "location": "开篇及方法特征清单",
+      "question": "各部分依次列举了哪些特征？",
+      "test": "逐项标记引用来源。",
+      "terms": [
+        "辩证法",
+        "自然",
+        "社会"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "materialism-logic",
+      "title": "辩证逻辑",
+      "author": "伊里因科夫",
+      "edition": "MIA 英译 · Dialectical Logic, Essay One",
+      "url": "https://www.marxists.org/archive/ilyenkov/works/essays/essay1.htm",
+      "role": "延伸",
+      "location": "第一篇，逻辑的对象",
+      "question": "开篇提出了哪些关于思维的疑问？",
+      "test": "核对论述中的哲学史例。",
+      "terms": [
+        "逻辑",
+        "思维",
+        "对象"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "materialism-method",
+      "title": "当代科学的哲学与方法论",
+      "author": "坂田昌一",
+      "edition": "MIA 英文选读 · Philosophy & Methodology of Present-day Science",
+      "url": "https://www.marxists.org/subject/japan/sakata/ch02.htm",
+      "role": "延伸",
+      "location": "1968年讲演",
+      "question": "讲演怎样提出科学家的方法论问题？",
+      "test": "查明各例子的学科背景。",
+      "terms": [
+        "科学方法",
+        "唯物主义",
+        "自然科学"
+      ],
+      "stage": "source"
+    }
+  ]
+}

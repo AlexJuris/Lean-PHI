@@ -1,0 +1,195 @@
+{
+  "id": "nikaya",
+  "name": "早期佛教与巴利尼柯耶",
+  "focus": "按《长部》《中部》《相应部》《增支部》经号选读说法、譬喻与问答。",
+  "works": [
+    {
+      "id": "nikaya-views",
+      "title": "长部·梵网经",
+      "author": "巴利《长部》",
+      "edition": "SuttaCentral · Sujato 英译，通行经号 DN1",
+      "url": "https://suttacentral.net/dn1/en/sujato",
+      "role": "核心",
+      "location": "DN 1，诸见分类",
+      "question": "如何分列关于过去和未来的见解？",
+      "test": "核查各组小计与总目。",
+      "terms": [
+        "见",
+        "常见",
+        "断见"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nikaya-fruit",
+      "title": "长部·沙门果经",
+      "author": "巴利《长部》",
+      "edition": "SuttaCentral · Sujato 英译，通行经号 DN2",
+      "url": "https://suttacentral.net/dn2/en/sujato",
+      "role": "核心",
+      "location": "DN 2，阿阇世王转述诸师答语",
+      "question": "不同教师怎样回答当下可见的成果？",
+      "test": "区分王的转述与直接问答。",
+      "terms": [
+        "沙门",
+        "六师",
+        "顺世论"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nikaya-origin",
+      "title": "长部·起世因本经",
+      "author": "巴利《长部》",
+      "edition": "SuttaCentral · Sujato 英译，通行经号 DN27",
+      "url": "https://suttacentral.net/dn27/en/sujato",
+      "role": "核心",
+      "location": "DN 27，推举统治者一段",
+      "question": "最初的职分和报偿如何商议？",
+      "test": "标出推举前后各自的发言者。",
+      "terms": [
+        "起源",
+        "种姓",
+        "约定"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nikaya-family",
+      "title": "长部·善生经",
+      "author": "巴利《长部》",
+      "edition": "SuttaCentral · Sujato 英译，通行经号 DN31",
+      "url": "https://suttacentral.net/dn31/en/sujato",
+      "role": "延伸",
+      "location": "DN 31，六方",
+      "question": "六方各代表哪些关系？",
+      "test": "逐对列出双方承担的事项。",
+      "terms": [
+        "家庭",
+        "义务",
+        "互惠"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nikaya-raft",
+      "title": "中部·蛇喻经",
+      "author": "巴利《中部》",
+      "edition": "SuttaCentral · Sujato 英译，通行经号 MN22",
+      "url": "https://suttacentral.net/mn22/en/sujato",
+      "role": "核心",
+      "location": "MN 22，蛇喻与筏喻",
+      "question": "两则譬喻各在回应什么问题？",
+      "test": "定位喻前提醒和喻后说明。",
+      "terms": [
+        "譬喻",
+        "法",
+        "执取"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nikaya-arrows",
+      "title": "中部·小摩罗迦经",
+      "author": "巴利《中部》",
+      "edition": "SuttaCentral · Sujato 英译，通行经号 MN63",
+      "url": "https://suttacentral.net/mn63/en/sujato",
+      "role": "核心",
+      "location": "MN 63，毒箭喻",
+      "question": "中箭者要求先弄清哪些事？",
+      "test": "核对譬喻和未答问题的清单。",
+      "terms": [
+        "无记",
+        "生死",
+        "追问"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nikaya-cause",
+      "title": "中部·小业分别经",
+      "author": "巴利《中部》",
+      "edition": "SuttaCentral · Sujato 英译，通行经号 MN135",
+      "url": "https://suttacentral.net/mn135/en/sujato",
+      "role": "延伸",
+      "location": "MN 135，寿夭等问答",
+      "question": "每组差异如何提出？",
+      "test": "核查成对事例中的条件词。",
+      "terms": [
+        "业",
+        "差异",
+        "果报"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nikaya-middle",
+      "title": "相应部·迦旃延氏经",
+      "author": "巴利《相应部》",
+      "edition": "SuttaCentral · Sujato 英译，通行经号 SN12.15",
+      "url": "https://suttacentral.net/sn12.15/en/sujato",
+      "role": "核心",
+      "location": "SN 12.15",
+      "question": "两端怎样引入？",
+      "test": "对照随后顺逆两组缘起支。",
+      "terms": [
+        "正见",
+        "有无",
+        "缘起"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nikaya-notself",
+      "title": "相应部·无我相经",
+      "author": "巴利《相应部》",
+      "edition": "SuttaCentral · Sujato 英译，通行经号 SN22.59",
+      "url": "https://suttacentral.net/sn22.59/en/sujato",
+      "role": "核心",
+      "location": "SN 22.59，五蕴问答",
+      "question": "关于色的问句如何在其他四蕴中重现？",
+      "test": "逐轮核对问句、答语和结语。",
+      "terms": [
+        "无我",
+        "无常",
+        "五蕴"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nikaya-wheel",
+      "title": "相应部·转法轮经",
+      "author": "巴利《相应部》",
+      "edition": "SuttaCentral · Sujato 英译，通行经号 SN56.11",
+      "url": "https://suttacentral.net/sn56.11/en/sujato",
+      "role": "核心",
+      "location": "SN 56.11，四谛与三转",
+      "question": "每一谛配以什么待作之事？",
+      "test": "把三次陈述按四谛排列。",
+      "terms": [
+        "苦",
+        "集",
+        "灭",
+        "道"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nikaya-trust",
+      "title": "增支部·给羯腊摩人的教诫",
+      "author": "巴利《增支部》",
+      "edition": "SuttaCentral · Sujato 英译，通行经号 AN3.65",
+      "url": "https://suttacentral.net/an3.65/en/sujato",
+      "role": "延伸",
+      "location": "AN 3.65，Kesamuttisutta",
+      "question": "对传闻、推理和自知分别怎样发问？",
+      "test": "核对否定清单之后的问答。",
+      "terms": [
+        "传闻",
+        "依据",
+        "善恶"
+      ],
+      "stage": "source"
+    }
+  ]
+}

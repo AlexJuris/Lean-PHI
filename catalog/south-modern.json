@@ -1,0 +1,146 @@
+{
+  "id": "south-modern",
+  "name": "近现代南亚的宗教、教育与社会改革",
+  "focus": "印度与南亚思想家的宗教讲演、社会改革文本、政治问答和教育论著。",
+  "works": [
+    {
+      "id": "south-modern-unity",
+      "title": "普遍宗教的理想",
+      "author": "辨喜",
+      "edition": "英文维基文库《辨喜全集》第二卷",
+      "url": "https://en.wikisource.org/wiki/The_Complete_Works_of_Swami_Vivekananda/Volume_2/Practical_Vedanta_and_other_lectures/The_Ideal_of_a_Universal_Religion",
+      "role": "核心",
+      "location": "同名讲演，宗教的组成部分",
+      "question": "各宗教中哪些部分被分别讨论？",
+      "test": "逐项列出文中所用事例。",
+      "terms": [
+        "新吠檀多",
+        "普遍性",
+        "宗教"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "south-modern-sadhana",
+      "title": "人生的证悟（Sādhanā）",
+      "author": "泰戈尔",
+      "edition": "Project Gutenberg 英文电子书",
+      "url": "https://www.gutenberg.org/ebooks/6842",
+      "role": "核心",
+      "location": "第一讲，个人与宇宙的关系",
+      "question": "森林与城市分别出现在哪些叙述中？",
+      "test": "核对作者引用的奥义书语句。",
+      "terms": [
+        "个人",
+        "自然",
+        "证悟"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "south-modern-nation",
+      "title": "民族主义",
+      "author": "泰戈尔",
+      "edition": "Project Gutenberg 英文电子书",
+      "url": "https://www.gutenberg.org/ebooks/40766",
+      "role": "核心",
+      "location": "印度的民族主义一讲",
+      "question": "印度的社会问题如何被提出？",
+      "test": "对照论西方与日本的两讲。",
+      "terms": [
+        "社会",
+        "组织",
+        "民族"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "south-modern-rule",
+      "title": "印度自治",
+      "author": "甘地",
+      "edition": "M. K. Gandhi 网站英文 PDF",
+      "url": "https://www.mkgandhi.org/ebks/hind_swaraj.pdf",
+      "role": "核心",
+      "location": "第四、十三、十七章",
+      "question": "读者和编者如何界定自治？",
+      "test": "核对提问中的主语和回答里的例子。",
+      "terms": [
+        "自治",
+        "文明",
+        "非暴力"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "south-modern-caste",
+      "title": "消灭种姓",
+      "author": "安贝德卡尔",
+      "edition": "哥伦比亚大学注释本",
+      "url": "https://ccnmtl.columbia.edu/projects/mmt/ambedkar/web/index.html",
+      "role": "核心",
+      "location": "演说中关于劳动分工的段落",
+      "question": "劳动的划分和劳动者的划分分别如何表述？",
+      "test": "标出被回应的辩护意见。",
+      "terms": [
+        "种姓",
+        "分工",
+        "平等"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "south-modern-iqbal",
+      "title": "伊斯兰宗教思想的重建",
+      "author": "伊克巴尔",
+      "edition": "WorldCat 书目检索，版本待选 · Muhammad Iqbal Reconstruction of Religious Thought in Islam",
+      "url": "https://search.worldcat.org/search?q=Muhammad+Iqbal+Reconstruction+of+Religious+Thought+in+Islam",
+      "role": "核心",
+      "location": "第一讲，知识与宗教经验",
+      "question": "开篇对宗教经验提出了哪些认识问题？",
+      "test": "按讲次核对例子。",
+      "terms": [
+        "伊斯兰",
+        "直觉",
+        "理智"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "south-modern-life",
+      "title": "神圣人生",
+      "author": "室利·阿罗频多",
+      "edition": "WorldCat 书目检索，版本待选 · Sri Aurobindo The Life Divine",
+      "url": "https://search.worldcat.org/search?q=Sri+Aurobindo+The+Life+Divine",
+      "role": "延伸",
+      "location": "第一卷开篇四章",
+      "question": "两种否定分别指向何物？",
+      "test": "逐章核对章名和引文。",
+      "terms": [
+        "意识",
+        "进化",
+        "物质"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "south-modern-women",
+      "title": "高种姓印度妇女",
+      "author": "潘迪塔·拉玛拜",
+      "edition": "WorldCat 书目检索，版本待选 · Pandita Ramabai High Caste Hindu Woman",
+      "url": "https://search.worldcat.org/search?q=Pandita+Ramabai+High+Caste+Hindu+Woman",
+      "role": "延伸",
+      "location": "寡居与教育诸章",
+      "question": "作者引述哪些有关寡居的规范？",
+      "test": "分开引文、观察和教育建议。",
+      "terms": [
+        "性别",
+        "教育",
+        "改革"
+      ],
+      "stage": "source",
+      "access": "search"
+    }
+  ]
+}

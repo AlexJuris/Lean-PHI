@@ -1,0 +1,179 @@
+{
+  "id": "russian",
+  "name": "俄国宗教哲学与白银时代",
+  "focus": "从陀思妥耶夫斯基的小说对话读到索洛维约夫、布尔加科夫、舍斯托夫和别尔嘉耶夫的宗教哲学及其后续著作。",
+  "works": [
+    {
+      "id": "russian-ivan",
+      "title": "卡拉马佐夫兄弟",
+      "author": "陀思妥耶夫斯基",
+      "edition": "Project Gutenberg 英文电子书 № 28054（Garnett 译）",
+      "url": "https://www.gutenberg.org/ebooks/28054",
+      "role": "对读",
+      "location": "第二部第五卷第四章“反叛”与第五章“大法官”",
+      "question": "伊万向阿辽沙提出的苦难问题如何进入随后的寓言？",
+      "test": "分别标注伊万自己的话、故事人物的发言和阿辽沙的反应。",
+      "terms": [
+        "苦难",
+        "自由",
+        "大法官"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "russian-good",
+      "title": "善的辩护",
+      "author": "弗拉基米尔·索洛维约夫",
+      "edition": "Project Gutenberg 英文电子书 № 79715（Duddington 译）",
+      "url": "https://www.gutenberg.org/ebooks/79715",
+      "role": "核心",
+      "location": "第一部第一章，道德生活的原始材料",
+      "question": "羞耻、怜悯与敬畏各指向哪一类对象？",
+      "test": "核对三种感受在后续章节中的展开次序。",
+      "terms": [
+        "道德生活",
+        "羞耻",
+        "怜悯",
+        "敬畏"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "russian-war",
+      "title": "关于战争、进步与世界历史终结的三篇对话",
+      "author": "弗拉基米尔·索洛维约夫",
+      "edition": "维基文库俄文录文",
+      "url": "https://ru.wikisource.org/wiki/Три_разговора_о_войне,_прогрессе_и_конце_всемирной_истории_(Соловьёв)",
+      "role": "核心",
+      "location": "第一篇对话，将军与公爵关于战争的争论",
+      "question": "抵抗暴力的义务在什么事例上受到追问？",
+      "test": "按发言者记录关于保护他人的理由和反驳。",
+      "terms": [
+        "战争",
+        "不抵抗",
+        "恶"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "russian-groundless",
+      "title": "无根据性的颂歌",
+      "author": "列夫·舍斯托夫",
+      "edition": "维基文库俄文录文",
+      "url": "https://ru.wikisource.org/wiki/Апофеоз_беспочвенности_(Шестов)",
+      "role": "核心",
+      "location": "序言第I节，格言体与体系问题",
+      "question": "哲学作品是否必须围绕一个共同观念展开？",
+      "test": "对照作者为格言形式和内容所作的两层说明。",
+      "terms": [
+        "反教条主义",
+        "格言",
+        "体系"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "russian-knowledge",
+      "title": "哲学与认识论",
+      "author": "列夫·舍斯托夫",
+      "edition": "维基文库俄文录文",
+      "url": "https://ru.wikisource.org/wiki/Философия_и_теория_познания_(Шестов)",
+      "role": "核心",
+      "location": "“认识论作为辩护”及“真理与效用”两节",
+      "question": "认识论怎样处理已有科学的正当性？",
+      "test": "核查文中康德的任务与后来的研究任务分别怎样表述。",
+      "terms": [
+        "认识论",
+        "真理",
+        "效用"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "russian-economy",
+      "title": "经济哲学",
+      "author": "谢尔盖·布尔加科夫",
+      "edition": "维基文库俄文录文",
+      "url": "https://ru.wikisource.org/wiki/Философия_хозяйства_(Булгаков)",
+      "role": "核心",
+      "location": "第一章第I至III节，经济主义、生活与科学",
+      "question": "哲学和经济科学各自如何界定经济活动的范围？",
+      "test": "分列现代经济主义、生活和科学三段中的术语。",
+      "terms": [
+        "经济主义",
+        "生活",
+        "科学"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "russian-lecture",
+      "title": "作为哲学类型的伊万·卡拉马佐夫",
+      "author": "谢尔盖·布尔加科夫",
+      "edition": "维基文库俄文录文",
+      "url": "https://ru.wikisource.org/wiki/Иван_Карамазов_как_философский_тип_(Булгаков)",
+      "role": "对读",
+      "location": "1901年公开演讲开篇，酒馆中的谈话",
+      "question": "小说人物的哪一类提问使其成为讲者研究的哲学类型？",
+      "test": "回查《卡拉马佐夫兄弟》相应问答，区分引文和讲者概括。",
+      "terms": [
+        "伊万",
+        "人物类型",
+        "宗教哲学"
+      ],
+      "stage": "source",
+      "book": "作为哲学类型的伊万·卡拉马佐夫"
+    },
+    {
+      "id": "russian-freedom",
+      "title": "自由哲学",
+      "author": "尼古拉·别尔嘉耶夫",
+      "edition": "维基文库俄文录文",
+      "url": "https://ru.wikisource.org/wiki/Философия_свободы_(Бердяев)",
+      "role": "核心",
+      "location": "第一部分第一、二章，哲学与宗教、信仰与知识",
+      "question": "宗教与哲学的界限是否等同于信仰与知识的界限？",
+      "test": "逐章记录两组概念的适用范围。",
+      "terms": [
+        "自由",
+        "信仰",
+        "知识"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "russian-creation",
+      "title": "创造的意义",
+      "author": "尼古拉·别尔嘉耶夫",
+      "edition": "维基文库俄文录文",
+      "url": "https://ru.wikisource.org/wiki/Смысл_творчества_(Бердяев)",
+      "role": "核心",
+      "location": "第一章与第六章，哲学的创造活动及其自由",
+      "question": "创造所要求的自由怎样联系个体和普遍性？",
+      "test": "查找作者谈论个体主义与普遍主义的原词。",
+      "terms": [
+        "创造",
+        "自由",
+        "个体"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "russian-idea",
+      "title": "俄罗斯思想",
+      "author": "尼古拉·别尔嘉耶夫",
+      "edition": "维基文库俄文录文",
+      "url": "https://ru.wikisource.org/wiki/Русская_идея_(Бердяев)",
+      "role": "延伸",
+      "location": "第二章，俄国与欧洲的历史哲学问题",
+      "question": "斯拉夫派与西欧派如何选择历史比较对象？",
+      "test": "按作者引述的人名和论题区分两派及其内部差异。",
+      "terms": [
+        "历史哲学",
+        "斯拉夫派",
+        "西欧派"
+      ],
+      "stage": "source"
+    }
+  ]
+}

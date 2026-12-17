@@ -1,0 +1,245 @@
+{
+  "id": "lumieres",
+  "name": "法国启蒙、百科全书派与唯物论",
+  "focus": "沿法律与政体、宗教宽容、知识分类、感官和物质等线索，选读孟德斯鸠、伏尔泰、狄德罗等。",
+  "works": [
+    {
+      "id": "lumieres-laws",
+      "title": "论法的精神",
+      "author": "孟德斯鸠",
+      "edition": "维基文库法文版，多版本目录",
+      "url": "https://fr.wikisource.org/wiki/De_l’esprit_des_lois",
+      "role": "核心",
+      "location": "第十一卷第六章，英格兰政制",
+      "question": "哪些权力交给同一人会危及政治自由？",
+      "test": "按立法、执行与审判列出不同合并情形。",
+      "terms": [
+        "分权",
+        "政体",
+        "政治自由"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "lumieres-letters",
+      "title": "波斯人信札",
+      "author": "孟德斯鸠",
+      "edition": "Project Gutenberg 法文电子书 № 30268",
+      "url": "https://www.gutenberg.org/ebooks/30268",
+      "role": "延伸",
+      "location": "第一册，第11–14封信，穴居人故事",
+      "question": "风俗与政制的变化怎样在故事中衔接？",
+      "test": "逐封记录合作规则和选王请求。",
+      "terms": [
+        "风俗",
+        "德性",
+        "政制"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "lumieres-england",
+      "title": "哲学通信",
+      "author": "伏尔泰",
+      "edition": "Project Gutenberg 英文电子书 № 2445",
+      "url": "https://www.gutenberg.org/ebooks/2445",
+      "role": "核心",
+      "location": "第十三封信，论洛克",
+      "question": "伏尔泰怎样区分灵魂学说和对心灵活动的研究？",
+      "test": "核查假设物质思维一段中两方的用词。",
+      "terms": [
+        "洛克",
+        "物质",
+        "灵魂"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "lumieres-tolerance",
+      "title": "论宽容",
+      "author": "伏尔泰",
+      "edition": "Project Gutenberg 法文电子书 № 42131",
+      "url": "https://www.gutenberg.org/ebooks/42131",
+      "role": "核心",
+      "location": "第一章，卡拉斯案，接读第六章",
+      "question": "宽容问题如何从案件叙述进入自然法讨论？",
+      "test": "分列证词、流言及作者诉诸的一般规则。",
+      "terms": [
+        "卡拉斯案",
+        "宽容",
+        "自然法"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "lumieres-candide",
+      "title": "老实人",
+      "author": "伏尔泰",
+      "edition": "Project Gutenberg 法文电子书 № 4650",
+      "url": "https://www.gutenberg.org/ebooks/4650",
+      "role": "对读",
+      "location": "第五至六章，里斯本地震与宗教裁判",
+      "question": "灾难之后，人物提出了哪些原因和补救办法？",
+      "test": "把潘格洛斯的言辞与叙述者的记录分开。",
+      "terms": [
+        "乐观主义",
+        "神义论",
+        "地震"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "lumieres-encyclopedia",
+      "title": "百科全书·序论",
+      "author": "达朗贝尔",
+      "edition": "维基文库法文版，1751年",
+      "url": "https://fr.wikisource.org/wiki/Discours_préliminaire_de_l’Encyclopédie",
+      "role": "核心",
+      "location": "开篇，知识来源与知识体系的安排",
+      "question": "知识获得次序和百科全书的分类次序为何需要分别交代？",
+      "test": "对照知识树中记忆、理性和想象的分支。",
+      "terms": [
+        "百科全书",
+        "知识分类",
+        "理性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "lumieres-blind",
+      "title": "关于盲人的信",
+      "author": "狄德罗",
+      "edition": "维基文库法文版，Garnier 1875年",
+      "url": "https://fr.wikisource.org/wiki/Lettre_sur_les_aveugles_à_l’usage_de_ceux_qui_voient",
+      "role": "核心",
+      "location": "桑德森的几何研究与临终谈话",
+      "question": "盲人能借助什么材料把握几何关系？",
+      "test": "核对触觉教具的描述与对话中的类比。",
+      "terms": [
+        "盲人",
+        "触觉",
+        "几何"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "lumieres-dream",
+      "title": "达朗贝尔的梦",
+      "author": "狄德罗",
+      "edition": "维基文库法文版，Garnier 1875年",
+      "url": "https://fr.wikisource.org/wiki/Le_Rêve_de_d’Alembert",
+      "role": "核心",
+      "location": "莱斯皮纳斯与博尔德关于蜂群的问答",
+      "question": "聚集的个体在何种条件下被看作一个生命体？",
+      "test": "逐项核对蜂群彼此接触与连成整体的比喻。",
+      "terms": [
+        "生命",
+        "连续性",
+        "个体"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "lumieres-tahiti",
+      "title": "布干维尔航行记补篇",
+      "author": "狄德罗",
+      "edition": "维基文库法文版，Garnier 1875年",
+      "url": "https://fr.wikisource.org/wiki/Supplément_au_voyage_de_Bougainville",
+      "role": "延伸",
+      "location": "第二部分，塔希提老人告别辞",
+      "question": "老人依据何种理由质疑来访者的占有要求？",
+      "test": "记录土地归属、刻字与交换位置的叙述。",
+      "terms": [
+        "殖民",
+        "占有",
+        "自然法"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "lumieres-sensation",
+      "title": "感觉论",
+      "author": "孔狄亚克",
+      "edition": "维基文库法文版，1754年",
+      "url": "https://fr.wikisource.org/wiki/Traité_des_sensations",
+      "role": "核心",
+      "location": "第一部分第一至二章，仅有嗅觉的雕像",
+      "question": "只能闻到气味的雕像怎样获得比较能力？",
+      "test": "分别追踪眼前气味与记忆中气味的作用。",
+      "terms": [
+        "雕像",
+        "感觉论",
+        "比较"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "lumieres-machine",
+      "title": "人是机器",
+      "author": "拉美特利",
+      "edition": "Project Gutenberg 英文电子书 № 52090（Bussey 译）",
+      "url": "https://www.gutenberg.org/ebooks/52090",
+      "role": "核心",
+      "location": "正文，身体状态与心灵变化诸例",
+      "question": "饮食和睡眠的变化在心身论证中充当什么证据？",
+      "test": "分开记录生理观察和机器类比。",
+      "terms": [
+        "机械论",
+        "心身",
+        "身体"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "lumieres-interest",
+      "title": "论精神",
+      "author": "爱尔维修",
+      "edition": "维基文库法文版，Didot 1795年",
+      "url": "https://fr.wikisource.org/wiki/De_l’Esprit",
+      "role": "延伸",
+      "location": "第二篇，个人利益与公众评价",
+      "question": "私人和公众评价同一行为时各参照谁的利益？",
+      "test": "对照亲友与不相识者作判断的例子。",
+      "terms": [
+        "利益",
+        "评价",
+        "德行"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "lumieres-nature",
+      "title": "自然体系",
+      "author": "霍尔巴赫",
+      "edition": "Project Gutenberg 英文电子书 № 8909",
+      "url": "https://www.gutenberg.org/ebooks/8909",
+      "role": "核心",
+      "location": "第一卷第十一章，人的自由",
+      "question": "行动者对动机的认识会改变行动的必然性吗？",
+      "test": "核对口渴者知道水有危险前后的选择。",
+      "terms": [
+        "唯物论",
+        "自由意志",
+        "必然"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "lumieres-progress",
+      "title": "人类精神进步史表纲要",
+      "author": "孔多塞",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/condorcet1795.pdf",
+      "role": "延伸",
+      "location": "第十时期，未来的进步",
+      "question": "作者把哪些未来变化列作有待实现的平等？",
+      "test": "将各民族之间与一国内部的差距分录。",
+      "terms": [
+        "进步",
+        "平等",
+        "教育"
+      ],
+      "stage": "source"
+    }
+  ]
+}

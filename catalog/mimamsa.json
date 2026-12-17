@@ -1,0 +1,126 @@
+{
+  "id": "mimamsa",
+  "name": "弥曼差派与梵语语言哲学",
+  "focus": "吠陀诠释、语言规则、词句与意义。",
+  "works": [
+    {
+      "id": "mimamsa-injunction",
+      "title": "弥曼差经",
+      "author": "阇弥尼",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/mimamsa/jaimsutu.htm",
+      "role": "核心",
+      "location": "1.1.1–5",
+      "question": "对法的追问如何转入语词问题？",
+      "test": "逐条标注定义与理由。",
+      "terms": [
+        "法",
+        "命令",
+        "词义"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "mimamsa-comment",
+      "title": "沙跋罗疏",
+      "author": "沙跋罗",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/mimamsa/sabbha1u.htm",
+      "role": "核心",
+      "location": "第一章第一节前五经注",
+      "question": "疏中怎样举例说明感知的范围？",
+      "test": "核对引经、举例和反诘。",
+      "terms": [
+        "吠陀",
+        "证言",
+        "感知"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "mimamsa-verse",
+      "title": "弥曼差颂评",
+      "author": "鸠摩利罗",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/mimamsa/mimslovu.htm",
+      "role": "延伸",
+      "location": "所存5.4起的评颂及随附注释（中有缺文）",
+      "question": "所存评颂如何标记被解释的经句？",
+      "test": "区分鸠摩利罗颂和后人注文。",
+      "terms": [
+        "经义",
+        "权威",
+        "注疏"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "mimamsa-grammar",
+      "title": "八章书",
+      "author": "波你尼",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/1_gram/panini_u.htm",
+      "role": "核心",
+      "location": "1.1 开头的术语规则",
+      "question": "哪些规则在规定名称？",
+      "test": "按规则号记录名称及所指音类。",
+      "terms": [
+        "语法",
+        "定义",
+        "规则"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "mimamsa-speech",
+      "title": "句义论",
+      "author": "伐致呵利",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/1_gram/vakyp1pu.htm",
+      "role": "核心",
+      "location": "第一篇开篇与第二篇句定义",
+      "question": "第二篇开头列出几种句的定义？",
+      "test": "核对各定义的完整边界。",
+      "terms": [
+        "语词",
+        "句子",
+        "声常论"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "mimamsa-art",
+      "title": "舞论",
+      "author": "传统归于婆罗多",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/5_poetry/1_natya/bharnatu.htm",
+      "role": "对读",
+      "location": "第六章，味论",
+      "question": "味的生成涉及哪些项目？",
+      "test": "列出公式中的术语及相邻例子。",
+      "terms": [
+        "味",
+        "情",
+        "审美"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "mimamsa-poetry",
+      "title": "韵光及眼注",
+      "author": "欢增，阿毗那婆笈多注",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/5_poetry/1_alam/andhvc1u.htm",
+      "role": "对读",
+      "location": "第一照开头",
+      "question": "开头列举哪些对韵的异说？",
+      "test": "将本颂、释文与眼注分列。",
+      "terms": [
+        "暗示",
+        "诗学",
+        "韵"
+      ],
+      "stage": "source"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "id": "reformation",
+  "name": "宗教改革与特伦托会议",
+  "focus": "选读路德、加尔文、信纲及会议法令中关于意志、行动和世俗秩序的段落。",
+  "works": [
+    {
+      "id": "reformation-theses",
+      "title": "九十五条论纲",
+      "author": "马丁·路德",
+      "edition": "Project Gutenberg #274，英译",
+      "url": "https://www.gutenberg.org/cache/epub/274/pg274-images.html",
+      "role": "核心",
+      "location": "第 1–7、41–46 条，悔改、赦免与施济",
+      "question": "对悔改与购买赎罪券分别提出什么要求？",
+      "test": "对照向贫者施济与购买赎罪券的条目。",
+      "terms": [
+        "悔改",
+        "赦免",
+        "行为"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "reformation-liberty",
+      "title": "论基督徒的自由",
+      "author": "马丁·路德",
+      "edition": "Project Gutenberg #1911，英译",
+      "url": "https://www.gutenberg.org/cache/epub/1911/pg1911-images.html",
+      "role": "核心",
+      "location": "正文起首，自由者与仆人的两项表述",
+      "question": "两个看似相反的称谓各指向什么关系？",
+      "test": "对读起首命题和随后内在与外在之人的段落。",
+      "terms": [
+        "自由",
+        "服务",
+        "信仰"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "reformation-galatians",
+      "title": "加拉太书注释",
+      "author": "马丁·路德",
+      "edition": "Project Gutenberg #1549，英译",
+      "url": "https://www.gutenberg.org/cache/epub/1549/pg1549-images.html",
+      "role": "延伸",
+      "location": "第 2 章第 16 节注释，律法的行为与信",
+      "question": "注释如何解释行为在称义问题中的位置？",
+      "test": "将经文和路德的逐句说明分开摘录。",
+      "terms": [
+        "律法",
+        "信",
+        "称义"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "reformation-augsburg",
+      "title": "奥格斯堡信纲",
+      "author": "梅兰希通起草，路德宗诸代表提交",
+      "edition": "Book of Concord，《奥格斯堡信纲》英译",
+      "url": "https://bookofconcord.org/augsburg-confession/",
+      "role": "核心",
+      "location": "第 XVIII 条，自由意志",
+      "question": "人在何种事务中有选择能力？",
+      "test": "区分日常事务的例举与关于属灵事务的断言。",
+      "terms": [
+        "自由意志",
+        "选择",
+        "正义"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "reformation-calvin",
+      "title": "基督教要义·认识",
+      "author": "加尔文",
+      "edition": "Project Gutenberg #45001，英译",
+      "url": "https://www.gutenberg.org/cache/epub/45001/pg45001-images.html",
+      "role": "核心",
+      "location": "卷一第 1–3 章，认识上帝与认识自己",
+      "question": "两种认识谁先谁后的问题如何提出？",
+      "test": "核对作者谈贫乏、骄傲与比较的例子。",
+      "terms": [
+        "自知",
+        "上帝",
+        "知识"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "reformation-government",
+      "title": "基督教要义·世俗治理",
+      "author": "加尔文",
+      "edition": "Project Gutenberg #64392，英译",
+      "url": "https://www.gutenberg.org/cache/epub/64392/pg64392-images.html",
+      "role": "延伸",
+      "location": "卷四第 20 章，世俗治理的职能",
+      "question": "治权、法律和人民分别在何处进入讨论？",
+      "test": "按讨论次序列出三者及其相互要求。",
+      "terms": [
+        "政权",
+        "法律",
+        "服从"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "reformation-belgic",
+      "title": "比利时信条",
+      "author": "归正宗信条，居伊·德·布雷起草",
+      "edition": "福坦莫大学 Internet History Sourcebooks 英译",
+      "url": "https://sourcebooks.fordham.edu/mod/1562belgicconfession.asp",
+      "role": "延伸",
+      "location": "第 2–7 条，认识的途径与经文权威",
+      "question": "从受造物和从经文认识时各能知道什么？",
+      "test": "对读第 2 条的两种途径与第 7 条的充分性用语。",
+      "terms": [
+        "自然",
+        "启示",
+        "经文"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "reformation-trent",
+      "title": "特伦托会议称义法令",
+      "author": "特伦托会议",
+      "edition": "汉诺威学院，特伦托会议第六次会议英译",
+      "url": "https://history.hanover.edu/texts/trent/ct06.html",
+      "role": "对读",
+      "location": "第六次会议，第 5–8 章及第 4 条教规",
+      "question": "恩典、意志与同意怎样在称义准备中被提及？",
+      "test": "将法令的正面说明与教规所列遭否定的说法配对。",
+      "terms": [
+        "恩典",
+        "自由意志",
+        "称义"
+      ],
+      "stage": "source"
+    }
+  ]
+}

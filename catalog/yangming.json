@@ -1,0 +1,204 @@
+{
+  "id": "yangming",
+  "name": "陆王心学与明代诸家",
+  "focus": "从陆九渊书信读到王守仁讲学、泰州学派、李贽及王廷相。",
+  "works": [
+    {
+      "id": "yangming-lu",
+      "title": "象山集·与邵叔谊",
+      "author": "陆九渊",
+      "edition": "中文维基文库《四库全书》本",
+      "url": "https://zh.wikisource.org/wiki/象山集_%28四庫全書本%29/卷01",
+      "role": "核心",
+      "location": "卷一首札，非由外铄与先立乎其大者段",
+      "question": "反复出现的此字各承接哪一句话？",
+      "test": "逐次定位思、立、积与知所指向的对象。",
+      "terms": [
+        "本心",
+        "外铄",
+        "陆九渊"
+      ],
+      "stage": "source",
+      "book": "象山集"
+    },
+    {
+      "id": "yangming-wuji",
+      "title": "象山集·与陶赞仲",
+      "author": "陆九渊",
+      "edition": "中文维基文库《四库全书》本",
+      "url": "https://zh.wikisource.org/wiki/象山集_%28四庫全書本%29/卷02",
+      "role": "对读",
+      "location": "卷二，与陶赞仲书论太极图说段",
+      "question": "无极一词的争议援引哪些典籍作依据？",
+      "test": "对照书信所引《通书》《易大传》与《太极图说》首句。",
+      "terms": [
+        "无极",
+        "太极",
+        "朱陆之辩"
+      ],
+      "stage": "source",
+      "book": "象山集"
+    },
+    {
+      "id": "yangming-unity",
+      "title": "传习录·徐爱录",
+      "author": "王守仁讲，徐爱记",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/傳習錄/卷上",
+      "role": "核心",
+      "location": "卷上第五条，徐爱问知行合一",
+      "question": "知道应孝与实际行孝的差别如何被追问？",
+      "test": "对照孝弟、好色与恶臭三组用例。",
+      "terms": [
+        "知行合一",
+        "孝弟",
+        "真知"
+      ],
+      "stage": "source",
+      "book": "传习录"
+    },
+    {
+      "id": "yangming-letter",
+      "title": "传习录·答顾东桥书",
+      "author": "王守仁",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/傳習錄/卷中",
+      "role": "核心",
+      "location": "卷中，来书问知行并进与工夫次第处",
+      "question": "并进与先后在来信和答书中各如何表述？",
+      "test": "将来书和答语各自引用的《中庸》语句分列。",
+      "terms": [
+        "工夫",
+        "次第",
+        "知行"
+      ],
+      "stage": "source",
+      "book": "传习录"
+    },
+    {
+      "id": "yangming-flower",
+      "title": "传习录·山中花树",
+      "author": "王守仁及门人",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/傳習錄/卷下",
+      "role": "核心",
+      "location": "卷下，游南镇时一友指岩中花树段",
+      "question": "未看花与来看花时，问答双方分别描述什么？",
+      "test": "区分友人所说自开自落与回答中的颜色。",
+      "terms": [
+        "心外无物",
+        "花树",
+        "知觉"
+      ],
+      "stage": "source",
+      "book": "传习录"
+    },
+    {
+      "id": "yangming-four",
+      "title": "传习录·天泉问答",
+      "author": "王守仁及门人",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/傳習錄/卷下",
+      "role": "核心",
+      "location": "卷下，汝中与德洪举无善无恶四句段",
+      "question": "两位门人在哪一项修学要求上出现分歧？",
+      "test": "按汝中、德洪、先生分列对四句的说明。",
+      "terms": [
+        "四句教",
+        "良知",
+        "天泉证道"
+      ],
+      "stage": "source",
+      "book": "传习录"
+    },
+    {
+      "id": "yangming-great",
+      "title": "大学问",
+      "author": "王守仁",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/大學問",
+      "role": "核心",
+      "location": "首问大人之学与万物一体段",
+      "question": "文中用哪些对象说明一体之仁？",
+      "test": "依孺子、鸟兽、草木和瓦石逐例核对反应。",
+      "terms": [
+        "万物一体",
+        "良知",
+        "明明德"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "yangming-taizhou",
+      "title": "明儒学案·泰州学案一",
+      "author": "黄宗羲辑录王艮言行",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/明儒學案/泰州學案一",
+      "role": "对读",
+      "location": "卷三十二，王艮条中淮南格物与修身立本段",
+      "question": "身与天下国家分别如何进入本末之辨？",
+      "test": "标出传记、所引语录和编者评语的界线。",
+      "terms": [
+        "泰州学派",
+        "王艮",
+        "淮南格物"
+      ],
+      "stage": "source",
+      "book": "明儒学案"
+    },
+    {
+      "id": "yangming-heart",
+      "title": "焚书·童心说",
+      "author": "李贽",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/焚書/卷3",
+      "role": "核心",
+      "location": "卷三杂述，释童心及闻见道理段",
+      "question": "童心何时可能受到外来闻见影响？",
+      "test": "依篇中成长次序核录闻见、道理和名声。",
+      "terms": [
+        "童心",
+        "真心",
+        "闻见"
+      ],
+      "stage": "source",
+      "book": "焚书"
+    },
+    {
+      "id": "yangming-daily",
+      "title": "焚书·答邓石阳",
+      "author": "李贽",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/焚書/卷1",
+      "role": "延伸",
+      "location": "卷一书答，穿衣吃饭段",
+      "question": "日常衣食和人伦物理在答语中如何联系？",
+      "test": "逐项标出衣食例及后文所说的同类事务。",
+      "terms": [
+        "人伦",
+        "日用",
+        "衣食"
+      ],
+      "stage": "source",
+      "book": "焚书"
+    },
+    {
+      "id": "yangming-matter",
+      "title": "慎言·道体篇",
+      "author": "王廷相",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/慎言",
+      "role": "对读",
+      "location": "道体篇首，元气及虚气段",
+      "question": "说有虚的位置能否同时不谈气？",
+      "test": "对照虚不离气及气不离虚的语序。",
+      "terms": [
+        "气学",
+        "元气",
+        "虚"
+      ],
+      "stage": "source",
+      "book": "慎言"
+    }
+  ]
+}

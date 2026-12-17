@@ -1,0 +1,211 @@
+{
+  "id": "aquinas",
+  "name": "托马斯·阿奎那与托马斯主义",
+  "focus": "从存在、本质与自然原理读到理智、真理、自然法和政治共同体。",
+  "works": [
+    {
+      "id": "aquinas-being",
+      "title": "论存在者与本质",
+      "author": "托马斯·阿奎那",
+      "edition": "Isidore 阿奎那文集，英译本",
+      "url": "https://isidore.co/aquinas/DeEnte&Essentia.htm",
+      "role": "核心",
+      "location": "开篇与论复合实体的段落，人与人性",
+      "question": "本质如何与属、种和种差相联系？",
+      "test": "逐处核对人、人性和这一个人的表述。",
+      "terms": [
+        "本质",
+        "存在",
+        "个体化"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "aquinas-nature",
+      "title": "论自然原理",
+      "author": "托马斯·阿奎那",
+      "edition": "Isidore 阿奎那文集，英译本",
+      "url": "https://isidore.co/aquinas/DePrincNaturae.htm",
+      "role": "核心",
+      "location": "开篇，潜能、现实与生成的要素",
+      "question": "生成所需的各项原理如何列举？",
+      "test": "对照铜与雕像的例子，分别注明质料和缺失。",
+      "terms": [
+        "生成",
+        "潜能",
+        "缺失"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "aquinas-truth",
+      "title": "论真理",
+      "author": "托马斯·阿奎那",
+      "edition": "Isidore 阿奎那文集，英译本",
+      "url": "https://isidore.co/aquinas/QDdeVer1.htm",
+      "role": "核心",
+      "location": "第 1 问第 1 条，何谓真理",
+      "question": "真与存在者的关系有哪几种说法？",
+      "test": "区分异议、反证、正文答复及逐条回应。",
+      "terms": [
+        "真理",
+        "符合",
+        "存在者"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "aquinas-gentiles",
+      "title": "反异教大全",
+      "author": "托马斯·阿奎那",
+      "edition": "Isidore 阿奎那文集，英译本",
+      "url": "https://isidore.co/aquinas/ContraGentiles1.htm",
+      "role": "核心",
+      "location": "卷一第 3–9 章，论述神圣真理的方法",
+      "question": "按理性可及范围如何选择论证方式？",
+      "test": "核对讨论者共享或不共享权威时采用的材料。",
+      "terms": [
+        "理性",
+        "信仰",
+        "方法"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "aquinas-unity",
+      "title": "论理智的单一性以驳阿威罗伊派",
+      "author": "托马斯·阿奎那",
+      "edition": "Isidore 阿奎那文集，英译本",
+      "url": "https://isidore.co/aquinas/DeUnitateIntellectus.htm",
+      "role": "核心",
+      "location": "涉及“这个人在思考”的答辩段",
+      "question": "具体个人与可能理智的关系如何说明？",
+      "test": "逐项标出人的活动与所用工具的类比。",
+      "terms": [
+        "理智",
+        "个体",
+        "阿威罗伊派"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "aquinas-eternity",
+      "title": "论世界的永恒性",
+      "author": "托马斯·阿奎那",
+      "edition": "Isidore 阿奎那文集，英译本",
+      "url": "https://isidore.co/aquinas/DeEternitateMundi.htm",
+      "role": "延伸",
+      "location": "开篇设问及原因是否必须先于结果的段落",
+      "question": "有原因与有时间开端是否同时被要求？",
+      "test": "对照即时产生结果和历时变化的两种情形。",
+      "terms": [
+        "创造",
+        "永恒",
+        "时间"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "aquinas-king",
+      "title": "论君主政治",
+      "author": "托马斯·阿奎那",
+      "edition": "Isidore 阿奎那文集，英译本",
+      "url": "https://isidore.co/aquinas/DeRegno.htm",
+      "role": "延伸",
+      "location": "第一卷第 1–3 章，群体的治理和共同利益",
+      "question": "按统治人数与按统治目的分别如何分类？",
+      "test": "把一人、少数与多数的正反情形排成表。",
+      "terms": [
+        "共同善",
+        "政体",
+        "统治"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "aquinas-ways",
+      "title": "神学大全·五路",
+      "author": "托马斯·阿奎那",
+      "edition": "Project Gutenberg #17611，英译",
+      "url": "https://www.gutenberg.org/cache/epub/17611/pg17611-images.html",
+      "role": "核心",
+      "location": "第一集第 2 问第 3 条，存在问题",
+      "question": "五条道路各从哪类经验陈述出发？",
+      "test": "将运动、动力因、可能性、程度和秩序各段的首句对照。",
+      "terms": [
+        "上帝存在",
+        "因果",
+        "秩序"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "aquinas-analogy",
+      "title": "神学大全·神名",
+      "author": "托马斯·阿奎那",
+      "edition": "Project Gutenberg #17611，英译",
+      "url": "https://www.gutenberg.org/cache/epub/17611/pg17611-images.html",
+      "role": "延伸",
+      "location": "第一集第 13 问第 5 条，名称的用法",
+      "question": "同名、异义与类比如何区分？",
+      "test": "核对健康一词用于动物、食物或其他对象时的关系。",
+      "terms": [
+        "类比",
+        "命名",
+        "述谓"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "aquinas-law",
+      "title": "神学大全·法律",
+      "author": "托马斯·阿奎那",
+      "edition": "Project Gutenberg #17897，英译",
+      "url": "https://www.gutenberg.org/cache/epub/17897/pg17897-images.html",
+      "role": "核心",
+      "location": "第一集之二第 90 问第 1–4 条，法律的构成",
+      "question": "四条讨论分别给法律的定义加入什么条件？",
+      "test": "标出理性、共同善、立法者与公布的论述位置。",
+      "terms": [
+        "法律",
+        "公布",
+        "共同善"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "aquinas-natural",
+      "title": "神学大全·自然法",
+      "author": "托马斯·阿奎那",
+      "edition": "Project Gutenberg #17897，英译",
+      "url": "https://www.gutenberg.org/cache/epub/17897/pg17897-images.html",
+      "role": "延伸",
+      "location": "第一集之二第 94 问第 2、4 条，诫命与普遍性",
+      "question": "一般原则和个别适用如何分别讨论？",
+      "test": "核对归还寄存物的例子及其例外条件。",
+      "terms": [
+        "自然法",
+        "诫命",
+        "例外"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "aquinas-defense",
+      "title": "神学大全·自卫",
+      "author": "托马斯·阿奎那",
+      "edition": "Project Gutenberg #18755，英译",
+      "url": "https://www.gutenberg.org/cache/epub/18755/pg18755-images.html",
+      "role": "延伸",
+      "location": "第二集之二第 64 问第 7 条，防卫行为的效果",
+      "question": "同一行为的两种效果如何与意向相关？",
+      "test": "分列正文所述的意向、手段与行为者身份。",
+      "terms": [
+        "行动",
+        "意向",
+        "双重效果"
+      ],
+      "stage": "source"
+    }
+  ]
+}

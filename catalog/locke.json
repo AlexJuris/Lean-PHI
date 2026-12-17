@@ -1,0 +1,177 @@
+{
+  "id": "locke",
+  "name": "洛克与经验论",
+  "focus": "选读观念的来源、性质与语言、人格同一、概率，以及财产、政治同意和宗教宽容。",
+  "works": [
+    {
+      "id": "locke-innate",
+      "title": "人类理解论·天赋原则",
+      "author": "约翰·洛克",
+      "edition": "Project Gutenberg 英文电子书 № 10615",
+      "url": "https://www.gutenberg.org/ebooks/10615",
+      "role": "核心",
+      "location": "第一卷第二章，普遍同意",
+      "question": "普遍同意能否证明原则天赋？",
+      "test": "核查儿童是否实际理解相关命题的段落。",
+      "terms": [
+        "天赋观念",
+        "同意",
+        "原则"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "locke-ideas",
+      "title": "人类理解论·观念来源",
+      "author": "约翰·洛克",
+      "edition": "Project Gutenberg 英文电子书 № 10615",
+      "url": "https://www.gutenberg.org/ebooks/10615",
+      "role": "核心",
+      "location": "第二卷第一章，感觉与反省",
+      "question": "人怎样取得关于心灵活动的观念？",
+      "test": "分开记录看见颜色和注意自己正在思考的例子。",
+      "terms": [
+        "白板",
+        "感觉",
+        "反省"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "locke-qualities",
+      "title": "人类理解论·两类性质",
+      "author": "约翰·洛克",
+      "edition": "Project Gutenberg 英文电子书 № 10615",
+      "url": "https://www.gutenberg.org/ebooks/10615",
+      "role": "核心",
+      "location": "第二卷第八章，火、雪球与温水",
+      "question": "同一对象引起相反感受时怎样描述对象的性质？",
+      "test": "核对两只手放进同一盆水之前的条件。",
+      "terms": [
+        "第一性质",
+        "第二性质",
+        "能力"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "locke-person",
+      "title": "人类理解论·同一与差异",
+      "author": "约翰·洛克",
+      "edition": "Project Gutenberg 英文电子书 № 10615",
+      "url": "https://www.gutenberg.org/ebooks/10615",
+      "role": "核心",
+      "location": "第二卷第二十七章，王子与鞋匠",
+      "question": "人格同一需要身体连续吗？",
+      "test": "分别追踪王子的意识和鞋匠的身体。",
+      "terms": [
+        "人格同一",
+        "意识",
+        "责任"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "locke-language",
+      "title": "人类理解论·种名",
+      "author": "约翰·洛克",
+      "edition": "Project Gutenberg 英文电子书 № 10616",
+      "url": "https://www.gutenberg.org/ebooks/10616",
+      "role": "延伸",
+      "location": "第三卷第六章，实体名称",
+      "question": "人用什么标准决定一块材料是不是金子？",
+      "test": "列出金的名义本质与实在本质各项描述。",
+      "terms": [
+        "名义本质",
+        "实在本质",
+        "种类"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "locke-probability",
+      "title": "人类理解论·概率",
+      "author": "约翰·洛克",
+      "edition": "Project Gutenberg 英文电子书 № 10616",
+      "url": "https://www.gutenberg.org/ebooks/10616",
+      "role": "延伸",
+      "location": "第四卷第十五至十六章，概率和赞同程度",
+      "question": "见证者人数与可信程度各起什么作用？",
+      "test": "按有无相反经验区分两组证言。",
+      "terms": [
+        "概率",
+        "证言",
+        "赞同"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "locke-conduct",
+      "title": "论理解力的指导",
+      "author": "约翰·洛克",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/locke1706.pdf",
+      "role": "延伸",
+      "location": "第3–4节，推理与练习",
+      "question": "判断失误与训练不足有哪些联系？",
+      "test": "核查拒绝自行推理和只听一方意见两个情形。",
+      "terms": [
+        "理解力",
+        "推理",
+        "习惯"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "locke-property",
+      "title": "政府论·财产权",
+      "author": "约翰·洛克",
+      "edition": "Project Gutenberg 英文电子书 № 7370",
+      "url": "https://www.gutenberg.org/ebooks/7370",
+      "role": "核心",
+      "location": "下篇第五章第25–37节，劳动与占有",
+      "question": "个人劳动取得共有物时受到哪些限制？",
+      "test": "逐项核对拾取橡实、储存和腐坏的例子。",
+      "terms": [
+        "劳动",
+        "财产权",
+        "共有"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "locke-consent",
+      "title": "政府论·同意",
+      "author": "约翰·洛克",
+      "edition": "Project Gutenberg 英文电子书 № 7370",
+      "url": "https://www.gutenberg.org/ebooks/7370",
+      "role": "核心",
+      "location": "下篇第八章第119–122节，默示同意",
+      "question": "在一国境内暂住是否意味着永久加入政治共同体？",
+      "test": "比较使用道路、拥有土地和明确承诺三项。",
+      "terms": [
+        "默示同意",
+        "成员资格",
+        "服从"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "locke-toleration",
+      "title": "论宗教宽容",
+      "author": "约翰·洛克",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/locke1689b.pdf",
+      "role": "延伸",
+      "location": "开篇定义国家与教会处，接读末段例外",
+      "question": "哪些事务可诉诸公权力强制？",
+      "test": "分别登记宗教信念、公共行为和财产权的归属。",
+      "terms": [
+        "宽容",
+        "教会",
+        "国家"
+      ],
+      "stage": "source"
+    }
+  ]
+}

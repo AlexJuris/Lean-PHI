@@ -2,7 +2,7 @@
 
 [中文](README.md) · [Open problems](https://github.com/rravvenu-bot/Lean-PHI/issues) · [Research plan](ROADMAP.md) · [Builds](https://github.com/rravvenu-bot/Lean-PHI/actions/workflows/lean.yml)
 
-Browse [100 research questions in 11 traditions](LIBRARY.md), [seven comparative readings](LIBRARY.md#routes), and the [local AI workflow](research/README.md). Open `site/index.html` in a local checkout to filter the catalogue. Run `python scripts/phi.py next --json` for an agent brief. The catalogue counts questions, so several entries may address one book. Drafts, formal evidence and independent review have separate statuses.
+Browse [1,322 reading targets across 16 sections](LIBRARY.md), [seven comparative readings](LIBRARY.md#routes), and the [local AI workflow](research/README.md). Open `site/index.html` in a local checkout to filter by section, tradition, author or source type. Some links lead to editions or excerpts, others to publication records or catalogue searches. The catalogue counts questions, so several entries may address one book. Drafts, formal evidence and independent review have separate statuses. Run `python scripts/phi.py next --json` for an agent brief.
 
 New studies include [two requests for horses](studies/names-white-horse.md), [Aristotle on subjects](studies/aristotle-categories.md), and [a weaker rule for Ethics I.1](studies/spinoza-s01.md).
 

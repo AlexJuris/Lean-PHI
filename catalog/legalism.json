@@ -1,0 +1,223 @@
+{
+  "id": "legalism",
+  "name": "法家与刑名之学",
+  "focus": "选读商鞅、申不害、慎到及韩非名下的传世文献，区分对话、引文和评语。",
+  "works": [
+    {
+      "id": "legalism-change",
+      "title": "商君书·更法",
+      "author": "旧题商鞅",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/商君書/卷一",
+      "role": "核心",
+      "location": "卷一第一篇，孝公与三大夫议更法",
+      "question": "变法与循故的主张各诉诸哪些先例？",
+      "test": "分开记录公孙鞅、甘龙和杜挚的发言。",
+      "terms": [
+        "变法",
+        "先王",
+        "法古"
+      ],
+      "stage": "source",
+      "book": "商君书"
+    },
+    {
+      "id": "legalism-division",
+      "title": "商君书·定分",
+      "author": "旧题商鞅",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/商君書/卷五",
+      "role": "核心",
+      "location": "卷五末篇，逐兔与市兔段",
+      "question": "同一只兔子在野外与市场为何引出不同问法？",
+      "test": "核对两处关于名分已定和未定的措辞。",
+      "terms": [
+        "名分",
+        "法令",
+        "知法"
+      ],
+      "stage": "source",
+      "book": "商君书"
+    },
+    {
+      "id": "legalism-shen",
+      "title": "申子·大体",
+      "author": "旧题申不害",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/申子",
+      "role": "核心",
+      "location": "大体篇首，一臣专君段",
+      "question": "独听一臣与其他臣子受蔽之间如何举例？",
+      "test": "对照篇首家与国的两组用语。",
+      "terms": [
+        "申不害",
+        "君臣",
+        "专听"
+      ],
+      "stage": "source",
+      "book": "申子"
+    },
+    {
+      "id": "legalism-dao",
+      "title": "慎子·威德",
+      "author": "慎到佚文辑本",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/慎子",
+      "role": "核心",
+      "location": "威德篇首，天、地与圣人三例",
+      "question": "天有明、地有财与圣人无事如何并举？",
+      "test": "把户牖、伐木、百姓自安三例与校注分开。",
+      "terms": [
+        "慎到",
+        "威德",
+        "无事"
+      ],
+      "stage": "source",
+      "book": "慎子"
+    },
+    {
+      "id": "legalism-ruler",
+      "title": "韩非子·主道",
+      "author": "韩非及后学",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/韓非子/主道",
+      "role": "核心",
+      "location": "篇首虚静、形名参同段",
+      "question": "臣下的言与事分别如何用来考核？",
+      "test": "标出有言者和有事者两句的对应词。",
+      "terms": [
+        "形名",
+        "虚静",
+        "君道"
+      ],
+      "stage": "source",
+      "book": "韩非子"
+    },
+    {
+      "id": "legalism-handles",
+      "title": "韩非子·二柄",
+      "author": "韩非及后学",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/韓非子/二柄",
+      "role": "核心",
+      "location": "篇首刑德定义及臣下掌柄的例子",
+      "question": "刑德由谁施行时，民众的归附对象会改变？",
+      "test": "分列君主和臣下执行赏罚的事例。",
+      "terms": [
+        "二柄",
+        "刑德",
+        "赏罚"
+      ],
+      "stage": "source",
+      "book": "韩非子"
+    },
+    {
+      "id": "legalism-speech",
+      "title": "韩非子·说难",
+      "author": "韩非及后学",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/韓非子/說難",
+      "role": "延伸",
+      "location": "篇首论说者之难与所说者之心",
+      "question": "听者求名或逐利时，同一劝说会面临哪些困难？",
+      "test": "核对求名、求利及表里不同三种听者。",
+      "terms": [
+        "游说",
+        "动机",
+        "言辞"
+      ],
+      "stage": "source",
+      "book": "韩非子"
+    },
+    {
+      "id": "legalism-contradiction",
+      "title": "韩非子·难一",
+      "author": "韩非及后学",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/韓非子/難一",
+      "role": "对读",
+      "location": "尧舜问难中楚人鬻矛与楯段",
+      "question": "矛楯的两项夸言在尧舜问答中各对应什么？",
+      "test": "单列卖者两言、听者反问和后文评断。",
+      "terms": [
+        "矛盾",
+        "全称",
+        "尧舜"
+      ],
+      "stage": "source",
+      "book": "韩非子"
+    },
+    {
+      "id": "legalism-power",
+      "title": "韩非子·难势",
+      "author": "韩非及后学",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/韓非子/難勢",
+      "role": "核心",
+      "location": "慎子论乘势、应答及复辩",
+      "question": "各方举贤者与不肖者时如何限定势的作用？",
+      "test": "以龙蛇乘云雾为起点，逐次标出换人或换位之例。",
+      "terms": [
+        "势",
+        "贤能",
+        "慎到"
+      ],
+      "stage": "source",
+      "book": "韩非子"
+    },
+    {
+      "id": "legalism-law",
+      "title": "韩非子·定法",
+      "author": "韩非及后学",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/韓非子/定法",
+      "role": "核心",
+      "location": "申不害与公孙鞅孰急于国问答",
+      "question": "法与术分别向谁提出什么要求？",
+      "test": "区分向百姓公布的条目和针对官吏的考核。",
+      "terms": [
+        "法术",
+        "申不害",
+        "商鞅"
+      ],
+      "stage": "source",
+      "book": "韩非子"
+    },
+    {
+      "id": "legalism-ancients",
+      "title": "韩非子·五蠹",
+      "author": "韩非及后学",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/韓非子/五蠹",
+      "role": "延伸",
+      "location": "上古、中古、近古与守株故事",
+      "question": "何时可将往昔成功的举措用于今日？",
+      "test": "并列构木为巢、治水和守株三例的时间条件。",
+      "terms": [
+        "历史变化",
+        "守株",
+        "法古"
+      ],
+      "stage": "source",
+      "book": "韩非子"
+    },
+    {
+      "id": "legalism-schools",
+      "title": "韩非子·显学",
+      "author": "韩非及后学",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/韓非子/顯學",
+      "role": "对读",
+      "location": "篇首儒分为八、墨离为三段",
+      "question": "多支学派同称真传时，如何选择评断依据？",
+      "test": "对读本篇引述的孔墨与尧舜两组争议。",
+      "terms": [
+        "儒墨",
+        "传承",
+        "证据"
+      ],
+      "stage": "source",
+      "book": "韩非子"
+    }
+  ]
+}

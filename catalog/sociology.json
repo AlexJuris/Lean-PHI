@@ -1,0 +1,109 @@
+{
+  "id": "sociology",
+  "name": "社会理论与社会科学方法",
+  "focus": "社会行动、结构、分类与经济学的方法问题。",
+  "works": [
+    {
+      "id": "sociology-weber",
+      "title": "社会学的定义",
+      "author": "韦伯",
+      "edition": "MIA 英文选读 · Sociology & Science",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/ge/weber.htm",
+      "role": "核心",
+      "location": "社会行动与理解的定义段",
+      "question": "行动在哪些条件下被称为社会行动？",
+      "test": "核对定义后的边界事例。",
+      "terms": [
+        "社会行动",
+        "意义",
+        "理解"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "sociology-pareto",
+      "title": "普通社会学纲要",
+      "author": "帕累托",
+      "edition": "MIA 英文选读 · Mind & Society",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/it/pareto.htm",
+      "role": "核心",
+      "location": "英文版《心灵与社会》卷首节选",
+      "question": "其他社会研究学科如何列举？",
+      "test": "核对作者为社会学划定的范围。",
+      "terms": [
+        "学科",
+        "研究对象",
+        "方法"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "sociology-parsons",
+      "title": "社会行动的结构",
+      "author": "帕森斯",
+      "edition": "MIA 英文选读 · Structure of Social Action",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/us/parsons.htm",
+      "role": "核心",
+      "location": "导论，研究问题",
+      "question": "导论为何从斯宾塞的读者谈起？",
+      "test": "定位紧接的理论问题。",
+      "terms": [
+        "行动理论",
+        "秩序",
+        "斯宾塞"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "sociology-giddens",
+      "title": "社会的构成",
+      "author": "吉登斯",
+      "edition": "MIA 英文选读 · Structuration Theory, Empirical Research and Social Critique",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/en/giddens.htm",
+      "role": "核心",
+      "location": "结构化理论、经验研究与社会批判选段",
+      "question": "作者对经验研究列出哪些提示？",
+      "test": "按原页281–286查找。",
+      "terms": [
+        "结构化",
+        "实践",
+        "批判"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "sociology-class",
+      "title": "阶级与分类",
+      "author": "布迪厄",
+      "edition": "MIA 英文选读 · Classes and Classifications",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/fr/bourdieu.htm",
+      "role": "核心",
+      "location": "《区分》末尾选段",
+      "question": "分类者怎样成为被分类者？",
+      "test": "查找身体与品味的例子。",
+      "terms": [
+        "分类",
+        "惯习",
+        "阶级"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "sociology-method",
+      "title": "实证经济学的方法论",
+      "author": "弗里德曼",
+      "edition": "MIA 英文选读 · The Methodology of Positive Economics",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/us/friedman.htm",
+      "role": "延伸",
+      "location": "实证问题与规范问题的区分",
+      "question": "检验理论时讨论了哪些标准？",
+      "test": "核对例中假设与预测各自的位置。",
+      "terms": [
+        "预测",
+        "假设",
+        "经济学"
+      ],
+      "stage": "source"
+    }
+  ]
+}

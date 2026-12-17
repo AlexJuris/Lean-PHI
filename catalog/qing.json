@@ -1,0 +1,222 @@
+{
+  "id": "qing",
+  "name": "明清之际经世论与清代考据学",
+  "focus": "选列黄宗羲、王夫之、顾炎武、戴震、汪中和章学诚的政论、经解及史论。",
+  "works": [
+    {
+      "id": "qing-prince",
+      "title": "明夷待访录·原君",
+      "author": "黄宗羲",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/明夷待訪錄",
+      "role": "核心",
+      "location": "原君，古今君主与天下公害段",
+      "question": "公利、公害与一人之私分别涉及哪些承担者？",
+      "test": "按古者、后世两段标出兴利和除害的主体。",
+      "terms": [
+        "君主",
+        "公私",
+        "天下"
+      ],
+      "stage": "source",
+      "book": "明夷待访录"
+    },
+    {
+      "id": "qing-law",
+      "title": "明夷待访录·原法",
+      "author": "黄宗羲",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/明夷待訪錄",
+      "role": "核心",
+      "location": "原法，天下之法与一家之法段",
+      "question": "两种法的分别以什么利益为准？",
+      "test": "核对作者举出的制度及受益对象。",
+      "terms": [
+        "天下之法",
+        "一家之法",
+        "法治"
+      ],
+      "stage": "source",
+      "book": "明夷待访录"
+    },
+    {
+      "id": "qing-school",
+      "title": "明夷待访录·学校",
+      "author": "黄宗羲",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/明夷待訪錄",
+      "role": "核心",
+      "location": "学校篇首，学校与天下是非段",
+      "question": "学校在培养士人以外还被赋予什么职责？",
+      "test": "标记天子和学校在判定是非时各自的位置。",
+      "terms": [
+        "学校",
+        "公议",
+        "是非"
+      ],
+      "stage": "source",
+      "book": "明夷待访录"
+    },
+    {
+      "id": "qing-academies",
+      "title": "明儒学案·发凡",
+      "author": "黄宗羲",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/明儒學案/發凡",
+      "role": "延伸",
+      "location": "发凡，取材全集与论学派源流段",
+      "question": "编者如何处理学者自得与师承脉络？",
+      "test": "分列收录标准、摘录方法和谱系要求。",
+      "terms": [
+        "学术史",
+        "学案",
+        "师承"
+      ],
+      "stage": "source",
+      "book": "明儒学案"
+    },
+    {
+      "id": "qing-history",
+      "title": "读通鉴论·秦始皇",
+      "author": "王夫之",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/讀通鑒論/卷01",
+      "role": "核心",
+      "location": "卷一秦始皇第一则，封建与郡县段",
+      "question": "制度的持续时间如何用于讨论势与理？",
+      "test": "与柳宗元《封建论》对照，两篇分别标出势字。",
+      "terms": [
+        "势",
+        "理",
+        "郡县"
+      ],
+      "stage": "source",
+      "book": "读通鉴论"
+    },
+    {
+      "id": "qing-wisdom",
+      "title": "读四书大全说",
+      "author": "王夫之",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/讀四書大全說",
+      "role": "延伸",
+      "location": "序第一则，释仁义礼智及致知段",
+      "question": "同音的智与知在性和用的讨论中怎样分辨？",
+      "test": "记录王夫之所引注家及反驳语句。",
+      "terms": [
+        "四德",
+        "智",
+        "致知"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "qing-world",
+      "title": "日知录·正始",
+      "author": "顾炎武",
+      "edition": "中文维基文库点校本",
+      "url": "https://zh.wikisource.org/wiki/日知錄_%28維基文庫點校本%29/卷17",
+      "role": "核心",
+      "location": "卷十七正始条，亡国与亡天下段",
+      "question": "两个亡字之后各列什么情形与责任者？",
+      "test": "分录保国与保天下处的主语。",
+      "terms": [
+        "亡国",
+        "天下",
+        "匹夫"
+      ],
+      "stage": "source",
+      "book": "日知录"
+    },
+    {
+      "id": "qing-writing",
+      "title": "日知录·文须有益于天下",
+      "author": "顾炎武",
+      "edition": "中文维基文库点校本",
+      "url": "https://zh.wikisource.org/wiki/日知錄_%28維基文庫點校本%29/卷19",
+      "role": "延伸",
+      "location": "卷十九首条",
+      "question": "何种写作被认为对天下有益？",
+      "test": "把所列正反例和各自的评价语并排核读。",
+      "terms": [
+        "文章",
+        "经世",
+        "文用"
+      ],
+      "stage": "source",
+      "book": "日知录"
+    },
+    {
+      "id": "qing-dai",
+      "title": "孟子字义疏证·理",
+      "author": "戴震",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/孟子字義疏證",
+      "role": "核心",
+      "location": "卷上理条，分理、条理与文理段",
+      "question": "物的纹理怎样进入对理字的界定？",
+      "test": "分别整理实物例、引经例和论人事的用例。",
+      "terms": [
+        "训诂",
+        "理",
+        "分理"
+      ],
+      "stage": "source",
+      "book": "孟子字义疏证"
+    },
+    {
+      "id": "qing-numbers",
+      "title": "述学·释三九",
+      "author": "汪中",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/述學",
+      "role": "核心",
+      "location": "释三九篇，数词用例",
+      "question": "三和九在什么上下文里需要核查是否实指？",
+      "test": "按同一数词分别登记原文所引的计数和泛指例。",
+      "terms": [
+        "考据",
+        "三九",
+        "数词"
+      ],
+      "stage": "source",
+      "book": "述学"
+    },
+    {
+      "id": "qing-books",
+      "title": "文史通义·易教上",
+      "author": "章学诚",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/文史通義/卷1",
+      "role": "核心",
+      "location": "内篇一，六经皆史开篇及或问",
+      "question": "论六经与史的关系时，《易》如何成为追问对象？",
+      "test": "把各经所记政事与针对《易》的问答并列。",
+      "terms": [
+        "六经皆史",
+        "史学",
+        "易教"
+      ],
+      "stage": "source",
+      "book": "文史通义"
+    },
+    {
+      "id": "qing-script",
+      "title": "说文解字·叙",
+      "author": "许慎",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/說文解字/序",
+      "role": "对读",
+      "location": "卷十五，六书定义与举例",
+      "question": "六种造字用字方法各以哪一对字为例？",
+      "test": "依次核对指事、象形等六项的名称与例字。",
+      "terms": [
+        "六书",
+        "文字学",
+        "训诂"
+      ],
+      "stage": "source",
+      "book": "说文解字"
+    }
+  ]
+}

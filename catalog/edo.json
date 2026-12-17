@@ -1,0 +1,97 @@
+{
+  "id": "edo",
+  "name": "江户儒学、古学与国学",
+  "focus": "按日文书名追踪庶民教化、儒学古义、道的制作及国学对古典的解释。",
+  "works": [
+    {
+      "id": "edo-toju",
+      "title": "翁问答",
+      "author": "中江藤树",
+      "edition": "WorldCat 书目检索（中江藤樹 翁問答），待选版本",
+      "url": "https://search.worldcat.org/search?q=%E4%B8%AD%E6%B1%9F%E8%97%A4%E6%A8%B9+%E7%BF%81%E5%95%8F%E7%AD%94",
+      "role": "核心",
+      "location": "卷上开篇论学问与孝的问答",
+      "question": "来问者怎样理解学问的用途？",
+      "test": "核对日文底本的首组问答与孝道例子。",
+      "terms": [
+        "日本阳明学",
+        "孝",
+        "学问"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "edo-jinsai",
+      "title": "语孟字义",
+      "author": "伊藤仁斋",
+      "edition": "WorldCat 书目检索（伊藤仁斎 語孟字義），待选版本",
+      "url": "https://search.worldcat.org/search?q=%E4%BC%8A%E8%97%A4%E4%BB%81%E6%96%8E+%E8%AA%9E%E5%AD%9F%E5%AD%97%E7%BE%A9",
+      "role": "核心",
+      "location": "卷上，道与理二条",
+      "question": "解释道、理时分别引用哪些孔孟原句？",
+      "test": "按《论语》《孟子》分列所引例句及仁斋按语。",
+      "terms": [
+        "古义学",
+        "道",
+        "理"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "edo-sorai",
+      "title": "辨道",
+      "author": "荻生徂徕",
+      "edition": "WorldCat 书目检索（荻生徂徠 弁道），待选版本",
+      "url": "https://search.worldcat.org/search?q=%E8%8D%BB%E7%94%9F%E5%BE%82%E5%BE%A0+%E5%BC%81%E9%81%93",
+      "role": "延伸",
+      "location": "开篇论先王之道与礼乐刑政段",
+      "question": "先王之道一语涉及哪些人为制作的制度？",
+      "test": "核定弁道与辨道异写，再列礼乐和刑政诸例。",
+      "terms": [
+        "古文辞学",
+        "先王",
+        "制作"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "edo-eken",
+      "title": "大疑录",
+      "author": "贝原益轩",
+      "edition": "WorldCat 书目检索（貝原益軒 大疑録），待选版本",
+      "url": "https://search.worldcat.org/search?q=%E8%B2%9D%E5%8E%9F%E7%9B%8A%E8%BB%92+%E5%A4%A7%E7%96%91%E9%8C%B2",
+      "role": "延伸",
+      "location": "关于理气先后的疑问",
+      "question": "提出理气问题时引述哪些宋儒语句？",
+      "test": "按所引朱子语和作者疑问分栏。",
+      "terms": [
+        "日本朱子学",
+        "理气",
+        "质疑"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "edo-norinaga",
+      "title": "直毗灵",
+      "author": "本居宣长",
+      "edition": "WorldCat 书目检索（本居宣長 直毘霊），待选版本",
+      "url": "https://search.worldcat.org/search?q=%E6%9C%AC%E5%B1%85%E5%AE%A3%E9%95%B7+%E7%9B%B4%E6%AF%98%E9%9C%8A",
+      "role": "核心",
+      "location": "《古事记传》卷首先论古道、汉意段",
+      "question": "古代语言与理解古道之间怎样建立联系？",
+      "test": "对照卷首释语及所引《古事记》原句。",
+      "terms": [
+        "国学",
+        "古道",
+        "汉意"
+      ],
+      "stage": "source",
+      "access": "search"
+    }
+  ]
+}

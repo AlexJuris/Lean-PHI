@@ -1,0 +1,109 @@
+{
+  "id": "shaiva",
+  "name": "湿婆教与克什米尔再认识派",
+  "focus": "湿婆经、振动论、再认识派论书与密续释义。",
+  "works": [
+    {
+      "id": "shaiva-sutras",
+      "title": "湿婆经及颂释",
+      "author": "传统归于婆苏笈多，附颂释",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/saiva/sivsutru.htm",
+      "role": "核心",
+      "location": "第一组首三经",
+      "question": "前三句各以何词起首？",
+      "test": "对照颂释的释词范围。",
+      "terms": [
+        "意识",
+        "自我",
+        "束缚"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "shaiva-vibration",
+      "title": "振动颂",
+      "author": "传婆苏笈多或迦罗吒",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/saiva/spandkau.htm",
+      "role": "核心",
+      "location": "第一节首颂",
+      "question": "起首的开合之喻涉及哪些动作？",
+      "test": "核查颂界及所附异文。",
+      "terms": [
+        "振动",
+        "开合",
+        "显现"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "shaiva-recognition",
+      "title": "自在天再认识颂",
+      "author": "优钵罗提婆",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/saiva/utipk_pu.htm",
+      "role": "核心",
+      "location": "知识篇第一节",
+      "question": "作者如何说明撰述的用意？",
+      "test": "区分礼赞、目的与起论。",
+      "terms": [
+        "再认识",
+        "主体",
+        "知识"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "shaiva-heart",
+      "title": "再认识心要",
+      "author": "差摩罗阇（Kṣemarāja）",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/saiva/pratyabu.htm",
+      "role": "核心",
+      "location": "第1–5条",
+      "question": "五条中对意识的称谓有何不同？",
+      "test": "按条目核对主语与限定语。",
+      "terms": [
+        "自由",
+        "意识",
+        "世界"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "shaiva-essence",
+      "title": "胜义精要",
+      "author": "阿毗那婆笈多",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/saiva/parmartu.htm",
+      "role": "延伸",
+      "location": "起首师徒问答",
+      "question": "求教者叙述了哪些困境？",
+      "test": "列出请求和回应各自的起点。",
+      "terms": [
+        "解脱",
+        "身体",
+        "无知"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "shaiva-tantra",
+      "title": "密续之光",
+      "author": "阿毗那婆笈多",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/saiva/tantralu.htm",
+      "role": "延伸",
+      "location": "第一章，知识与无知",
+      "question": "首章怎样区分无知的类型？",
+      "test": "核对定义紧接的例子。",
+      "terms": [
+        "密续",
+        "知识",
+        "解脱"
+      ],
+      "stage": "source"
+    }
+  ]
+}

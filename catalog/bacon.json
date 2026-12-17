@@ -1,0 +1,178 @@
+{
+  "id": "bacon",
+  "name": "培根与实验哲学",
+  "focus": "从学术分类到归纳表格，选读培根、波义耳和牛顿有关观察、仪器与证明的篇章。",
+  "works": [
+    {
+      "id": "bacon-organum",
+      "title": "新工具·四种假象",
+      "author": "弗朗西斯·培根",
+      "edition": "Project Gutenberg 英文电子书 № 45988",
+      "url": "https://www.gutenberg.org/ebooks/45988",
+      "role": "核心",
+      "location": "第一卷第39–44条",
+      "question": "四种假象按什么标准区分？",
+      "test": "把同一场争论中的用词和个人成见分开登记。",
+      "terms": [
+        "假象",
+        "偶像",
+        "归纳"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "bacon-heat",
+      "title": "新工具·热的形式",
+      "author": "弗朗西斯·培根",
+      "edition": "Project Gutenberg 英文电子书 № 45988",
+      "url": "https://www.gutenberg.org/ebooks/45988",
+      "role": "核心",
+      "location": "第二卷第11–13条，热的三表",
+      "question": "缺席表中的反例要与哪些在场事例相近？",
+      "test": "沿日光和月光两项核对各表的取舍。",
+      "terms": [
+        "热",
+        "三表",
+        "形式"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "bacon-advancement",
+      "title": "学术的进展",
+      "author": "弗朗西斯·培根",
+      "edition": "Project Gutenberg 英文电子书 № 5500",
+      "url": "https://www.gutenberg.org/ebooks/5500",
+      "role": "核心",
+      "location": "第二卷，记忆、想象与理性三分",
+      "question": "历史、诗与哲学各依托哪种能力？",
+      "test": "查作者把自然史和寓言各列在哪一支。",
+      "terms": [
+        "知识分类",
+        "自然史",
+        "理性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "bacon-atlantis",
+      "title": "新大西岛",
+      "author": "弗朗西斯·培根",
+      "edition": "Project Gutenberg 英文电子书 № 2434",
+      "url": "https://www.gutenberg.org/ebooks/2434",
+      "role": "延伸",
+      "location": "所罗门宫长老介绍研究分工处",
+      "question": "谁决定哪些发明可以公开？",
+      "test": "对照考察者收集消息与会议决定保密两处。",
+      "terms": [
+        "所罗门宫",
+        "研究组织",
+        "保密"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "bacon-terminus",
+      "title": "瓦莱里乌斯·特米努斯：论自然的解释",
+      "author": "弗朗西斯·培根",
+      "edition": "Project Gutenberg 英文电子书 № 3290",
+      "url": "https://www.gutenberg.org/ebooks/3290",
+      "role": "延伸",
+      "location": "第一章，知识的界限与目的",
+      "question": "求知的动机如何影响知识的正当用途？",
+      "test": "分录出于好奇、支配欲和造福他人的说法。",
+      "terms": [
+        "知识目的",
+        "自然解释",
+        "界限"
+      ],
+      "stage": "source",
+      "book": "瓦莱里乌斯·特米努斯：论自然的解释"
+    },
+    {
+      "id": "bacon-truth",
+      "title": "随笔集·论真理",
+      "author": "弗朗西斯·培根",
+      "edition": "Project Gutenberg 英文电子书 № 575",
+      "url": "https://www.gutenberg.org/ebooks/575",
+      "role": "延伸",
+      "location": "首篇 Of Truth",
+      "question": "人为什么会偏爱混入虚构的说法？",
+      "test": "对照文中日光和烛光的比喻。",
+      "terms": [
+        "真理",
+        "虚构",
+        "信念"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "bacon-chymist",
+      "title": "怀疑派化学家",
+      "author": "罗伯特·波义耳",
+      "edition": "Project Gutenberg 英文电子书 № 22914",
+      "url": "https://www.gutenberg.org/ebooks/22914",
+      "role": "核心",
+      "location": "第一部分，火分解物体的争论",
+      "question": "以火分离出的成分能否算作原有元素？",
+      "test": "逐项登记卡尔尼阿德向对手索要的证据。",
+      "terms": [
+        "元素",
+        "分解",
+        "化学"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "bacon-colours",
+      "title": "关于颜色的实验与思考",
+      "author": "罗伯特·波义耳",
+      "edition": "Project Gutenberg 英文电子书 № 14504",
+      "url": "https://www.gutenberg.org/ebooks/14504",
+      "role": "延伸",
+      "location": "第三部分，植物色液遇酸碱的实验",
+      "question": "颜色能否用来辨别看似相同的液体？",
+      "test": "按加入试剂的先后记录颜色变化。",
+      "terms": [
+        "颜色",
+        "试剂",
+        "实验"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "bacon-principia",
+      "title": "自然哲学的数学原理",
+      "author": "艾萨克·牛顿",
+      "edition": "Project Gutenberg 英文电子书 № 76404（Motte 译）",
+      "url": "https://www.gutenberg.org/ebooks/76404",
+      "role": "核心",
+      "location": "定义后的附释，旋转水桶例",
+      "question": "水面凹陷在论证中指向哪一种运动？",
+      "test": "逐阶段核对桶与水的相对运动。",
+      "terms": [
+        "绝对空间",
+        "相对运动",
+        "水桶"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "bacon-opticks",
+      "title": "光学",
+      "author": "艾萨克·牛顿",
+      "edition": "Project Gutenberg 英文电子书 № 33504",
+      "url": "https://www.gutenberg.org/ebooks/33504",
+      "role": "延伸",
+      "location": "第三卷疑问31末尾",
+      "question": "分析与综合在发现自然原因时各居何位？",
+      "test": "分开标注从实验上溯原因和从原因说明现象的段落。",
+      "terms": [
+        "分析",
+        "综合",
+        "实验哲学"
+      ],
+      "stage": "source"
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "id": "han",
+  "name": "两汉经学与政论",
+  "focus": "收集汉初政论、史家评议、经学问答与扬雄、王符等人的著作。",
+  "works": [
+    {
+      "id": "han-lu",
+      "title": "新语·道基",
+      "author": "陆贾",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/新語/01",
+      "role": "核心",
+      "location": "道基篇首，天地与圣人制作段",
+      "question": "天生之物与人造之器在叙述中怎样相接？",
+      "test": "依次列出天地所有、圣人所作与民所用。",
+      "terms": [
+        "道基",
+        "制作",
+        "圣人"
+      ],
+      "stage": "source",
+      "book": "新语"
+    },
+    {
+      "id": "han-qin",
+      "title": "过秦论",
+      "author": "贾谊",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/過秦論",
+      "role": "核心",
+      "location": "上篇末，陈涉与九国之师对比段",
+      "question": "文中比较起兵者的强弱时列出哪些条件？",
+      "test": "分列兵器、人数及地势，再核对末句。",
+      "terms": [
+        "秦亡",
+        "仁义",
+        "攻守"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "han-schools",
+      "title": "论六家要指",
+      "author": "司马谈，《史记》载",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/論六家要指",
+      "role": "核心",
+      "location": "篇首六家并列与各家得失段",
+      "question": "六家各受何种批评，又有何处被保留？",
+      "test": "先分列阴阳、儒、墨三家，再核对其余三家。",
+      "terms": [
+        "六家",
+        "阴阳家",
+        "道德家"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "han-justice",
+      "title": "史记·伯夷列传",
+      "author": "司马迁",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/史記/卷061",
+      "role": "对读",
+      "location": "卷六十一，伯夷叔齐与颜渊、盗跖段",
+      "question": "关于天道与善人的疑问由哪些人物引出？",
+      "test": "分别记录人物的行事、遭际及叙事者设问。",
+      "terms": [
+        "天道",
+        "报应",
+        "善人"
+      ],
+      "stage": "source",
+      "book": "史记"
+    },
+    {
+      "id": "han-salt",
+      "title": "盐铁论·本议",
+      "author": "桓宽编",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/鹽鐵論/卷01",
+      "role": "核心",
+      "location": "卷一第一篇，文学与大夫初议盐铁",
+      "question": "双方怎样评价盐铁政策对民生和边防的影响？",
+      "test": "按发言次序标明谁讨论财用、谁讨论教化。",
+      "terms": [
+        "盐铁",
+        "官营",
+        "义利"
+      ],
+      "stage": "source",
+      "book": "盐铁论"
+    },
+    {
+      "id": "han-nature",
+      "title": "春秋繁露·深察名号",
+      "author": "旧题董仲舒",
+      "edition": "中文维基文库点校本",
+      "url": "https://zh.wikisource.org/wiki/春秋繁露_%28維基文庫點校本%29/卷10",
+      "role": "核心",
+      "location": "卷十第三十五、三十六篇",
+      "question": "性与善在谷物比喻中各对应哪一项？",
+      "test": "分列禾、米及教化的表述。",
+      "terms": [
+        "性",
+        "善",
+        "教化"
+      ],
+      "stage": "source",
+      "book": "春秋繁露"
+    },
+    {
+      "id": "han-resonance",
+      "title": "春秋繁露·同类相动",
+      "author": "旧题董仲舒",
+      "edition": "中文维基文库点校本",
+      "url": "https://zh.wikisource.org/wiki/春秋繁露_%28維基文庫點校本%29/卷13",
+      "role": "核心",
+      "location": "卷十三第五十七篇，琴瑟相应段",
+      "question": "声响相应的例子如何界定同类？",
+      "test": "核对宫、商两音及其对应的应声。",
+      "terms": [
+        "感应",
+        "同类",
+        "天人"
+      ],
+      "stage": "source",
+      "book": "春秋繁露"
+    },
+    {
+      "id": "han-ranks",
+      "title": "白虎通义·爵",
+      "author": "白虎观会议文献，旧题班固",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/白虎通/卷01",
+      "role": "延伸",
+      "location": "卷一首篇，爵名及设爵问答",
+      "question": "设爵的理由与各爵名称的解释如何区分？",
+      "test": "核对篇首设问、答语及引经出处。",
+      "terms": [
+        "白虎通",
+        "爵",
+        "名号"
+      ],
+      "stage": "source",
+      "book": "白虎通义"
+    },
+    {
+      "id": "han-learning",
+      "title": "法言·学行",
+      "author": "扬雄",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/法言/01",
+      "role": "核心",
+      "location": "首篇开头，学行、言与教人段",
+      "question": "学习、践行和言说的排序依据是什么？",
+      "test": "比较首段所列的行为及对圣人的设问。",
+      "terms": [
+        "学行",
+        "圣人",
+        "教人"
+      ],
+      "stage": "source",
+      "book": "法言"
+    },
+    {
+      "id": "han-mystery",
+      "title": "太玄经",
+      "author": "扬雄",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/太玄經",
+      "role": "延伸",
+      "location": "玄首序、玄测序及首篇中",
+      "question": "方、州、部、家和八十一首在序中如何安排？",
+      "test": "把序列与首篇各赞、测的标记对照。",
+      "terms": [
+        "太玄",
+        "象数",
+        "玄测"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "han-root",
+      "title": "潜夫论·务本",
+      "author": "王符",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/潛夫論/卷一",
+      "role": "延伸",
+      "location": "卷一务本篇，取本舍末段",
+      "question": "农、工、商各自以何为本？",
+      "test": "逐项配对职业、本业和末务。",
+      "terms": [
+        "务本",
+        "本末",
+        "政论"
+      ],
+      "stage": "source",
+      "book": "潜夫论"
+    }
+  ]
+}

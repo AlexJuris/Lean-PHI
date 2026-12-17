@@ -1,0 +1,146 @@
+{
+  "id": "phenomenology",
+  "name": "现象学与生活世界",
+  "focus": "描述心理学、意识结构、身体、他人和多重实在。",
+  "works": [
+    {
+      "id": "phenomenology-brentano",
+      "title": "从经验立场出发的心理学",
+      "author": "布伦塔诺",
+      "edition": "MIA 英文选读 · Concept and Purpose of Psychology",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/ge/brentano.htm",
+      "role": "核心",
+      "location": "第一卷，心理学的概念与目的",
+      "question": "作者比较了哪些心理学定义？",
+      "test": "逐项核对各定义的研究对象。",
+      "terms": [
+        "心理现象",
+        "心理学",
+        "经验"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "phenomenology-research",
+      "title": "逻辑研究",
+      "author": "胡塞尔",
+      "edition": "WorldCat 书目检索，版本待选 · Edmund Husserl Logical Investigations",
+      "url": "https://search.worldcat.org/search?q=Edmund+Husserl+Logical+Investigations",
+      "role": "核心",
+      "location": "第五研究，意向体验",
+      "question": "哪些说法来自布伦塔诺？",
+      "test": "标明引述与修订概念的位置。",
+      "terms": [
+        "意向性",
+        "体验",
+        "表象"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "phenomenology-ideas",
+      "title": "纯粹现象学通论",
+      "author": "胡塞尔",
+      "edition": "WorldCat 书目检索，版本待选 · Edmund Husserl Ideas First Book phenomenology",
+      "url": "https://search.worldcat.org/search?q=Edmund+Husserl+Ideas+First+Book+phenomenology",
+      "role": "核心",
+      "location": "第一卷第27–32节",
+      "question": "第32节暂缓了什么判断？",
+      "test": "与第27节所描述的环境对应。",
+      "terms": [
+        "自然态度",
+        "悬搁",
+        "还原"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "phenomenology-crisis",
+      "title": "欧洲科学的危机与超越论的现象学",
+      "author": "胡塞尔",
+      "edition": "MIA 英文选读 · The Crisis of European Sciences",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/ge/husserl.htm",
+      "role": "核心",
+      "location": "第22–25节，洛克、贝克莱和休谟",
+      "question": "作者回顾的几个立场各提出什么问题？",
+      "test": "核对各节引用者与被引者。",
+      "terms": [
+        "心理学",
+        "客观主义",
+        "主体性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "phenomenology-being",
+      "title": "现象学的基本问题",
+      "author": "海德格尔",
+      "edition": "MIA 英文选读 · The Basic Problems of Phenomenonology",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/ge/heidegge.htm",
+      "role": "核心",
+      "location": "导论第1节起",
+      "question": "导论列出哪些待考察的命题？",
+      "test": "核对各命题所归属的作者。",
+      "terms": [
+        "存在",
+        "存在者",
+        "方法"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "phenomenology-body",
+      "title": "行为的结构",
+      "author": "梅洛-庞蒂",
+      "edition": "MIA 英文选读 · The Structure of Behaviour",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/fr/merleaup.htm",
+      "role": "核心",
+      "location": "导论与结论选段",
+      "question": "导论在何种意义上使用自然一词？",
+      "test": "回查结论中的同一用语。",
+      "terms": [
+        "意识",
+        "自然",
+        "行为"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "phenomenology-perception",
+      "title": "知觉现象学",
+      "author": "梅洛-庞蒂",
+      "edition": "WorldCat 书目检索，版本待选 · Merleau Ponty Phenomenology of Perception",
+      "url": "https://search.worldcat.org/search?q=Merleau+Ponty+Phenomenology+of+Perception",
+      "role": "延伸",
+      "location": "第一部第三章，身体空间与运动",
+      "question": "病例中哪些动作依指令执行？",
+      "test": "按动作情境核对病例描述。",
+      "terms": [
+        "身体图式",
+        "运动",
+        "空间"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "phenomenology-realities",
+      "title": "论多重实在",
+      "author": "舒茨",
+      "edition": "MIA 英文选读 · Multiple Realities",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/ge/schuetz.htm",
+      "role": "延伸",
+      "location": "关于日常生活世界及意义域的段落",
+      "question": "从日常活动进入其他经验领域时作者举了哪些例子？",
+      "test": "查找梦境与游戏的段落。",
+      "terms": [
+        "日常生活",
+        "意义域",
+        "现实"
+      ],
+      "stage": "source"
+    }
+  ]
+}

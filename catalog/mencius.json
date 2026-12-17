@@ -1,0 +1,133 @@
+{
+  "id": "mencius",
+  "name": "孟子与思孟传统",
+  "focus": "按《孟子》各篇选列义利、四端、分工、性善与知天等问题。",
+  "works": [
+    {
+      "id": "mencius-benefit",
+      "title": "孟子·梁惠王上",
+      "author": "孟轲及弟子",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/孟子/梁惠王上",
+      "role": "核心",
+      "location": "首章见梁惠王",
+      "question": "王、大夫、士庶人各为谁求利？",
+      "test": "依次列出三层问利的对象与用语。",
+      "terms": [
+        "义利",
+        "仁义",
+        "梁惠王"
+      ],
+      "stage": "source",
+      "book": "孟子"
+    },
+    {
+      "id": "mencius-ox",
+      "title": "孟子·梁惠王上（以羊易牛）",
+      "author": "孟轲及弟子",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/孟子/梁惠王上",
+      "role": "核心",
+      "location": "齐宣王问齐桓晋文之事章",
+      "question": "见牛未见羊与推恩于民如何在问答中相接？",
+      "test": "核对齐王、百姓和孟子各自对易牛的说法。",
+      "terms": [
+        "不忍",
+        "推恩",
+        "保民"
+      ],
+      "stage": "source",
+      "book": "孟子"
+    },
+    {
+      "id": "mencius-sprouts",
+      "title": "孟子·公孙丑上",
+      "author": "孟轲及弟子",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/孟子/公孫丑上",
+      "role": "核心",
+      "location": "人皆有不忍人之心章",
+      "question": "乍见孺子将入井一例排除了哪些动机？",
+      "test": "把三个否定句与四端的列举分开记录。",
+      "terms": [
+        "四端",
+        "恻隐",
+        "孺子入井"
+      ],
+      "stage": "source",
+      "book": "孟子"
+    },
+    {
+      "id": "mencius-husbandry",
+      "title": "孟子·滕文公上",
+      "author": "孟轲及弟子",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/孟子/滕文公上",
+      "role": "延伸",
+      "location": "陈相述许行之言及孟子答语",
+      "question": "君民并耕的要求怎样用于不同工种？",
+      "test": "列举冠、釜甑和铁器的生产与交换者。",
+      "terms": [
+        "许行",
+        "农家",
+        "分工"
+      ],
+      "stage": "source",
+      "book": "孟子"
+    },
+    {
+      "id": "mencius-rule",
+      "title": "孟子·离娄上",
+      "author": "孟轲及弟子",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/孟子/離婁上",
+      "role": "延伸",
+      "location": "首章规矩、六律与先王之法段",
+      "question": "善与法各自能否独立成事？",
+      "test": "核对离娄、公输子、师旷各例所需的工具。",
+      "terms": [
+        "规矩",
+        "仁政",
+        "法"
+      ],
+      "stage": "source",
+      "book": "孟子"
+    },
+    {
+      "id": "mencius-water",
+      "title": "孟子·告子上",
+      "author": "孟轲及弟子",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/孟子/告子上",
+      "role": "核心",
+      "location": "杞柳、湍水两章",
+      "question": "告子和孟子各选取水流的哪组方向来类比人性？",
+      "test": "并列东西、上下及外力激水三处描述。",
+      "terms": [
+        "告子",
+        "性善",
+        "比喻"
+      ],
+      "stage": "source",
+      "book": "孟子"
+    },
+    {
+      "id": "mencius-heart",
+      "title": "孟子·尽心上",
+      "author": "孟轲及弟子",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/孟子/盡心上",
+      "role": "对读",
+      "location": "首章尽心知性与夭寿不贰",
+      "question": "知天、事天和立命各接在哪一种行动之后？",
+      "test": "标记知、存、养、修身四处的宾语。",
+      "terms": [
+        "尽心",
+        "知性",
+        "立命"
+      ],
+      "stage": "source",
+      "book": "孟子"
+    }
+  ]
+}

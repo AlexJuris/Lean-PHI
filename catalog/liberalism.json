@@ -1,0 +1,245 @@
+{
+  "id": "liberalism",
+  "name": "共和主义、宪政与自由主义",
+  "focus": "选读英美共和制、革命与代议制论辩，以及法国自由主义和法律限制的相关篇章。",
+  "works": [
+    {
+      "id": "liberalism-winstanley",
+      "title": "自由法",
+      "author": "杰拉德·温斯坦莱",
+      "edition": "MIA 英文录文或选段",
+      "url": "https://www.marxists.org/reference/archive/winstanley/1652/law-freedom/index.htm",
+      "role": "核心",
+      "location": "开篇讨论真正自由与土地处",
+      "question": "自由的取得与使用土地有哪些联系？",
+      "test": "核对共同耕作与个人占有的规定。",
+      "terms": [
+        "土地",
+        "平等",
+        "自由"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "liberalism-harrington",
+      "title": "大洋国",
+      "author": "詹姆斯·哈林顿",
+      "edition": "MIA 英文录文或选段",
+      "url": "https://www.marxists.org/reference/archive/harrington-james/1656/oceana/index.htm",
+      "role": "核心",
+      "location": "序论，财产均势与政体",
+      "question": "不同土地占有格局与何种政体相联系？",
+      "test": "比较土地集中在一人、少数和多数的情形。",
+      "terms": [
+        "共和制",
+        "财产",
+        "均势"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "liberalism-paine",
+      "title": "常识",
+      "author": "托马斯·潘恩",
+      "edition": "Project Gutenberg 英文电子书 № 147",
+      "url": "https://www.gutenberg.org/ebooks/147",
+      "role": "核心",
+      "location": "开篇，社会和政府的起源",
+      "question": "共同生活中何时才需要政府？",
+      "test": "追踪移民从互助到选举代表的设例。",
+      "terms": [
+        "社会",
+        "政府",
+        "独立"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "liberalism-factions",
+      "title": "联邦党人文集·党争",
+      "author": "詹姆斯·麦迪逊",
+      "edition": "Project Gutenberg 英文电子书 № 18",
+      "url": "https://www.gutenberg.org/ebooks/18",
+      "role": "核心",
+      "location": "第10篇，派系的成因及后果",
+      "question": "大共和国怎样影响一个派系取得多数的机会？",
+      "test": "核对改变选区、代表人数与利益差异的段落。",
+      "terms": [
+        "共和制",
+        "派系",
+        "多数"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "liberalism-checks",
+      "title": "联邦党人文集·制衡",
+      "author": "通常归于詹姆斯·麦迪逊",
+      "edition": "Project Gutenberg 英文电子书 № 18",
+      "url": "https://www.gutenberg.org/ebooks/18",
+      "role": "核心",
+      "location": "第51篇，各部门的独立与制约",
+      "question": "依赖人民和部门互相制衡各承担何种作用？",
+      "test": "核对人事任命、薪酬与防止越权的安排。",
+      "terms": [
+        "宪政",
+        "分权",
+        "制衡"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "liberalism-judiciary",
+      "title": "联邦党人文集·司法",
+      "author": "亚历山大·汉密尔顿",
+      "edition": "Project Gutenberg 英文电子书 № 18",
+      "url": "https://www.gutenberg.org/ebooks/18",
+      "role": "对读",
+      "location": "第78篇，法官任期与根本法",
+      "question": "成文法律与宪法抵触时法院如何取舍？",
+      "test": "核对人民、立法机关与法院的权限来源。",
+      "terms": [
+        "司法审查",
+        "宪法",
+        "代表"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "liberalism-warren",
+      "title": "对新宪法的观察",
+      "author": "梅茜·奥蒂斯·沃伦，刊行时署名 A Columbian Patriot",
+      "edition": "Project Gutenberg 英文电子书 № 72627",
+      "url": "https://www.gutenberg.org/ebooks/72627",
+      "role": "延伸",
+      "location": "批评联邦权力与权利保障的段落",
+      "question": "何种保障需要明确写入宪法？",
+      "test": "分列对代表人数与权力边界的疑虑。",
+      "terms": [
+        "反联邦党",
+        "权利保障",
+        "宪政"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "liberalism-burke",
+      "title": "法国革命论",
+      "author": "埃德蒙·柏克",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/burke1790.pdf",
+      "role": "核心",
+      "location": "关于世代之间伙伴关系的段落",
+      "question": "政治共同体中的契约约束哪些世代？",
+      "test": "核对关于生者、死者和未出生者的措辞。",
+      "terms": [
+        "保守主义",
+        "世代",
+        "传统"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "liberalism-paine-rights",
+      "title": "人权论",
+      "author": "托马斯·潘恩",
+      "edition": "Project Gutenberg 英文电子书 № 3742",
+      "url": "https://www.gutenberg.org/ebooks/3742",
+      "role": "对读",
+      "location": "第一部，答柏克关于后代权利的论述",
+      "question": "一代人能否为后代永久决定政府形式？",
+      "test": "对照过去议会的行为和后世重新选择的权利。",
+      "terms": [
+        "革命",
+        "代际权利",
+        "主权"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "liberalism-constant",
+      "title": "古代人的自由与现代人的自由",
+      "author": "邦雅曼·贡斯当",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/constant1819.pdf",
+      "role": "核心",
+      "location": "1819年演讲开篇的两组自由清单",
+      "question": "政治参与与独立生活在两组清单中各占何位？",
+      "test": "按公共决定和私人选择重新核对举例。",
+      "terms": [
+        "古今自由",
+        "公民参与",
+        "代议制"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "liberalism-tocqueville",
+      "title": "论美国的民主·多数",
+      "author": "托克维尔",
+      "edition": "Project Gutenberg 英文电子书 № 815（Reeve 译）",
+      "url": "https://www.gutenberg.org/ebooks/815",
+      "role": "核心",
+      "location": "上卷，多数的无限权威及其影响一章",
+      "question": "多数如何在正式立法之外影响异议者？",
+      "test": "将成文处罚与舆论压力的例子分开。",
+      "terms": [
+        "多数暴政",
+        "舆论",
+        "民主"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "liberalism-association",
+      "title": "论美国的民主·结社",
+      "author": "托克维尔",
+      "edition": "Project Gutenberg 英文电子书 № 816（Reeve 译）",
+      "url": "https://www.gutenberg.org/ebooks/816",
+      "role": "延伸",
+      "location": "下卷第二部第五章，公民生活中的结社",
+      "question": "平等社会中的个人为何需要结成团体？",
+      "test": "对照个人、贵族与公民协会各自能办的事情。",
+      "terms": [
+        "结社",
+        "个人主义",
+        "平等"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "liberalism-law",
+      "title": "法律",
+      "author": "弗雷德里克·巴斯夏",
+      "edition": "Project Gutenberg 英文电子书 № 44800",
+      "url": "https://www.gutenberg.org/ebooks/44800",
+      "role": "对读",
+      "location": "篇首论个人防卫与集体强制，接读合法掠夺段",
+      "question": "个人具有的何种权利可交给公共力量行使？",
+      "test": "按权利主体和财物去向核对设例。",
+      "terms": [
+        "财产权",
+        "强制",
+        "法律"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "liberalism-penalty",
+      "title": "论犯罪与刑罚",
+      "author": "切萨雷·贝卡里亚",
+      "edition": "Project Gutenberg 英文电子书 № 58700",
+      "url": "https://www.gutenberg.org/ebooks/58700",
+      "role": "延伸",
+      "location": "法勒编书中所附译文，论死刑一节",
+      "question": "死刑的正当性与威慑作用如何分别论证？",
+      "test": "先找到原著译文，再分列刑罚强度和持续时间。",
+      "terms": [
+        "刑罚",
+        "威慑",
+        "死刑"
+      ],
+      "stage": "source"
+    }
+  ]
+}

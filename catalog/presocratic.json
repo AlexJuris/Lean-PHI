@@ -1,0 +1,296 @@
+{
+  "id": "presocratic",
+  "name": "早期希腊自然哲学与爱利亚学派",
+  "focus": "沿米利都、爱菲斯、爱利亚与原子论诸家选读残篇和证言，伯奈特所编章节仅用于查找引文。",
+  "works": [
+    {
+      "id": "presocratic-thales",
+      "title": "名哲言行录·泰勒斯传",
+      "author": "第欧根尼·拉尔修转述泰勒斯",
+      "edition": "Project Gutenberg #57342，英译，C. D. Yonge 译《名哲言行录》",
+      "url": "https://www.gutenberg.org/cache/epub/57342/pg57342-images.html#Page_14",
+      "role": "核心",
+      "location": "卷一，水与万物有灵的记载",
+      "question": "水在这则证言中指什么？",
+      "test": "将水、灵魂与磁石的几处传述分栏摘录。",
+      "terms": [
+        "米利都",
+        "本原",
+        "水"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "presocratic-anaximander",
+      "title": "阿那克西曼德残篇",
+      "author": "阿那克西曼德，经古代注家转引",
+      "edition": "J. Burnet《早期希腊哲学》所引古代材料英译，1908 年版",
+      "url": "https://www.gutenberg.org/cache/epub/67097/pg67097-images.html#Page_53",
+      "role": "核心",
+      "location": "伯奈特第 13 节，引述事物生成与消灭的段落",
+      "question": "时间秩序和偿付的说法出现在哪里？",
+      "test": "对照引号内外，标明古注与残文的边界。",
+      "terms": [
+        "无定者",
+        "时间",
+        "正义"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "presocratic-anaximenes",
+      "title": "阿那克西美尼证言",
+      "author": "忒奥弗拉斯托斯等所传",
+      "edition": "J. Burnet《早期希腊哲学》所引古代材料英译，1908 年版",
+      "url": "https://www.gutenberg.org/cache/epub/67097/pg67097-images.html#Page_76",
+      "role": "核心",
+      "location": "伯奈特第 25 节，气、稀薄和凝聚的证言",
+      "question": "气的变化按什么次序列举？",
+      "test": "把火、风、水、石排在各条证言相应的位置。",
+      "terms": [
+        "气",
+        "凝聚",
+        "稀薄"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "presocratic-xenophanes",
+      "title": "克塞诺芬尼诗残篇",
+      "author": "克塞诺芬尼",
+      "edition": "J. Burnet《早期希腊哲学》所引古代材料英译，1908 年版",
+      "url": "https://www.gutenberg.org/cache/epub/67097/pg67097-images.html#Page_129",
+      "role": "核心",
+      "location": "伯奈特第 57 节，马、牛与狮子绘神段",
+      "question": "设想动物作画时改变了哪些条件？",
+      "test": "与各民族描绘神貌的诗行对读。",
+      "terms": [
+        "神人同形",
+        "表象",
+        "诗"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "presocratic-heraclitus",
+      "title": "赫拉克利特残篇",
+      "author": "赫拉克利特",
+      "edition": "J. Burnet《早期希腊哲学》所引古代材料英译，1908 年版",
+      "url": "https://www.gutenberg.org/cache/epub/67097/pg67097-images.html#Page_146",
+      "role": "核心",
+      "location": "伯奈特第 65 节，论逻各斯、共同与私见的残句",
+      "question": "听懂言说与理解共同者如何区分？",
+      "test": "逐处核对听者、言说者和共同者的指称。",
+      "terms": [
+        "逻各斯",
+        "共同",
+        "言说"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "presocratic-heraclitus-bow",
+      "title": "赫拉克利特残篇·弓与琴",
+      "author": "赫拉克利特",
+      "edition": "J. Burnet《早期希腊哲学》所引古代材料英译，1908 年版",
+      "url": "https://www.gutenberg.org/cache/epub/67097/pg67097-images.html#Page_146",
+      "role": "延伸",
+      "location": "伯奈特第 65 节，弓与琴的比喻及和谐诸句",
+      "question": "弓与琴的哪些特征被用来谈和谐？",
+      "test": "并列隐蔽的和谐与相反者相合的残句。",
+      "terms": [
+        "和谐",
+        "对立",
+        "张力"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "presocratic-parmenides",
+      "title": "论自然·真理之路",
+      "author": "巴门尼德",
+      "edition": "J. Burnet《早期希腊哲学》所引古代材料英译，1908 年版",
+      "url": "https://www.gutenberg.org/cache/epub/67097/pg67097-images.html#Page_195",
+      "role": "核心",
+      "location": "伯奈特第 85 节所引长诗，女神论两条探究之路",
+      "question": "两条路各用怎样的否定句表述？",
+      "test": "并排标记关于是、思与说的句子。",
+      "terms": [
+        "存在",
+        "非存在",
+        "思维"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "presocratic-appearance",
+      "title": "论自然·意见之路",
+      "author": "巴门尼德",
+      "edition": "J. Burnet《早期希腊哲学》所引古代材料英译，1908 年版",
+      "url": "https://www.gutenberg.org/cache/epub/67097/pg67097-images.html#Page_195",
+      "role": "延伸",
+      "location": "长诗由真理转入凡人意见处，光与夜段",
+      "question": "女神怎样引入凡人的命名？",
+      "test": "从转折前一段读到光、夜的特征列举。",
+      "terms": [
+        "意见",
+        "命名",
+        "光与夜"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "presocratic-zeno",
+      "title": "芝诺残篇",
+      "author": "爱利亚的芝诺，经辛普利基乌斯转引",
+      "edition": "J. Burnet《早期希腊哲学》所引古代材料英译，1908 年版",
+      "url": "https://www.gutenberg.org/cache/epub/67097/pg67097-images.html#Page_363",
+      "role": "核心",
+      "location": "伯奈特第 160 节，多者的大小与数目",
+      "question": "若事物为多，有限与无限分别指什么？",
+      "test": "把论大小的残句和论数目的残句分开抄录。",
+      "terms": [
+        "多",
+        "有限",
+        "无限"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "presocratic-motion",
+      "title": "物理学·芝诺的运动论证",
+      "author": "亚里士多德转述爱利亚的芝诺",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Aristotle/physics.html",
+      "role": "对读",
+      "location": "卷六第 9 章，阿基里斯与飞矢",
+      "question": "两项运动论证各怎样划分距离或时间？",
+      "test": "划出论敌的主张和亚里士多德的答复。",
+      "terms": [
+        "运动",
+        "追赶",
+        "飞矢"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "presocratic-melissus",
+      "title": "麦里梭残篇",
+      "author": "萨摩斯的麦里梭",
+      "edition": "J. Burnet《早期希腊哲学》所引古代材料英译，1908 年版",
+      "url": "https://www.gutenberg.org/cache/epub/67097/pg67097-images.html#Page_370",
+      "role": "核心",
+      "location": "伯奈特第 165 节，开头数则关于生成与界限的残篇",
+      "question": "无始与无界各以什么为讨论对象？",
+      "test": "标出每处开始、终止与延展的用词。",
+      "terms": [
+        "永恒",
+        "无界",
+        "生成"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "presocratic-empedocles",
+      "title": "恩培多克勒残篇·四根",
+      "author": "恩培多克勒",
+      "edition": "J. Burnet《早期希腊哲学》所引古代材料英译，1908 年版",
+      "url": "https://www.gutenberg.org/cache/epub/67097/pg67097-images.html#Page_237",
+      "role": "核心",
+      "location": "伯奈特第 105 节，四根及爱与争的诗行",
+      "question": "混合和分离各在什么场合出现？",
+      "test": "逐行记录一变多和多合一的叙述次序。",
+      "terms": [
+        "四根",
+        "爱",
+        "争"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "presocratic-purifications",
+      "title": "恩培多克勒残篇·净化",
+      "author": "恩培多克勒",
+      "edition": "J. Burnet《早期希腊哲学》所引古代材料英译，1908 年版",
+      "url": "https://www.gutenberg.org/cache/epub/67097/pg67097-images.html#Page_237",
+      "role": "延伸",
+      "location": "伯奈特第 105 节，放逐、转生和禁食的残句",
+      "question": "第一人称在转生诗句中列举哪些生命形态？",
+      "test": "对照放逐者的自述和向听众发出的禁令。",
+      "terms": [
+        "净化",
+        "转生",
+        "禁忌"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "presocratic-anaxagoras",
+      "title": "阿那克萨戈拉残篇",
+      "author": "阿那克萨戈拉",
+      "edition": "J. Burnet《早期希腊哲学》所引古代材料英译，1908 年版",
+      "url": "https://www.gutenberg.org/cache/epub/67097/pg67097-images.html#Page_299",
+      "role": "核心",
+      "location": "伯奈特第 126 节，残篇 1、11、12",
+      "question": "“一切之中有一切”在哪些地方带有限定？",
+      "test": "把谈混合的句子与谈心灵的句子并列。",
+      "terms": [
+        "努斯",
+        "混合",
+        "种子"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "presocratic-leucippus",
+      "title": "留基伯证言",
+      "author": "忒奥弗拉斯托斯转述留基伯",
+      "edition": "J. Burnet《早期希腊哲学》所引古代材料英译，1908 年版",
+      "url": "https://www.gutenberg.org/cache/epub/67097/pg67097-images.html#Page_384",
+      "role": "核心",
+      "location": "伯奈特第 172 节所引关于实满与虚空的报告",
+      "question": "实满与虚空分别怎样命名？",
+      "test": "核对转述中肯定和否定存在的主语。",
+      "terms": [
+        "原子",
+        "虚空",
+        "实满"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "presocratic-democritus",
+      "title": "名哲言行录·德谟克利特传",
+      "author": "第欧根尼·拉尔修转述德谟克利特",
+      "edition": "Project Gutenberg #57342，英译，C. D. Yonge 译《名哲言行录》",
+      "url": "https://www.gutenberg.org/cache/epub/57342/pg57342-images.html#Page_390",
+      "role": "延伸",
+      "location": "卷九，著述目录前的学说提要",
+      "question": "颜色与原子分别出现在何种陈述里？",
+      "test": "对照传记、学说摘要和书名目录中的说法。",
+      "terms": [
+        "原子",
+        "习俗",
+        "颜色"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "presocratic-diogenes",
+      "title": "阿波罗尼亚的第欧根尼残篇",
+      "author": "阿波罗尼亚的第欧根尼",
+      "edition": "J. Burnet《早期希腊哲学》所引古代材料英译，1908 年版",
+      "url": "https://www.gutenberg.org/cache/epub/67097/pg67097-images.html#Page_409",
+      "role": "延伸",
+      "location": "伯奈特第 188 节，残篇 2、5",
+      "question": "不同事物彼此作用需要什么条件？",
+      "test": "摘出食物、植物与空气的例子核对。",
+      "terms": [
+        "气",
+        "智性",
+        "相互作用"
+      ],
+      "stage": "source"
+    }
+  ]
+}

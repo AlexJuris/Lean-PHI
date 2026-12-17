@@ -1,0 +1,109 @@
+{
+  "id": "berkeley",
+  "name": "贝克莱与非物质论",
+  "focus": "选读视觉、触觉、抽象观念、感知对象和怀疑论，另列经济问题的问答体著作。",
+  "works": [
+    {
+      "id": "berkeley-vision",
+      "title": "视觉新论·距离",
+      "author": "乔治·贝克莱",
+      "edition": "Project Gutenberg 英文电子书 № 4722",
+      "url": "https://www.gutenberg.org/ebooks/4722",
+      "role": "核心",
+      "location": "第1–15节，视觉与距离",
+      "question": "眼睛如何取得物体远近的信息？",
+      "test": "找出视轴夹角与眼部感觉各自出现的段落。",
+      "terms": [
+        "距离",
+        "视觉",
+        "经验"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "berkeley-touch",
+      "title": "视觉新论·可见与可触",
+      "author": "乔治·贝克莱",
+      "edition": "Project Gutenberg 英文电子书 № 4722",
+      "url": "https://www.gutenberg.org/ebooks/4722",
+      "role": "延伸",
+      "location": "第132–135节，初获视觉者问题",
+      "question": "先用手辨认物体的人初见时能按形状命名吗？",
+      "test": "核对球体和立方体在不同感官中的描述。",
+      "terms": [
+        "莫利纽问题",
+        "触觉",
+        "形状"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "berkeley-abstraction",
+      "title": "人类知识原理·抽象",
+      "author": "乔治·贝克莱",
+      "edition": "Project Gutenberg 英文电子书 № 4723",
+      "url": "https://www.gutenberg.org/ebooks/4723",
+      "role": "核心",
+      "location": "导论第10–18节，一般三角形",
+      "question": "几何证明为何能适用于画出的图形以外的对象？",
+      "test": "标出证明有没有用到图上的特定角度。",
+      "terms": [
+        "抽象",
+        "普遍性",
+        "三角形"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "berkeley-esse",
+      "title": "人类知识原理·存在",
+      "author": "乔治·贝克莱",
+      "edition": "Project Gutenberg 英文电子书 № 4723",
+      "url": "https://www.gutenberg.org/ebooks/4723",
+      "role": "核心",
+      "location": "正文第1–7节，桌子的存在",
+      "question": "离开书房后说桌子存在是什么意思？",
+      "test": "把当下感知、可能感知和他人感知分列。",
+      "terms": [
+        "存在即被感知",
+        "观念",
+        "精神"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "berkeley-dialogues",
+      "title": "海拉斯与斐洛诺斯的三篇对话",
+      "author": "乔治·贝克莱",
+      "edition": "Project Gutenberg 英文电子书 № 4724",
+      "url": "https://www.gutenberg.org/ebooks/4724",
+      "role": "核心",
+      "location": "第一篇对话，热与痛的论辩",
+      "question": "感知强热与感到疼痛在问答中如何联系？",
+      "test": "按发言先后记录双方接受的前提。",
+      "terms": [
+        "感性性质",
+        "热",
+        "痛觉"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "berkeley-querist",
+      "title": "提问者",
+      "author": "乔治·贝克莱",
+      "edition": "Project Gutenberg 英文电子书 № 4543",
+      "url": "https://www.gutenberg.org/ebooks/4543",
+      "role": "延伸",
+      "location": "篇首关于财富、需求与勤劳的一组问题",
+      "question": "土地与货币分别在什么条件下算作财富？",
+      "test": "逐条记下提出问题时假定的人口和劳动条件。",
+      "terms": [
+        "货币",
+        "需求",
+        "财富"
+      ],
+      "stage": "source"
+    }
+  ]
+}

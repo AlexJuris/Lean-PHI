@@ -1,0 +1,128 @@
+{
+  "id": "science",
+  "name": "科学解释、归纳与科学史",
+  "focus": "概率、解释、反驳、范式和方法论争论。",
+  "works": [
+    {
+      "id": "science-induction",
+      "title": "概率论·纯粹归纳",
+      "author": "凯恩斯",
+      "edition": "MIA 英文选读 · Pure Induction",
+      "url": "https://www.marxists.org/reference/subject/economics/keynes/1920/pure-induction.htm",
+      "role": "核心",
+      "location": "第二十章节录",
+      "question": "仅增加实例数属于哪类归纳？",
+      "test": "核对作者保留的条件。",
+      "terms": [
+        "归纳",
+        "重复",
+        "概率"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "science-explain",
+      "title": "科学解释的逻辑研究",
+      "author": "亨佩尔、奥本海姆",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1086/286983",
+      "role": "核心",
+      "location": "解释的逻辑条件和经验条件",
+      "question": "列出的条件分别约束什么？",
+      "test": "标出解释项与被解释项的符号。",
+      "terms": [
+        "解释",
+        "定律",
+        "演绎"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "science-green",
+      "title": "事实、虚构和预测",
+      "author": "古德曼",
+      "edition": "WorldCat 书目检索，版本待选 · Nelson Goodman Fact Fiction and Forecast",
+      "url": "https://search.worldcat.org/search?q=Nelson+Goodman+Fact+Fiction+and+Forecast",
+      "role": "核心",
+      "location": "第三章，归纳的新谜题",
+      "question": "绿蓝谓词怎样引入时间？",
+      "test": "将观察截止日与预测时点分列。",
+      "terms": [
+        "投射",
+        "绿蓝",
+        "归纳"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "science-popper",
+      "title": "客观知识",
+      "author": "波普尔",
+      "edition": "MIA 英文选读 · Objective Knowledge",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/at/popper.htm",
+      "role": "核心",
+      "location": "《逻辑、物理学与历史的实在论观点》",
+      "question": "开篇如何提出人与世界的关系问题？",
+      "test": "核对讲演中各类世界的例证。",
+      "terms": [
+        "实在论",
+        "客观知识",
+        "历史"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "science-revolution",
+      "title": "科学革命的结构",
+      "author": "库恩",
+      "edition": "MIA 英文选读 · The Structure of Scientific Revolutions",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/us/kuhn.htm",
+      "role": "核心",
+      "location": "第九章，科学革命的性质与必要性",
+      "question": "科学革命和政治革命在哪几处并提？",
+      "test": "标出类比双方的对应项。",
+      "terms": [
+        "范式",
+        "革命",
+        "危机"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "science-method",
+      "title": "反对方法",
+      "author": "费耶阿本德",
+      "edition": "MIA 英文选读 · Against Method",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/ge/feyerabe.htm",
+      "role": "核心",
+      "location": "分析目录与结章",
+      "question": "目录哪些论题在结章重现？",
+      "test": "核对网页选段与原书目录的关系。",
+      "terms": [
+        "方法",
+        "多元主义",
+        "科学史"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "science-ethic",
+      "title": "偶然性与必然性",
+      "author": "莫诺",
+      "edition": "MIA 英文选读 · The Ethic of Knowledge and the Socialist Ideal",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/fr/monod.htm",
+      "role": "延伸",
+      "location": "末章，知识伦理选段",
+      "question": "从何处开始讨论知识的伦理要求？",
+      "test": "对照解释需求和价值选择的措辞。",
+      "terms": [
+        "知识",
+        "价值",
+        "伦理"
+      ],
+      "stage": "source"
+    }
+  ]
+}

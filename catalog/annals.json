@@ -1,0 +1,79 @@
+{
+  "id": "annals",
+  "name": "春秋三传与国语",
+  "focus": "选列三传的纪事、义例与《国语》中的谏说。",
+  "works": [
+    {
+      "id": "annals-gongyang",
+      "title": "春秋公羊传·隐公",
+      "author": "公羊学传统",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/春秋公羊傳/隱公",
+      "role": "核心",
+      "location": "隐公元年，春王正月问答",
+      "question": "王与正月的次序如何成为提问对象？",
+      "test": "把经文各字与传文逐次设问对应起来。",
+      "terms": [
+        "大一统",
+        "正月",
+        "公羊学"
+      ],
+      "stage": "source",
+      "book": "春秋公羊传"
+    },
+    {
+      "id": "annals-guliang",
+      "title": "春秋谷梁传·隐公",
+      "author": "谷梁学传统",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/春秋穀梁傳/隱公",
+      "role": "对读",
+      "location": "隐公元年，正月与不书即位段",
+      "question": "不书即位的解释涉及谁的意愿？",
+      "test": "与公羊传同年并读，分列隐公、桓公两人。",
+      "terms": [
+        "即位",
+        "书法",
+        "谷梁学"
+      ],
+      "stage": "source",
+      "book": "春秋谷梁传"
+    },
+    {
+      "id": "annals-zuo",
+      "title": "左传·昭公",
+      "author": "《春秋左氏传》",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/春秋左氏傳/昭公",
+      "role": "核心",
+      "location": "昭公二十年，晏子与齐侯论和同",
+      "question": "和与同在羹味、音乐和君臣关系中如何举例？",
+      "test": "找出调味、调声与进谏各自改变的对象。",
+      "terms": [
+        "和同",
+        "晏子",
+        "进谏"
+      ],
+      "stage": "source",
+      "book": "左传"
+    },
+    {
+      "id": "annals-guoyu",
+      "title": "国语·周语上",
+      "author": "《国语》编者",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/國語/卷01",
+      "role": "延伸",
+      "location": "召公谏厉王弭谤段",
+      "question": "国人不再言说能否作为止谤的标准？",
+      "test": "按厉王、召公及叙事者分栏列出观察。",
+      "terms": [
+        "弭谤",
+        "民意",
+        "言路"
+      ],
+      "stage": "source",
+      "book": "国语"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "id": "process",
+  "name": "生命哲学与过程哲学",
+  "focus": "绵延、创造、自然概念与过程形而上学。",
+  "works": [
+    {
+      "id": "process-evolution",
+      "title": "创造进化论",
+      "author": "柏格森",
+      "edition": "Project Gutenberg 英文电子书",
+      "url": "https://www.gutenberg.org/ebooks/26163",
+      "role": "核心",
+      "location": "第一章，绵延及生命演化",
+      "question": "开篇借哪些事例说明时间经验？",
+      "test": "分列个人经验与生命史的段落。",
+      "terms": [
+        "绵延",
+        "生命",
+        "进化"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "process-memory",
+      "title": "物质与记忆",
+      "author": "柏格森",
+      "edition": "WorldCat 书目检索，版本待选 · Henri Bergson Matter and Memory",
+      "url": "https://search.worldcat.org/search?q=Henri+Bergson+Matter+and+Memory",
+      "role": "核心",
+      "location": "第一章，身体与表象",
+      "question": "身体这一形象如何引出行动问题？",
+      "test": "追踪开篇第一人称叙述。",
+      "terms": [
+        "身体",
+        "知觉",
+        "记忆"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "process-nature",
+      "title": "自然的概念",
+      "author": "怀特海",
+      "edition": "Project Gutenberg 英文电子书",
+      "url": "https://www.gutenberg.org/ebooks/18835",
+      "role": "核心",
+      "location": "第二章，自然的二分",
+      "question": "二分涉及哪两套对象？",
+      "test": "核对色彩和物理学说明的例子。",
+      "terms": [
+        "自然",
+        "知觉",
+        "事件"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "process-organism",
+      "title": "过程与实在",
+      "author": "怀特海",
+      "edition": "WorldCat 书目检索，版本待选 · Alfred North Whitehead Process and Reality corrected edition",
+      "url": "https://search.worldcat.org/search?q=Alfred+North+Whitehead+Process+and+Reality+corrected+edition",
+      "role": "核心",
+      "location": "第一部第二章，范畴图式",
+      "question": "范畴图式分成哪些层次？",
+      "test": "核对分类总数与分项定义。",
+      "terms": [
+        "实际存在物",
+        "摄入",
+        "生成"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "process-experience",
+      "title": "宗教经验之种种",
+      "author": "威廉·詹姆斯",
+      "edition": "Project Gutenberg 英文电子书",
+      "url": "https://www.gutenberg.org/ebooks/621",
+      "role": "延伸",
+      "location": "第十六、十七讲",
+      "question": "哪些特征被用来识别神秘经验？",
+      "test": "分列报告者的叙述与讲者的评语。",
+      "terms": [
+        "神秘经验",
+        "意识",
+        "特征"
+      ],
+      "stage": "source"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "id": "psychoanalysis",
+  "name": "精神分析、分析心理学与存在分析",
+  "focus": "世界观、身心关系、无意识与人际经验的选读。",
+  "works": [
+    {
+      "id": "psychoanalysis-freud",
+      "title": "精神分析新论",
+      "author": "弗洛伊德",
+      "edition": "MIA 英文选读 · Weltanschauung",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/at/freud.htm",
+      "role": "核心",
+      "location": "第35讲，世界观问题",
+      "question": "讲者给世界观列出哪些要求？",
+      "test": "对照其对科学和宗教所提的问题。",
+      "terms": [
+        "精神分析",
+        "科学",
+        "世界观"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "psychoanalysis-dream",
+      "title": "梦的解析",
+      "author": "弗洛伊德",
+      "edition": "WorldCat 书目检索，版本待选 · Sigmund Freud Interpretation of Dreams",
+      "url": "https://search.worldcat.org/search?q=Sigmund+Freud+Interpretation+of+Dreams",
+      "role": "核心",
+      "location": "第二章，伊尔玛打针的梦",
+      "question": "梦的报告与联想材料怎样排列？",
+      "test": "逐段标记叙述层次。",
+      "terms": [
+        "梦",
+        "联想",
+        "解释"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "psychoanalysis-adler",
+      "title": "生命对你意味着什么",
+      "author": "阿德勒",
+      "edition": "MIA 英文选读 · Mind & Body",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/at/adler.htm",
+      "role": "核心",
+      "location": "第二章，心与身",
+      "question": "作者怎样引入身心的争议？",
+      "test": "将个案与一般性问题分列。",
+      "terms": [
+        "个体心理学",
+        "目的",
+        "身体"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "psychoanalysis-jung",
+      "title": "分析心理学的基本假设",
+      "author": "荣格",
+      "edition": "MIA 英文选读 · Basic Postulates of Analytical Psychology",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/at/jung.htm",
+      "role": "核心",
+      "location": "文章开篇及心理实在问题",
+      "question": "开头列举哪几种解释心灵的方式？",
+      "test": "查明历史例子与术语。",
+      "terms": [
+        "分析心理学",
+        "心灵",
+        "实在"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "psychoanalysis-laing",
+      "title": "经验的政治",
+      "author": "莱恩",
+      "edition": "MIA 英文选读 · The Politics of Experience",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/en/laing.htm",
+      "role": "延伸",
+      "location": "第一章，人与经验",
+      "question": "我和他人各能观察什么？",
+      "test": "记录人称转换前后的谓词。",
+      "terms": [
+        "人际关系",
+        "经验",
+        "行为"
+      ],
+      "stage": "source"
+    }
+  ]
+}

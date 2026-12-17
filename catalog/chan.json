@@ -1,0 +1,146 @@
+{
+  "id": "chan",
+  "name": "禅宗与公案传统",
+  "focus": "按坛经传本、禅师语录、公案、评唱与颂古分层选读。",
+  "works": [
+    {
+      "id": "chan-platform",
+      "title": "六祖大师法宝坛经",
+      "author": "惠能说，宗宝编本",
+      "edition": "CBETA《大正藏》T48n2008_p0352c14",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T48n2008_p0352c14",
+      "role": "核心",
+      "location": "定慧品第四，定慧一体及灯光譬喻",
+      "question": "定与慧如何借灯与光说明先后关系？",
+      "test": "核对体、用及灯、光各自的配对。",
+      "terms": [
+        "坛经",
+        "定慧",
+        "体用"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "chan-early",
+      "title": "六祖惠能大师施法坛经",
+      "author": "题法海集记，敦煌本系统",
+      "edition": "CBETA《大正藏》T48n2007_p0338c03",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T48n2007_p0338c03",
+      "role": "对读",
+      "location": "无念为宗、无相为体、无住为本段",
+      "question": "无念、无相与无住各以何种方式界定？",
+      "test": "对读宗宝本同段，分别摘出定义与用例。",
+      "terms": [
+        "敦煌本",
+        "无念",
+        "无相",
+        "无住"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "chan-linji",
+      "title": "镇州临济慧照禅师语录",
+      "author": "临济义玄语录",
+      "edition": "CBETA《大正藏》T47n1985_p0496c10",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T47n1985_p0496c10",
+      "role": "核心",
+      "location": "上堂，赤肉团上无位真人段",
+      "question": "问者追问无位真人后出现哪些动作和言语？",
+      "test": "逐次区分师示众、僧问与师答。",
+      "terms": [
+        "临济宗",
+        "无位真人",
+        "示众"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "chan-cliff",
+      "title": "碧岩录",
+      "author": "雪窦重显颂，圆悟克勤评唱",
+      "edition": "CBETA《大正藏》T48n2003_p0140a18",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T48n2003_p0140a18",
+      "role": "核心",
+      "location": "第一则梁武帝问达磨",
+      "question": "同一问答在举则和评唱中如何分层呈现？",
+      "test": "分别抄录武帝问、达磨答及夹入的评语。",
+      "terms": [
+        "达摩",
+        "廓然无圣",
+        "评唱"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "chan-calm",
+      "title": "从容录",
+      "author": "宏智正觉颂，万松行秀评唱",
+      "edition": "CBETA《大正藏》T48n2004_p0227c28",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T48n2004_p0227c28",
+      "role": "延伸",
+      "location": "第一则世尊升座",
+      "question": "升座、白槌、下座之间谁在宣说什么？",
+      "test": "分列本则中的人物动作与示众、颂古文字。",
+      "terms": [
+        "曹洞宗",
+        "说法",
+        "颂古"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "chan-dog",
+      "title": "无门关·赵州狗子",
+      "author": "无门慧开",
+      "edition": "CBETA《大正藏》T48n2005_p0292c22",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T48n2005_p0292c22",
+      "role": "核心",
+      "location": "第一则，狗子佛性问答",
+      "question": "赵州的答语和无门评语怎样分别使用无字？",
+      "test": "将僧问、州答、无门曰和颂文分栏。",
+      "terms": [
+        "佛性",
+        "无字",
+        "公案"
+      ],
+      "stage": "source",
+      "book": "无门关"
+    },
+    {
+      "id": "chan-fox",
+      "title": "无门关·百丈野狐",
+      "author": "无门慧开",
+      "edition": "CBETA《大正藏》T48n2005_p0293a15",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T48n2005_p0293a15",
+      "role": "核心",
+      "location": "第二则，老人两次转语段",
+      "question": "两次关于因果的答语相差哪个字？",
+      "test": "核对不落与不昧所在的问答及后续叙述。",
+      "terms": [
+        "因果",
+        "不落",
+        "不昧"
+      ],
+      "stage": "source",
+      "book": "无门关"
+    },
+    {
+      "id": "chan-mirror",
+      "title": "宗镜录",
+      "author": "永明延寿",
+      "edition": "CBETA《大正藏》T48n2016_p0417b04",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T48n2016_p0417b04",
+      "role": "延伸",
+      "location": "卷一标宗章第一",
+      "question": "祖师传授和经教言说如何在标宗章中并举？",
+      "test": "标出论宗、论教和回答设问的各处文字。",
+      "terms": [
+        "一心",
+        "禅教",
+        "宗镜"
+      ],
+      "stage": "source"
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "id": "pythagorean",
+  "name": "毕达哥拉斯学派与数论传统",
+  "focus": "选读早期见证、传记、书信及后人对数字、比例和生活规约的记录。",
+  "works": [
+    {
+      "id": "pythagorean-soul",
+      "title": "克塞诺芬尼诗残篇·小犬",
+      "author": "克塞诺芬尼记毕达哥拉斯",
+      "edition": "J. Burnet《早期希腊哲学》所引古代材料英译，1908 年版",
+      "url": "https://www.gutenberg.org/cache/epub/67097/pg67097-images.html#Page_101",
+      "role": "核心",
+      "location": "伯奈特第 42 节，听见小犬叫声的引诗",
+      "question": "诗中的说话者凭什么认出朋友？",
+      "test": "分列叙事者的语气和诗中人物的发言。",
+      "terms": [
+        "灵魂",
+        "轮回",
+        "见证"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pythagorean-life",
+      "title": "名哲言行录·毕达哥拉斯传",
+      "author": "第欧根尼·拉尔修",
+      "edition": "Project Gutenberg #57342，英译，C. D. Yonge 译《名哲言行录》",
+      "url": "https://www.gutenberg.org/cache/epub/57342/pg57342-images.html#Page_338",
+      "role": "核心",
+      "location": "卷八，生活规约和象征性格言",
+      "question": "传记中哪些格言另附解释？",
+      "test": "各取一条饮食规约和日常举止规约核查传述者。",
+      "terms": [
+        "格言",
+        "规约",
+        "象征"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pythagorean-number",
+      "title": "毕达哥拉斯派论数的证言",
+      "author": "亚里士多德转述毕达哥拉斯学派",
+      "edition": "J. Burnet《早期希腊哲学》所引古代材料英译，1908 年版",
+      "url": "https://www.gutenberg.org/cache/epub/67097/pg67097-images.html#Page_331",
+      "role": "核心",
+      "location": "伯奈特第 143 节所引关于数与自然的材料",
+      "question": "数和可感事物在引文中如何关联？",
+      "test": "逐条区分引述、释义和伯奈特的评论。",
+      "terms": [
+        "数",
+        "自然",
+        "质料"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pythagorean-philolaus",
+      "title": "名哲言行录·菲洛劳斯传",
+      "author": "第欧根尼·拉尔修",
+      "edition": "Project Gutenberg #57342，英译，C. D. Yonge 译《名哲言行录》",
+      "url": "https://www.gutenberg.org/cache/epub/57342/pg57342-images.html#Page_372",
+      "role": "延伸",
+      "location": "卷八，购书传闻及卷首引句",
+      "question": "有界者与无限者在引句中怎样并列？",
+      "test": "先定位传记引述的书首，再另记购书故事的版本。",
+      "terms": [
+        "菲洛劳斯",
+        "界限",
+        "和谐"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pythagorean-archytas",
+      "title": "名哲言行录·阿尔库塔斯传",
+      "author": "第欧根尼·拉尔修所收传记和传称书信",
+      "edition": "Project Gutenberg #57342，英译，C. D. Yonge 译《名哲言行录》",
+      "url": "https://www.gutenberg.org/cache/epub/57342/pg57342-images.html#Page_369",
+      "role": "延伸",
+      "location": "卷八，阿尔库塔斯与柏拉图往来书信",
+      "question": "书信怎样描述著述的取得与流通？",
+      "test": "分开记录寄书者、收书者及传记中的归属说明。",
+      "terms": [
+        "书信",
+        "知识传递",
+        "归属"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pythagorean-eudoxus",
+      "title": "名哲言行录·欧多克索斯传",
+      "author": "第欧根尼·拉尔修",
+      "edition": "Project Gutenberg #57342，英译，C. D. Yonge 译《名哲言行录》",
+      "url": "https://www.gutenberg.org/cache/epub/57342/pg57342-images.html#Page_372",
+      "role": "对读",
+      "location": "卷八末，求学经历和有关天文观测的记载",
+      "question": "传记怎样记述数学与天文学的师承？",
+      "test": "按地点列出师承与观测两种材料。",
+      "terms": [
+        "数学",
+        "师承",
+        "天文"
+      ],
+      "stage": "source"
+    }
+  ]
+}

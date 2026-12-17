@@ -1,0 +1,111 @@
+{
+  "id": "abhidharma",
+  "name": "阿毗达磨与部派论书",
+  "focus": "世亲本颂、长行、异议和复注，兼读南传论书。",
+  "works": [
+    {
+      "id": "abhidharma-treasury",
+      "title": "阿毗达磨俱舍论本颂",
+      "author": "世亲",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/vakobhku.htm",
+      "role": "核心",
+      "location": "第一品前数颂",
+      "question": "有漏与无漏的界限如何措辞？",
+      "test": "标出定义中的例外项。",
+      "terms": [
+        "有漏",
+        "无漏",
+        "法"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "abhidharma-comment",
+      "title": "阿毗达磨俱舍论释",
+      "author": "世亲",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/vakobhau.htm",
+      "role": "核心",
+      "location": "第二品，因、缘与果的分类",
+      "question": "哪些条目在因和缘两组中重现？",
+      "test": "按颂与长行分别摘记类名。",
+      "terms": [
+        "六因",
+        "四缘",
+        "果"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "abhidharma-lamp",
+      "title": "阿毗达磨灯论",
+      "author": "作者归属有争议",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/vabhdicu.htm",
+      "role": "核心",
+      "location": "界品开头与附释",
+      "question": "开篇怎样列举法的类别？",
+      "test": "对读《俱舍论》界品的同名术语。",
+      "terms": [
+        "说一切有部",
+        "界",
+        "论争"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "abhidharma-clear",
+      "title": "俱舍论明义疏",
+      "author": "称友",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/yabhkvyu.htm",
+      "role": "延伸",
+      "location": "第一品释开首颂",
+      "question": "复注解释了哪些复合词？",
+      "test": "核对所释本颂和长行的位置。",
+      "terms": [
+        "复注",
+        "阿毗达磨",
+        "释名"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "abhidharma-person",
+      "title": "论事",
+      "author": "南传上座部，传统归于目犍连子帝须",
+      "edition": "WorldCat 书目检索，版本待选 · Points of Controversy Kathavatthu Puggala",
+      "url": "https://search.worldcat.org/search?q=Points+of+Controversy+Kathavatthu+Puggala",
+      "role": "对读",
+      "location": "第一品第一论，补特伽罗论",
+      "question": "论主与对方何时交换问答位置？",
+      "test": "校对英译和巴利文的问答标记。",
+      "terms": [
+        "补特伽罗",
+        "论辩",
+        "实有"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "abhidharma-purity",
+      "title": "清净道论",
+      "author": "觉音",
+      "edition": "WorldCat 书目检索，版本待选 · Buddhaghosa Path of Purification Nanamoli",
+      "url": "https://search.worldcat.org/search?q=Buddhaghosa+Path+of+Purification+Nanamoli",
+      "role": "延伸",
+      "location": "第十四品，蕴的解说",
+      "question": "慧与想、识以何例区分？",
+      "test": "按例子列出不同观察者。",
+      "terms": [
+        "上座部",
+        "慧",
+        "蕴"
+      ],
+      "stage": "source",
+      "access": "search"
+    }
+  ]
+}

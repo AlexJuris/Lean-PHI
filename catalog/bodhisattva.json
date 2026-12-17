@@ -1,0 +1,143 @@
+{
+  "id": "bodhisattva",
+  "name": "中观论辩与菩萨行",
+  "focus": "《中论》之外的论辩书、劝诫书、注释与修行次第。",
+  "works": [
+    {
+      "id": "bodhisattva-objections",
+      "title": "回诤论",
+      "author": "龙树",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/nagvigvu.htm",
+      "role": "核心",
+      "location": "开头问难与回答首段",
+      "question": "对言说效力的质疑出自谁？",
+      "test": "核对问难与答辩的分界。",
+      "terms": [
+        "自指",
+        "空性",
+        "反驳"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "bodhisattva-sixty",
+      "title": "六十正理论颂（残篇）",
+      "author": "传龙树",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/nagysk_u.htm",
+      "role": "核心",
+      "location": "据所存梵文残颂定位",
+      "question": "哪些颂仅存部分句子？",
+      "test": "对照颂号和残缺标记，查找涉及有无的段落。",
+      "terms": [
+        "有无",
+        "缘生",
+        "解脱"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "bodhisattva-garland",
+      "title": "宝鬘论",
+      "author": "龙树",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/nrat_1_u.htm",
+      "role": "核心",
+      "location": "第一品开头",
+      "question": "对国王提出哪两类目标？",
+      "test": "核对各自配列的条件。",
+      "terms": [
+        "增上生",
+        "决定胜",
+        "国王"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "bodhisattva-letter",
+      "title": "劝诫王颂",
+      "author": "传龙树",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/bsa015_u.htm",
+      "role": "核心",
+      "location": "开篇劝诫",
+      "question": "开头用何种譬喻说明受劝者的处境？",
+      "test": "核对称呼与劝诫段的边界。",
+      "terms": [
+        "书信",
+        "在家",
+        "戒行"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "bodhisattva-clear",
+      "title": "明句论",
+      "author": "月称",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/canprasu.htm",
+      "role": "延伸",
+      "location": "第一品释第一颂",
+      "question": "释文中谁在评价谁的论式？",
+      "test": "标出引用佛护和清辨的位置。",
+      "terms": [
+        "中观",
+        "破生",
+        "论证"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "bodhisattva-conduct",
+      "title": "入菩萨行论",
+      "author": "寂天",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/santbcpu.htm",
+      "role": "核心",
+      "location": "第八品，自他平等与交换",
+      "question": "关于苦的归属提出哪些问难？",
+      "test": "定位自他交换前的论证段。",
+      "terms": [
+        "自他平等",
+        "慈悲",
+        "苦"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "bodhisattva-training",
+      "title": "大乘集菩萨学论",
+      "author": "寂天",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/sanssr_pu.htm",
+      "role": "延伸",
+      "location": "第一章发心段",
+      "question": "同一学处引用哪些经文？",
+      "test": "区分编者的颂和所引材料。",
+      "terms": [
+        "学处",
+        "菩提心",
+        "引经"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "bodhisattva-meditation",
+      "title": "修习次第",
+      "author": "莲花戒",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/bsa047_u.htm",
+      "role": "延伸",
+      "location": "开篇大悲与发心",
+      "question": "开头如何安排各修习项目？",
+      "test": "标明引经与释说的分界。",
+      "terms": [
+        "大悲",
+        "修习",
+        "菩提心"
+      ],
+      "stage": "source"
+    }
+  ]
+}

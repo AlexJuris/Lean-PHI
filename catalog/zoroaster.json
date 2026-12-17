@@ -1,0 +1,109 @@
+{
+  "id": "zoroaster",
+  "name": "琐罗亚斯德教与中古波斯思想",
+  "focus": "伽萨、创世叙事及巴列维问答文献。",
+  "works": [
+    {
+      "id": "zoroaster-choice",
+      "title": "阿维斯陀·伽萨",
+      "author": "阿维斯陀语传统",
+      "edition": "Avesta.org 在线文本或译本目录",
+      "url": "https://www.avesta.org/yasna/index.html",
+      "role": "核心",
+      "location": "《亚斯纳》第30章第2–5节",
+      "question": "听者在何时被要求选择？",
+      "test": "对照两灵的称谓与行为动词。",
+      "terms": [
+        "选择",
+        "双灵",
+        "真理"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "zoroaster-justice",
+      "title": "阿维斯陀·牛魂之诉",
+      "author": "阿维斯陀语传统",
+      "edition": "Avesta.org 在线文本或译本目录",
+      "url": "https://www.avesta.org/yasna/index.html",
+      "role": "延伸",
+      "location": "《亚斯纳》第29章",
+      "question": "牛魂向谁申诉？",
+      "test": "按对话顺序查明各节的说话者。",
+      "terms": [
+        "正义",
+        "保护",
+        "诉说"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "zoroaster-cosmos",
+      "title": "创世书（Bundahišn）",
+      "author": "中古波斯语传统",
+      "edition": "Avesta.org 在线文本或译本目录",
+      "url": "https://www.avesta.org/mp/bundahis.html",
+      "role": "核心",
+      "location": "第一章，创世以前",
+      "question": "开端怎样分别说明时间和空间？",
+      "test": "核对两方的称谓及位置。",
+      "terms": [
+        "光",
+        "暗",
+        "时间"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "zoroaster-wisdom",
+      "title": "智慧之灵的判决",
+      "author": "中古波斯语传统",
+      "edition": "Avesta.org 在线文本或译本目录",
+      "url": "https://www.avesta.org/mp/mx.html",
+      "role": "核心",
+      "location": "贤者最初的问答",
+      "question": "求问者寻求何种知识？",
+      "test": "将序言中的经历与首个问题分列。",
+      "terms": [
+        "智慧",
+        "善行",
+        "命运"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "zoroaster-deeds",
+      "title": "宗教判决书",
+      "author": "马努什奇赫尔",
+      "edition": "Avesta.org 在线文本或译本目录",
+      "url": "https://www.avesta.org/mp/dd.htm",
+      "role": "延伸",
+      "location": "起首诸问",
+      "question": "前几问按何种顺序提出？",
+      "test": "按问题号核对答语的范围。",
+      "terms": [
+        "虔敬",
+        "善人",
+        "义务"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "zoroaster-journey",
+      "title": "阿尔达·维拉夫书",
+      "author": "中古波斯语传统",
+      "edition": "Avesta.org 在线文本或译本目录",
+      "url": "https://www.avesta.org/mp/viraf.html",
+      "role": "延伸",
+      "location": "开篇众人遴选见证者",
+      "question": "见证人以哪些条件选出？",
+      "test": "分列出行前的程序与归来的见闻。",
+      "terms": [
+        "见证",
+        "灵魂",
+        "报应"
+      ],
+      "stage": "source"
+    }
+  ]
+}
