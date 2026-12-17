@@ -22,6 +22,17 @@
     ]
   },
   {
+    "id": "ethics-ii-6-every-expert",
+    "unit": "aristotle-ethics",
+    "location": "《尼各马可伦理学》II.6，1106a26–b7，尤其是 1106b4–7 从训练实例到每个行家",
+    "step": "由相对适量的定义和食量、跑步、摔跤的例子，转到每个行家都追求并选择相对于人的适中。",
+    "gap": "即使三类训练的目标和选择全都合适，也未限定另一领域中行家的实际选择。相同的训练资料下，掌握合适速度的乐师既可选对，也可有意选快。",
+    "scope": "只计从所列实例严格推出每位行家实际选择的读法。VI.5 讨论技艺中的有意出错。若 II.6 是概略说明、另提通则或限定成功施艺，偏例不构成反驳。配给六份的反推是作者已反驳的对象。与 A04 从技艺转向德性的推断分开，归因待复核。",
+    "counterexamples": [
+      "LeanPhi/Aristotle/RelativeMean.lean#expertCounterexample"
+    ]
+  },
+  {
     "id": "posterior-ii-17-cause-extent",
     "unit": "aristotle-cause-extent",
     "location": "《后分析篇》II.17，99a30–37，尤其是 99a35–37 的“所以”与反问",
@@ -42,6 +53,14 @@
     "counterexamples": [
       "LeanPhi/Aristotle/ChoiceTaste.lean#tasteCounterexample"
     ]
+  },
+  {
+    "id": "heavens-i-2-contraries",
+    "unit": "peripatetic-heavens",
+    "location": "《论天》I.2，269a9–18 与 269a32–b2 对读，火向上见 269a24–26。参照 I.3，269b30–270a3",
+    "step": "前段假定违背本性的运动与自然运动相反，每一运动只有一个相反者。后段用圆行对火、土违背本性，推出它对另一物体是自然的。",
+    "gap": "火自然向上，向上的相反者已有向下。若两段共用同一关系，则圆行也是向上的相反者，唯一性将迫使向下等于圆行。sharedMeaningConflict 证明冲突，otherBody 单独检验后段推断。",
+    "scope": "限于把两个条件论证合用且不改变“违背本性”的意义与范围。只指实际运动或区分相反与非自然时可避免冲突。古代注释中已有相关争论。本项只计一处冲突，不计为反例。待独立复核。"
   },
   {
     "id": "madhyamaka-2-5-moves",
