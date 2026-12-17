@@ -185,16 +185,59 @@
       "argument": {
         "premises": [
           "若非动物是墙不呼吸的严格原因，动物性就应是呼吸的原因。",
-          "有动物不呼吸。"
+          "并非每个动物都呼吸。"
         ],
         "conclusion": "非动物并非墙不呼吸的严格原因。"
       },
-      "question": "从存在不呼吸的动物到排除这个严格原因，用到了关于原因的哪条全称要求？",
+      "question": "从“并非每个动物都呼吸”到排除所提的严格原因，用到了哪一条全称要求？",
       "test": "先检验“呼吸者皆为动物，墙皆非动物，故墙皆不呼吸”。再就排除严格原因的另一步，回查 I.4 和 II.16–17，查明何种原因要求凡具此性者皆有此结果。保留前一判断，勿将第二格推理误判为无效。",
       "terms": [
         "严格原因",
         "第二格",
         "全称条件"
+      ],
+      "stage": "formal",
+      "study": "studies/aristotle-wall.md",
+      "proofs": {
+        "LeanPhi/Aristotle/Wall.lean": [
+          "wallFact",
+          "absenceSuffices",
+          "weakFlipFails",
+          "rejectCause",
+          "testIffCoverage",
+          "allAnimalsIff",
+          "rejectionIff",
+          "rejectionCriterion",
+          "oneExceptionEnough",
+          "fixedFacts",
+          "rangeContrast"
+        ]
+      },
+      "verdict": "可推出",
+      "summary": "墙不呼吸由第二格推出。排除严格原因还需肯定原因在相应范围内保证结果。按 I.13 对整个动物类的检验，结合 II.16 的原因要求，这一步成立。若所限范围排除了全部不呼吸的动物，单凭全域的反例无法排除该原因。"
+    },
+    {
+      "id": "aristotle-explanation-denial",
+      "case": "A06",
+      "title": "工具论·后分析篇（原因的否定）",
+      "author": "亚里士多德",
+      "edition": "MIT Internet Classics Archive，G. R. G. Mure 英译",
+      "url": "https://classics.mit.edu/Aristotle/posterior.1.i.html",
+      "role": "核心",
+      "location": "第一卷第 13 章 78b16–23 的冷热例与转换规则，连读第二卷第 16 章 98b25–38 和第 17 章",
+      "argument": {
+        "premises": [
+          "某个肯定条件是一个属性出现的原因。"
+        ],
+        "conclusion": "该条件的否定就是该属性不出现的原因。"
+      },
+      "question": "从有此因便有此果，能否进而要求无此因便无此果，并由此解释结果的缺失？",
+      "test": "核对原段的原因种类和论域。先检验同一适用范围内是否容许另一原因单独产生同一结果。再查 II.16 关于同一结果有不同原因的论述是设问还是定论。即使原因与结果同外延，也要单独检验解释方向。",
+      "terms": [
+        "正反转换",
+        "原因",
+        "必要条件",
+        "多因一果"
       ],
       "stage": "source"
     },
