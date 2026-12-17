@@ -38,11 +38,22 @@ theorem individual (l : Learner) : ∀ s, ∃ r, trained l r s := by
   | first => exact ⟨trainFirst, rfl⟩
   | second => exact ⟨trainSecond, rfl⟩
 
+/-- 训练一个项目需要的时间。给人以逐项的严格优势。 -/
+def time : Learner → Skill → Nat
+  | dog, _ => 2
+  | strong, _ => 1
+  | weak, _ => 1
+
+def Faster (l : Learner) :=
+  ∀ s, (∃ r, trained l r s) ∧ time l s < time dog s
+
 theorem interference :
     (∀ l s, ¬ trained l initial s) ∧ AllSkills dog ∧ AllSkills strong ∧
-    (∀ s, ∃ r, trained weak r s) ∧ ¬ AllSkills weak := by
+    Faster strong ∧ Faster weak ∧ ¬ AllSkills weak := by
   refine ⟨fun _ _ => id, ⟨both, fun _ h => by cases h⟩,
-    ⟨both, fun _ h => by cases h⟩, individual weak, ?_⟩
+    ⟨both, fun _ h => by cases h⟩,
+    fun s => ⟨individual strong s, Nat.lt_succ_self 1⟩,
+    fun s => ⟨individual weak s, Nat.lt_succ_self 1⟩, ?_⟩
   rintro ⟨r, ok⟩
   cases r with
   | initial => exact ok first

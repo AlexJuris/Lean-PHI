@@ -12,14 +12,17 @@ theorem sound (reliable : ∀ p, clear p → trueOf p) :
 def former (_ : Bool) := True
 def usableAtStart (_ : Bool) := False
 def confirmed (p : Bool) := p = true
+def good (p : Bool) := p ≠ false
 
 theorem basket :
     (∀ p, former p → ¬ usableAtStart p) ∧
-    ¬ (∀ p, former p → ¬ confirmed p) ∧
+    ¬ (∀ p, former p → ¬ good p) ∧
     Restore former confirmed true ∧ ¬ Restore former confirmed false ∧
-    (∀ p, Restore former confirmed p → confirmed p) :=
-  ⟨fun _ _ => id, fun h => h true trivial rfl,
-    ⟨trivial, rfl⟩, (fun h => Bool.noConfusion h.2), sound (fun _ h => h)⟩
+    (∀ p, Restore former confirmed p → good p) := by
+  have check : ∀ p, confirmed p → good p :=
+    fun _ yes no => Bool.noConfusion (yes.symm.trans no)
+  exact ⟨fun _ _ => id, fun h => h true trivial (check true rfl),
+    ⟨trivial, rfl⟩, (fun h => Bool.noConfusion h.2), sound check⟩
 
 /-- 昨日没有可用的意见，今日可以有一项。不把两天当同一信息状态。 -/
 def useAt (later p : Bool) := later = true ∧ confirmed p
