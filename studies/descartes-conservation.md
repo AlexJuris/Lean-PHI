@@ -1,18 +1,28 @@
 # D03A　现在使我存在的原因，为什么必须能追到头？
 
+[八项复查与发表判断](../research/descartes-reassessment.md#d03a) · [独立 AI 审读](../reviews/descartes/causes.md) · [本次 Lean 检验](../LeanPhi/Descartes/DependenceReply.lean)
+
+## 结合答辩和书信的复查
+
+**保留局部结论，缩小反例的适用域。** [伽森狄的反驳](<https://fr.wikisource.org/wiki/Page:Descartes_-_%C5%92uvres,_%C3%A9d._Adam_et_Tannery,_VII.djvu/333>)和[第五组答辩](<https://fr.wikisource.org/wiki/Page:Descartes_-_%C5%92uvres,_%C3%A9d._Adam_et_Tannery,_VII.djvu/400>)都承认一种不能无穷后退的从属系列，争点还在当前保存是否属于这种系列。明说的原则须保留。
+
+新模型从 0 开始，任意停掉前 k 层，其上各层仍可活动。下层活动时上层必活动，反向可失败。取 k 为零时所有层同时活动。等级先升后平，沿后继关系无回路、无根。`ungrounded` 取代 `presentCounterexample` 作唯一登记见证。它只解释活动之间的必要关系，没有解释存在或力量如何被赋予。`grounded` 另取可及性及每点可分类为前提，导出有限步可到根。没有把可及性说成原句的逐字翻译。
+
+## 初审记录与原模型
+
 [目录](../LIBRARY.md#descartes-conservation) · [Lean 源码](../LeanPhi/Descartes/Conservation.lean) · [D02　当下的我](descartes-meditations-2.md)
 
 **原推断的判定　不能推出，限于用当下性和逐层的因果条件排除无限追溯。** 每个保存者都在现在起作用，每个原因也都至少与它的结果同等级，仍可一直追问下去。若直接接受第 34 段的终止断言，余下的推论成立。后来笛卡尔另给了一条更强的理由，见第 7 节。
 
-**证据状态**　已机验反例和对照，待独立复核。作者后来补充的理由单列。
+**证据状态**　已机验反例和对照，待其他研究者复核。作者后来补充的理由单列。
 
-## 1. 原文
+### 1. 原文
 
 笛卡尔，[《第三沉思》拉丁文](https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_III)第 31–35 段。对照 Charles Adam 与 Paul Tannery 编《笛卡尔全集》卷七（巴黎，1904），[第 49 页](https://fr.wikisource.org/wiki/Page:Descartes_-_%C5%92uvres,_%C3%A9d._Adam_et_Tannery,_VII.djvu/79)及[第 50 页第 1–10 行](https://fr.wikisource.org/wiki/Page:Descartes_-_%C5%92uvres,_%C3%A9d._Adam_et_Tannery,_VII.djvu/80)。段号从转录本，下文中文为节译和释义。
 
 第 33 段把 *a se*（依自身）与 *ab aliâ*（依他者）分开，遇到后一种就再问一次，直至 *causam ultimam*（最终原因）。第 34 段断言这里不能无限追溯，特别强调 *tempore praesenti*（在现在）。第 35 段讨论分由多个部分原因给予各种完满性的可能。下文每步只需一个完整的保存者，未用分摊来逃避第 35 段。
 
-## 2. 作者实际声称的推断
+### 2. 作者实际声称的推断
 
 1. **P1，第 31–32 段。** 刚才存在不足以保证此刻存在。笛卡尔认为维持一物所需的力量与重新创造它相当，又认为自己没有维持自身存在的力量。这里接受结论，即我现在依赖一个与我有别的存在者。
 2. **P2，第 33 段。** 原因至少有与结果同样多的实在性。接受作者对本案的应用，保存我的原因也思维，并具有关于上帝诸完满性的观念。若该原因依赖他者，照样追问。
@@ -22,7 +32,7 @@
 
 第 34 段明说了 I1。以下只检验作者给它的理由是否足够。若把 I1 本身当作独立的起点，就应把它保留在前提中，另查到 C 的推导。
 
-## 3. 从文字到符号
+### 3. 从文字到符号
 
 一次只看一个现在。箭头 x → y 表示 x 的存在依赖 y，数字是对象编号。每向右一步只多问一次“又是谁在维持它”，没有让时间向前或向后移动。
 
@@ -36,7 +46,7 @@
 
 f 在自存者处的值没有解释作用。把“有原因”落实为每次都能指认一个确定的保存者，已经让步给追问者。Q 合写三项，检验过程中将它们同时保留。等级 1、2 只标出本次比较所需的次序，不把神的实在性理解为可用自然数度量的量。
 
-## 4. 原前提下的检验与定位
+### 4. 原前提下的检验与定位
 
 **反例。** 取 0、1、2、… 为同一时刻的存在者。让它们都满足 Q，令 1 代表我。0 独立存在且具所求属性，等级为 2。其余各点均不自存，等级为 1。每个正整数 k 由 k+1 保存。
 
@@ -52,19 +62,19 @@ f 在自存者处的值没有解释作用。把“有原因”落实为每次都
 
 **任意有限深度的对照。** 指定检查深度 n。把唯一自存者改到 n+2，并给它等级 2，其他点等级 1。两种模型从起点到第 n 步的依赖状态和等级都一样。下一步，一个仍须依赖他者，另一个已经自存。例如先看 1 → 2 → 3，两边都符合 P1–P3。在 4 处才会看到分歧。这里相同的只是从我出发已查到的记录，若先看 0 就会看出不同。
 
-## 5. 证明与复验
+### 5. 证明与复验
 
-[Conservation.lean](../LeanPhi/Descartes/Conservation.lean) 中，`propagated` 证明终点以前每次都保留 Q，`reachesIffEnds` 证明给定 P1–P3 时 I1 足以得到 C，C 也包含 I1。`localData`、`traceValue`、`noReturn`、`missesZero` 检查模型和路径。`presentCounterexample` 是唯一计入的反例。`finiteControl` 与 `samePrefix` 给出任意深度的对照。其余三条定理见第 7 节。
+[Conservation.lean](../LeanPhi/Descartes/Conservation.lean) 中，`propagated` 证明终点以前每次都保留 Q，`reachesIffEnds` 证明给定 P1–P3 时 I1 足以得到 C，C 也包含 I1。`localData`、`traceValue`、`noReturn`、`missesZero` 检查模型和路径。`presentCounterexample` 是初审计入的反例。`finiteControl` 与 `samePrefix` 给出任意深度的对照。其余三条定理见第 7 节。
 
 2026-12-17，Lean 4.33.1。登记时依次通过 `lake build`、`lake env lean Audit.lean`、`lake env leanchecker -v LeanPhi`，目录定理和所属模块核对通过。12 条命名定理逐条附 `#print axioms`，均无公理依赖。
 
-## 6. 边界与进度
+### 6. 边界与进度
 
 一处原文过渡，一个反模型。终止性已在第 34 段明说，没有另计隐含前提。第 15 段谈观念来自另一观念，本例谈此刻存在者依赖保存者，两条链分开处理。
 
 模型只检验原文列出的这几项关系。若“保存”本身就要求一条链整体已有最终根源，反例会被排除，需为这种强解释另找文本依据。模型也没有解释现实中无限多个同时存在者是否可能。原文中的“特别是”并未断言当下性是唯一理由，因此不能从局部结果断定笛卡尔全部论证失败。
 
-## 7. 作者自己的补充
+### 7. 作者自己的补充
 
 [《第一组答辩》AT VII 106](https://fr.wikisource.org/wiki/Page:Descartes_-_%C5%92uvres,_%C3%A9d._Adam_et_Tannery,_VII.djvu/136)拒绝仅由我不能理解无限的先后相续便断定必有第一项。[第 111 页第 9–19 行](https://fr.wikisource.org/wiki/Page:Descartes_-_%C5%92uvres,_%C3%A9d._Adam_et_Tannery,_VII.djvu/141)再次诉诸当前时刻，然后明确说要补上一点，先前没有写出。
 
