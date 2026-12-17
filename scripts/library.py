@@ -268,12 +268,17 @@ def stage_counts(works):
     return {key: sum(w["stage"] == key for w in works) for key in STAGES}
 
 
-def author_page(author, groups, unit_links):
+def author_page(author, groups, unit_links, rows):
     """Keep the reading list and the stage totals tied to the same catalogue entries."""
     selected = by_author(groups, author)
     works = [w for g in selected for w in g["works"]]
+    ids = {w["id"] for w in works}
+    findings = counts([row for row in rows if row["unit"] in ids])
     totals = stage_counts(works)
     lines = [f"# {author}研究内容与进度", "",
+             " · ".join(f"**{label}** {n}" for label, n in findings.items()), "",
+             "三项按[证据登记](../LIBRARY.md#findings)分别统计，可能涉及同一步推理，不可相加。"
+             "[统计口径](README.md#如何评价研究进度)", "",
              f"全库按作者栏“{author}”精确匹配，共 **{len(works)} 个选读单元**。"
              "同一著作可有多个问题。统计仅覆盖已登记的选题，排除学派署名和转述他人论证的条目。", "",
              " · ".join(f"**{STAGES[k]}** {n}" for k, n in totals.items()), "",
@@ -295,11 +300,15 @@ def author_page(author, groups, unit_links):
                           f"[{w['location']}](<{w['url']}>) · {STAGES[w['stage']]}", "",
                           "**" + w["question"] + "**", ""]
                 if studied:
+                    if "argument" in w:
+                        argument = w["argument"]
+                        lines += [f"- P{i}　{p}" for i, p in enumerate(argument["premises"], 1)]
+                        lines += [f"- C　{argument['conclusion']}", ""]
                     lines += [f"**{w.get('verdict', '待核判定')}**　{w.get('summary', '')}"
                               f" [研究笔记](../{w['study']})", ""]
                 else:
                     lines += ["检验建议　" + w["test"], ""]
-    lines += ["由 `python scripts/phi.py build` 从书目生成。"
+    lines += ["由 `python scripts/phi.py build` 从书目和发现登记生成。"
               f"用 `python scripts/phi.py progress --author {author} --audit` 复查内容与证据。", ""]
     return lines
 
@@ -311,12 +320,15 @@ def markdown(groups, units, routes, sections, rows):
     targets = {gid: "" if gid in ORDER else f"library/{section['id']}.md"
                for section in sections for gid in section["groups"]}
     unit_links = {w["id"]: targets[g["id"]] + "#" + w["id"] for g in groups for w in g["works"]}
-    pages["research/aristotle.md"] = author_page("亚里士多德", groups, unit_links)
+    authors = {"aristotle": "亚里士多德", "hume": "休谟"}
+    for slug, author in authors.items():
+        pages[f"research/{slug}.md"] = author_page(author, groups, unit_links, rows)
+    author_links = " · ".join(f"[{author}研究内容](research/{slug}.md)" for slug, author in authors.items())
     by_id = {g["id"]: g for g in groups}
     counts = {k: sum(w.get("access", "text") == k for w in units.values()) for k in ACCESS}
     lines = ["# 哲学原典研究总览", "",
              "[首页](README.md) · [AI 研究指南](research/README.md) · [跨体系对读](#routes) · "
-             "[亚里士多德研究内容](research/aristotle.md) · [离线检索页](site/index.html)（下载后用浏览器打开）", "",
+             f"{author_links} · [离线检索页](site/index.html)（下载后用浏览器打开）", "",
              *finding_lines(rows, units, unit_links),
              f"收录 **{len(sections)} 个分区、{len(groups)} 个哲学体系与专题、{len(units)} 个选读单元**。"
              "每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。", "",

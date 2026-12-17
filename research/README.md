@@ -50,6 +50,7 @@
 python scripts/phi.py progress
 python scripts/phi.py progress --group hume
 python scripts/phi.py progress --group hume --json
+python scripts/phi.py progress --author 休谟 --audit
 python scripts/phi.py progress --audit --group aristotle
 python scripts/phi.py progress --author 亚里士多德 --audit
 python scripts/phi.py next --author 亚里士多德 --stage source --first-read
@@ -57,7 +58,9 @@ python scripts/phi.py next --author 亚里士多德 --stage source --first-read
 
 **按作者查研究内容。** `--author` 按书目署名精确匹配，适用于 `progress`、`next` 和 `run`。与 `--group` 同用时取交集。只选 `--group aristotle` 会漏掉“逍遥学派与希腊自然研究”中作者为亚里士多德的选题。参见[按作者汇总的原文与问题](aristotle.md)，由 `build` 更新。一个单元对应一个问题，不能从单元数推算全集完成比例。
 
-汇报要写明研究内容。先说原文哪一段由什么推出什么，再给一个能检验这一步的具体情境，解释判定及归因限制，最后列下一处要查的推断。按作者加 `--audit` 会分列已有笔记和待校读的问题，`--json` 中分别是 `studies` 和 `pending`。初读仍可用 `--first-read` 隐藏旧结论。
+每次汇报在三项指标后写明研究内容。先说原文哪一段由什么推出什么，再给一个能检验这一步的具体情境，解释判定及归因限制。分列各阶段数量，附剩余篇章、段号和待检验的推断，指出下一处重点。按作者加 `--audit` 会分列已有笔记和待校读的问题，`--json` 中分别是 `studies` 和 `pending`。初读仍可用 `--first-read` 隐藏旧结论。
+
+例如[休谟研究内容与进度](hume.md)把 E 4.19 的循环指控和 E 4.20 的重复观察分开。前者要检查证明齐一性时是否已经用到它，后者要检查推理规则不变能否保证把握程度不变。运行 `build` 后，作者页从书目和发现登记同步更新。尚待校读的问题只列为选题，已有机验结果仍需独立复核。
 
 `--audit` 追加已有笔记的逐篇判定、三项计数、发现编号和证据阶段，可与 `--json` 合用。没有笔记的选题不会混入清单。零项表示本单元没有单独计数，须对照摘要。若某条反例定理还登记在另一篇笔记下，`shared` 列出实际计数的位置。例如 [S08](../studies/spinoza-effect-gap.md) 的反例归入 [S07](../studies/argument-audit.md) 的 I.36 记录。完整任务书带回当前单元的发现、范围与交叉引用，供初读后核对。不要把这些记录当作前提。
 
