@@ -146,11 +146,29 @@
         "空类",
         "存在"
       ],
-      "stage": "text",
+      "stage": "formal",
       "book": "墨经",
       "study": "studies/mozi-jing-shang.md",
       "verdict": "读者追问",
-      "summary": "文本分析，未机验。空圈和只有一匹白马的圈里都没有非白马，只有后者有白马。若另知有马且能判定颜色，就可推出有白马。原句是释义，未见作者从无反例推出存在。“尽”是否以已有对象为使用条件，仍待复核。"
+      "summary": "空圈与白马圈都没有非白马，只有后者有白马。已知没有反例且可判色时，有白马与有马等价。形式推断已机验。原句是释义，未见作者从无反例推出存在。“尽”是否以已有对象为使用条件，仍待复核。",
+      "proofs": {
+        "LeanPhi/Mozi/JingShang.lean": [
+          "noExceptionIff",
+          "positiveIffPresent",
+          "ruleIffPresent",
+          "unrestrictedIffDNE",
+          "scopesWithSubjects",
+          "scopesWithoutSubjects",
+          "outsideAndTestable",
+          "emptyPenCounterexample",
+          "whitePens",
+          "blackPenCounterexample",
+          "mixedPenCounterexample",
+          "countIffSameSize",
+          "unknownCountWithWitness",
+          "unknownCountWithZero"
+        ]
+      }
     },
     {
       "id": "mozi-jing-xia",
