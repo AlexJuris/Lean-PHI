@@ -1,0 +1,9 @@
+name = "LeanPhi"
+version = "0.1.0"
+defaultTargets = ["LeanPhi"]
+
+[leanOptions]
+warningAsError = true
+
+[[lean_lib]]
+name = "LeanPhi"

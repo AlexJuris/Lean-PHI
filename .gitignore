@@ -1,0 +1,12 @@
+.lake/
+.DS_Store
+*.olean
+*.olean.*
+*.ilean
+*.c.tmp
+*.log
+.vscode/
+.idea/
+.env
+.env.*
+__pycache__/
