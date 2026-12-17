@@ -22,7 +22,7 @@
 
 [休谟全集研究目录](research/hume-corpus.md)按篇章列出原文、连续初筛和未列题的范围。[逐题研究内容](research/hume.md)列出前提、判定与反例，[补遗](research/hume-supplements.md)追踪书信、手稿和异本。用 `python scripts/phi.py progress --author 休谟 --audit` 核对三项计数、证据及剩余篇章。
 
-[笛卡尔研究内容与进度](research/descartes.md)列出《沉思集》与答辩的原文问题。[D03](studies/descartes-adequacy.md) 追问观念的内容需要怎样的原因。[D03A](studies/descartes-conservation.md) 另问此刻的保存关系为何会终止，可对照 [D03B](studies/descartes-keeper.md) 的自存与 [D03C](studies/descartes-perfections.md) 的自赋能力。
+笛卡尔研究从[主要著作的系统性逻辑审查](research/descartes-corpus.md)进入。先看[六篇《沉思》逐段表](research/meditations.md)，再按争点对读七组反驳与答辩、《谈谈方法》《哲学原理》和《论灵魂的激情》。[专题进度](research/descartes.md)列出各步的 Lean 证据。例如，[两球等大](studies/descartes-impact.md)为何会决定具体的速度分配，[每项都能训练](studies/descartes-training.md)能否保证长期兼得？
 
 ## 参与研究
 

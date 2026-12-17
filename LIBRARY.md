@@ -8,7 +8,7 @@
 
 ## 原典推理检验
 
-**可定位的论证缺口** 40 · **机验反例** 44 · **未经证明的隐含前提** 23
+**可定位的论证缺口** 44 · **机验反例** 48 · **未经证明的隐含前提** 26
 
 仅计[逐项登记](research/findings.json)的发现，旧案例尚未全部回查。三项可重叠，作者自己提出的反例也可单列。机验覆盖形式推断，原文归因仍需复核。[统计口径](research/README.md#如何评价研究进度)
 
@@ -67,6 +67,41 @@
 - 论证缺口　即使人人遵守准则，听者也知道规则，他仍可能把同样说会还钱的困境者当成普通借款人，相信其有意履行并放贷。
 - 机验反例　[countermodel](LeanPhi/Kant/Promise.lean)
 - 范围　只检查第二章的条件准则与意图信念。第一章 403.15–17 另提轻率相信和回敬。未处理制度性许诺是否可能。
+
+### 笛卡尔《谈谈方法第五部分（言语与理性）》 · 《谈谈方法》第五部分，自动机之后，模仿声音、手势与同种差异一段。对读第一部分关于理性作为种差的说明
+
+动物不能有意表意，同种训练表现却有高低。既然表意只需很少理性，便判断它们全无理性。　[原文](<https://fr.wikisource.org/wiki/Discours_de_la_m%C3%A9thode_%28%C3%A9d._Cousin%29/Cinqui%C3%A8me_partie>) · [笔记](studies/descartes-speech.md) · [单元](#descartes-speech)（待独立复核）
+
+- 论证缺口　即使把训练表现的差别归给理性，两个正程度仍可同在表意门槛以下。人都过线，一个能发音的动物仍不过线，一个不能发音的人仍能表意。
+- 机验反例　[belowThreshold](LeanPhi/Descartes/Speech.lean)
+- 未经证明的隐含前提　即使本性不同，只要同种中有一个具有正程度的理性，就至少有一个达到表意所需程度。
+- 范围　只查以程度差推全无的必然性。作者另谈灵魂本性不同。若预先采纳只有人有且不可分的种差，或只谈可能性大小，就不能用这个模型反驳。待独立复核。
+
+### 笛卡尔《哲学原理第二部（第六条碰撞规则）》 · 《哲学原理》第二部 §51 法文增释，AT IX-2 第 92 页。拉丁文 AT VIII-1 第 69 页给出数值
+
+入射者四级，受撞者等大静止。以两球等大且无偏向的理由，把可转移的两级平分，推出传一级并以三级反弹。　[原文](<https://fr.wikisource.org/wiki/%C5%92uvres_de_Descartes/%C3%89dition_Adam_et_Tannery/Tome_9/Texte_entier>) · [笔记](studies/descartes-impact.md) · [单元](#descartes-impact)（待独立复核）
+
+- 论证缺口　若只要求两球互换名字后预测相应交换，入射者反弹三点五级、另一球取得半级也保留总量、部分推动和部分反弹。物体的名称互换不保证两种效果等量。
+- 机验反例　[alternative](LeanPhi/Descartes/Impact.lean)
+- 范围　限理想的孤立硬球，固定作用方向。若无偏已经指两种效果本身可互换且取值唯一，原数值成立。作者明说均分，此项不另计隐含前提。待独立复核。
+
+### 笛卡尔《论灵魂的激情第一部（训练与支配）》 · 《论灵魂的激情》第一部 §50 末。对读 §§45–46、148、211
+
+由动物能受训练，且人可以做得更好，推及即使最弱的人也能学会支配全部激情。　[原文](<https://fr.wikisource.org/wiki/Les_Passions_de_l%E2%80%99%C3%A2me/Premi%C3%A8re_partie>) · [笔记](studies/descartes-training.md) · [单元](#descartes-training)（待独立复核）
+
+- 论证缺口　即使猎犬两项都能练成，普通人也能，较弱者每项分别都能学会，仍可能换练下一项就不能保留上一项，因而没有一套兼得两项的训练结果。
+- 机验反例　[interference](LeanPhi/Descartes/Training.lean)
+- 未经证明的隐含前提　对同一人，分别可练成的两项能力可以保留在同一个训练结果中。多于两项时还需另查整体相容。
+- 范围　把做得更好读作单项更易训练，把支配全部读作同一人保有一套可在不同场合调用的能力。若前提已经保证兼得，或结论只要求逐次重练，本例失效。待独立复核。
+
+### 笛卡尔《第六沉思（看不出部分与不可分）》 · 《第六沉思》§19，AT VII 85–86，另参《提要》§2 和《第五组答辩》AT VII 390
+
+反省时辨不出心灵的部分，同一心灵行使各种机能，损失肢体也不损失心灵的一部分。由此断定心灵根本不可分。　[原文](<https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_VI>) · [笔记](studies/descartes-parts.md) · [单元](#descartes-parts)（待独立复核）
+
+- 论证缺口　若整全只指主体统一，还可有一种既不按肢体、也不按机能划分的内部构成，反省辨认不出它。两个模型对前三项完全一致，只有一个不可分。
+- 机验反例　[hiddenCut](LeanPhi/Descartes/Parts.lean)
+- 未经证明的隐含前提　若心灵有任何可行的划分，就至少能在这里的反省中分辨出一种。已知一种也辨不出时，这一条件与不可分等强。
+- 范围　只查以主体统一解释整全时从反省到不可分的一步。直接确知绝对单纯会排除这对模型。§9 的分离证明及 §19 直接比较可辨性的读法另查。待独立复核。
 
 ### 笛卡尔《第一组答辩（保存他者与自存）》 · 《第一组答辩》AT VII 111，第 9–19 行，尤其第 15–19 行。对读《第二组答辩》公理 VIII、IX
 
@@ -367,11 +402,11 @@
 
 ## 书目与研究阶段
 
-收录 **16 个分区、141 个哲学体系与专题、1360 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
+收录 **16 个分区、141 个哲学体系与专题、1371 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
 
-**待校读** 1297 · **待形式化** 0 · **待独立复核** 63 · **已复核** 0
+**待校读** 1291 · **待形式化** 0 · **待独立复核** 80 · **已复核** 0
 
-**原文、译本或选集** 1217 · **出版或馆藏记录** 74 · **书目检索** 69
+**原文、译本或选集** 1228 · **出版或馆藏记录** 74 · **书目检索** 69
 
 待校读项只列研究目标，版本、译名和篇章需在研读时复核。书目检索和出版记录用于寻书，全文可能需要另行获取。星级仅沿用首批选题表。有 Lean 证据的单元仍需核对解释。[构建记录](https://github.com/rravvenu-bot/Lean-PHI/actions/workflows/lean.yml)
 
@@ -387,7 +422,7 @@
 | [两河、古埃及、伊朗与犹太及伊斯兰思想](#area-west-asia) | 7 | 59 |
 | [古希腊与罗马](#area-classical) | 12 | 162 |
 | [教父、中世纪、文艺复兴与宗教改革](#area-medieval) | 7 | 93 |
-| [欧洲近代理性主义、经验主义与启蒙](#area-early-modern) | 14 | 161 |
+| [欧洲近代理性主义、经验主义与启蒙](#area-early-modern) | 14 | 172 |
 | [德国古典哲学与十九世纪思潮](#area-nineteenth) | 15 | 148 |
 | [马克思主义与批判理论](#area-marxism) | 4 | 37 |
 | [现象学、存在哲学、解释学与结构主义](#area-continental) | 6 | 40 |
@@ -538,7 +573,7 @@
 | 体系与专题 | 原典与对读篇目 | 单元 | 有 Lean 证据 |
 | --- | --- | ---: | ---: |
 | [培根与实验哲学](library/early-modern.md#bacon) | [《新工具·四种假象》](library/early-modern.md#bacon-organum)、[《新工具·热的形式》](library/early-modern.md#bacon-heat)、[《学术的进展》](library/early-modern.md#bacon-advancement)、[《新大西岛》](library/early-modern.md#bacon-atlantis)、[《瓦莱里乌斯·特米努斯：论自然的解释》](library/early-modern.md#bacon-terminus)、[《随笔集·论真理》](library/early-modern.md#bacon-truth)、[《怀疑派化学家》](library/early-modern.md#bacon-chymist)、[《关于颜色的实验与思考》](library/early-modern.md#bacon-colours)、[《自然哲学的数学原理》](library/early-modern.md#bacon-principia)、[《光学》](library/early-modern.md#bacon-opticks) | 10 | 0 |
-| [笛卡尔](#descartes) | [《第一哲学沉思集》](#descartes-meditations-1)、[《谈谈方法》](#descartes-method)、[《哲学原理》](#descartes-principles)、[《论灵魂的激情》](#descartes-passions) | 13 | 7 |
+| [笛卡尔](#descartes) | [《第一哲学沉思集》](#descartes-meditations-1)、[《谈谈方法》](#descartes-speech)、[《哲学原理》](#descartes-mechanism)、[《论灵魂的激情》](#descartes-training)、[《反驳与答辩》](#descartes-replies) | 24 | 24 |
 | [笛卡尔时代的身心、自然与信仰](library/early-modern.md#cartesians) | [《伊丽莎白与笛卡尔通信》](library/early-modern.md#cartesians-elisabeth)、[《哲学书简》](library/early-modern.md#cartesians-letters)、[《自然哲学的基础》](library/early-modern.md#cartesians-nature)、[《炽焰世界》](library/early-modern.md#cartesians-world)、[《古今哲学原理》](library/early-modern.md#cartesians-conway)、[《论爱上帝》](library/early-modern.md#cartesians-masham)、[《关于德行或基督徒生活的随想》](library/early-modern.md#cartesians-education)、[《形而上学与宗教对话录》](library/early-modern.md#cartesians-malebranche)、[《论幸福》](library/early-modern.md#cartesians-gassendi)、[《思想录》](library/early-modern.md#cartesians-pascal)、[《致外省人书简》](library/early-modern.md#cartesians-provincial) | 11 | 0 |
 | [斯宾诺莎](#spinoza) | [《伦理学》](#spinoza-ethics)、[《知性改进论》](#spinoza-intellect)、[《神学政治论》](#spinoza-theology)、[《政治论》](#spinoza-politics) | 15 | 9 |
 | [莱布尼茨与同时代论辩](library/early-modern.md#leibniz) | [《单子论》](library/early-modern.md#leibniz-monad)、[《形而上学谈话》](library/early-modern.md#leibniz-discourse)、[《论第一真理》](library/early-modern.md#leibniz-truth)、[《论偶然性》](library/early-modern.md#leibniz-contingency)、[《关于知识、真理和观念的沉思》](library/early-modern.md#leibniz-knowledge)、[《人类理智新论》](library/early-modern.md#leibniz-newessays)、[《论事物的终极根源》](library/early-modern.md#leibniz-origin)、[《以理性为基础的自然与恩典的原则》](library/early-modern.md#leibniz-grace)、[《新系统》](library/early-modern.md#leibniz-system)、[《动力学试论》](library/early-modern.md#leibniz-dynamics)、[《神义论》](library/early-modern.md#leibniz-theodicy)、[《莱布尼茨与阿尔诺通信》](library/early-modern.md#leibniz-arnauld)、[《莱布尼茨与贝尔论辩》](library/early-modern.md#leibniz-bayle)、[《莱布尼茨与克拉克通信》](library/early-modern.md#leibniz-clarke) | 14 | 0 |
@@ -1490,7 +1525,7 @@
 
 ## 笛卡尔
 
-逐步追问笛卡尔怎样从以往受骗推到梦醒难分，从当下思维推到存在，从分开理解推到实在区分。先检验每一步的明说依据，再看后文是否补足条件。
+以六篇《沉思》、七组反驳与答辩及三部著作的系统审查为基础。逐项核对原文、反驳者和作者的答复，优先复查会改变结论的跨篇前提。
 
 [书目数据](catalog/descartes.json) · [回到总览](#哲学原典研究总览)
 
@@ -1665,9 +1700,9 @@
 
 <a id="descartes-meditations-4"></a>
 
-### 《第一哲学沉思集·第四沉思》
+### D04 《第一哲学沉思集·第四沉思》
 
-`descartes-meditations-4` · 核心 · **待校读**
+`descartes-meditations-4` · 核心 · **待独立复核**
 
 笛卡尔 · [维基文库拉丁文，Adam 与 Tannery 本](<https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_IV>) · 第 9–12 段，尤其第 12 段关于偶然猜对的让步，AT VII 59–60
 
@@ -1683,11 +1718,15 @@
 
 关键词　错误、意志、知性、悬置判断
 
+**可推出**　按理论判断须由充分领会引导的规范，未看清就决定即使猜中也属失当。若只要求在时间上曾先有领会，猜测也可满足这个次序。结论不涉及紧急行动。
+
+[研读笔记](studies/descartes-judgment.md) · [noLicense / suspension / luckyPair / agreementIff / conjecture](LeanPhi/Descartes/Judgment.lean)
+
 <a id="descartes-meditations-5"></a>
 
-### 《第一哲学沉思集·第五沉思》
+### D05 《第一哲学沉思集·第五沉思》
 
-`descartes-meditations-5` · 核心 · **待校读**
+`descartes-meditations-5` · 核心 · **待独立复核**
 
 笛卡尔 · [维基文库拉丁文，Adam 与 Tannery 本](<https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_V>) · 第 7–11 段，尤其是第 9 段的异议与第 10、11 段的回应
 
@@ -1703,11 +1742,39 @@
 
 关键词　本质、必然存在、实例、类比
 
+**尚未判定**　即使凡有实例就必然存在，也可能没有实例。§10 另诉诸事物本身的必然性，答辩还论及可能性与凭自身力量存在。强前提足够，但是否已有独立理由支持它仍待查。
+
+[研读笔记](studies/descartes-essence.md) · [instanceIff / thoughtContrast / valley / assertsExistence / unconditionalIff / ownPower / positiveCase](LeanPhi/Descartes/Essence.lean)
+
+<a id="descartes-attention"></a>
+
+### D05A 《第五沉思（注意与记忆）》
+
+`descartes-attention` · 核心 · **待独立复核**
+
+笛卡尔 · [维基文库拉丁文，Adam 与 Tannery 本，对读答辩](<https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_V>) · §§13–16，AT VII 69–71。对读第三沉思 §§2–4、28，第四沉思 §17 及第四组答辩
+
+**待核原文推断（节述）**
+
+- P1　正在清楚分明地领会一段论证时，我不能不信。离开证明，只记得曾经明白，怀疑仍可重来。
+- P2　作者说，专注于证明的理由时可先确知上帝存在。知道上帝存在且不欺骗后，回忆曾清楚领会才足以维持确定性。
+- C　区分当下审视和事后回忆，便可以先取得保证，再保存过去的确定性。
+
+**若保留证明要先知道上帝不欺骗，证明这件事本身是否一定绕回对记忆的保证？**
+
+把当下独立证明与借助记忆的证明分开。让两个理由先后看清，再让一次审视涵盖两个理由。检查指控循环究竟需要排除什么。
+
+关键词　笛卡尔循环、注意、回忆、确定性
+
+**尚未判定**　在只准用当下独立领会与事后获得保证的回忆这两条规则时，需要一条能独立起步的证明。每个理由都曾各自看清，不能保证在一次审视中看清全部。作者的证明能否这样把握仍待查。
+
+[研读笔记](studies/descartes-attention.md) · [needsStart / recallIff / separateReasons / commonAttention](LeanPhi/Descartes/Attention.lean)
+
 <a id="descartes-meditations-6"></a>
 
-### 《第一哲学沉思集·第六沉思》
+### D06 《第一哲学沉思集·第六沉思》
 
-`descartes-meditations-6` · 核心 · **待校读**
+`descartes-meditations-6` · 核心 · **待独立复核**
 
 笛卡尔 · [维基文库拉丁文，Adam 与 Tannery 本](<https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_VI>) · 第 9 段，AT VII 78，实在区分论证
 
@@ -1723,13 +1790,266 @@
 
 关键词　心身、可设想性、可能性、实在区分
 
+**可推出**　若完整地理解心灵能无身体而在，且神能按所理解的情形实现分离，便可推出心身有别。分开列举相反属性可以说明不同，单凭这一点不能保证可分离。
+
+[研读笔记](studies/descartes-separation.md) · [canSeparate / opposite / profilesOnly / fullExample](LeanPhi/Descartes/Separation.lean)
+
+<a id="descartes-continuity"></a>
+
+### D06A 《第六沉思（梦醒与一生的连续性）》
+
+`descartes-continuity` · 核心 · **待独立复核**
+
+笛卡尔 · [维基文库拉丁文，Adam 与 Tannery 本，对读答辩](<https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_VI>) · §24，AT VII 89–90。回查第一沉思 §5 和第六沉思 §7
+
+**待核原文推断（节述）**
+
+- P1　梦境不会像清醒经历那样，经记忆接到一生其余全部行动上。
+- P2　这一次的事件有清楚的来处、时间和地点，能与我其余生活无间断地相接。
+- C　这一次我可以确知事情发生于清醒时。
+
+**第一沉思排除的标志与这里认出清醒的根据是否相同？**
+
+同一组经历，分别只给眼前线索、实际连续关系和自以为连续的报告。区分能判定一次与每次都能判定。
+
+关键词　梦、记忆、清醒、连续性
+
+**可推出**　若梦不能接入整段生活，且确知眼前经历与过去真正相接，就能断定这一次清醒。梦也可以显得连贯。只凭连贯感，或要求每次都能判定，均超出这一步。
+
+[研读笔记](studies/descartes-continuity.md) · [wakingFromLink / trueLink / seemingLink](LeanPhi/Descartes/Continuity.lean)
+
+<a id="descartes-parts"></a>
+
+### D06B 《第六沉思（看不出部分与不可分）》
+
+`descartes-parts` · 核心 · **待独立复核**
+
+笛卡尔 · [维基文库拉丁文，Adam 与 Tannery 本，对读答辩](<https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_VI>) · §19，AT VII 85–86。参看《提要》§2 及《第五组答辩》AT VII 390
+
+**待核原文推断（节述）**
+
+- P1　我反省自己时不能分辨出部分，并把自己理解为一个整全的东西。
+- P2　失去身体的部分没有减掉心灵的一部分。意愿、感受、领会出自同一心灵，作者不把这些机能当成部分。
+- P3　任何广延物在思想中都可以划分。
+- C　心灵不可分，身体可分。即使没有先前的证明，单凭这一区别也足以判定心身有别。
+
+**反省时分辨不出心灵的部分，加上同一主体行使不同机能，能否推出心灵根本不可分？**
+
+先把整全理解为一个主体统摄活动。保留作者对肢体和机能的排除，检查是否还容许一种反省不能分辨的划分。再分别检验直接从分辨能力到区别的读法与把整全读成绝对单纯的读法。
+
+关键词　可分性、心身、部分、反省
+
+**不能推出**　若“整全”指同一主体在思维，排除按肢体和机能划分仍容许反省辨不出的一种划分。若直接确知绝对单纯，此例即被排除。此处只查从反省到不可分的一步，保留 §9 和 §19 的其他读法。
+
+[研读笔记](studies/descartes-parts.md) · [detectsIff / different / hiddenCut / directTest](LeanPhi/Descartes/Parts.lean)
+
+<a id="descartes-power"></a>
+
+### D03D 《第三沉思（保存自己的力量）》
+
+`descartes-power` · 核心 · **待独立复核**
+
+笛卡尔 · [维基文库拉丁文，Adam 与 Tannery 本，对读答辩](<https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_III>) · §§31–32，AT VII 49。对读《第一组答辩》AT VII 111 和《第四组答辩》末段关于能力的限定
+
+**待核原文推断（节述）**
+
+- P1　我在此处只就自身作为思维之物来考查。
+- P2　若有使我继续存在的力量，我就会觉知它。我也体验到自己没有这样的力量。
+- P3　我的继续存在需要原因。
+- C　我不能凭自身的力量维持存在，须依赖另一个存在者。
+
+**我能觉知正在思维，是否就能觉知使我在下一刻仍存在的力量？**
+
+固定当下思维都可觉知。分别设想未使用的能力、正在行使却未辨明作用的能力、被清楚觉知的自我保存。核对从活动到自身力量的转移，另查此处的体验是否直接指向力量不存在。
+
+关键词　保存、自知、能力、活动
+
+**可推出**　若直接接受我没有自存力量且保存必有原因，排除自己后可得他因。若只采信我未觉察这种力量，还要查我有没有准备使用它。
+
+[研读笔记](studies/descartes-power.md) · [byAbsence / byAttention / unused / testWithOutside](LeanPhi/Descartes/SelfKnowledge.lean)
+
+<a id="descartes-sensation"></a>
+
+### D06C 《第六沉思（感觉的主动来源）》
+
+`descartes-sensation` · 核心 · **待独立复核**
+
+笛卡尔 · [维基文库拉丁文，Adam 与 Tannery 本，对读答辩](<https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_VI>) · §10，AT VII 79–80。对读第三沉思 §§8–11 和本篇 §§7、9
+
+**待核原文推断（节述）**
+
+- P1　我有正在使用的被动感觉能力，必有产生观念的主动能力。
+- P2　产生这些观念不先要求理智活动。我没有参与，它们甚至常违背我的意愿出现。
+- P3　§9 把此处的我作为思维之物来考察。
+- C　产生这些观念的主动能力属于与我有别的实体。
+
+**第三篇准许未知的内在能力产生观念，第六篇凭什么排除它？**
+
+分开考察不随意、没有自觉参与和无需任何理智活动。保留梦例，再加上 §9 的本性论，查哪种内在来源仍然可能。将判为物体的第二步另查。
+
+关键词　感觉、意志、思维、外因
+
+**可推出**　在把我限定为思维者、在我的能力必涉及理智而产生感觉的主动能力不涉及理智时，可以排除内因。单靠不随意则不能。
+
+[研读笔记](studies/descartes-sensation.md) · [outside / notChosen / twoRoles](LeanPhi/Descartes/Sensation.lean)
+
+<a id="descartes-wax"></a>
+
+### D02A 《第二沉思（蜡的变化）》
+
+`descartes-wax` · 核心 · **待独立复核**
+
+笛卡尔 · [维基文库拉丁文，Adam 与 Tannery 本](<https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_II>) · §§11–14，AT VII 30–33。对读第六沉思 §§1–3 论想象与理解
+
+**待核原文推断（节述）**
+
+- P1　承认加热前后还是同一块蜡，感官性质已变。
+- P2　我知道它能有无数变化，无法把这些变化逐一想象出来。
+- C　把握蜡的可变性依靠心智的审察。
+
+**不能逐一想象蜡的无数变化，足以说明凭什么把握它的可变性吗？**
+
+同一块蜡可以用一条规则连续改变形状。比较逐幅描画、按规则生成与理解规则。对读千边形，另查追踪同一块蜡是否已被预先接受。
+
+关键词　蜡、想象、理解、同一性
+
+**尚未判定**　一批有限图像不能穷尽蜡的可能变化。若要排除随规则逐次生成的想象，须说明作者说的把握要求什么。
+
+[研读笔记](studies/descartes-wax.md) · [beyond / changing / inspect / instanceOfInspection](LeanPhi/Descartes/Wax.lean)
+
+<a id="descartes-speech"></a>
+
+### D07A 《谈谈方法第五部分（言语与理性）》
+
+`descartes-speech` · 核心 · **待独立复核**
+
+笛卡尔 · [维基文库法文，Cousin 校订本（1824）](<https://fr.wikisource.org/wiki/Discours_de_la_m%C3%A9thode_%28%C3%A9d._Cousin%29/Cinqui%C3%A8me_partie>) · 第五部分末，紧接自动机的两项辨别办法，参照第一部分开头
+
+**待核原文推断（节述）**
+
+- P1　作者认为人只需很少理性就能通过话语或自创符号表达思想。
+- P2　他报告动物不能这样表达，即使某些动物能发音，且同种动物在训练表现上有差异。
+- C　动物不只理性更少，而是全无理性。
+
+**各种动物的表现即使有差异，为何最好者只要有一点理性就应达到表意门槛？**
+
+把最低门槛设得很低。保留同种差异、分属不同本性、能发音和人能用手势，检查动物是否仍可有未达门槛的能力。
+
+关键词　表意、能力、门槛、种差
+
+**不能推出**　若按程度检验第五部分的比较理由，同种有高下、表意所需很少，仍不能保证最高者跨过门槛。把理性当成不可分的种差时，须另查这一前提。
+
+[研读笔记](studies/descartes-speech.md) · [exclude / thresholdIff / belowThreshold / reached](LeanPhi/Descartes/Speech.lean)
+
+<a id="descartes-mechanism"></a>
+
+### D08B 《哲学原理（从现象反推构造）》
+
+`descartes-mechanism` · 核心 · **待独立复核**
+
+笛卡尔 · [第三部拉丁文与第四部 AT VIII-1、IX-2 法文对读](<https://fr.wikisource.org/wiki/%C5%92uvres_de_Descartes/%C3%89dition_Adam_et_Tannery/Tome_9/Texte_entier>) · 第三部 §§43–47，第四部 §§203–206，AT VIII-1 目次及正文第 325–329 页，AT IX-2 第 321–325 页
+
+**待核原文推断（节述）**
+
+- P1　不同构造的钟表能够使指针给出同样的读数。
+- P2　某一候选机制满足所观察的现象，目标性质在该机制中成立。
+- C　当前现象足以确定实际构造具备该性质。区分一般性质和特定细节。
+
+**两个内部机制能产生同样的外部现象时，哪些性质仍可由现象确定？**
+
+让两表读数一直相同而内部装置不同。另设一张读数不同的表，检查可辨认的一般性质是否必须由所有同读数的表共享。对照第三部对初态的让步。
+
+关键词　假说、确定性、同效、构造
+
+**尚未判定**　同一组现象可以确定共通性质而不确定具体构造。作者承认多种机制可能同效。能否由光等现象推出他在 §206 所需的普遍构造，尚待另证。
+
+[研读笔记](studies/descartes-mechanism.md) · [transferIff / sameDial / general / robust](LeanPhi/Descartes/Mechanism.lean)
+
+<a id="descartes-impact"></a>
+
+### D08A 《哲学原理第二部（第六条碰撞规则）》
+
+`descartes-impact` · 核心 · **待独立复核**
+
+笛卡尔 · [Adam 与 Tannery 第九卷第二分册法文，参校第八卷拉丁文](<https://fr.wikisource.org/wiki/%C5%92uvres_de_Descartes/%C3%89dition_Adam_et_Tannery/Tome_9/Texte_entier>) · II §§36、40、43–45、51–53。拉丁本 AT VIII-1，法文增释 AT IX-2，第 92–93 页
+
+**待核原文推断（节述）**
+
+- P1　两个孤立、完全坚硬、大小相等的物体相遇。B 带四级速率，C 静止。
+- P2　作者在法文中把两个可转移的量分给推动与反弹，认为没有更强的理由偏向其中一方。
+- C　B 传给 C 一级，自身以三级反弹。
+
+**交换等大物体的名称与交换两种效果有相同的对称性吗？**
+
+以半级为单位。让等量、部分传递、部分反弹和交换两球名字均保持，比较不同分配。再加入两个效果均分。
+
+关键词　运动、对称、均分、碰撞
+
+**不能推出**　在把无偏理解为等大物体交换名称不影响物理结果时，仍定不出四级中的一级。若无偏已要求两种效果等分，原数值随即成立。
+
+[研读笔记](studies/descartes-impact.md) · [covariance / conserved / alternative / exchangeIff](LeanPhi/Descartes/Impact.lean)
+
+<a id="descartes-training"></a>
+
+### D09A 《论灵魂的激情第一部（训练与支配）》
+
+`descartes-training` · 核心 · **待独立复核**
+
+笛卡尔 · [维基文库法文，Cousin 校订本（1824）](<https://fr.wikisource.org/wiki/Les_Passions_de_l%E2%80%99%C3%A2me/Premi%C3%A8re_partie>) · 第一部 §§45–50，特别是 §50 末。对读 §§148、211–212
+
+**待核原文推断（节述）**
+
+- P1　训练可改变狗遇鸟和闻枪声时的习惯动作。
+- P2　人可以做得更好。让步承认每个人对每一项激情都能学会一种适当的调节。
+- C　即使最弱的人，善加训练也能获得对全部激情的支配。
+
+**每项分别能练成，是否担保同一个人能保有一套兼顾全部的调节能力？**
+
+保留动物训练成功、普通人能兼得、较弱者每项能分别学会。考察最后学成一种是否可使另一种失效。
+
+关键词　训练、激情、量词、相容
+
+**不能推出**　若全部支配指一个人能够保有一套涵盖各项的调节能力，逐项可训练仍未排除后一次学习破坏前一次所得。
+
+[研读笔记](studies/descartes-training.md) · [combineIff / individual / interference / accumulation](LeanPhi/Descartes/Training.lean)
+
+<a id="descartes-replies"></a>
+
+### D10 《第七组反驳与答辩（可疑与假）》
+
+`descartes-replies` · 核心 · **待独立复核**
+
+笛卡尔 · [Adam 与 Tannery 第七卷拉丁文，布尔丹质疑与作者批注分读](<https://fr.wikisource.org/wiki/Page:Descartes_-_%C5%92uvres,_%C3%A9d._Adam_et_Tannery,_VII.djvu/511>) · 布尔丹第一问与笛卡尔批注 AT VII 454–465、481。参照第一沉思 §§2、11–12
+
+**待核原文推断（节述）**
+
+- P1　求确定时，对可疑与已知假的旧意见一概不予采纳。
+- P2　随后逐一检查，只重新采纳得到确证的意见。
+- C　求知期间可暂时把可疑意见当假处理，后来仍可依新根据接纳。
+
+**暂时拒作依据是否等于断定反命题为真，或永远无法重新接纳？**
+
+同一篮里放一真一假，先全取出，再只放回确认完好的。分开检验使用、真值和后续接纳。
+
+关键词　方法怀疑、反驳、暂缓、真值
+
+**作者已反驳**　对寻找确定依据这项用途，暂时不用可疑意见和不用已知假的意见相容。由此断言其反面或断言日后一直不可知，都超出作者的方法。
+
+[研读笔记](studies/descartes-replies.md) · [sound / basket / later](LeanPhi/Descartes/Reply.lean)
+
 <a id="descartes-method"></a>
 
-### 《谈谈方法》
+### D07 《谈谈方法》
 
-`descartes-method` · 延伸 · **待校读**
+`descartes-method` · 延伸 · **待独立复核**
 
 笛卡尔 · [维基文库法文，Cousin 校订本（1824）](<https://fr.wikisource.org/wiki/Discours_de_la_m%C3%A9thode_%28%C3%A9d._Cousin%29/Deuxi%C3%A8me_partie>) · 第二部分，四条规则中的第二至第四条
+
+**待核原文推断（节述）**
+
+- P1　研究者把选中的困难分成若干小项，按次序求解。
+- P2　每个已列出的小项都得到正确解答。
+- C　整项研究无遗漏。这里有意抽去第四条以考察它的作用。
 
 **把困难分解并按顺序解决每一部分，能否替代对遗漏的全面检查？**
 
@@ -1737,13 +2057,23 @@
 
 关键词　方法、分解、次序、穷尽
 
+**读者追问**　一个依次解完已列小题的人仍可能漏题。第四条明确把复查写进方法，删去它产生的反例不归作者。
+
+[研读笔记](studies/descartes-method.md) · [scopeIff / omission / review](LeanPhi/Descartes/Method.lean)
+
 <a id="descartes-principles"></a>
 
-### 《哲学原理》
+### D08 《哲学原理》
 
-`descartes-principles` · 延伸 · **待校读**
+`descartes-principles` · 延伸 · **待独立复核**
 
 笛卡尔 · [维基文库法文，Desrez 版（1838）](<https://fr.wikisource.org/wiki/Principes_de_la_philosophie>) · 第一部第 45–46 条，疼痛的例子
+
+**待核原文推断（节述）**
+
+- P1　分明的知觉按定义先须清楚，还须与其余内容分开。
+- P2　人可以清楚地感到疼痛，却把感觉同关于身体的含混判断混在一起。
+- C　分明蕴含清楚。反向并非总成立。
 
 **清楚与分明可以互换吗？两个方向是否都成立？**
 
@@ -1751,19 +2081,33 @@
 
 关键词　清楚、分明、知觉、判断
 
+**可推出**　分明须先清楚。清楚的痛感仍可混入一个关于体内事物的判断，逆向失效是作者明举的例子。
+
+[研读笔记](studies/descartes-principles.md) · [clearOfDistinct / converseIff / pain](LeanPhi/Descartes/Clarity.lean)
+
 <a id="descartes-passions"></a>
 
-### 《论灵魂的激情》
+### D09 《论灵魂的激情》
 
-`descartes-passions` · 延伸 · **待校读**
+`descartes-passions` · 延伸 · **待独立复核**
 
 笛卡尔 · [维基文库法文，Cousin 校订本（1824）](<https://fr.wikisource.org/wiki/Les_Passions_de_l%E2%80%99%C3%A2me/Premi%C3%A8re_partie>) · 第一部第 13 条，参照第 16–18 条
+
+**待核原文推断（节述）**
+
+- P1　即使知道朋友不会真的击打，眼睑仍会闭上。
+- P2　闭眼违背当下意愿。有从刺激到运动的身体通路。
+- C　这次闭眼不依赖意愿。另查这是否已经排除心灵的一切介入。
 
 **从身体发生了运动能否推出主体有意使它发生？**
 
 比较主动闭眼与朋友佯装击打时违背意愿的闭眼。让动作相同，只改变是否有相应意愿的设定。
 
 关键词　身体运动、意志、激情、行动
+
+**作者已反驳**　违背意愿的闭眼已足以排除从身体运动到相应意愿的全称推断。推到心灵没有任何介入则要另分主动发起和伴随的知觉。
+
+[研读笔记](studies/descartes-passions.md) · [twoClosures / noInitiation / concurrent](LeanPhi/Descartes/Blink.lean)
 
 <a id="aristotle"></a>
 
