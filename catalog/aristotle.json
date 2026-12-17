@@ -320,14 +320,15 @@
       "case": "A08",
       "title": "工具论·论题篇",
       "author": "亚里士多德",
-      "edition": "MIT Internet Classics Archive，W. A. Pickard-Cambridge 英译",
+      "edition": "W. A. Pickard-Cambridge 英译，核对 Aristotle Reader 的 Ross 1958 希腊文",
       "url": "https://classics.mit.edu/Aristotle/topics.1.i.html",
       "role": "核心",
       "location": "第一卷第 1 章 100b18–101a5，从公认意见的界定到争辩推理的两种情形",
       "argument": {
         "premises": [
-          "真正公认的意见没有一个仅凭极浅表的假象取得认同。",
-          "作者以争辩推理的前提作对照，说其虚假通常很快就能看出。"
+          "所讨论的争辩推理从公认或看似公认的意见出发。要区分前提仅仅看似公认和推理仅仅看似有效。",
+          "真正公认的意见，表象没有一个完全浮于表面。",
+          "作者说争辩论证的前提中有这种浅表假象，接着谈到虚假易被识破。"
         ],
         "conclusion": "并非一切看似公认的意见都真正公认。"
       },
@@ -338,16 +339,40 @@
         "辩证推理",
         "证明"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/aristotle-topics.md",
+      "proofs": {
+        "LeanPhi/Aristotle/Endoxa.lean": [
+          "premiseCases",
+          "witnessOfSurface",
+          "notAllGenuine",
+          "firstAlreadySupplies",
+          "omittedCaseIff",
+          "notAllSurface",
+          "surfaceExample",
+          "classificationAlone",
+          "votesDoNotGuaranteeTruth"
+        ]
+      },
+      "verdict": "可推出",
+      "summary": "若争辩论证中确有一条前提的假象完全浮于表面，结合原文的分类和排除条件，可找出看似公认而实际不公认的意见。只列推理类型不够。前提全公认而推理仅似有效的情形，在《辨谬篇》2 的前提限制下会被漏掉。"
     },
     {
       "id": "aristotle-refutations",
+      "case": "A09",
       "title": "工具论·辨谬篇",
       "author": "亚里士多德",
-      "edition": "MIT Internet Classics Archive，W. A. Pickard-Cambridge 英译",
+      "edition": "W. A. Pickard-Cambridge 英译，核对 Aristotle Reader 的 Ross 1958 希腊文",
       "url": "https://classics.mit.edu/Aristotle/sophist_refut.1.1.html",
       "role": "核心",
-      "location": "第 5 章，与语言无关的谬误中关于后件的一段",
+      "location": "第 5 章 167b1–8，后件谬误的雨例。对读第 2 章 165b7–8、第 11 章 171b7–21 和《论题篇》I.1",
+      "argument": {
+        "premises": [
+          "作者举例说明人们怎样把后承关系倒过来。若下过雨，地面就湿。",
+          "现在地面湿。"
+        ],
+        "conclusion": "人们据此断定下过雨。作者明确说这个结论并非必然。"
+      },
       "question": "从下雨必使地湿和地湿推出下雨，是否需要排除其他湿地原因？",
       "test": "在一个情境中下雨，在另一个情境中只洒水，两地均湿。比较单向蕴含和双向蕴含。",
       "terms": [
@@ -355,18 +380,39 @@
         "谬误",
         "逆命题"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/aristotle-refutations.md",
+      "proofs": {
+        "LeanPhi/Aristotle/Consequent.lean": [
+          "converseIffOtherRequiresRain",
+          "converseIffNoExtra",
+          "rainCase",
+          "overlapCase",
+          "classificationTest",
+          "sameDialogue"
+        ]
+      },
+      "verdict": "作者已反驳",
+      "summary": "下过雨会地湿，地湿却未必下过雨。无雨而洒水的一行使两个前提真、结论假。作者自己否定了这一推断的必然性。若两前提都公认，错误仍可出在推理方式上，正好检验 A08 对读的分类差异。"
     },
     {
       "id": "aristotle-metaphysics",
+      "case": "A10",
       "title": "形而上学",
       "author": "亚里士多德",
       "edition": "MIT Internet Classics Archive，W. D. Ross 英译",
       "url": "https://classics.mit.edu/Aristotle/metaphysics.4.iv.html",
       "role": "延伸",
-      "location": "第四卷第 3 章，同一主体、同一时间和同一方面的限定",
-      "question": "把时间或考察方面省掉后，不矛盾律会把哪些可以并存的陈述误判为冲突？",
-      "test": "同一块板正面白、背面不白，次日又把正面染黑。分别固定和放开时间、板面两个条件。",
+      "location": "第四卷第 3 章 1005b19–32，从同一主体、同一时间和同一方面到同一个人的意见",
+      "argument": {
+        "premises": [
+          "条件一，相反的属性不能在相同时间、相同方面属于同一主体。",
+          "条件二，互相矛盾的意见彼此相反。"
+        ],
+        "conclusion": "同一个人不能同时相信同一个事物既如此又不如此。"
+      },
+      "question": "作者从相反属性不能共存过渡到同一个人不可能同时持有相互矛盾的意见，这一步用了哪些条件？",
+      "test": "分清对象具有属性、一个人持有意见、同一个人说出两句话。检查意见本身和持有意见这两个判断是否可互换。保留原问题作对照，若省掉时间或考察方面，不矛盾律会误判哪些陈述？同一块板正面白、背面不白，次日又把正面染黑。分别固定和放开时间、板面。",
       "terms": [
         "不矛盾律",
         "同一性",
