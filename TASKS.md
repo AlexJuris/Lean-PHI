@@ -1,5 +1,9 @@
 # 选一道题
 
+> **哲学家声称能够从这些前提推出这个结论，他真的推出来了吗？**
+
+优先选能在原文中圈出推理起点和终点的问题。按[五步顺序](research/README.md#研究顺序)先检验原前提，找出首个失效步骤或如实记录成立、未判定。下表保留旧检验与延伸问题。遇到要求削弱假设或改造模型的旧题，先报告撤去解释者所补条件后的结果，再将修补写进独立小节。
+
 [全部体系与选读单元](LIBRARY.md) · [AI 任务队列与登记](research/README.md) · [按主题对读](LIBRARY.md#routes)
 
 运行 `python scripts/phi.py next --stage source` 可取一条带版本、定位与检验情境的新题。想复核已有结果，可用 `python scripts/phi.py next --stage formal`。下面的链接包含本地成果，GitHub 上讨论的开闭状态单独维护。

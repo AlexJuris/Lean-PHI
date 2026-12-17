@@ -2,6 +2,18 @@
 
 [首页](README.md) · [AI 研究指南](research/README.md) · [跨体系对读](#routes) · [离线检索页](site/index.html)（下载后用浏览器打开）
 
+> **哲学家声称能够从这些前提推出这个结论，他真的推出来了吗？**
+
+<a id="findings"></a>
+
+## 原典推理检验
+
+**可定位的论证缺口** 0 · **机验反例** 0 · **未经证明的隐含前提** 0
+
+仅计[逐项登记](research/findings.json)的发现，旧案例尚未全部回查。三项可重叠，作者自己提出的反例也可单列。机验覆盖形式推断，原文归因仍需复核。[统计口径](research/README.md#如何评价研究进度)
+
+## 书目与研究阶段
+
 收录 **16 个分区、141 个哲学体系与专题、1322 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
 
 **待校读** 1314 · **待形式化** 1 · **待独立复核** 7 · **已复核** 0
@@ -360,7 +372,7 @@
 
 关键词　实体、样态、概念依赖、本性在先
 
-**当前读法下的结果**　只要求在另一物中且通过该物被构想时发生概念依赖，已经足够。二元模型分开新旧规则。本性优先另需桥接条件。
+**已有检验**　只要求在另一物中且通过该物被构想时发生概念依赖，已经足够。二元模型分开新旧规则。本性优先另需桥接条件。
 
 [研读笔记](studies/spinoza-s01.md) · [restrictRule / conceptFromRestricted / natureFromRestricted / separation / reversedPriority](LeanPhi/Spinoza/RestrictedThrough.lean)
 
@@ -378,7 +390,7 @@
 
 关键词　属性、共同内容、实体、引证
 
-**当前读法下的结果**　证明明引定义三。不同的属性表仍可部分重合。即使属性完全不交，也要限制共同内容的来源才能得到较宽的结论。
+**已有检验**　证明明引定义三。不同的属性表仍可部分重合。即使属性完全不交，也要限制共同内容的来源才能得到较宽的结论。
 
 [研读笔记](studies/spinoza-e1p02-08.md) · [p02](LeanPhi/Spinoza/E1P02_08.lean) · [disjointButCommon / differentYetShare](LeanPhi/Spinoza/E1Tests.lean)
 
@@ -494,7 +506,7 @@
 
 关键词　因果、回溯、无环、有限路径
 
-**当前读法下的结果**　两点循环可以反复回溯。加上无环性，每个预定深度都能找到互不相同的先因。自然数链还给出了一条适用于所有深度的序列。
+**已有检验**　两点循环可以反复回溯。加上无环性，每个预定深度都能找到互不相同的先因。自然数链还给出了一条适用于所有深度的序列。
 
 [研读笔记](studies/spinoza-joint.md) · [cycleExcluded / distinctAncestors / acyclic / infiniteChain](LeanPhi/Spinoza/Joint/Regress.lean)
 
@@ -536,7 +548,7 @@
 
 关键词　周、否定、量词、乘马
 
-**当前读法下的结果**　只骑甲马时，存在一匹没骑的马，却不能说一匹马也没骑。段中“周”支持后一种否定范围。
+**已有检验**　只骑甲马时，存在一匹没骑的马，却不能说一匹马也没骑。段中“周”支持后一种否定范围。
 
 [研读笔记](studies/mozi-m01.md)
 
@@ -666,7 +678,7 @@
 
 关键词　周爱、同义、必要条件、删去前提
 
-**当前读法下的结果**　同义读法允许两人都被爱。再加入爱获而不爱臧的情境才产生冲突，分开存在与全称读法即可容纳该情境。
+**已有检验**　同义读法允许两人都被爱。再加入爱获而不爱臧的情境才产生冲突，分开存在与全称读法即可容纳该情境。
 
 [研读笔记](studies/mozi-xiaoqu.md) · [conflict / sameReadingAll / splitReadingWitness](LeanPhi/Mozi/Xiaoqu.lean)
 
@@ -684,7 +696,7 @@
 
 关键词　覆盖、存在量词、全称量词、反模型
 
-**当前读法下的结果**　获和臧覆盖论域时可推出全称结论。只爱第三人则保留原条件，却不能推出人人被爱。
+**已有检验**　获和臧覆盖论域时可推出全称结论。只爱第三人则保留原条件，却不能推出人人被爱。
 
 [研读笔记](studies/mozi-xiaoqu.md) · [universalOfCoverage / coveredPairWitness / thirdPersonCounterexample](LeanPhi/Mozi/Coverage.lean)
 
@@ -712,7 +724,7 @@
 
 关键词　白马非马、类包含、外延、可致
 
-**当前读法下的结果**　骑白马可以推出骑马。仅黄马在场时，两种请求的答复不同。允许逐匹检验时，所有范围下的答复相同等价于合格对象相同。
+**已有检验**　骑白马可以推出骑马。仅黄马在场时，两种请求的答复不同。允许逐匹检验时，所有范围下的答复相同等价于合格对象相同。
 
 [研读笔记](studies/names-white-horse.md) · [allStocksIff / compatible / twoHorses](LeanPhi/Names/WhiteHorse.lean)
 
@@ -988,7 +1000,7 @@
 
 关键词　谓述、主体、内在
 
-**当前读法下的结果**　四类可以在同一论域中实现。知识能述说语法学，也可存在于心灵，但这两项判断不保证同一个主体同时满足两者。
+**已有检验**　四类可以在同一论域中实现。知识能述说语法学，也可存在于心灵，但这两项判断不保证同一个主体同时满足两者。
 
 [研读笔记](studies/aristotle-categories.md) · [distinguish / sharedImpliesBoth / sharedOfTransfer / modelRows / knowledgeSharedIff / compareModels](LeanPhi/Aristotle/Categories.lean)
 

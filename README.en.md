@@ -1,8 +1,14 @@
 # Lean-PHI · Reading philosophy with Lean
 
+> **The philosopher claims that these premises yield this conclusion. Did they actually derive it?**
+
+Start with the stated premises and conclusion. Test the inference before adding assumptions. Look for contradictions, counterexamples, circular reasoning, shifts in meaning and missing premises. Locate the first unsupported step. Record possible repairs separately and preserve the original verdict.
+
+The [research ledger](LIBRARY.md#findings) tracks identifiable gaps in arguments, machine-checked counterexamples and unproved implicit premises. A failed Lean attempt leaves the question open. A countermodel must satisfy the stated premises and falsify the target under the same interpretation.
+
 [中文](README.md) · [Open problems](https://github.com/rravvenu-bot/Lean-PHI/issues) · [Research plan](ROADMAP.md) · [Builds](https://github.com/rravvenu-bot/Lean-PHI/actions/workflows/lean.yml)
 
-Browse [1,322 reading targets across 16 sections](LIBRARY.md), [seven comparative readings](LIBRARY.md#routes), and the [local AI workflow](research/README.md). Open `site/index.html` in a local checkout to filter by section, tradition, author or source type. Some links lead to editions or excerpts, others to publication records or catalogue searches. The catalogue counts questions, so several entries may address one book. Drafts, formal evidence and independent review have separate statuses. Run `python scripts/phi.py next --json` for an agent brief.
+Browse [the reading catalogue](LIBRARY.md), [seven comparative readings](LIBRARY.md#routes), and the [local AI workflow](research/README.md). Open `site/index.html` in a local checkout to filter by section, tradition, author or source type. Some links lead to editions or excerpts, others to publication records or catalogue searches. The catalogue counts questions, so several entries may address one book. Drafts, formal evidence and independent review have separate statuses. Run `python scripts/phi.py progress` for the three counts and their evidence, or `python scripts/phi.py next --json` for an agent brief.
 
 New studies include [two requests for horses](studies/names-white-horse.md), [Aristotle on subjects](studies/aristotle-categories.md), and [a weaker rule for Ethics I.1](studies/spinoza-s01.md).
 
@@ -15,7 +21,7 @@ We trace a small argument back to a primary text, encode competing readings in L
 Paste the following into an AI assistant. You can contribute in English or Chinese. The study notes and task descriptions are currently in Chinese.
 
 ```text
-Help me contribute to https://github.com/rravvenu-bot/Lean-PHI. Read AGENTS.md and TASKS.md, choose an open task and complete it. Give a Lean proof or countermodel with actual check results if possible, otherwise a sourced analysis marked unverified. If the repository is unavailable, use two horses to compare “one horse was not ridden” and “no horse was ridden” in the Mozi, Xiaoqu passage 不乘马，待周不乘马. Flag the quote for verification. Return an issue or pull request draft in English without publishing.
+Help me contribute to https://github.com/rravvenu-bot/Lean-PHI. Read AGENTS.md, TASKS.md and research/README.md. Test the author's stated inference without adding assumptions. Identify the exact unsupported step, or explain why it follows or remains open. Keep repairs separate. Give a Lean proof or countermodel with actual check results if possible, otherwise a sourced analysis marked unverified. Report changes to the three research counts. Return an issue or pull request draft in English without publishing.
 ```
 
 You can also [compare two readings of negation](https://github.com/rravvenu-bot/Lean-PHI/issues/1) or [review the reconstruction of Ethics I.2](studies/spinoza-e1p02-08.md) without writing code. Add a comment to the relevant task or [open a new question](https://github.com/rravvenu-bot/Lean-PHI/issues/new/choose).

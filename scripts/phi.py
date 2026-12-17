@@ -1,4 +1,4 @@
-"""Lean-PHI: python scripts/phi.py next | run | build | check | advance | verify."""
+"""Lean-PHI: python scripts/phi.py progress | next | run | build | check | advance | verify."""
 from __future__ import annotations
 
 import argparse
@@ -7,7 +7,7 @@ import subprocess
 import sys
 from pathlib import Path
 
-from library import ROOT, STAGES, check_unit, load, require, views
+from library import ROOT, STAGES, check_unit, counts, load, read_findings, require, views
 from worker import ACTIONS, attempt, brief, collect, draft_dir, draft_prompt, queue
 
 
@@ -17,7 +17,8 @@ def write(path: Path, content: str):
 
 
 def sync(data, update=False, root=ROOT):
-    for name, text in views(data, root).items():
+    rows = read_findings(data[1], root)
+    for name, text in views(data, root, rows).items():
         path = root / name
         if update:
             write(path, text)
@@ -25,6 +26,7 @@ def sync(data, update=False, root=ROOT):
             require(path.exists() and path.read_bytes() == text.encode(),
                     f"{name} 未同步，请运行 python scripts/phi.py build")
     groups, units, routes = data
+    print(" · ".join(f"{label} {n}" for label, n in counts(rows).items()))
     print(f"{len(groups)} 个体系 · {len(units)} 个单元 · {len(routes)} 条对读路线")
     print(" · ".join(f"{label} {sum(w['stage'] == key for w in units.values())}"
                      for key, label in STAGES.items()))
@@ -133,9 +135,25 @@ def dispatch(args, data, root=ROOT):
         print("仅预览。加 --execute 将调用本机 Codex CLI。")
 
 
+def progress(data, group=None, root=ROOT):
+    groups, units, _ = data
+    rows = read_findings(units, root)
+    if group:
+        selected = next((g for g in groups if g["id"] == group), None)
+        require(selected, f"未知体系 {group}")
+        ids = {w["id"] for w in selected["works"]}
+        rows = [r for r in rows if r["unit"] in ids]
+    return {"counts": counts(rows), "findings": [
+        dict(r, study=units[r["unit"]]["study"], url=units[r["unit"]]["url"],
+             stage=units[r["unit"]]["stage"]) for r in rows]}
+
+
 def main():
     ap = argparse.ArgumentParser(description="Lean-PHI 原典研究")
     commands = ap.add_subparsers(dest="command", required=True)
+    report = commands.add_parser("progress", help="按原文步骤列出三项指标和证据")
+    report.add_argument("--group", help="体系编号，如 hume")
+    report.add_argument("--json", action="store_true")
     for name, help_text in [("build", "生成书目和离线页"), ("check", "离线检查数据与生成物"),
                             ("evidence", "构建后核查目录定理的声明与来源模块"),
                             ("verify", "检查书目并执行 Lean 全部复验")]:
@@ -159,7 +177,22 @@ def main():
     action.add_argument("--review")
     args = ap.parse_args()
     data = load()
-    if args.command == "advance":
+    if args.command == "progress":
+        result = progress(data, args.group)
+        if args.json:
+            print(json.dumps(result, ensure_ascii=False, indent=2))
+        else:
+            print(" · ".join(f"{label} {n}" for label, n in result["counts"].items()))
+            for r in result["findings"]:
+                print(f"\n{r['id']} · {r['location']} · {STAGES[r['stage']]}\n{r['step']}")
+                if "gap" in r:
+                    print("缺口　" + r["gap"])
+                for ref in r.get("counterexamples", []):
+                    print("反例　" + ref)
+                for premise in r.get("implicit", []):
+                    print("隐含前提　" + premise)
+                print(f"{r['scope']}\n{r['study']} · {r['url']}")
+    elif args.command == "advance":
         advance(data, args.id, args.study, args.proof, args.review)
     elif args.command in ("next", "run"):
         dispatch(args, data)

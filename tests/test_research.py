@@ -30,7 +30,7 @@ class Research(unittest.TestCase):
         source = self.root / "catalog/mozi.json"
         group = library.read_json(source)
         example = dict(group["works"][0], id="mozi-test-only", stage="source")
-        for key in ("study", "review", "proofs", "issue", "case", "summary"):
+        for key in ("study", "review", "proofs", "issue", "case", "summary", "verdict", "argument"):
             example.pop(key, None)
         group["works"].append(example)
         phi.write(source, json.dumps(group))

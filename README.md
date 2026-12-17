@@ -1,10 +1,37 @@
 # Lean-PHI · 用 Lean 读哲学原典
 
-## 目标
+> **哲学家声称能够从这些前提推出这个结论，他真的推出来了吗？**
 
-我一直很好奇，如果我们接受一位哲学家给出的前提，能不能一步步推导出他写下的结论？
+我们把原文中的推理一步步写出来，先按作者给出的依据寻找问题。读到“由此可知”，就查有没有一个例子，能让前面几句话都成立，后面这句话却不成立。
 
-我想和大家一起做一个哲学原典库。读到一个结论，你可以顺着论证往回查，看看哪些前提写在原文里，哪些是我们读书时自己补上的。换一种读法，结论还成立吗？
+[研究进度](LIBRARY.md#findings)优先列出可定位的论证缺口、机验反例和未经证明的隐含前提。每一项都可以回查原文和检验记录。补上条件后能得到什么，另行记录。
+
+## 研究顺序
+
+1. 忠实提取原典明确给出的前提和结论。
+2. 不预先补充任何用于挽救论证的假设。
+3. 优先寻找矛盾、反例、循环论证、概念偷换和缺失前提。
+4. 精确定位论证在哪一步失效。
+5. 将可能的修补方案单独记录，保留原始问题。
+
+用 `python scripts/phi.py progress` 查看三项计数和每条记录的证据。只统计[已登记的发现](research/README.md#如何评价研究进度)。Lean 报错或暂时找不到证明时，保留“尚未判定”。
+
+## 参与研究
+
+如果你习惯和 AI 一起读，可以把这段话发给它。也可以按[研究指南](research/README.md)让它从你选的篇目开始。
+
+```text
+请参与 https://github.com/rravvenu-bot/Lean-PHI 的哲学原典研究。
+读 AGENTS.md、TASKS.md 和 research/README.md，选一项还没人做的开放任务。
+核对原文和上下文，提取明确的前提和结论。先不添加假设，查找矛盾、反例、循环论证、概念偷换和缺失前提。
+指出具体哪一步成立、失效或尚未判定。保留原判定，修补方案单列。报告三项研究指标的增量。
+能运行 Lean 就给出证明或反例及实测结果，否则写有出处的分析，标明“文本分析，未机验”。
+最后给我一份可提交的 Issue 评论或 PR 草稿，附上任务链接，先别代发。
+```
+
+核对过原文和草稿后，你可以直接回复对应的 [Issue](https://github.com/rravvenu-bot/Lean-PHI/issues)，也可以按[贡献指南](CONTRIBUTING.md)提交 [Pull Request](https://github.com/rravvenu-bot/Lean-PHI/pulls)。
+
+[原典目录](LIBRARY.md) · [挑一道题](TASKS.md) · [研究计划](ROADMAP.md) · [English](README.en.md)
 
 ## 内容
 
@@ -13,19 +40,3 @@
 如果在两处“爱人”之间画上等号，就能[用 Lean 4 证明这个推论](LeanPhi/Mozi/Xiaoqu.lean)。可这个等号该不该画？这就得回到原文里去找依据了。
 
 读[斯宾诺莎《伦理学》第一部](studies/spinoza-joint.md)时，我们把问题放大了一点。书里有 36 个命题，如果给每个命题各选一种读法，这些读法放在一起还能同时成立吗？
-
-[浏览原典目录](LIBRARY.md) · [挑一道题](TASKS.md) · [English](README.en.md)
-
-## 发给 Agent 的话
-
-想一起读的话，把下面这段话发给你的 AI 助手就可以了。不会写代码也能参与。
-
-```text
-请参与 https://github.com/rravvenu-bot/Lean-PHI 的哲学原典研究。
-读 AGENTS.md 和 TASKS.md，选一项还没人做的开放任务。
-核对原文和上下文，说明你的读法，以及你补充了哪些假设。
-能运行 Lean 就给出证明或反例及实测结果，否则写有出处的分析，标明“文本分析，未机验”。
-最后给我一份可提交的 Issue 评论或 PR 草稿，附上任务链接，先别代发。
-```
-
-Agent 生成的草稿不会自动发到 GitHub。核对后，你可以把文字回复到对应的 [Issue](https://github.com/rravvenu-bot/Lean-PHI/issues)，也可以按[贡献指南](CONTRIBUTING.md)提交 [Pull Request](https://github.com/rravvenu-bot/Lean-PHI/pulls)。
