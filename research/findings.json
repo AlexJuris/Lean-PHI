@@ -22,6 +22,17 @@
     ]
   },
   {
+    "id": "metaphysics-iv-4-choice-taste",
+    "unit": "aristotle-choice-taste",
+    "location": "《形而上学》IV.4，1008b18–23，从择优到判断甜与不甜。对照 1008b12–18、23–27",
+    "step": "认为一项较好而另一项不较好，避井、寻水、见人，并不对一切都同样看待，因而也必须认为一物是人、另一物不是人，一物甜、另一物不甜。",
+    "gap": "即使承认好坏判断及人和非人的区分，饮水、见人和避井也没有给出哪一物被判为甜。有甜食而未尝，只判断过水和清汤不甜，可以保留全部实践理由且缺少肯定甜的判断。",
+    "scope": "只检验 1008b18–20 按字面要求两组实际判断的读法。若甜味只为举例，或仅要求一般辨别能力，反例不适用。段末至少对好坏有确定判断的结论仍成立。待独立复核。",
+    "counterexamples": [
+      "LeanPhi/Aristotle/ChoiceTaste.lean#tasteCounterexample"
+    ]
+  },
+  {
     "id": "madhyamaka-2-5-moves",
     "unit": "madhyamaka-motion",
     "location": "《中论》第二品第 5 偈及释文，T30.1564.4a13–17",

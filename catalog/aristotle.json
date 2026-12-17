@@ -400,7 +400,7 @@
       "case": "A10",
       "title": "形而上学",
       "author": "亚里士多德",
-      "edition": "MIT Internet Classics Archive，W. D. Ross 英译",
+      "edition": "MIT Internet Classics Archive，W. D. Ross 英译。对照 Ross 校本希腊文",
       "url": "https://classics.mit.edu/Aristotle/metaphysics.4.iv.html",
       "role": "延伸",
       "location": "第四卷第 3 章 1005b19–32，从同一主体、同一时间和同一方面到同一个人的意见",
@@ -419,18 +419,80 @@
         "时间",
         "方面"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/aristotle-metaphysics.md",
+      "proofs": {
+        "LeanPhi/Aristotle/Belief.lean": [
+          "noJoint",
+          "noMistake",
+          "pairExclusionIff",
+          "board",
+          "suspension",
+          "contentsOnly"
+        ]
+      },
+      "verdict": "可推出",
+      "summary": "若相反的意见是同一个人所持的相反状态，原文的两条条件可以排除兼信。没有肯定也可能只是悬置。只凭对象的属性不能同真，不能排除有人同时持有两个内容相反的判断。"
+    },
+    {
+      "id": "aristotle-choice-taste",
+      "case": "A10B",
+      "title": "形而上学",
+      "author": "亚里士多德",
+      "edition": "MIT Internet Classics Archive，W. D. Ross 英译。对照 Ross 校本希腊文",
+      "url": "https://classics.mit.edu/Aristotle/metaphysics.4.iv.html",
+      "role": "延伸",
+      "location": "第四卷第 4 章 1008b12–27，尤其是 18–23 行从择优到判断人和甜味",
+      "argument": {
+        "premises": [
+          "人会去麦加拉而不留在家中，遇井会避开。他认为一项较好，另一项并不较好。",
+          "人认为饮水、见人较好，便去追求这些事。他没有同样地追求和判断一切。",
+          "如果同一事物同样是人又不是人，他本应同样对待一切。"
+        ],
+        "conclusion": "他也必须认为这个是人、那个不是人，这个甜、那个不甜。"
+      },
+      "question": "即便已经能识别人和非人，择优避险和追求饮水见人能否保证同一个人也肯定某物甜、另一个东西不甜？",
+      "test": "保持行动、评价、人的分类和食物的实际味道不变，只改变是否尝过甜食并判断它甜。对照 1008b25–27 只要求至少对好坏有确定判断的结语。",
+      "terms": [
+        "不矛盾律",
+        "实践判断",
+        "甜味",
+        "必然性"
+      ],
+      "stage": "formal",
+      "study": "studies/aristotle-choice-taste.md",
+      "proofs": {
+        "LeanPhi/Aristotle/ChoiceTaste.lean": [
+          "contrastIffPositive",
+          "practicalLimit",
+          "choices",
+          "accurate",
+          "tasteIff",
+          "tasteCounterexample",
+          "sameChoices"
+        ]
+      },
+      "verdict": "不能推出",
+      "summary": "若 1008b18–20 要求行动者实际作出两组判断，即使他避井、寻水、见人并认得人和非人，仍可能只判过水和清汤不甜，未判断过任何东西甜。若甜味只是例子，段末至少有好坏之分的结论仍成立。"
     },
     {
       "id": "aristotle-ethics",
+      "case": "A11",
       "title": "尼各马可伦理学",
       "author": "亚里士多德",
       "edition": "MIT Internet Classics Archive，W. D. Ross 英译",
       "url": "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
       "role": "延伸",
-      "location": "第二卷第 6 章，训练者分配食物的例子",
-      "question": "相对于人的适量能否定义成两个极端的算术平均？",
-      "test": "把上下界固定为 10 和 2，比较同样的 6 份食物对新手和训练有素者是否都适量。",
+      "location": "第二卷第 6 章 1106a26–b7，训练者分配食物的例子及紧随其后的技艺通则",
+      "argument": {
+        "premises": [
+          "在数目上，6 距 10 和 2 一样远。相对于人的适量则既不过多也不过少。",
+          "6 份对米洛可能太少，对初学者可能太多。跑步和摔跤也有类似情形。"
+        ],
+        "conclusion": "每一种技艺的行家都避免过多和过少，追求并选择相对于我们的适中。"
+      },
+      "question": "相对于人的适量能否定义成两个极端的算术平均？训练例子能支持关于每种技艺的通则吗？",
+      "test": "把上下界固定为 10 和 2，比较同样的 6 份食物对新手和训练有素者是否都适量。再检验从训练到每种技艺的范围变化，区分例证与证明。A04 另查从技艺到德性的过渡。",
       "terms": [
         "德性",
         "中道",

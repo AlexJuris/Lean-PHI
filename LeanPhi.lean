@@ -39,6 +39,8 @@ import LeanPhi.Aristotle.CauseExtent
 import LeanPhi.Aristotle.Planets
 import LeanPhi.Aristotle.Endoxa
 import LeanPhi.Aristotle.Consequent
+import LeanPhi.Aristotle.Belief
+import LeanPhi.Aristotle.ChoiceTaste
 import LeanPhi.Descartes.Dream
 import LeanPhi.Descartes.WakingSigns
 import LeanPhi.Descartes.Cogito

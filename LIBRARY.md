@@ -8,7 +8,7 @@
 
 ## 原典推理检验
 
-**可定位的论证缺口** 35 · **机验反例** 39 · **未经证明的隐含前提** 21
+**可定位的论证缺口** 36 · **机验反例** 40 · **未经证明的隐含前提** 21
 
 仅计[逐项登记](research/findings.json)的发现，旧案例尚未全部回查。三项可重叠，作者自己提出的反例也可单列。机验覆盖形式推断，原文归因仍需复核。[统计口径](research/README.md#如何评价研究进度)
 
@@ -27,6 +27,14 @@
 - 论证缺口　B 可以恰好覆盖两个非空种的总体。即使只有 B 解释 A，二者仍可同范围。每个种之外另有 B，并不能提供一个有 A 而没有 B 的对象。
 - 机验反例　[sameExtentCounterexample](LeanPhi/Aristotle/CauseExtent.lean)
 - 范围　只计上述局部前提下的推导。Mure 将两项范围差都列为前提。若采该译或已给定另一种经互斥的原因有 A，反例不适用。解释方向独立于词项的范围。原文归因待复核。
+
+### 亚里士多德《形而上学》 · 《形而上学》IV.4，1008b18–23，从择优到判断甜与不甜。对照 1008b12–18、23–27
+
+认为一项较好而另一项不较好，避井、寻水、见人，并不对一切都同样看待，因而也必须认为一物是人、另一物不是人，一物甜、另一物不甜。　[原文](<https://classics.mit.edu/Aristotle/metaphysics.4.iv.html>) · [笔记](studies/aristotle-choice-taste.md) · [单元](#aristotle-choice-taste)（待独立复核）
+
+- 论证缺口　即使承认好坏判断及人和非人的区分，饮水、见人和避井也没有给出哪一物被判为甜。有甜食而未尝，只判断过水和清汤不甜，可以保留全部实践理由且缺少肯定甜的判断。
+- 机验反例　[tasteCounterexample](LeanPhi/Aristotle/ChoiceTaste.lean)
+- 范围　只检验 1008b18–20 按字面要求两组实际判断的读法。若甜味只为举例，或仅要求一般辨别能力，反例不适用。段末至少对好坏有确定判断的结论仍成立。待独立复核。
 
 ### 龙树造、青目释《中论·观去来品》 · 《中论》第二品第 5 偈及释文，T30.1564.4a13–17
 
@@ -325,11 +333,11 @@
 
 ## 书目与研究阶段
 
-收录 **16 个分区、141 个哲学体系与专题、1344 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
+收录 **16 个分区、141 个哲学体系与专题、1345 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
 
-**待校读** 1291 · **待形式化** 0 · **待独立复核** 53 · **已复核** 0
+**待校读** 1290 · **待形式化** 0 · **待独立复核** 55 · **已复核** 0
 
-**原文、译本或选集** 1201 · **出版或馆藏记录** 74 · **书目检索** 69
+**原文、译本或选集** 1202 · **出版或馆藏记录** 74 · **书目检索** 69
 
 待校读项只列研究目标，版本、译名和篇章需在研读时复核。书目检索和出版记录用于寻书，全文可能需要另行获取。星级仅沿用首批选题表。有 Lean 证据的单元仍需核对解释。[构建记录](https://github.com/rravvenu-bot/Lean-PHI/actions/workflows/lean.yml)
 
@@ -343,7 +351,7 @@
 | [南亚诸学派与近现代印度](#area-india) | 9 | 65 |
 | [佛教经论与跨地域传承](#area-buddhism) | 13 | 99 |
 | [两河、古埃及、伊朗与犹太及伊斯兰思想](#area-west-asia) | 7 | 59 |
-| [古希腊与罗马](#area-classical) | 12 | 161 |
+| [古希腊与罗马](#area-classical) | 12 | 162 |
 | [教父、中世纪、文艺复兴与宗教改革](#area-medieval) | 7 | 93 |
 | [欧洲近代理性主义、经验主义与启蒙](#area-early-modern) | 14 | 148 |
 | [德国古典哲学与十九世纪思潮](#area-nineteenth) | 15 | 148 |
@@ -467,7 +475,7 @@
 | [毕达哥拉斯学派与数论传统](library/classical.md#pythagorean) | [《克塞诺芬尼诗残篇·小犬》](library/classical.md#pythagorean-soul)、[《名哲言行录·毕达哥拉斯传》](library/classical.md#pythagorean-life)、[《毕达哥拉斯派论数的证言》](library/classical.md#pythagorean-number)、[《名哲言行录·菲洛劳斯传》](library/classical.md#pythagorean-philolaus)、[《名哲言行录·阿尔库塔斯传》](library/classical.md#pythagorean-archytas)、[《名哲言行录·欧多克索斯传》](library/classical.md#pythagorean-eudoxus) | 6 | 0 |
 | [苏格拉底、智者与苏格拉底诸派](library/classical.md#socratic) | [《回忆苏格拉底》](library/classical.md#socratic-memorabilia)、[《苏格拉底的申辩》](library/classical.md#socratic-apology)、[《经济论》](library/classical.md#socratic-economics)、[《会饮》](library/classical.md#socratic-symposium)、[《居鲁士的教育》](library/classical.md#socratic-cyrus)、[《名哲言行录·普罗泰戈拉传》](library/classical.md#socratic-protagoras)、[《名哲言行录·欧几里得传》](library/classical.md#socratic-megara)、[《名哲言行录·阿里斯提卜传》](library/classical.md#socratic-cyrene)、[《名哲言行录·赫格西亚派》](library/classical.md#socratic-hegesias)、[《名哲言行录·安提斯泰尼传》](library/classical.md#socratic-antisthenes)、[《名哲言行录·第欧根尼传》](library/classical.md#socratic-diogenes)、[《名哲言行录·希帕基娅传》](library/classical.md#socratic-hipparchia) | 12 | 0 |
 | [柏拉图与学园对话](library/classical.md#plato) | [《申辩篇》](library/classical.md#plato-apology)、[《游叙弗伦篇》](library/classical.md#plato-euthyphro)、[《克里同篇》](library/classical.md#plato-crito)、[《拉刻斯篇》](library/classical.md#plato-laches)、[《卡尔米德篇》](library/classical.md#plato-charmides)、[《吕西斯篇》](library/classical.md#plato-lysis)、[《伊安篇》](library/classical.md#plato-ion)、[《普罗泰戈拉篇》](library/classical.md#plato-protagoras)、[《高尔吉亚篇》](library/classical.md#plato-gorgias)、[《美诺篇》](library/classical.md#plato-meno)、[《欧绪德谟篇》](library/classical.md#plato-euthydemus)、[《克拉底鲁篇》](library/classical.md#plato-cratylus)、[《斐多篇》](library/classical.md#plato-phaedo)、[《会饮篇》](library/classical.md#plato-symposium)、[《斐德若篇》](library/classical.md#plato-phaedrus)、[《理想国·正义》](library/classical.md#plato-republic)、[《理想国·线喻》](library/classical.md#plato-republic-line)、[《理想国·洞喻》](library/classical.md#plato-republic-cave)、[《巴门尼德篇》](library/classical.md#plato-parmenides)、[《泰阿泰德篇》](library/classical.md#plato-theaetetus)、[《智者篇》](library/classical.md#plato-sophist)、[《政治家篇》](library/classical.md#plato-statesman)、[《斐勒布篇》](library/classical.md#plato-philebus)、[《蒂迈欧篇》](library/classical.md#plato-timaeus)、[《克里提亚篇》](library/classical.md#plato-critias)、[《法律篇》](library/classical.md#plato-laws)、[《第七封信》](library/classical.md#plato-letter)、[《美涅克塞努篇》](library/classical.md#plato-menexenus)、[《小希庇阿斯篇》](library/classical.md#plato-hippias)、[《阿尔基比亚德前篇》](library/classical.md#plato-alcibiades) | 30 | 0 |
-| [亚里士多德](#aristotle) | [《工具论》](#aristotle-categories)、[《尼各马可伦理学（技艺与德性）》](#aristotle-virtue-aim)、[《形而上学》](#aristotle-metaphysics)、[《尼各马可伦理学》](#aristotle-ethics) | 12 | 10 |
+| [亚里士多德](#aristotle) | [《工具论》](#aristotle-categories)、[《尼各马可伦理学（技艺与德性）》](#aristotle-virtue-aim)、[《形而上学》](#aristotle-metaphysics)、[《尼各马可伦理学》](#aristotle-ethics) | 13 | 12 |
 | [逍遥学派与希腊自然研究](library/classical.md#peripatetic) | [《物理学》](library/classical.md#peripatetic-physics)、[《论天》](library/classical.md#peripatetic-heavens)、[《论生成与消灭》](library/classical.md#peripatetic-generation)、[《气象学》](library/classical.md#peripatetic-meteorology)、[《论灵魂》](library/classical.md#peripatetic-soul)、[《论感觉与感觉对象》](library/classical.md#peripatetic-sense)、[《论记忆与回忆》](library/classical.md#peripatetic-memory)、[《论睡眠与清醒》](library/classical.md#peripatetic-sleep)、[《论梦》](library/classical.md#peripatetic-dreams)、[《论动物的部分》](library/classical.md#peripatetic-parts)、[《动物志》](library/classical.md#peripatetic-history)、[《论动物运动》](library/classical.md#peripatetic-motion)、[《政治学》](library/classical.md#peripatetic-politics)、[《雅典政制》](library/classical.md#peripatetic-constitution)、[《修辞学》](library/classical.md#peripatetic-rhetoric)、[《诗学》](library/classical.md#peripatetic-poetics)、[《性格论》](library/classical.md#peripatetic-characters)、[《论古代医学》](library/classical.md#peripatetic-ancient)、[《论神圣病》](library/classical.md#peripatetic-sacred)、[《几何原本》](library/classical.md#peripatetic-elements) | 20 | 0 |
 | [伊壁鸠鲁学派](library/classical.md#epicurean) | [《致美诺伊克斯书》](library/classical.md#epicurean-menoeceus)、[《致希罗多德书》](library/classical.md#epicurean-herodotus)、[《致皮托克勒斯书》](library/classical.md#epicurean-pythocles)、[《主要教说》](library/classical.md#epicurean-doctrines)、[《主要教说·快乐的限度》](library/classical.md#epicurean-limits)、[《物性论·微粒与偏斜》](library/classical.md#epicurean-lucretius)、[《物性论·心灵与死亡》](library/classical.md#epicurean-mortality)、[《物性论·语言的起源》](library/classical.md#epicurean-language)、[《论隐居之训》](library/classical.md#epicurean-obscurity) | 9 | 0 |
 | [早期与罗马斯多亚学派](library/classical.md#stoicism) | [《名哲言行录·芝诺传中的逻辑学》](library/classical.md#stoicism-logic)、[《名哲言行录·芝诺传中的伦理学》](library/classical.md#stoicism-ethics)、[《名哲言行录·芝诺传中的物理学》](library/classical.md#stoicism-physics)、[《名哲言行录·阿里斯顿传》](library/classical.md#stoicism-ariston)、[《论天意》](library/classical.md#stoicism-providence)、[《论愤怒》](library/classical.md#stoicism-anger)、[《论幸福生活》](library/classical.md#stoicism-happy)、[《论生命之短暂》](library/classical.md#stoicism-brevity)、[《论恩惠》](library/classical.md#stoicism-benefits)、[《论仁慈》](library/classical.md#stoicism-clemency)、[《自然问题》](library/classical.md#stoicism-nature)、[《手册》](library/classical.md#stoicism-enchiridion)、[《论说集》](library/classical.md#stoicism-discourses)、[《沉思录》](library/classical.md#stoicism-meditations) | 14 | 0 |
@@ -1961,9 +1969,9 @@
 
 ### A10 《形而上学》
 
-`aristotle-metaphysics` · 延伸 · **待校读**
+`aristotle-metaphysics` · 延伸 · **待独立复核**
 
-亚里士多德 · [MIT Internet Classics Archive，W. D. Ross 英译](<https://classics.mit.edu/Aristotle/metaphysics.4.iv.html>) · 第四卷第 3 章 1005b19–32，从同一主体、同一时间和同一方面到同一个人的意见
+亚里士多德 · [MIT Internet Classics Archive，W. D. Ross 英译。对照 Ross 校本希腊文](<https://classics.mit.edu/Aristotle/metaphysics.4.iv.html>) · 第四卷第 3 章 1005b19–32，从同一主体、同一时间和同一方面到同一个人的意见
 
 **待核原文推断（节述）**
 
@@ -1977,17 +1985,52 @@
 
 关键词　不矛盾律、同一性、时间、方面
 
+**可推出**　若相反的意见是同一个人所持的相反状态，原文的两条条件可以排除兼信。没有肯定也可能只是悬置。只凭对象的属性不能同真，不能排除有人同时持有两个内容相反的判断。
+
+[研读笔记](studies/aristotle-metaphysics.md) · [noJoint / noMistake / pairExclusionIff / board / suspension / contentsOnly](LeanPhi/Aristotle/Belief.lean)
+
+<a id="aristotle-choice-taste"></a>
+
+### A10B 《形而上学》
+
+`aristotle-choice-taste` · 延伸 · **待独立复核**
+
+亚里士多德 · [MIT Internet Classics Archive，W. D. Ross 英译。对照 Ross 校本希腊文](<https://classics.mit.edu/Aristotle/metaphysics.4.iv.html>) · 第四卷第 4 章 1008b12–27，尤其是 18–23 行从择优到判断人和甜味
+
+**待核原文推断（节述）**
+
+- P1　人会去麦加拉而不留在家中，遇井会避开。他认为一项较好，另一项并不较好。
+- P2　人认为饮水、见人较好，便去追求这些事。他没有同样地追求和判断一切。
+- P3　如果同一事物同样是人又不是人，他本应同样对待一切。
+- C　他也必须认为这个是人、那个不是人，这个甜、那个不甜。
+
+**即便已经能识别人和非人，择优避险和追求饮水见人能否保证同一个人也肯定某物甜、另一个东西不甜？**
+
+保持行动、评价、人的分类和食物的实际味道不变，只改变是否尝过甜食并判断它甜。对照 1008b25–27 只要求至少对好坏有确定判断的结语。
+
+关键词　不矛盾律、实践判断、甜味、必然性
+
+**不能推出**　若 1008b18–20 要求行动者实际作出两组判断，即使他避井、寻水、见人并认得人和非人，仍可能只判过水和清汤不甜，未判断过任何东西甜。若甜味只是例子，段末至少有好坏之分的结论仍成立。
+
+[研读笔记](studies/aristotle-choice-taste.md) · [contrastIffPositive / practicalLimit / choices / accurate / tasteIff / tasteCounterexample / sameChoices](LeanPhi/Aristotle/ChoiceTaste.lean)
+
 <a id="aristotle-ethics"></a>
 
-### 《尼各马可伦理学》
+### A11 《尼各马可伦理学》
 
 `aristotle-ethics` · 延伸 · **待校读**
 
-亚里士多德 · [MIT Internet Classics Archive，W. D. Ross 英译](<https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html>) · 第二卷第 6 章，训练者分配食物的例子
+亚里士多德 · [MIT Internet Classics Archive，W. D. Ross 英译](<https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html>) · 第二卷第 6 章 1106a26–b7，训练者分配食物的例子及紧随其后的技艺通则
 
-**相对于人的适量能否定义成两个极端的算术平均？**
+**待核原文推断（节述）**
 
-把上下界固定为 10 和 2，比较同样的 6 份食物对新手和训练有素者是否都适量。
+- P1　在数目上，6 距 10 和 2 一样远。相对于人的适量则既不过多也不过少。
+- P2　6 份对米洛可能太少，对初学者可能太多。跑步和摔跤也有类似情形。
+- C　每一种技艺的行家都避免过多和过少，追求并选择相对于我们的适中。
+
+**相对于人的适量能否定义成两个极端的算术平均？训练例子能支持关于每种技艺的通则吗？**
+
+把上下界固定为 10 和 2，比较同样的 6 份食物对新手和训练有素者是否都适量。再检验从训练到每种技艺的范围变化，区分例证与证明。A04 另查从技艺到德性的过渡。
 
 关键词　德性、中道、相对性
 
