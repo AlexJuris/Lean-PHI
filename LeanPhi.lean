@@ -41,3 +41,5 @@ import LeanPhi.Hume.MissingShade
 import LeanPhi.Hume.CausalInference
 import LeanPhi.Hume.Necessity
 import LeanPhi.Hume.CommonQuality
+import LeanPhi.Hume.Circles
+import LeanPhi.Hume.Repetition

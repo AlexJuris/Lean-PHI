@@ -1,0 +1,38 @@
+[
+  {
+    "id": "hume-e-4-19",
+    "speaker": "休谟",
+    "attribution": "原文推断",
+    "force": "按同一齐一性原则作条件推断",
+    "tags": ["循环","因果","依赖","归纳"],
+    "premises": {
+      "P1": {"kind":"明说","text":"@P1"},
+      "P2": {"kind":"明说","text":"@P2"},
+      "P3": {"kind":"明说","text":"@P3"},
+      "T1": {"kind":"让步","text":"设尝试用这类事实论证来证明同一条齐一性原则。"}
+    },
+    "conclusion": "@C",
+    "nodes": {"R":"过去的记录","U":"未来符合过去","K":"所用因果知识","F":"具体预测"},
+    "tests": [
+      {"id":"main","kind":"原检","inputs":["P1","P2","P3","T1"],"reading":"若为同一预设辩护，论证的依据链会返回该预设。","result":"可推出","ref":"LeanPhi/Hume/Circles.lean#empiricalReturn"},
+      {"id":"loop","kind":"对照","base":"main","inputs":["P1","P2","P3","T1"],"reading":"在四节点例子中具体展示从 U 经 K 回到 U 的路径。","result":"可推出","ref":"LeanPhi/Hume/Circles.lean#inductionLoop","arcs":["R>K","U>K","K>F","K>U"]},
+      {"id":"predict","kind":"删除","base":"loop","inputs":["P1","P2","P3"],"reading":"在同一图中撤去为 U 辩护的一步。仍可预测，不能从余下的边得出存在回路。","result":"不能推出","ref":"LeanPhi/Hume/Circles.lean#forecastOnly","arcs":["R>K","U>K","K>F"]}
+    ]
+  },
+  {
+    "id":"hume-e-4-18",
+    "location":"E 4.16–18，SBN 32–35，演绎保证",
+    "speaker":"休谟所质疑的推断",
+    "attribution":"作者已反驳",
+    "force":"由有限观察必然推出下一次结果",
+    "tags":["归纳","观察","模态"],
+    "premises":{
+      "P1":{"kind":"上下文","text":"前若干个观察结果都相同。"},
+      "R1":{"kind":"重构","text":"只读取有限过去，不另限制以后的结果。"}
+    },
+    "conclusion":"单凭这些记录可以保证下一次预言正确。",
+    "tests":[
+      {"id":"main","kind":"原检","inputs":["P1","R1"],"reading":"同一段记录有两种不同后续，确定预测器至少会在一种情形出错。","result":"不能推出","ref":"LeanPhi/Hume/Circles.lean#finitePast"}
+    ]
+  }
+]

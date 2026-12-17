@@ -1,0 +1,24 @@
+[
+  {
+    "id": "hume-e-4-20",
+    "speaker": "休谟",
+    "attribution": "原文推断",
+    "force": "由理性形成预期是否足以保证观察一次与百次的把握相同",
+    "tags": ["归纳","计数","观察","比较"],
+    "premises": {
+      "P1": {"kind":"明说","text":"@P1"},
+      "P2": {"kind":"明说","text":"@P2"},
+      "R1": {"kind":"解释","text":"把同样完善理解为预测的支持度相同。"},
+      "R2": {"kind":"重构","text":"用已知的两种模式等可能抽签，固定第 101 次为预测目标。"},
+      "R3": {"kind":"重构","text":"只允许逐位照录模式。"},
+      "H1": {"kind":"修补","text":"支持成功与失败的两类候选按相同比例保留。"}
+    },
+    "conclusion": "@C",
+    "tests": [
+      {"id":"main","kind":"原检","inputs":["P1","P2","R1","R2"],"reading":"相同的计数规则和同值的新观察可使同一末位的成功比例升高。","result":"不能推出","ref":"LeanPhi/Hume/Repetition.lean#oneVsHundred"},
+      {"id":"reread","kind":"改读","base":"main","inputs":["P1","P2","R1","R2"],"reading":"若只是重复检查同一条记录，筛选条件不变。","result":"可推出","ref":"LeanPhi/Hume/Repetition.lean#reread"},
+      {"id":"copy","kind":"对照","base":"main","inputs":["P1","P2","R1","R3"],"reading":"只用逐位照录模式，末位两种结果始终等数。","result":"可推出","ref":"LeanPhi/Hume/Repetition.lean#copyOnly"},
+      {"id":"rates","kind":"修补","base":"main","inputs":["P1","P2","R1","H1"],"reading":"在两类候选均非空的有限计数模型中，等比例保留恰好使支持度不变。","result":"可推出","ref":"LeanPhi/Hume/Repetition.lean#equalIff"}
+    ]
+  }
+]

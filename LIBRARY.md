@@ -1,6 +1,6 @@
 # 哲学原典研究总览
 
-[首页](README.md) · [AI 研究指南](research/README.md) · [跨体系对读](#routes) · [亚里士多德研究内容](research/aristotle.md) · [离线检索页](site/index.html)（下载后用浏览器打开）
+[首页](README.md) · [AI 研究指南](research/README.md) · [跨体系对读](#routes) · [亚里士多德研究内容](research/aristotle.md) · [休谟研究内容](research/hume.md) · [离线检索页](site/index.html)（下载后用浏览器打开）
 
 > **哲学家声称能够从这些前提推出这个结论，他真的推出来了吗？**
 
@@ -8,7 +8,7 @@
 
 ## 原典推理检验
 
-**可定位的论证缺口** 27 · **机验反例** 32 · **未经证明的隐含前提** 16
+**可定位的论证缺口** 29 · **机验反例** 34 · **未经证明的隐含前提** 18
 
 仅计[逐项登记](research/findings.json)的发现，旧案例尚未全部回查。三项可重叠，作者自己提出的反例也可单列。机验覆盖形式推断，原文归因仍需复核。[统计口径](research/README.md#如何评价研究进度)
 
@@ -114,6 +114,24 @@
 - 论证缺口　承认两次都治，保持两例的一切正面判断不动，另一次义人在位的情境仍可未治。存在实例不足以保证全称判断。
 - 机验反例　[orderCounterexample](LeanPhi/Mozi/Feiming.lean)
 - 范围　只查两例能否演绎地保证无例外。第三种情境是逻辑见证，未断言历史上发生过。经验支持与后文赏罚机制另查。
+
+### 休谟《人性论·第三卷·道德辨别能力与循环指控》 · T 3.1.1.25，SBN 467–468，对辨别能力答辩的循环指控
+
+从正确辨认过错要求过错先已存在，断定按辨别能力区分义务适用的答辩循环。　[原文](<https://davidhume.org/texts/t/3/1/1#25>) · [笔记](studies/hume-duty-circle.md) · [单元](#hume-duty-circle)（待独立复核）
+
+- 论证缺口　一般辨别能力可以独立认定。由能力到义务适用，再到实际辨认，没有一条边返回起点。另加相同关系足以决定所有主体的义务会产生前提冲突，但冲突本身没有给出回路。
+- 机验反例　[capacityCounterexample](LeanPhi/Hume/Circles.lean)
+- 未经证明的隐含前提　义务成立的依据链必须返回这项义务本身。在所列三节点中，要么能力认定已用到它，要么以已正确辨认它作为它成立的依据。
+- 范围　只检验休谟的循环指控。若认定的是辨认这项真实过错的特定能力，且认定本身预设此项过错，指控成立。未判定道德的来源。
+
+### 休谟《人类理解研究·一次与一百次》 · E 4.20，SBN 36，从理性形成预期到初见一次即同样完善
+
+若结论由推理形成，休谟认为一次观察就应与一百次同样的观察给出同样完善的结论。　[原文](<https://davidhume.org/texts/e/4#20>) · [笔记](studies/hume-repetition.md) · [单元](#hume-repetition)（待独立复核）
+
+- 论证缺口　同值的新记录仍可排除不同的候选。目标和推理规则固定时，第 101 次成功的条件概率可以从 5/6 升高，且仍有失败的可能。
+- 机验反例　[oneVsHundred](LeanPhi/Hume/Repetition.lean)
+- 未经证明的隐含前提　在等可能候选的有限计数模型中，要维持支持度不变，新增记录须按相同比例保留支持成功和失败的两类候选。
+- 范围　限于把“完善”理解为把握程度、允许已知抽签机制的读法。若只说推理有效性不变，反例不适用。没有据此证明自然齐一性或否定 E 4.19。
 
 ### 休谟《人性论·第一卷·必然联系》 · T 1.3.14.33，SBN 171，第二条推论
 
@@ -257,11 +275,11 @@
 
 ## 书目与研究阶段
 
-收录 **16 个分区、141 个哲学体系与专题、1339 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
+收录 **16 个分区、141 个哲学体系与专题、1341 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
 
-**待校读** 1304 · **待形式化** 0 · **待独立复核** 35 · **已复核** 0
+**待校读** 1303 · **待形式化** 0 · **待独立复核** 38 · **已复核** 0
 
-**原文、译本或选集** 1196 · **出版或馆藏记录** 74 · **书目检索** 69
+**原文、译本或选集** 1198 · **出版或馆藏记录** 74 · **书目检索** 69
 
 待校读项只列研究目标，版本、译名和篇章需在研读时复核。书目检索和出版记录用于寻书，全文可能需要另行获取。星级仅沿用首批选题表。有 Lean 证据的单元仍需核对解释。[构建记录](https://github.com/rravvenu-bot/Lean-PHI/actions/workflows/lean.yml)
 
@@ -277,7 +295,7 @@
 | [两河、古埃及、伊朗与犹太及伊斯兰思想](#area-west-asia) | 7 | 59 |
 | [古希腊与罗马](#area-classical) | 12 | 160 |
 | [教父、中世纪、文艺复兴与宗教改革](#area-medieval) | 7 | 93 |
-| [欧洲近代理性主义、经验主义与启蒙](#area-early-modern) | 14 | 146 |
+| [欧洲近代理性主义、经验主义与启蒙](#area-early-modern) | 14 | 148 |
 | [德国古典哲学与十九世纪思潮](#area-nineteenth) | 15 | 148 |
 | [马克思主义与批判理论](#area-marxism) | 4 | 37 |
 | [现象学、存在哲学、解释学与结构主义](#area-continental) | 6 | 40 |
@@ -435,7 +453,7 @@
 | [霍布斯与近代自然法](library/early-modern.md#hobbes) | [《战争与和平法》](library/early-modern.md#hobbes-war)、[《海洋自由论》](library/early-modern.md#hobbes-seas)、[《论物体》](library/early-modern.md#hobbes-body)、[《论公民》](library/early-modern.md#hobbes-citizen)、[《利维坦·自然状态》](library/early-modern.md#hobbes-state)、[《利维坦·契约》](library/early-modern.md#hobbes-covenant)、[《利维坦·人格与授权》](library/early-modern.md#hobbes-authority)、[《利维坦·臣民的自由》](library/early-modern.md#hobbes-liberty)、[《论自由与必然》](library/early-modern.md#hobbes-necessity) | 9 | 0 |
 | [洛克与经验论](library/early-modern.md#locke) | [《人类理解论·天赋原则》](library/early-modern.md#locke-innate)、[《人类理解论·观念来源》](library/early-modern.md#locke-ideas)、[《人类理解论·两类性质》](library/early-modern.md#locke-qualities)、[《人类理解论·同一与差异》](library/early-modern.md#locke-person)、[《人类理解论·种名》](library/early-modern.md#locke-language)、[《人类理解论·概率》](library/early-modern.md#locke-probability)、[《论理解力的指导》](library/early-modern.md#locke-conduct)、[《政府论·财产权》](library/early-modern.md#locke-property)、[《政府论·同意》](library/early-modern.md#locke-consent)、[《论宗教宽容》](library/early-modern.md#locke-toleration) | 10 | 0 |
 | [贝克莱与非物质论](library/early-modern.md#berkeley) | [《视觉新论·距离》](library/early-modern.md#berkeley-vision)、[《视觉新论·可见与可触》](library/early-modern.md#berkeley-touch)、[《人类知识原理·抽象》](library/early-modern.md#berkeley-abstraction)、[《人类知识原理·存在》](library/early-modern.md#berkeley-esse)、[《海拉斯与斐洛诺斯的三篇对话》](library/early-modern.md#berkeley-dialogues)、[《提问者》](library/early-modern.md#berkeley-querist) | 6 | 0 |
-| [休谟](#hume) | [《人性论》](#hume-impressions)、[《人类理解研究》](#hume-dependence)、[《道德原则研究》](#hume-justice)、[《自然宗教对话录》](#hume-dialogues) | 10 | 4 |
+| [休谟](#hume) | [《人性论》](#hume-impressions)、[《人类理解研究》](#hume-dependence)、[《道德原则研究》](#hume-justice)、[《自然宗教对话录》](#hume-dialogues) | 12 | 7 |
 | [英国道德感学派与伦理争论](library/early-modern.md#sentiments) | [《德性或功绩研究》](library/early-modern.md#sentiments-virtue)、[《论机智与幽默的自由》](library/early-modern.md#sentiments-wit)、[《蜜蜂的寓言》](library/early-modern.md#sentiments-bees)、[《论人性讲道集》](library/early-modern.md#sentiments-butler)、[《论德性或道德善观念的起源》](library/early-modern.md#sentiments-hutcheson)、[《论美、秩序、和谐与设计观念的起源》](library/early-modern.md#sentiments-beauty)、[《道德主要问题评论》](library/early-modern.md#sentiments-price)、[《道德情操论·同感》](library/early-modern.md#sentiments-smith)、[《道德情操论·自我判断》](library/early-modern.md#sentiments-spectator)、[《论同情书简》](library/early-modern.md#sentiments-grouchy) | 10 | 0 |
 | [苏格兰常识哲学与社会史](library/early-modern.md#commonsense) | [《依常识原理探究人类心灵》](library/early-modern.md#commonsense-mind)、[《人的理智能力论·记忆》](library/early-modern.md#commonsense-memory)、[《人的理智能力论·判断》](library/early-modern.md#commonsense-judgment)、[《人的行动能力论》](library/early-modern.md#commonsense-active)、[《文明社会史论》](library/early-modern.md#commonsense-civil)、[《天文学史》](library/early-modern.md#commonsense-astronomy) | 6 | 0 |
 | [法国启蒙、百科全书派与唯物论](library/early-modern.md#lumieres) | [《论法的精神》](library/early-modern.md#lumieres-laws)、[《波斯人信札》](library/early-modern.md#lumieres-letters)、[《哲学通信》](library/early-modern.md#lumieres-england)、[《论宽容》](library/early-modern.md#lumieres-tolerance)、[《老实人》](library/early-modern.md#lumieres-candide)、[《百科全书·序论》](library/early-modern.md#lumieres-encyclopedia)、[《关于盲人的信》](library/early-modern.md#lumieres-blind)、[《达朗贝尔的梦》](library/early-modern.md#lumieres-dream)、[《布干维尔航行记补篇》](library/early-modern.md#lumieres-tahiti)、[《感觉论》](library/early-modern.md#lumieres-sensation)、[《人是机器》](library/early-modern.md#lumieres-machine)、[《论精神》](library/early-modern.md#lumieres-interest)、[《自然体系》](library/early-modern.md#lumieres-nature)、[《人类精神进步史表纲要》](library/early-modern.md#lumieres-progress) | 14 | 0 |
@@ -2049,11 +2067,11 @@
 
 `hume-identity` · 核心 · **待校读**
 
-休谟 · [Hume Texts Online 英文，按网站段落编号](<https://davidhume.org/texts/t/1/4/6>) · T 1.4.6.18–21，记忆、相似与因果联系
+休谟 · [Hume Texts Online 英文，按网站段落编号](<https://davidhume.org/texts/t/1/4/6#20>) · T 1.4.6.18–21，记忆、相似与因果联系
 
-**记忆是人格同一性的必要条件，还是发现知觉间因果联系的一种途径？**
+**从记忆使人获得因果观念，能否推出人格同一性可以延伸到已完全遗忘的经历？**
 
-某人记得童年和昨天，忘记中间的一日。保留从童年经该日至昨天的因果链，检验同一性是否涵盖被遗忘的那一日。
+某人记得童年和昨天，忘记中间的一日。区分形成因果观念需要记忆、认出这一条因果链需要记忆、链中每一环都必须记得。再查为何能把遗忘的那一天接入同一条链。
 
 关键词　人格同一性、知觉、记忆、因果链
 
@@ -2063,13 +2081,37 @@
 
 `hume-motivation` · 核心 · **待校读**
 
-休谟 · [Hume Texts Online 英文，按网站段落编号](<https://davidhume.org/texts/t/2/3/3>) · T 2.3.3.2–4，推理如何影响意志
+休谟 · [Hume Texts Online 英文，按网站段落编号](<https://davidhume.org/texts/t/2/3/3#3>) · T 2.3.3.2–4，推理如何影响意志，连读第 1 段的两项目标
 
-**知道某手段能达到目标，单凭这种知识是否足以产生行动动机？**
+**人若不在乎手段与结果，知道两者的因果关系也不促使他行动。由此能否推出理性永远不能单独激发行动？**
 
-两人都知道按下按钮能点亮灯。甲想读书，乙对亮暗和按键均无偏好。比较知识相同而欲求不同的两人。
+两人都知道按下按钮能点亮灯。甲想读书，乙对亮暗和按键均无偏好。先问手段知识是否足够，再查休谟对抽象推理和因果推理的划分能否覆盖所有可能的动机。
 
 关键词　理性、激情、动机、手段
+
+<a id="hume-duty-circle"></a>
+
+### 《人性论·第三卷·道德辨别能力与循环指控》
+
+`hume-duty-circle` · 核心 · **待独立复核**
+
+休谟 · [Hume Texts Online 英文校订本，第三卷（1740），按网站段落编号](<https://davidhume.org/texts/t/3/1/1#25>) · T 3.1.1.25，SBN 467–468，连读第 21–24、26–27 段
+
+**待核原文推断（节述）**
+
+- P1　对方用辨别能力的有无，解释相同行为关系何以在不同主体身上得到不同判定。
+- P2　休谟指出，理性要认出某项过错，该过错必须先已存在。
+- C　休谟断定上述答辩显然构成循环论证。
+
+**将责任归于有辨别能力的主体，是否已经把待证的过错当成前提？**
+
+将一般能力、义务适用和实际辨认分开。检查确立能力是否用到这项义务。再让步承认相同关系足以决定同一义务，区分前提冲突与循环。
+
+关键词　道德、理性、义务、能力、循环论证
+
+**不能推出**　一般辨别能力可先于义务适用，义务适用又先于实际辨认，全程无环。若认定能力本身已预设这项义务，才会出现返回路径。强关系论与答辩冲突也不能单独证成循环。
+
+[研读笔记](studies/hume-duty-circle.md) · [ranked / generalReply / circleIff / capacityCounterexample / scopeConflict](LeanPhi/Hume/Circles.lean)
 
 <a id="hume-ought"></a>
 
@@ -2077,11 +2119,11 @@
 
 `hume-ought` · 核心 · **待校读**
 
-休谟 · [Hume Texts Online 英文，按网站段落编号](<https://davidhume.org/texts/t/3/1/1>) · T 3.1.1.26–27，从事实陈述到应当的过渡
+休谟 · [Hume Texts Online 英文，按网站段落编号](<https://davidhume.org/texts/t/3/1/1#27>) · T 3.1.1.26–27，从事实陈述到应当的过渡
 
-**“甲说过明天会还书”能否推出“甲明天应当还书”？需要怎样的规范前提？**
+**从一些道德体系没有解释由“是”到“应当”的过渡，能否进一步推出善恶之分不能由理性察知？**
 
-固定甲说过的话及其语境，对还书是否为义务给出相反赋值，再分别增加“此话构成承诺”和“承诺应履行”。
+区分休谟要求别人给出理由和他在段末作出的判断。用研究者的还书例固定“甲说过明天会还书”及其语境，改变义务的真假。另查“此话构成承诺”和“承诺应履行”各起什么作用，回查前文是否另有依据。
 
 关键词　事实、应当、规范前提、承诺
 
@@ -2089,9 +2131,16 @@
 
 ### 《人类理解研究》
 
-`hume-induction` · 延伸 · **待校读**
+`hume-induction` · 延伸 · **待独立复核**
 
-休谟 · [Hume Texts Online 英文，按网站段落编号](<https://davidhume.org/texts/e/4>) · E 4.18–20，第四节第二部分对经验推理的考察
+休谟 · [Hume Texts Online 英文校订本，1777 年版](<https://davidhume.org/texts/e/4#19>) · E 4.18–20，SBN 35–36，第四节第二部分的循环指控。连读第 16、17、21 段
+
+**待核原文推断（节述）**
+
+- P1　有关存在的论证以因果关系为根据。
+- P2　对因果关系的知识来自经验。
+- P3　所有经验结论都以未来将符合过去为预设。
+- C　若再用这类论证证明同一个预设，就会循环。
 
 **有限次一致的经验能否演绎地确定下一次结果？若用以往的成功为这种预期辩护，又用了什么前提？**
 
@@ -2099,17 +2148,45 @@
 
 关键词　归纳、经验、齐一性、循环论证
 
+**可推出**　接受所有经验推断都预设同一条齐一性原则时，用这种推断证明该原则会循环。固定该原则只预测下一个事例，并不构成这个回路。
+
+[研读笔记](studies/hume-induction.md) · [empiricalReturn / inductionLoop / forecastOnly / finitePast](LeanPhi/Hume/Circles.lean)
+
+<a id="hume-repetition"></a>
+
+### 《人类理解研究·一次与一百次》
+
+`hume-repetition` · 延伸 · **待独立复核**
+
+休谟 · [Hume Texts Online 英文校订本，1777 年版](<https://davidhume.org/texts/e/4#20>) · E 4.20，SBN 36，一次和一百次相同观察。连读 E 4.19、4.21 和 6.2–3
+
+**待核原文推断（节述）**
+
+- P1　从看起来相似的原因预期相似的效果。
+- P2　休谟要求比较一次观察和与它没有区别的一百次观察。
+- C　如果这种结论由理性形成，初见一次就应和长期经验之后一样完善。
+
+**如果同一条推理规则始终有效，一次与一百次同样的观察就必须带来同样的把握吗？**
+
+固定预测对象、备选情形与推理规则。分别比较重复读取同一记录和得到新的同值记录，检查对未来的把握能否不同。
+
+关键词　归纳、经验、证据、概率、重复观察
+
+**不能推出**　若“完善”指对同一预测的把握，同一计数规则在一次与一百次同值观察后可以给出不同支持度。重读同一条记录则没有这个效果。模型预先给定抽签机制，没有证明自然齐一性。
+
+[研读笔记](studies/hume-repetition.md) · [allTickets / remaining / reread / copyOnly / readingCounts / equalIff / oneVsHundred](LeanPhi/Hume/Repetition.lean)
+
 <a id="hume-justice"></a>
 
 ### 《道德原则研究》
 
 `hume-justice` · 延伸 · **待校读**
 
-休谟 · [Hume Texts Online 英文，按网站段落编号](<https://davidhume.org/texts/m/3>) · M 3.1–5，第三节第一部分的丰裕假设
+休谟 · [Hume Texts Online 英文，按网站段落编号](<https://davidhume.org/texts/m/3#3>) · M 3.1–5，第三节第一部分的丰裕假设
 
-**对一种资源划分私有份额的必要性，是否随资源的稀缺程度而变化？**
+**从一切外物都充分丰裕时无需划分财产，能否推出正义在这种社会里毫无用途？**
 
-在一个村庄水源无限且随取随有，在另一个村庄取水会减少他人的份额。保持居民偏好一致，比较分配规则的用途。
+先保留一切外物都能随取随有、替代物等值的设定，检查正义的所有用途是否已被排除。再只改变村庄水源的稀缺程度，比较私有份额的用途。区分单一资源与全部外物。
 
 关键词　正义、效用、财产、稀缺
 
@@ -2119,7 +2196,7 @@
 
 `hume-dialogues` · 延伸 · **待校读**
 
-休谟 · [Hume Texts Online 英文，按网站段落编号](<https://davidhume.org/texts/d/2>) · D 2.5、2.17–18，克里安西斯的机器类比与斐洛的回应
+休谟 · [Hume Texts Online 英文，按网站段落编号](<https://davidhume.org/texts/d/2#5>) · D 2.5、2.17–18，克里安西斯的机器类比与斐洛的回应
 
 **待核原文推断（节述）**
 
@@ -2127,9 +2204,9 @@
 - P2　他按经验类比，从相似结果推相似原因。
 - C　世界的成因在某些方面与人的设计心智相似。
 
-**两个结果在部分结构上相似，是否足以推出它们的成因也相似？**
+**克里安西斯从自然与机器都表现出手段和目的的配合，能在多大程度上推出自然的成因类似人的设计心智？**
 
-让一个人工装置与一个自发形成的系统具有相同排列，分别把“有序排列”和“形成过程相似”作为类比依据。
+让人工装置与自发形成的系统具有相同的功能配合。分开类比提供多少支持和能否排除其他成因。对读斐洛关于环境差异的质疑，分别标明两位说话者的主张。
 
 关键词　类比、设计、经验、推理强度
 

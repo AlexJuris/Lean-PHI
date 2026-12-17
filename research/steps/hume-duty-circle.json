@@ -1,0 +1,24 @@
+[
+  {
+    "id": "hume-t-3-1-1-25",
+    "speaker": "休谟对答辩的评判",
+    "attribution": "原文推断",
+    "force": "一般能力的读法是否必然循环",
+    "tags": ["循环","方向","依赖"],
+    "premises": {
+      "P1": {"kind":"明说","text":"@P1"},
+      "P2": {"kind":"明说","text":"@P2"},
+      "R1": {"kind":"重构","text":"将认定本项过错作为确认能力的依据。"},
+      "R2": {"kind":"重构","text":"以实际正确辨认义务为本项义务适用的根据。"},
+      "S": {"kind":"让步","text":"相同的行为关系足以决定所有主体的义务，不限于有能力者。"}
+    },
+    "conclusion": "@C",
+    "nodes": {"A":"一般辨别能力","D":"本项义务适用","J":"实际辨认成功"},
+    "tests": [
+      {"id":"main","kind":"原检","inputs":["P1","P2"],"reading":"一般能力可以独立于本项过错确认，未给出返回路径。","result":"不能推出","ref":"LeanPhi/Hume/Circles.lean#capacityCounterexample","arcs":["A>D","A>J","D>J"]},
+      {"id":"specific","kind":"补充","base":"main","inputs":["P1","P2","R1"],"reading":"在三节点模型中，若能力认定已经依据本项义务，则出现回路。","result":"可推出","ref":"LeanPhi/Hume/Circles.lean#circleIff","arcs":["A>D","A>J","D>J","D>A"]},
+      {"id":"judgment","kind":"补充","base":"main","inputs":["P1","P2","R2"],"reading":"若实际的正确辨认成为义务成立的依据，则义务与辨认互为依据。","result":"可推出","ref":"LeanPhi/Hume/Circles.lean#circleIff","arcs":["A>D","A>J","D>J","J>D"]},
+      {"id":"scope","kind":"对照","base":"main","inputs":["P1","S"],"reading":"把相同关系足以决定义务扩展到一切主体，与答辩给出的相反判定冲突。","result":"前提冲突","ref":"LeanPhi/Hume/Circles.lean#scopeConflict"}
+    ]
+  }
+]
