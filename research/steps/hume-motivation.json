@@ -1,0 +1,104 @@
+[
+  {
+    "id": "hume-t-2-3-3-3",
+    "location": "T 2.3.3.2–3，SBN 413–414",
+    "speaker": "休谟",
+    "attribution": "原文推断",
+    "force": "单独发动意志",
+    "tags": ["因果", "依赖", "分类"],
+    "premises": {
+      "P1": {
+        "kind": "明说",
+        "text": "推理分为抽象论证与经验推理。"
+      },
+      "P2": {
+        "kind": "明说",
+        "text": "抽象论证只经由因果判断影响行动。"
+      },
+      "P3": {
+        "kind": "明说",
+        "text": "@P2"
+      },
+      "R1": {
+        "kind": "解释",
+        "text": "单独指没有来自原因或结果的关切。"
+      }
+    },
+    "conclusion": "理性单独不能发动意志。",
+    "tests": [
+      {
+        "id": "main",
+        "kind": "原检",
+        "inputs": ["P1", "P2", "P3", "R1"],
+        "reading": "两种推理都受无关切时的限制。",
+        "result": "可推出",
+        "ref": "LeanPhi/Hume/Motivation.lean#noIndependentStart"
+      },
+      {
+        "id": "drop",
+        "kind": "删除",
+        "base": "main",
+        "inputs": ["P1", "P3", "R1"],
+        "reading": "撤去抽象推理须转经因果判断这条限制，保留经验推理的限制。",
+        "result": "不能推出",
+        "ref": "LeanPhi/Hume/Motivation.lean#deletion"
+      },
+      {
+        "id": "both",
+        "kind": "对照",
+        "base": "main",
+        "inputs": ["P1", "P2", "P3", "R1"],
+        "reading": "两种推理各有实例，有关切时仍能行动。",
+        "result": "可满足",
+        "ref": "LeanPhi/Hume/Motivation.lean#twoRoutes"
+      }
+    ]
+  },
+  {
+    "id": "hume-t-2-3-3-4-oppose",
+    "location": "T 2.3.3.4、7，SBN 415–417",
+    "speaker": "休谟",
+    "attribution": "原文推断",
+    "force": "直接对抗与停止行动",
+    "tags": ["因果", "方向", "否定"],
+    "premises": {
+      "I1": {
+        "kind": "中间结论",
+        "text": "理性不能单独发动意志。",
+        "from": "hume-t-2-3-3-3"
+      },
+      "P1": {
+        "kind": "明说",
+        "text": "直接对抗激情须有反向冲动。"
+      },
+      "P2": {
+        "kind": "明说",
+        "text": "该冲动单独作用也能发动意志。"
+      },
+      "R1": {
+        "kind": "重构",
+        "text": "用纠正手段信念前后的行动差异界定广义的阻止。"
+      }
+    },
+    "conclusion": "理性不能以自身冲动直接对抗激情。",
+    "tests": [
+      {
+        "id": "main",
+        "kind": "原检",
+        "inputs": ["I1", "P1", "P2"],
+        "reading": "直接对抗将产生一个能够独自发动的场合。",
+        "result": "可推出",
+        "ref": "LeanPhi/Hume/Motivation.lean#noDirectOpposition"
+      },
+      {
+        "id": "correct",
+        "kind": "改读",
+        "base": "main",
+        "inputs": ["I1", "R1"],
+        "reading": "把纠正手段信念导致停手也算阻止，不能排除此类阻止。",
+        "result": "不能推出",
+        "ref": "LeanPhi/Hume/Motivation.lean#correction"
+      }
+    ]
+  }
+]

@@ -1,0 +1,70 @@
+[
+  {
+    "id": "hume-d-2-5",
+    "location": "D 2.5、2.8–9、2.17–18，KS 143–147",
+    "speaker": "克里安西斯，斐洛质疑适用范围",
+    "attribution": "原文推断",
+    "force": "跨域类比至少增加多少支持",
+    "tags": ["类比", "因果", "计数", "比较"],
+    "premises": {
+      "P1": {
+        "kind": "明说",
+        "text": "@P1"
+      },
+      "P2": {
+        "kind": "明说",
+        "text": "@P2"
+      },
+      "R1": {
+        "kind": "解释",
+        "text": "接受一般类比办法，保留局部经验，检验在整体起源上的适用性。"
+      },
+      "R2": {
+        "kind": "重构",
+        "text": "两类成因各四张等权签，固定局部记录、世界中观察到的配合和相容签总数。"
+      },
+      "H1": {
+        "kind": "修补",
+        "text": "局部与整体之间保留两类成因产生这种观察的概率大小关系。"
+      }
+    },
+    "conclusion": "@C",
+    "tests": [
+      {
+        "id": "main",
+        "kind": "原检",
+        "inputs": ["P1", "P2", "R1", "R2"],
+        "reading": "局部经验与相似特征没有确定跨域后设计份额是否上升。",
+        "result": "不能推出",
+        "ref": "LeanPhi/Hume/Analogy.lean#notForced"
+      },
+      {
+        "id": "three",
+        "kind": "对照",
+        "base": "main",
+        "inputs": ["P1", "P2", "R1", "R2"],
+        "reading": "三种候选中，设计份额分别上升、持平、下降。",
+        "result": "可满足",
+        "ref": "LeanPhi/Hume/Analogy.lean#threeExtensions"
+      },
+      {
+        "id": "weaker",
+        "kind": "改读",
+        "base": "main",
+        "inputs": ["P1", "P2", "R1", "R2"],
+        "reading": "即使增加支持，也没有排除其他成因。",
+        "result": "不能推出",
+        "ref": "LeanPhi/Hume/Analogy.lean#notCertain"
+      },
+      {
+        "id": "order",
+        "kind": "修补",
+        "base": "main",
+        "inputs": ["P1", "P2", "R1", "R2", "H1"],
+        "reading": "给出跨域保持方向的依据，能推出支持上升。",
+        "result": "可推出",
+        "ref": "LeanPhi/Hume/Analogy.lean#transport"
+      }
+    ]
+  }
+]

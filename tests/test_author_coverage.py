@@ -77,6 +77,7 @@ class AuthorCoverage(unittest.TestCase):
             report = phi.progress(self.data, author=author, audit=True)
             page = pages[path]
             pending, studied = page.split("## 已有研究的内容与判定")
+            self.assertEqual("均已有研读笔记" in pending, report["stages"]["source"] == 0)
             self.assertIn(f"**{report['total']} 个选读单元**", page)
             for label, n in report["counts"].items():
                 self.assertIn(f"**{label}** {n} ", page.replace("\n", " "))
