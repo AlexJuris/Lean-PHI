@@ -5,8 +5,9 @@ import json
 import re
 from pathlib import Path
 from urllib.parse import urlsplit
+import hume
 import mozi
-from method import (ACTIONS, FIRST_READ, INSTRUCTIONS, QUESTION, VERDICTS,
+from method import (ACTIONS, FIRST_READ, INSTRUCTIONS, PAPER_ACTIONS, PAPER_INSTRUCTIONS, QUESTION, VERDICTS,
                     argument_text, recheck_reason, review_text)
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -53,7 +54,9 @@ def check_unit(root, group, w):
     require(isinstance(w, dict) and all(isinstance(w.get(k), str) and w[k].strip() for k in keys),
             f"{group} 单元字段缺失或为空")
     uid = w["id"]
-    allowed = set(keys + "terms case issue study proofs review book summary access argument verdict".split())
+    allowed = set(keys + "terms case issue study proofs review book summary access argument verdict paper".split())
+    if "paper" in w:
+        require(type(w["paper"]) is bool, f"{uid} paper 必须是布尔值")
     if group == "mozi":
         allowed.add("chapter")
     require(set(w) <= allowed, f"{uid} 未知字段 {set(w) - allowed}")
@@ -284,6 +287,9 @@ def author_page(author, groups, unit_links, rows):
              " · ".join(f"**{STAGES[k]}** {n}" for k, n in totals.items()), "",
              "待校读列的是问题和检验建议，不能据此断定作者用了这一步。Lean 核查所列前提下的推导，"
              "独立复核还要检查原文归属与假设。", ""]
+    if author == "休谟":
+        lines += ["研究以[休谟全集](hume-corpus.md)为目标。首轮 12 题是选读，"
+                  "按篇章另查连续初筛和未列题的原文。书信、手稿与异本见[补遗](hume-supplements.md)。", ""]
     for studied, heading in [(False, "待校读的原文与问题"), (True, "已有研究的内容与判定")]:
         lines += [f"## {heading}", ""]
         if not studied and totals["source"] == 0:
@@ -394,6 +400,7 @@ def views(data, root=ROOT, rows=None):
     payload = {"groups": groups, "routes": routes, "stages": STAGES, "repo": REPO,
                "firstRead": FIRST_READ,
                "instructions": INSTRUCTIONS, "actions": ACTIONS, "question": QUESTION,
+               "paperInstructions": PAPER_INSTRUCTIONS, "paperActions": PAPER_ACTIONS,
                "findings": rows, "counts": counts(rows), "verdicts": VERDICTS,
                "arguments": {u: argument_text(w) for u, w in units.items() if "argument" in w},
                "checks": {u: review_text(w, rows) for u, w in units.items() if "study" in w},
@@ -405,6 +412,10 @@ def views(data, root=ROOT, rows=None):
     encoded = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
     chapters = read_json(root / "research/mozi-chapters.json")
     topics = next(g["works"] for g in groups if g["id"] == "mozi")
+    corpus = read_json(root / "research/hume-corpus.json")
+    hume_counts = counts([r for r in rows if units[r["unit"]]["author"] == "休谟"])
     return {**markdown(groups, units, routes, sections, rows),
+            "research/hume-corpus.md": hume.markdown(
+                hume.overview(units.values(), corpus), corpus, hume_counts, STAGES),
             "research/mozi.md": mozi.markdown(mozi.overview(topics, chapters), chapters, STAGES),
             "site/index.html": template.replace("<!--CATALOG-->", encoded)}

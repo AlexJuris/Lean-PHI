@@ -1,0 +1,61 @@
+[
+  {
+    "id": "hume-h-1-3",
+    "location": "H 1.3 首句",
+    "speaker": "休谟",
+    "attribution": "原文推断",
+    "force": "从各自尚武、爱好自由排除强制统治",
+    "tags": [
+      "模态",
+      "量词",
+      "比较"
+    ],
+    "premises": {
+      "P1": {
+        "kind": "明说",
+        "text": "@P1"
+      },
+      "P2": {
+        "kind": "明说",
+        "text": "@P2"
+      },
+      "R1": {
+        "kind": "重构",
+        "text": "首领每次都能以优势武力迫使各派服从就有实施专制的能力。"
+      },
+      "H1": {
+        "kind": "修补",
+        "text": "两派同时反抗且总兵力不低于卫队。"
+      }
+    },
+    "conclusion": "@C",
+    "tests": [
+      {
+        "id": "main",
+        "kind": "原检",
+        "inputs": [
+          "P1",
+          "P2",
+          "R1"
+        ],
+        "reading": "总力占优，分开应对仍可被压服。",
+        "result": "不能推出",
+        "ref": "LeanPhi/Hume/Chiefs.lean#separated"
+      },
+      {
+        "id": "joint",
+        "kind": "修补",
+        "base": "main",
+        "inputs": [
+          "P1",
+          "P2",
+          "R1",
+          "H1"
+        ],
+        "reading": "在模型中联合应对能避免被压服。",
+        "result": "可推出",
+        "ref": "LeanPhi/Hume/Chiefs.lean#united"
+      }
+    ]
+  }
+]

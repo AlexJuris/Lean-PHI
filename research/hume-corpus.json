@@ -1,0 +1,454 @@
+{
+  "parts": [
+    {
+      "name": "《人性论》卷首与附录",
+      "items": {
+        "t/ad1739": "Advertisement",
+        "t/0": "Introduction",
+        "t/ad1740": "Advertisement",
+        "t/app": "Appendix"
+      }
+    },
+    {
+      "name": "《人性论》卷1 · 知性",
+      "items": {
+        "t/1/1/1": "Section 1. Of the Origin of our Ideas",
+        "t/1/1/2": "Section 2. Division of the subject",
+        "t/1/1/3": "Section 3. Of the ideas of memory and imagination",
+        "t/1/1/4": "Section 4. Of the connexion or association of ideas",
+        "t/1/1/5": "Section 5. Of relations",
+        "t/1/1/6": "Section 6. Of modes and substances",
+        "t/1/1/7": "Section 7. Of abstract ideas",
+        "t/1/2/1": "Section 1. Of the infinite divisibility of our ideas of space and time",
+        "t/1/2/2": "Section 2. Of the infinite divisibility of space and time",
+        "t/1/2/3": "Section 3. Of the other qualities of our ideas of space and time",
+        "t/1/2/4": "Section 4. Objections answer'd",
+        "t/1/2/5": "Section 5. The same subject continu'd",
+        "t/1/2/6": "Section 6. Of the idea of existence, and of external existence",
+        "t/1/3/1": "Section 1. Of knowledge",
+        "t/1/3/2": "Section 2. Of probability; and of the idea of cause and effect",
+        "t/1/3/3": "Section 3. Why a cause is always necessary",
+        "t/1/3/4": "Section 4. Of the component parts of our reasonings concerning cause and effect",
+        "t/1/3/5": "Section 5. Of the impressions of the senses and memory",
+        "t/1/3/6": "Section 6. Of the inference from the impression to the idea",
+        "t/1/3/7": "Section 7. Of the nature of the idea or belief",
+        "t/1/3/8": "Section 8. Of the causes of belief",
+        "t/1/3/9": "Section 9. Of the effects of other relations and other habits",
+        "t/1/3/10": "Section 10. Of the influence of belief",
+        "t/1/3/11": "Section 11. Of the probability of chances",
+        "t/1/3/12": "Section 12. Of the probability of causes",
+        "t/1/3/13": "Section 13. Of unphilosophical probability",
+        "t/1/3/14": "Section 14. Of the idea of necessary connexion",
+        "t/1/3/15": "Section 15. Rules by which to judge of causes and effects",
+        "t/1/3/16": "Section 16. Of the reason of animals",
+        "t/1/4/1": "Section 1. Of scepticism with regard to reason",
+        "t/1/4/2": "Section 2. Of scepticism with regard to the senses",
+        "t/1/4/3": "Section 3. Of the antient philosophy",
+        "t/1/4/4": "Section 4. Of the modern philosophy",
+        "t/1/4/5": "Section 5. Of the immateriality of the soul",
+        "t/1/4/6": "Section 6. Of personal identity",
+        "t/1/4/7": "Section 7. Conclusion of this book"
+      }
+    },
+    {
+      "name": "《人性论》卷2 · 情感",
+      "items": {
+        "t/2/1/1": "Section 1. Division of the Subject",
+        "t/2/1/2": "Section 2. Of pride and humility; their objects and causes",
+        "t/2/1/3": "Section 3. Whence these objects and causes are deriv'd",
+        "t/2/1/4": "Section 4. Of the relations of impressions and ideas",
+        "t/2/1/5": "Section 5. Of the influence of these relations on pride and humility",
+        "t/2/1/6": "Section 6. Limitations of this system",
+        "t/2/1/7": "Section 7. Of vice and virtue",
+        "t/2/1/8": "Section 8. Of beauty and deformity",
+        "t/2/1/9": "Section 9. Of external advantages and disadvantages",
+        "t/2/1/10": "Section 10. Of property and riches",
+        "t/2/1/11": "Section 11. Of the love of fame",
+        "t/2/1/12": "Section 12. Of the pride and humility of animals",
+        "t/2/2/1": "Section 1. Of the object and causes of love and hatred",
+        "t/2/2/2": "Section 2. Experiments to confirm this system",
+        "t/2/2/3": "Section 3. Difficulties solv'd",
+        "t/2/2/4": "Section 4. Of the love of relations",
+        "t/2/2/5": "Section 5. Of our esteem for the rich and powerful",
+        "t/2/2/6": "Section 6. Of benevolence and anger",
+        "t/2/2/7": "Section 7. Of compassion",
+        "t/2/2/8": "Section 8. Of malice and envy",
+        "t/2/2/9": "Section 9. Of the mixture of benevolence and anger with compassion and malice",
+        "t/2/2/10": "Section 10. Of respect and contempt",
+        "t/2/2/11": "Section 11. Of the amorous passion, or love betwixt the sexes",
+        "t/2/2/12": "Section 12. Of the love and hatred of animals",
+        "t/2/3/1": "Section 1. Of liberty and necessity",
+        "t/2/3/2": "Section 2. The same subject continu'd",
+        "t/2/3/3": "Section 3. Of the influencing motives of the will",
+        "t/2/3/4": "Section 4. Of the causes of the violent passions",
+        "t/2/3/5": "Section 5. Of the effects of custom",
+        "t/2/3/6": "Section 6. Of the influence of the imagination on the passions",
+        "t/2/3/7": "Section 7. Of contiguity and distance in space and time",
+        "t/2/3/8": "Section 8. The same subject continu'd",
+        "t/2/3/9": "Section 9. Of the direct passions",
+        "t/2/3/10": "Section 10. Of curiosity, or the love of truth"
+      }
+    },
+    {
+      "name": "《人性论》卷3 · 道德",
+      "items": {
+        "t/3/1/1": "Section 1. Moral Distinctions not deriv'd from Reason",
+        "t/3/1/2": "Section 2. Moral distinctions deriv'd from a moral sense",
+        "t/3/2/1": "Section 1. Justice, whether a natural or artificial virtue?",
+        "t/3/2/2": "Section 2. Of the origin of justice and property",
+        "t/3/2/3": "Section 3. Of the rules, which determine property",
+        "t/3/2/4": "Section 4. Of the transference of property by consent",
+        "t/3/2/5": "Section 5. Of the obligation of promises",
+        "t/3/2/6": "Section 6. Some farther reflections concerning justice and injustice",
+        "t/3/2/7": "Section 7. Of the origin of government",
+        "t/3/2/8": "Section 8. Of the source of allegiance",
+        "t/3/2/9": "Section 9. Of the measures of allegiance",
+        "t/3/2/10": "Section 10. Of the objects of allegiance",
+        "t/3/2/11": "Section 11. Of the laws of nations",
+        "t/3/2/12": "Section 12. Of chastity and modesty",
+        "t/3/3/1": "Section 1. Of the origin of the natural virtues and vices",
+        "t/3/3/2": "Section 2. Of greatness of mind",
+        "t/3/3/3": "Section 3. Of goodness and benevolence",
+        "t/3/3/4": "Section 4. Of natural abilities",
+        "t/3/3/5": "Section 5. Some farther reflections concerning the natural virtues",
+        "t/3/3/6": "Section 6. Conclusion of this book"
+      }
+    },
+    {
+      "name": "《摘要》与《一位绅士的信》",
+      "items": {
+        "a": "An Abstract of a Book Lately Published",
+        "l": "A Letter from a Gentleman to His Friend in Edinburgh"
+      }
+    },
+    {
+      "name": "各集的作者告读者与献辞",
+      "items": {
+        "emp/ad1741": "Advertisement",
+        "emp/ad1742": "Advertisement",
+        "fd/ad1757": "Dedication",
+        "etss/ad1758": "Advertisement",
+        "etss/ad1777": "Advertisement"
+      }
+    },
+    {
+      "name": "《道德、政治与文学论文集》第一部",
+      "items": {
+        "empl1/dt": "Of the Delicacy of Taste and Passion",
+        "empl1/lp": "Of the Liberty of the Press",
+        "empl1/pr": "That Politics may be reduced to a Science",
+        "empl1/fp": "Of the First Principles of Government",
+        "empl1/og": "Of the Origin of Government",
+        "empl1/ip": "Of the Independency of Parliament",
+        "empl1/bg": "Whether the British Government inclines more to Absolute Monarchy, or to a Republic",
+        "empl1/pg": "Of Parties in General",
+        "empl1/pgb": "Of the Parties of Great Britain",
+        "empl1/se": "Of Superstition and Enthusiasm",
+        "empl1/dm": "Of the Dignity or Meanness of Human Nature",
+        "empl1/cl": "Of Civil Liberty",
+        "empl1/el": "Of Eloquence",
+        "empl1/rp": "Of the Rise and Progress of the Arts and Sciences",
+        "empl1/ep": "The Epicurean",
+        "empl1/sto": "The Stoic",
+        "empl1/pl": "The Platonist",
+        "empl1/sc": "The Sceptic",
+        "empl1/pd": "Of Polygamy and Divorces",
+        "empl1/sr": "Of Simplicity and Refinement in Writing",
+        "empl1/nc": "Of National Characters",
+        "empl1/tr": "Of Tragedy",
+        "empl1/st": "Of the Standard of Taste"
+      }
+    },
+    {
+      "name": "《道德、政治与文学论文集》第二部",
+      "items": {
+        "empl2/co": "Of Commerce",
+        "empl2/ra": "Of Refinement in the Arts",
+        "empl2/mo": "Of Money",
+        "empl2/in": "Of Interest",
+        "empl2/bt": "Of the Balance of Trade",
+        "empl2/jt": "Of the Jealousy of Trade",
+        "empl2/bp": "Of the Balance of Power",
+        "empl2/ta": "Of Taxes",
+        "empl2/pc": "Of Public Credit",
+        "empl2/rc": "Of some Remarkable Customs",
+        "empl2/pa": "Of the Populousness of Ancient Nations",
+        "empl2/oc": "Of the Original Contract",
+        "empl2/po": "Of Passive Obedience",
+        "empl2/cp": "Of the Coalition of Parties",
+        "empl2/ps": "Of the Protestant Succession",
+        "empl2/ipc": "Idea of a Perfect Commonwealth"
+      }
+    },
+    {
+      "name": "撤回的早期论文",
+      "items": {
+        "empw/im": "Of Impudence and Modesty",
+        "empw/lm": "Of Love and Marriage",
+        "empw/sh": "Of the Study of History",
+        "empw/av": "Of Avarice",
+        "empw/ew": "Of Essay-Writing",
+        "empw/mp": "Of Moral Prejudices",
+        "empw/ms": "Of the Middle Station of Life",
+        "empw/cr": "A Character of Sir Robert Walpole"
+      }
+    },
+    {
+      "name": "《人类理解研究》",
+      "items": {
+        "e/1": "Section 1. Of the Different Species of Philosophy",
+        "e/2": "Section 2. Of the Origin of Ideas",
+        "e/3": "Section 3. Of the Association of Ideas",
+        "e/4": "Section 4. Sceptical Doubts concerning the Operations of the Understanding",
+        "e/5": "Section 5. Sceptical Solution of these Doubts",
+        "e/6": "Section 6. Of Probability",
+        "e/7": "Section 7. Of the Idea of Necessary Connexion",
+        "e/8": "Section 8. Of Liberty and Necessity",
+        "e/9": "Section 9. Of the Reason of Animals",
+        "e/10": "Section 10. Of Miracles",
+        "e/11": "Section 11. Of a Particular Providence and of a Future State",
+        "e/12": "Section 12. Of the Academical or Sceptical Philosophy"
+      }
+    },
+    {
+      "name": "《论激情》",
+      "items": {
+        "p/1": "Section 1",
+        "p/2": "Section 2",
+        "p/3": "Section 3",
+        "p/4": "Section 4",
+        "p/5": "Section 5",
+        "p/6": "Section 6"
+      }
+    },
+    {
+      "name": "《道德原则研究》",
+      "items": {
+        "m/1": "Section 1. Of the General Principles of Morals",
+        "m/2": "Section 2. Of Benevolence",
+        "m/3": "Section 3. Of Justice",
+        "m/4": "Section 4. Of Political Society",
+        "m/5": "Section 5. Why Utility pleases",
+        "m/6": "Section 6. Of Qualities Useful to Ourselves",
+        "m/7": "Section 7. Of Qualities immediately agreeable to ourselves",
+        "m/8": "Section 8. Of Qualities immediately agreeable to Others",
+        "m/9": "Section 9. Conclusion",
+        "m/app1": "Appendix 1. Concerning Moral Sentiment",
+        "m/app2": "Appendix 2. Of Self-love",
+        "m/app3": "Appendix 3. Some farther Considerations with regard to Justice",
+        "m/app4": "Appendix 4. Of some Verbal Disputes",
+        "m/d": "A Dialogue"
+      }
+    },
+    {
+      "name": "《宗教的自然史》",
+      "items": {
+        "n/0": "Introduction",
+        "n/1": "Section 1. That Polytheism was the primary Religion of Men",
+        "n/2": "Section 2. Origin of Polytheism",
+        "n/3": "Section 3. The same subject continued",
+        "n/4": "Section 4. Deities not considered as creators or formers of the world",
+        "n/5": "Section 5. Various Forms of Polytheism: Allegory, Hero-Worship",
+        "n/6": "Section 6. Origin of Theism from Polytheism",
+        "n/7": "Section 7. Confirmation of this Doctrine",
+        "n/8": "Section 8. Flux and reflux of polytheism and theism",
+        "n/9": "Section 9. Comparison of these Religions, with regard to Persecution and Toleration",
+        "n/10": "Section 10. With regard to courage or abasement",
+        "n/11": "Section 11. With regard to reason or absurdity",
+        "n/12": "Section 12. With regard to Doubt or Conviction",
+        "n/13": "Section 13. Impious conceptions of the divine nature in popular religions of both kinds",
+        "n/14": "Section 14. Bad influence of popular religions on morality",
+        "n/15": "Section 15. General Corollary"
+      }
+    },
+    {
+      "name": "《自然宗教对话录》",
+      "items": {
+        "d/0": "Pamphilus to Hermippus",
+        "d/1": "Part 1",
+        "d/2": "Part 2",
+        "d/3": "Part 3",
+        "d/4": "Part 4",
+        "d/5": "Part 5",
+        "d/6": "Part 6",
+        "d/7": "Part 7",
+        "d/8": "Part 8",
+        "d/9": "Part 9",
+        "d/10": "Part 10",
+        "d/11": "Part 11",
+        "d/12": "Part 12"
+      }
+    },
+    {
+      "name": "《英国史》",
+      "items": {
+        "h/1": "Chapter 1. The Britons, Romans, Saxons",
+        "h/2": "Chapter 2. The Anglo-Saxons",
+        "h/3": "Chapter 3. The Anglo-Saxons (cont.)",
+        "h/app1": "Appendix 1. The Anglo-Saxon Government and Manners",
+        "h/4": "Chapter 4. William the Conqueror",
+        "h/5": "Chapter 5. William Rufus",
+        "h/6": "Chapter 6. Henry I",
+        "h/7": "Chapter 7. Stephen",
+        "h/8": "Chapter 8. Henry II",
+        "h/9": "Chapter 9. Henry II (cont.)",
+        "h/10": "Chapter 10. Richard I",
+        "h/11": "Chapter 11. John",
+        "h/app2": "Appendix 2. The Feudal and Anglo-Norman Government and Manners",
+        "h/12": "Chapter 12. Henry III",
+        "h/13": "Chapter 13. Edward I",
+        "h/14": "Chapter 14. Edward II",
+        "h/15": "Chapter 15. Edward III",
+        "h/16": "Chapter 16. Edward III (cont.)",
+        "h/17": "Chapter 17. Richard II",
+        "h/18": "Chapter 18. Henry IV",
+        "h/19": "Chapter 19. Henry V",
+        "h/20": "Chapter 20. Henry VI",
+        "h/21": "Chapter 21. Henry VI (cont.)",
+        "h/22": "Chapter 22. Edward IV",
+        "h/23": "Chapter 23. Edward V and Richard III",
+        "h/24": "Chapter 24. Henry VII",
+        "h/25": "Chapter 25. Henry VII (cont.)",
+        "h/26": "Chapter 26. Henry VII (cont.)",
+        "h/27": "Chapter 27. Henry VIII",
+        "h/28": "Chapter 28. Henry VIII (cont.)",
+        "h/29": "Chapter 29. Henry VIII (cont.)",
+        "h/30": "Chapter 30. Henry VIII (cont.)",
+        "h/31": "Chapter 31. Henry VIII (cont.)",
+        "h/32": "Chapter 32. Henry VIII (cont.)",
+        "h/33": "Chapter 33. Henry VIII (cont.)",
+        "h/34": "Chapter 34. Edward VI",
+        "h/35": "Chapter 35. Edward VI (cont.)",
+        "h/36": "Chapter 36. Mary",
+        "h/37": "Chapter 37. Mary (cont.)",
+        "h/38": "Chapter 38. Elizabeth",
+        "h/39": "Chapter 39. Elizabeth (cont.)",
+        "h/40": "Chapter 40. Elizabeth (cont.)",
+        "h/41": "Chapter 41. Elizabeth (cont.)",
+        "h/42": "Chapter 42. Elizabeth (cont.)",
+        "h/43": "Chapter 43. Elizabeth (cont.)",
+        "h/44": "Chapter 44. Elizabeth (cont.)",
+        "h/app3": "Appendix 3. Appendix to the Reign of Elizabeth",
+        "h/45": "Chapter 45. James I",
+        "h/46": "Chapter 46. James I (cont.)",
+        "h/47": "Chapter 47. James I (cont.)",
+        "h/48": "Chapter 48. James I (cont.)",
+        "h/49": "Chapter 49. James I (cont.)",
+        "h/app4": "Appendix 4. Appendix to the Reign of James I",
+        "h/50": "Chapter 50. Charles I",
+        "h/51": "Chapter 51. Charles I (cont.)",
+        "h/52": "Chapter 52. Charles I (cont.)",
+        "h/53": "Chapter 53. Charles I (cont.)",
+        "h/54": "Chapter 54. Charles I (cont.)",
+        "h/55": "Chapter 55. Charles I (cont.)",
+        "h/56": "Chapter 56. Charles I (cont.)",
+        "h/57": "Chapter 57. Charles I (cont.)",
+        "h/58": "Chapter 58. Charles I (cont.)",
+        "h/59": "Chapter 59. Charles I (cont.)",
+        "h/60": "Chapter 60. The Commonwealth",
+        "h/61": "Chapter 61. The Commonwealth (cont.)",
+        "h/62": "Chapter 62. The Commonwealth (cont.)",
+        "h/63": "Chapter 63. Charles II",
+        "h/64": "Chapter 64. Charles II (cont.)",
+        "h/65": "Chapter 65. Charles II (cont.)",
+        "h/66": "Chapter 66. Charles II (cont.)",
+        "h/67": "Chapter 67. Charles II (cont.)",
+        "h/68": "Chapter 68. Charles II (cont.)",
+        "h/69": "Chapter 69. Charles II (cont.)",
+        "h/70": "Chapter 70. James II",
+        "h/71": "Chapter 71. James II (cont.)"
+      }
+    },
+    {
+      "name": "自传与两篇遗稿",
+      "items": {
+        "mol": "My Own Life",
+        "su": "Of Suicide",
+        "is": "Of the Immortality of the Soul"
+      }
+    }
+  ],
+  "aliases": {
+    "emp/dt": "empl1/dt",
+    "emp/lp": "empl1/lp",
+    "emp/im": "empw/im",
+    "emp/pr": "empl1/pr",
+    "emp/fp": "empl1/fp",
+    "emp/lm": "empw/lm",
+    "emp/sh": "empw/sh",
+    "emp/ip": "empl1/ip",
+    "emp/bg": "empl1/bg",
+    "emp/pg": "empl1/pg",
+    "emp/pgb": "empl1/pgb",
+    "emp/se": "empl1/se",
+    "emp/av": "empw/av",
+    "emp/dm": "empl1/dm",
+    "emp/cl": "empl1/cl",
+    "emp/ew": "empw/ew",
+    "emp/el": "empl1/el",
+    "emp/mp": "empw/mp",
+    "emp/ms": "empw/ms",
+    "emp/rp": "empl1/rp",
+    "emp/ep": "empl1/ep",
+    "emp/sto": "empl1/sto",
+    "emp/pl": "empl1/pl",
+    "emp/sc": "empl1/sc",
+    "emp/pd": "empl1/pd",
+    "emp/sr": "empl1/sr",
+    "emp/cr": "empw/cr",
+    "pld/co": "empl2/co",
+    "pld/ra": "empl2/ra",
+    "pld/mo": "empl2/mo",
+    "pld/in": "empl2/in",
+    "pld/bt": "empl2/bt",
+    "pld/bp": "empl2/bp",
+    "pld/ta": "empl2/ta",
+    "pld/pc": "empl2/pc",
+    "pld/rc": "empl2/rc",
+    "pld/pa": "empl2/pa",
+    "pld/ps": "empl2/ps",
+    "pld/ipc": "empl2/ipc"
+  },
+  "surveys": {
+    "n/0": {
+      "last": 1,
+      "ranges": [
+        [
+          1,
+          1,
+          "休谟把宗教的理性根据和实际起源分开。若接受无宗教民族的报道，且原初本能必处处表现出来，就能排除这种起源。待查潜在本能与实际信仰有无混用，以及“对象确定”是否要求人人意见相同。参见[范围检验](../studies/hume-exceptions.md)。"
+        ]
+      ]
+    },
+    "n/1": {
+      "last": 8,
+      "ranges": [
+        [
+          1,
+          1,
+          "总论点说最早的宗教必为多神信仰或偶像崇拜。须保留这个析取，也要分别评价实际最早与必然最早。"
+        ],
+        [
+          2,
+          3,
+          "有记载的早期大众信仰不能直接覆盖文字出现之前。第 2 段提到少数不同例子后转向流行信条，应查全称量词是否换了范围。"
+        ],
+        [
+          4,
+          4,
+          "已知部族的概括和对陌生地区的高置信预测有别。与导言的对读见[范围检验](../studies/hume-exceptions.md)，如何从已知地区外推仍待查。"
+        ],
+        [
+          5,
+          6,
+          "从熟悉的有限力量上升到完善者，是否已排除所有其他早期信仰？第 6 段以习见常态不惹注意解释人们不会立即从秩序推论。须查一般心理倾向能否排除每个例外。"
+        ],
+        [
+          7,
+          8,
+          "假定先由推理信奉一神，区分更容易保存、一定保存和深奥学说无法普及三个判断。见[保存论证](../studies/hume-preservation.md)。另待核浅显与深奥是否穷尽传播方式。"
+        ]
+      ]
+    }
+  }
+}
