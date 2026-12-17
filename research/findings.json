@@ -138,6 +138,31 @@
     ]
   },
   {
+    "id": "mozi-jianai-ease",
+    "unit": "mozi-jianai-ease",
+    "location": "第十五篇答士君子以兼为难的异议，三例前后两次以何难作结的反问",
+    "step": "君主提倡时，众人能做公认的难事，爱人利人也会得到回应。由此反问行兼有什么难处。",
+    "gap": "即使每个人所得的回助都能减轻负担，剩下的活也可能比每项难事轻、比平常轻松能做的量重。能做到和比较轻仍未排除人人都费力。",
+    "scope": "只检验难指费力、反问要求排除困难的读法。若只求可行，逐人同尺度比较就足够。没有把下篇的易为当作中篇的依据，未检验奖惩或未推行的原因。回助量的界限仅是模型内换算。",
+    "counterexamples": [
+      "LeanPhi/Mozi/JianaiEase.lean#effortCounterexample"
+    ]
+  },
+  {
+    "id": "mozi-jianai-parents",
+    "unit": "mozi-jianai-parents",
+    "location": "第十六篇答孝子为亲打算，善待和恶待的设问之后断言必先爱利人之亲，随后援引《大雅》",
+    "step": "由两种做法的比较和施德有报，推到要得到惠及自己双亲的回报，就必须先爱利他人的双亲。",
+    "gap": "只在原问两项中选择，排除恶待即可。若要涵盖其他做法，甲只救了乙，乙报答甲并给甲亲送药，仍有先前的善行，却没有先爱利乙亲。",
+    "scope": "限于必先指必要条件且报允许惠及施助者双亲。若只劝人在两项中择优，或报限于对双方双亲的同类照料，则撤去这一缺口。引诗所述的正向回报已保留。",
+    "counterexamples": [
+      "LeanPhi/Mozi/JianaiParents.lean#rescueCounterexample"
+    ],
+    "implicit": [
+      "仅曾救助对方本人，未曾善待或恶待他人双亲时，不能换来对方为报恩而照料我的双亲。限于三项且排除恶待得善报时，这项条件也充分，见 necessityIffExclusion。"
+    ]
+  },
+  {
     "id": "mozi-jianai-hatred",
     "unit": "mozi-jianai-hatred",
     "location": "第十四篇，从第二、三段的乱源总括和兼爱设问到末段后一判断",
