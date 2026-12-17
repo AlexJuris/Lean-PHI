@@ -1,0 +1,42 @@
+# Lean-PHI · Reading philosophy with Lean
+
+[中文](README.md) · [Open problems](https://github.com/rravvenu-bot/Lean-PHI/issues) · [Research plan](ROADMAP.md) · [Builds](https://github.com/rravvenu-bot/Lean-PHI/actions/workflows/lean.yml)
+
+If I love Huo but do not love Zang, do I “love people”? One passage in the *Mozi* presents loving Huo as an example. Another appears to require loving everyone. Which step lets us transfer a claim between these passages?
+
+We trace a small argument back to a primary text, encode competing readings in Lean 4, and look for proofs and countermodels. A proof establishes a consequence of stated assumptions. Deciding whether those assumptions capture the text takes further work.
+
+## Join with one prompt
+
+Paste the following into an AI assistant that can read GitHub. You can contribute in English or Chinese. The study notes and task descriptions are currently in Chinese.
+
+```text
+Help me contribute to https://github.com/rravvenu-bot/Lean-PHI. Read AGENTS.md and TASKS.md, choose one open task and complete it. If you can run Lean, give me a proof or countermodel with actual check results. Otherwise prepare a sourced textual analysis marked unverified. Return an issue or pull request draft in English. Do not publish without my approval.
+```
+
+You can also [compare two readings of negation](https://github.com/rravvenu-bot/Lean-PHI/issues/1) or [trace the references in Ethics I.2](https://github.com/rravvenu-bot/Lean-PHI/issues/4) without writing code. Add a comment to the relevant task or [open a new question](https://github.com/rravvenu-bot/Lean-PHI/issues/new/choose).
+
+## Two starting points
+
+| Passage | What the current reconstruction shows | Explore |
+| --- | --- | --- |
+| [*Mozi*, Xiaoqu](https://zh.wikisource.org/zh-hans/墨子/小取) | The shared reading has models. It conflicts with the test case of loving Huo but not Zang. An existential reading in the first passage and a universal reading in the second admit this case. | [11 theorems](LeanPhi/Mozi/Xiaoqu.lean) · [Notes](studies/mozi-xiaoqu.md) · [Try a third person](https://github.com/rravvenu-bot/Lean-PHI/issues/2) |
+| [Spinoza, *Ethics* I.1](https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo) | Under one reading, two extra rules connect conception through another thing to dependence and then to priority in nature. Dropping each rule admits a countermodel. | [6 theorems](LeanPhi/Spinoza/E1P1.lean) · [Notes](studies/spinoza-e1p1.md) · [Weaken one rule](https://github.com/rravvenu-bot/Lean-PHI/issues/3) |
+
+Our longer-term targets include all 36 propositions of *Ethics* Part I, a study of quantification across the later Mohist texts, and comparisons across traditions under shared assumptions. We study consistency, satisfiability, derivability, independence, redundancy, implicit assumptions and unexpected consequences.
+
+## Reproduce
+
+With Git and [Elan](https://lean-lang.org/install/) installed, run these commands in order. No Mathlib checkout is required.
+
+```sh
+git clone https://github.com/rravvenu-bot/Lean-PHI.git
+cd Lean-PHI
+lake build
+lake env lean Audit.lean
+lake env leanchecker -v LeanPhi
+```
+
+The 17 named results have no axiom dependencies. Their explicit hypotheses still matter. The audit also counts compiler-generated theorems and checks that the import tree covers every study module.
+
+For a new formal contribution, add a module under `LeanPhi/`, import it in [LeanPhi.lean](LeanPhi.lean), and add a note under `studies/`. Cite a primary passage, identify interpretive decisions and test cases, state assumptions as parameters, check `#print axioms` and report the commands you ran. Preserve existing readings and give an explicit model where possible. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full review procedure.

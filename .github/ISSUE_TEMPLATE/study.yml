@@ -1,0 +1,39 @@
+name: 原文校读、候选论证或反例
+description: 提出一个可以复核的问题。不需要写 Lean。
+title: "[研究] "
+labels: [question]
+body:
+  - type: input
+    id: source
+    attributes:
+      label: 出处
+      description: 作品、篇章、版本和链接。也可以填写现有案例或任务编号。
+    validations:
+      required: true
+  - type: textarea
+    id: question
+    attributes:
+      label: 原句和你的问题
+      description: 只摘必要的原文。请用自己的话说明要检验哪一步推理。
+    validations:
+      required: true
+  - type: textarea
+    id: reading
+    attributes:
+      label: 候选读法、隐含条件或具体情境
+      description: 哪些是解释者补充的？有没有两种读法给出不同答案的例子？
+  - type: dropdown
+    id: verification
+    attributes:
+      label: 复验情况
+      options:
+        - 文本分析，未机验
+        - 有 Lean 草稿，尚未通过或未运行
+        - 已运行，请在下方附上证据
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 补充资料和复验结果
+      description: 如有代码，请给出文件、定理名、工具链版本、检查命令和实际输出摘要。

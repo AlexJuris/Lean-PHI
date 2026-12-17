@@ -1,5 +1,6 @@
 import Lean.Elab.BuiltinEvalCommand
 import Lean.Util.CollectAxioms
+import Lean.Util.Sorry
 import LeanPhi
 
 /-!
@@ -25,6 +26,9 @@ run_cmd do
     let mod := modules[i]!
     if !(`LeanPhi).isPrefixOf mod then continue
     for decl in env.header.moduleData[i]!.constants do
+      if decl.type.hasSorry || (decl.value? (allowOpaque := true)).any (·.hasSorry) then
+        logError m!"Unfinished declaration: {decl.name} ({mod})"
+        errors := errors + 1
       if decl.isAxiom then
         logError m!"Local axiom: {decl.name} ({mod})"
         errors := errors + 1
