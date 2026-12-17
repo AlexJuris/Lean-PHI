@@ -3,7 +3,7 @@
   "name": "笛卡尔",
   "difficulty": 3,
   "potential": 5,
-  "focus": "逐步追问笛卡尔怎样从以往受骗推到梦醒难分，从当下思维推到存在，从分开理解推到实在区分。先检验每一步的明说依据，再看后文是否补足条件。",
+  "focus": "先逐段审查《第一哲学沉思集》六篇正文。沿跨篇推理回查前提和结论，对读相关反驳与答辩，优先检验会影响后续结论的争议步骤。",
   "works": [
     {
       "id": "descartes-meditations-1",
@@ -320,6 +320,7 @@
     },
     {
       "id": "descartes-meditations-4",
+      "case": "D04",
       "title": "第一哲学沉思集·第四沉思",
       "author": "笛卡尔",
       "edition": "维基文库拉丁文，Adam 与 Tannery 本",
@@ -341,10 +342,23 @@
         "知性",
         "悬置判断"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/descartes-judgment.md",
+      "proofs": {
+        "LeanPhi/Descartes/Judgment.lean": [
+          "noLicense",
+          "suspension",
+          "luckyPair",
+          "agreementIff",
+          "conjecture"
+        ]
+      },
+      "verdict": "可推出",
+      "summary": "按理论判断须由充分领会引导的规范，未看清就决定即使猜中也属失当。若只要求在时间上曾先有领会，猜测也可满足这个次序。结论不涉及紧急行动。"
     },
     {
       "id": "descartes-meditations-5",
+      "case": "D05",
       "title": "第一哲学沉思集·第五沉思",
       "author": "笛卡尔",
       "edition": "维基文库拉丁文，Adam 与 Tannery 本",
@@ -366,10 +380,63 @@
         "实例",
         "类比"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/descartes-essence.md",
+      "proofs": {
+        "LeanPhi/Descartes/Essence.lean": [
+          "instanceIff",
+          "thoughtContrast",
+          "valley",
+          "assertsExistence",
+          "unconditionalIff",
+          "ownPower",
+          "positiveCase"
+        ]
+      },
+      "verdict": "尚未判定",
+      "summary": "即使凡有实例就必然存在，也可能没有实例。§10 另诉诸事物本身的必然性，答辩还论及可能性与凭自身力量存在。强前提足够，但是否已有独立理由支持它仍待查。"
+    },
+    {
+      "id": "descartes-attention",
+      "case": "D05A",
+      "title": "第五沉思（注意与记忆）",
+      "book": "第一哲学沉思集",
+      "author": "笛卡尔",
+      "edition": "维基文库拉丁文，Adam 与 Tannery 本，对读答辩",
+      "url": "https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_V",
+      "role": "核心",
+      "location": "§§13–16，AT VII 69–71。对读第三沉思 §§2–4、28，第四沉思 §17 及第四组答辩",
+      "question": "若保留证明要先知道上帝不欺骗，证明这件事本身是否一定绕回对记忆的保证？",
+      "argument": {
+        "premises": [
+          "正在清楚分明地领会一段论证时，我不能不信。离开证明，只记得曾经明白，怀疑仍可重来。",
+          "作者说，专注于证明的理由时可先确知上帝存在。知道上帝存在且不欺骗后，回忆曾清楚领会才足以维持确定性。"
+        ],
+        "conclusion": "区分当下审视和事后回忆，便可以先取得保证，再保存过去的确定性。"
+      },
+      "test": "把当下独立证明与借助记忆的证明分开。让两个理由先后看清，再让一次审视涵盖两个理由。检查指控循环究竟需要排除什么。",
+      "terms": [
+        "笛卡尔循环",
+        "注意",
+        "回忆",
+        "确定性"
+      ],
+      "stage": "formal",
+      "study": "studies/descartes-attention.md",
+      "proofs": {
+        "LeanPhi/Descartes/Attention.lean": [
+          "needsStart",
+          "recallIff",
+          "separateReasons",
+          "commonAttention"
+        ]
+      },
+      "verdict": "尚未判定",
+      "summary": "在只准用当下独立领会与事后获得保证的回忆这两条规则时，需要一条能独立起步的证明。每个理由都曾各自看清，不能保证在一次审视中看清全部。作者的证明能否这样把握仍待查。"
     },
     {
       "id": "descartes-meditations-6",
+      "case": "D06",
       "title": "第一哲学沉思集·第六沉思",
       "author": "笛卡尔",
       "edition": "维基文库拉丁文，Adam 与 Tannery 本",
@@ -390,6 +457,176 @@
         "可设想性",
         "可能性",
         "实在区分"
+      ],
+      "stage": "formal",
+      "study": "studies/descartes-separation.md",
+      "proofs": {
+        "LeanPhi/Descartes/Separation.lean": [
+          "canSeparate",
+          "opposite",
+          "profilesOnly",
+          "fullExample"
+        ]
+      },
+      "verdict": "可推出",
+      "summary": "若完整地理解心灵能无身体而在，且神能按所理解的情形实现分离，便可推出心身有别。分开列举相反属性可以说明不同，单凭这一点不能保证可分离。"
+    },
+    {
+      "id": "descartes-continuity",
+      "case": "D06A",
+      "title": "第六沉思（梦醒与一生的连续性）",
+      "book": "第一哲学沉思集",
+      "author": "笛卡尔",
+      "edition": "维基文库拉丁文，Adam 与 Tannery 本，对读答辩",
+      "url": "https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_VI",
+      "role": "核心",
+      "location": "§24，AT VII 89–90。回查第一沉思 §5 和第六沉思 §7",
+      "question": "第一沉思排除的标志与这里认出清醒的根据是否相同？",
+      "argument": {
+        "premises": [
+          "梦境不会像清醒经历那样，经记忆接到一生其余全部行动上。",
+          "这一次的事件有清楚的来处、时间和地点，能与我其余生活无间断地相接。"
+        ],
+        "conclusion": "这一次我可以确知事情发生于清醒时。"
+      },
+      "test": "同一组经历，分别只给眼前线索、实际连续关系和自以为连续的报告。区分能判定一次与每次都能判定。",
+      "terms": [
+        "梦",
+        "记忆",
+        "清醒",
+        "连续性"
+      ],
+      "stage": "formal",
+      "study": "studies/descartes-continuity.md",
+      "proofs": {
+        "LeanPhi/Descartes/Continuity.lean": [
+          "wakingFromLink",
+          "trueLink",
+          "seemingLink"
+        ]
+      },
+      "verdict": "可推出",
+      "summary": "若梦不能接入整段生活，且确知眼前经历与过去真正相接，就能断定这一次清醒。梦也可以显得连贯。只凭连贯感，或要求每次都能判定，均超出这一步。"
+    },
+    {
+      "id": "descartes-parts",
+      "case": "D06B",
+      "title": "第六沉思（看不出部分与不可分）",
+      "book": "第一哲学沉思集",
+      "author": "笛卡尔",
+      "edition": "维基文库拉丁文，Adam 与 Tannery 本，对读答辩",
+      "url": "https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_VI",
+      "role": "核心",
+      "location": "§19，AT VII 85–86。参看《提要》§2 及《第五组答辩》AT VII 390",
+      "question": "反省时分辨不出心灵的部分，加上同一主体行使不同机能，能否推出心灵根本不可分？",
+      "argument": {
+        "premises": [
+          "我反省自己时不能分辨出部分，并把自己理解为一个整全的东西。",
+          "失去身体的部分没有减掉心灵的一部分。意愿、感受、领会出自同一心灵，作者不把这些机能当成部分。",
+          "任何广延物在思想中都可以划分。"
+        ],
+        "conclusion": "心灵不可分，身体可分。即使没有先前的证明，单凭这一区别也足以判定心身有别。"
+      },
+      "test": "先把整全理解为一个主体统摄活动。保留作者对肢体和机能的排除，检查是否还容许一种反省不能分辨的划分。再分别检验直接从分辨能力到区别的读法与把整全读成绝对单纯的读法。",
+      "terms": [
+        "可分性",
+        "心身",
+        "部分",
+        "反省"
+      ],
+      "stage": "formal",
+      "study": "studies/descartes-parts.md",
+      "proofs": {
+        "LeanPhi/Descartes/Parts.lean": [
+          "detectsIff",
+          "different",
+          "hiddenCut",
+          "directTest"
+        ]
+      },
+      "verdict": "不能推出",
+      "summary": "若“整全”指同一主体在思维，排除按肢体和机能划分仍容许反省辨不出的一种划分。若直接确知绝对单纯，此例即被排除。此处只查从反省到不可分的一步，保留 §9 和 §19 的其他读法。"
+    },
+    {
+      "id": "descartes-power",
+      "case": "D03D",
+      "title": "第三沉思（保存自己的力量）",
+      "book": "第一哲学沉思集",
+      "author": "笛卡尔",
+      "edition": "维基文库拉丁文，Adam 与 Tannery 本，对读答辩",
+      "url": "https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_III",
+      "role": "核心",
+      "location": "§§31–32，AT VII 49。对读《第一组答辩》AT VII 111 和《第四组答辩》末段关于能力的限定",
+      "question": "我能觉知正在思维，是否就能觉知使我在下一刻仍存在的力量？",
+      "argument": {
+        "premises": [
+          "我在此处只就自身作为思维之物来考查。",
+          "若有使我继续存在的力量，我就会觉知它。我也体验到自己没有这样的力量。",
+          "我的继续存在需要原因。"
+        ],
+        "conclusion": "我不能凭自身的力量维持存在，须依赖另一个存在者。"
+      },
+      "test": "固定当下思维都可觉知。分别设想未使用的能力、正在行使却未辨明作用的能力、被清楚觉知的自我保存。核对从活动到自身力量的转移，另查此处的体验是否直接指向力量不存在。",
+      "terms": [
+        "保存",
+        "自知",
+        "能力",
+        "活动"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "descartes-sensation",
+      "case": "D06C",
+      "title": "第六沉思（感觉的主动来源）",
+      "book": "第一哲学沉思集",
+      "author": "笛卡尔",
+      "edition": "维基文库拉丁文，Adam 与 Tannery 本，对读答辩",
+      "url": "https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_VI",
+      "role": "核心",
+      "location": "§10，AT VII 79–80。对读第三沉思 §§8–11 和本篇 §§7、9",
+      "question": "第三篇准许未知的内在能力产生观念，第六篇凭什么排除它？",
+      "argument": {
+        "premises": [
+          "我有正在使用的被动感觉能力，必有产生观念的主动能力。",
+          "产生这些观念不先要求理智活动。我没有参与，它们甚至常违背我的意愿出现。",
+          "§9 把此处的我作为思维之物来考察。"
+        ],
+        "conclusion": "产生这些观念的主动能力属于与我有别的实体。"
+      },
+      "test": "分开考察不随意、没有自觉参与和无需任何理智活动。保留梦例，再加上 §9 的本性论，查哪种内在来源仍然可能。将判为物体的第二步另查。",
+      "terms": [
+        "感觉",
+        "意志",
+        "思维",
+        "外因"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "descartes-wax",
+      "case": "D02A",
+      "title": "第二沉思（蜡的变化）",
+      "book": "第一哲学沉思集",
+      "author": "笛卡尔",
+      "edition": "维基文库拉丁文，Adam 与 Tannery 本",
+      "url": "https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_II",
+      "role": "核心",
+      "location": "§§11–14，AT VII 30–33。对读第六沉思 §§1–3 论想象与理解",
+      "question": "不能逐一想象蜡的无数变化，足以说明凭什么把握它的可变性吗？",
+      "argument": {
+        "premises": [
+          "承认加热前后还是同一块蜡，感官性质已变。",
+          "我知道它能有无数变化，无法把这些变化逐一想象出来。"
+        ],
+        "conclusion": "把握蜡的可变性依靠心智的审察。"
+      },
+      "test": "同一块蜡可以用一条规则连续改变形状。比较逐幅描画、按规则生成与理解规则。对读千边形，另查追踪同一块蜡是否已被预先接受。",
+      "terms": [
+        "蜡",
+        "想象",
+        "理解",
+        "同一性"
       ],
       "stage": "source"
     },

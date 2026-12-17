@@ -48,6 +48,12 @@ import LeanPhi.Descartes.Adequacy
 import LeanPhi.Descartes.Conservation
 import LeanPhi.Descartes.Keeper
 import LeanPhi.Descartes.Perfections
+import LeanPhi.Descartes.Judgment
+import LeanPhi.Descartes.Essence
+import LeanPhi.Descartes.Separation
+import LeanPhi.Descartes.Attention
+import LeanPhi.Descartes.Continuity
+import LeanPhi.Descartes.Parts
 import LeanPhi.Madhyamaka.Motion
 import LeanPhi.Hume.MissingShade
 import LeanPhi.Hume.CausalInference

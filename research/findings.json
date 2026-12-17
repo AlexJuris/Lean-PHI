@@ -65,6 +65,20 @@
       "LeanPhi/Kant/Promise.lean#countermodel"
     ]
   },
+    {
+      "id": "descartes-vi-19-parts",
+      "unit": "descartes-parts",
+      "location": "《第六沉思》§19，AT VII 85–86，另参《提要》§2 和《第五组答辩》AT VII 390",
+      "step": "反省时辨不出心灵的部分，同一心灵行使各种机能，损失肢体也不损失心灵的一部分。由此断定心灵根本不可分。",
+      "gap": "若整全只指主体统一，还可有一种既不按肢体、也不按机能划分的内部构成，反省辨认不出它。两个模型对前三项完全一致，只有一个不可分。",
+      "scope": "只查以主体统一解释整全时从反省到不可分的一步。直接确知绝对单纯会排除这对模型。§9 的分离证明及 §19 直接比较可辨性的读法另查。待独立复核。",
+      "counterexamples": [
+        "LeanPhi/Descartes/Parts.lean#hiddenCut"
+      ],
+      "implicit": [
+        "若心灵有任何可行的划分，就至少能在这里的反省中分辨出一种。已知一种也辨不出时，这一条件与不可分等强。"
+      ]
+    },
   {
     "id": "descartes-replies-i-111",
     "unit": "descartes-keeper",
