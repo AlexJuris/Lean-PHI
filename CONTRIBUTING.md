@@ -12,15 +12,23 @@
 
 ## 新增一个 Lean 实验
 
-1. **从现有版本分支。** 在 GitHub 上 fork 仓库，将自己的副本克隆到本地。在仓库根目录使用 `git switch -c study/my-question`。若只想私下验证，直接使用[首页的克隆与复验命令](README.md)即可。
+1. **从现有版本分支。** 在 GitHub 上 fork 仓库，将自己的副本克隆到本地。在仓库根目录使用 `git switch -c study/my-question`。如果只想在本地复验，可以直接按下方的[检查命令](#检查命令)操作。
 2. **定位原句。** 复制 [templates/study.md](templates/study.md) 到 `studies/`，或在原案例中增加一个有标题的小节。原文、今译、解释、假设、情境要能区分。尽量链接原典，节选限于本次分析需要，注明自己的翻译。不要整本上传有版权的译本或扫描件。
 3. **保留参照。** 把新文件放在 `LeanPhi/作者或传统/问题.lean`，例如 `LeanPhi/Mozi/Coverage.lean`。命名空间与模块名一致。复用旧定义时直接导入具体模块，避免从子模块导入总入口。新增读法用新名称，与原读法并列。
 4. **检验证明。** 把必要条件写成参数，保留量词方向。尽量用具体对象证明前件和假设能成立。否定某个一般推断时，同时给出前提与结论否定的见证。每条命名定理后附 `#print axioms`。在根目录的 [LeanPhi.lean](LeanPhi.lean) 中增加新模块的 `import`。
-5. **复跑与说明。** 按下表检查，在文档里写明哪条定理回答哪个问题，更新案例链接。基于已核对的差异提交 PR，关联已有任务。附上工具版本、真实日志摘要和剩余疑问。AI 参与的内容也需核对。
+5. **复跑与说明。** 按下表检查，在文档里写明哪条定理回答哪个问题，更新案例链接。附上工具版本、真实日志摘要和剩余疑问。AI 参与的内容也需核对。
+6. **提交给项目维护者。** 在自己的分支上提交改动并推送。打开 [Pull requests](https://github.com/rravvenu-bot/Lean-PHI/pulls)，点 **New pull request**。如果用的是 fork，点 **compare across forks**。目标选 `rravvenu-bot/Lean-PHI` 的 `main`，来源选你刚推送的分支。核对差异，关联任务，再点 **Create pull request**。
 
 ### 检查命令
 
-使用 [Elan](https://lean-lang.org/install/) 管理 [指定工具链](lean-toolchain)，在项目根目录按顺序执行。前一步失败请先修复，避免读到旧的编译产物。
+装好 [Git](https://git-scm.com/downloads) 和 [Elan](https://lean-lang.org/install/)。如果还没有本地副本，先运行以下两条命令。
+
+```sh
+git clone https://github.com/rravvenu-bot/Lean-PHI.git
+cd Lean-PHI
+```
+
+在项目根目录按顺序执行下表中的命令。Elan 会使用项目[指定的工具链](lean-toolchain)。前一步失败请先修复，避免读到旧的编译产物。
 
 | 命令 | 通过时说明什么 |
 | --- | --- |
