@@ -6,9 +6,11 @@
 
 [全部体系与选读单元](LIBRARY.md) · [AI 任务队列与登记](research/README.md) · [按主题对读](LIBRARY.md#routes)
 
+**[近五十年的分析哲学论文](research/analytic50/README.md)**　以 Lean 形式化原推理，检验并定位逻辑错误。只用原文依据，不补前提，不做修复。[Nencha 第 5 节](studies/analytic-nencha-criteria.md)的字面小结有反例，[第 3 节](studies/analytic-nencha.md)的分类成立。
+
 [亚里士多德研究内容与进度](research/aristotle.md)汇总“亚里士多德”和“逍遥学派与希腊自然研究”两个目录中的本人署名条目，逐题列出段落、待检验的一步或已有判定。
 
-[休谟研究内容与进度](research/hume.md)列出各篇的前提、结论和判定。第一轮的 12 个单元已有 Lean 检验。下表的追问留给复核与后续研究。
+休谟以[全集](research/hume-corpus.md)为目标。首轮 12 题已有 Lean 检验。[逐题研究内容](research/hume.md)列出后续选题、已有判定及复核状态。书信、散篇和异本见[补遗](research/hume-supplements.md)。从[《摘要》A 11–16](https://davidhume.org/texts/a#15)查起，排除几种证明，能否推出只有习惯让人预期未来？用 `python scripts/phi.py next --group hume --stage source` 取得当前待校读题。
 
 笛卡尔先读[五项著作审查](research/descartes-corpus.md)，再看[六篇《沉思》逐段表](research/meditations.md)。用 `python scripts/phi.py next --author 笛卡尔 --stage formal` 取待复核的专题。优先查[三处可能改变反例归属的问题](research/descartes-corpus.md#recheck)，保留能排除模型的原文读法。
 
@@ -17,6 +19,11 @@
 | 编号 | 本地研究 | 可以继续检验 |
 | --- | --- | --- |
 | [K01](studies/kant-promise.md) | AA IV 422 中知道准则仍可能误认借款人的处境 | 403 提到的轻率相信并回敬，能独立推出承诺制度无法维持吗？ |
+| [hume-preservation](studies/hume-preservation.md) | N 1.7 的保存能力不能保证以后仍据此信服 | 第 8 段的浅显与深奥是否穷尽所有传播方式？ |
+| [hume-exceptions](studies/hume-exceptions.md) | N 0.1 与 1.4 可以同时为真，尚缺范围内的无宗教见证 | 原初本能普遍是否意味着处处都有实际信仰？ |
+| [hume-mixture](studies/hume-mixture.md) | P 1.12 的合计读数可来自交替或共存，读者所加的测量限制另列 | 第 10 段如何保证上一次情感尚未消退？ |
+| [hume-beforebirth](studies/hume-beforebirth.md) | IS 6 的同一灵魂可以只在出生时中断心理联系 | 若“关乎”指当下的利害，两个时间方向还对称吗？ |
+| [hume-chiefs](studies/hume-chiefs.md) | H 1.3 中各派持械而不能合力时，首领仍能逐一压服 | 原文是否另有协调反抗的制度条件？ |
 | [hume-identity](studies/hume-identity.md) | T 1.4.6.20 可以承认发生过遗忘的经历，记忆两端未确定中间的具体事件 | 附录第 20–21 段质疑的联系，能否与第 19 段的因果系统区分？ |
 | [hume-motivation](studies/hume-motivation.md) | T 2.3.3.2–4 明列反向冲动条件。纠正手段判断可以让人停手 | 第 8 段以后，如何独立识别平静的欲求？ |
 | [hume-ought](studies/hume-ought.md) | T 3.1.1.27 的观察不能独自排除比较标准。循注 67 回查理性的能力与职权 | T 2.3.3.4 的职分一词是否已经包含可履行的要求？ |
@@ -38,6 +45,7 @@
 | [M09](studies/mozi-jianai-parents.md) | 《兼爱下》只救对方本人，也可能得到惠及自己双亲的回报 | “报”是否限定为双方双亲之间同类照料的回报？ |
 | [M10](studies/mozi-daqu.md) | 《大取》断指存腕比失腕多保住东西，比未遇险仍少一指。两种判断相容 | 若两项损失互不包含，原文还有什么比较依据？ |
 | [M11](studies/mozi-daqu-necessity.md) | 《大取》若同一次选择既取大利又取小害，后段两条通则对是否不得已给出相反判断 | “非”否定每一次还是否定一概如此？后段取大是否限于新得？ |
+| [M12](studies/mozi-jing-shang.md) | 《经上》没有非白马不能保证有白马。已知没有反例且可判色时，有正例恰好要求圈中有马 | 空圈里能否说马尽白？否定整句时仍需有马吗？[独立校读单](research/mozi-review/M12.md) |
 | [M01](studies/mozi-m01.md) | 否定的必要条件成立，查几匹是读者另问 | 相邻的爱人和乘马两例，能否交换两处肯定句的量词范围？ |
 | [S01](studies/spinoza-s01.md) | 已有 H1′ 和区分模型 | 再限于 y 为实体，能否继续放宽条件？ |
 | [S05](studies/spinoza-s05.md) | 整数链上已比较三种内容划分 | 改用两条互不相连的链，能否兼顾涉及的传递性与 I.3 的非空前件？ |

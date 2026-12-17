@@ -478,6 +478,56 @@
 
 关键词　知道、怀疑、确定
 
+<a id="analytic-nencha"></a>
+
+### 《回应法恩的模态方案出了什么问题？》
+
+`analytic-nencha` · 核心 · **待独立复核**
+
+Cristina Nencha · [What went wrong with modal responses to Fine? · Analysis 86(1), 2026, 92–100 · DOI 10.1093/analys/anaf044](<https://academic.oup.com/analysis/article/86/1/92/8441972>) · 第 3 节 RMAE 式后的反例分类，对读第 4 节首段
+
+**待核原文推断（节述）**
+
+- P1　候选方案把必然且通过 C 的属性判为本质属性。
+- P2　此处在对象的必然属性中筛选。
+- P3　给定一个方向明确的反例，方案收下非本质属性，或漏掉本质属性。
+- C　偏差是通过 C 却不属于本质，或未通过 C 却属于本质。
+
+**在必然属性中，误收和漏收能否穷尽已指出方向的偏差？**
+
+固定对象，独立判定本质属性。逐向验证分类，分别给出非空实例。
+
+关键词　本质、必然性、反例、分类
+
+**可推出**　限定必然属性，给定偏差方向，误收与漏收穷尽两类反例。
+
+[研读笔记](../studies/analytic-nencha.md) · [onNecessary / bothKinds](../LeanPhi/Nencha/Essence.lean)
+
+<a id="analytic-nencha-criteria"></a>
+
+### 《回应法恩的模态方案出了什么问题？》
+
+`analytic-nencha-criteria` · 核心 · **待独立复核**
+
+Cristina Nencha · [What went wrong with modal responses to Fine? · Analysis 86(1), 2026, 92–100 · DOI 10.1093/analys/anaf044](<https://academic.oup.com/analysis/article/86/1/92/8441972>) · 第 5 节初比 α 与 δ 的小结，以 This initial analysis shows 起首
+
+**待核原文推断（节述）**
+
+- P1　四个方案各有独立于回应法恩反例的动机，避免特设这项要求无法单独选出最佳方案。
+- P2　在抵御反例方面，α 表现好而 δ 表现差。
+- P3　在避免循环方面，α 表现差而 δ 表现好。
+- C　小结称 α 擅长抵御反例却不善避免特设，δ 的表现相反。
+
+**前文对避免反例和避免循环的评价能否推出小结对避免特设的高下判断？**
+
+固定四个方案和三项标准，逐项核对前文与小结。检查能否保留前文并使小结按字面为假。
+
+关键词　本质、特设、循环、比较
+
+**不能推出**　按刊出小结，前文在避免循环上的高低比较无法推出避免特设上的同一高低。是否笔误尚未判定。
+
+[研读笔记](../studies/analytic-nencha-criteria.md) · [exampleGrades / criterionCounterexample](../LeanPhi/Nencha/Criteria.lean)
+
 <a id="language"></a>
 
 ## 语言哲学与语用学

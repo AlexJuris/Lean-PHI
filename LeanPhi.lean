@@ -10,6 +10,7 @@ import LeanPhi.Mozi.JianaiEase
 import LeanPhi.Mozi.JianaiParents
 import LeanPhi.Mozi.Daqu
 import LeanPhi.Mozi.DaquNecessity
+import LeanPhi.Mozi.JingShang
 import LeanPhi.Spinoza.E1P1
 import LeanPhi.Spinoza.E1P02_08
 import LeanPhi.Spinoza.E1Tests
@@ -77,3 +78,10 @@ import LeanPhi.Hume.Motivation
 import LeanPhi.Hume.Ought
 import LeanPhi.Hume.Justice
 import LeanPhi.Hume.Analogy
+import LeanPhi.Hume.Preservation
+import LeanPhi.Hume.Mixture
+import LeanPhi.Hume.Concern
+import LeanPhi.Hume.Chiefs
+import LeanPhi.Hume.Exceptions
+import LeanPhi.Nencha.Essence
+import LeanPhi.Nencha.Criteria

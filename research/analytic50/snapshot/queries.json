@@ -1,0 +1,177 @@
+{
+  "oa-1976-abstract": {
+    "url": "https://api.openalex.org/works?filter=primary_location.source.issn:0003-2638%7C0026-4423%7C0031-8108%7C0022-362X%7C0029-4624%7C0031-8205%7C0031-8094%7C0031-8116%7C0004-8402%7C0045-5091%7C0039-7857%7C0007-0882%7C0031-8248%7C0022-3611%7C0014-1704%7C0268-1064%7C0048-3915%7C1742-3600%7C1533-628X%7C2330-4014,type:article,from_publication_date:1976-01-01,to_publication_date:2025-12-31,has_abstract:true&group_by=primary_location.source.id",
+    "retrieved_utc": "2026-12-17T09:11:33.339762+00:00",
+    "total": 23536
+  },
+  "oa-1976-all": {
+    "url": "https://api.openalex.org/works?filter=primary_location.source.issn:0003-2638%7C0026-4423%7C0031-8108%7C0022-362X%7C0029-4624%7C0031-8205%7C0031-8094%7C0031-8116%7C0004-8402%7C0045-5091%7C0039-7857%7C0007-0882%7C0031-8248%7C0022-3611%7C0014-1704%7C0268-1064%7C0048-3915%7C1742-3600%7C1533-628X%7C2330-4014,type:article,from_publication_date:1976-01-01,to_publication_date:2025-12-31&group_by=primary_location.source.id",
+    "retrieved_utc": "2026-12-17T09:11:28.939474+00:00",
+    "total": 51552
+  },
+  "oa-1976-oa": {
+    "url": "https://api.openalex.org/works?filter=primary_location.source.issn:0003-2638%7C0026-4423%7C0031-8108%7C0022-362X%7C0029-4624%7C0031-8205%7C0031-8094%7C0031-8116%7C0004-8402%7C0045-5091%7C0039-7857%7C0007-0882%7C0031-8248%7C0022-3611%7C0014-1704%7C0268-1064%7C0048-3915%7C1742-3600%7C1533-628X%7C2330-4014,type:article,from_publication_date:1976-01-01,to_publication_date:2025-12-31,is_oa:true&group_by=primary_location.source.id",
+    "retrieved_utc": "2026-12-17T09:11:30.990572+00:00",
+    "total": 14562
+  },
+  "oa-2021-abstract": {
+    "url": "https://api.openalex.org/works?filter=primary_location.source.issn:0003-2638%7C0026-4423%7C0031-8108%7C0022-362X%7C0029-4624%7C0031-8205%7C0031-8094%7C0031-8116%7C0004-8402%7C0045-5091%7C0039-7857%7C0007-0882%7C0031-8248%7C0022-3611%7C0014-1704%7C0268-1064%7C0048-3915%7C1742-3600%7C1533-628X%7C2330-4014,type:article,from_publication_date:2021-01-01,to_publication_date:2025-12-31,has_abstract:true&group_by=primary_location.source.id",
+    "retrieved_utc": "2026-12-17T09:11:40.804928+00:00",
+    "total": 6028
+  },
+  "oa-2021-all": {
+    "url": "https://api.openalex.org/works?filter=primary_location.source.issn:0003-2638%7C0026-4423%7C0031-8108%7C0022-362X%7C0029-4624%7C0031-8205%7C0031-8094%7C0031-8116%7C0004-8402%7C0045-5091%7C0039-7857%7C0007-0882%7C0031-8248%7C0022-3611%7C0014-1704%7C0268-1064%7C0048-3915%7C1742-3600%7C1533-628X%7C2330-4014,type:article,from_publication_date:2021-01-01,to_publication_date:2025-12-31&group_by=primary_location.source.id",
+    "retrieved_utc": "2026-12-17T09:11:35.454478+00:00",
+    "total": 8012
+  },
+  "oa-2021-oa": {
+    "url": "https://api.openalex.org/works?filter=primary_location.source.issn:0003-2638%7C0026-4423%7C0031-8108%7C0022-362X%7C0029-4624%7C0031-8205%7C0031-8094%7C0031-8116%7C0004-8402%7C0045-5091%7C0039-7857%7C0007-0882%7C0031-8248%7C0022-3611%7C0014-1704%7C0268-1064%7C0048-3915%7C1742-3600%7C1533-628X%7C2330-4014,type:article,from_publication_date:2021-01-01,to_publication_date:2025-12-31,is_oa:true&group_by=primary_location.source.id",
+    "retrieved_utc": "2026-12-17T09:11:37.572629+00:00",
+    "total": 5865
+  },
+  "oa-2026-abstract": {
+    "url": "https://api.openalex.org/works?filter=primary_location.source.issn:0003-2638%7C0026-4423%7C0031-8108%7C0022-362X%7C0029-4624%7C0031-8205%7C0031-8094%7C0031-8116%7C0004-8402%7C0045-5091%7C0039-7857%7C0007-0882%7C0031-8248%7C0022-3611%7C0014-1704%7C0268-1064%7C0048-3915%7C1742-3600%7C1533-628X%7C2330-4014,type:article,from_publication_date:2026-01-01,to_publication_date:2026-12-17,has_abstract:true&group_by=primary_location.source.id",
+    "retrieved_utc": "2026-12-17T09:12:02.459222+00:00",
+    "total": 1307
+  },
+  "oa-2026-all": {
+    "url": "https://api.openalex.org/works?filter=primary_location.source.issn:0003-2638%7C0026-4423%7C0031-8108%7C0022-362X%7C0029-4624%7C0031-8205%7C0031-8094%7C0031-8116%7C0004-8402%7C0045-5091%7C0039-7857%7C0007-0882%7C0031-8248%7C0022-3611%7C0014-1704%7C0268-1064%7C0048-3915%7C1742-3600%7C1533-628X%7C2330-4014,type:article,from_publication_date:2026-01-01,to_publication_date:2026-12-17&group_by=primary_location.source.id",
+    "retrieved_utc": "2026-12-17T09:11:45.531706+00:00",
+    "total": 1727
+  },
+  "oa-2026-oa": {
+    "url": "https://api.openalex.org/works?filter=primary_location.source.issn:0003-2638%7C0026-4423%7C0031-8108%7C0022-362X%7C0029-4624%7C0031-8205%7C0031-8094%7C0031-8116%7C0004-8402%7C0045-5091%7C0039-7857%7C0007-0882%7C0031-8248%7C0022-3611%7C0014-1704%7C0268-1064%7C0048-3915%7C1742-3600%7C1533-628X%7C2330-4014,type:article,from_publication_date:2026-01-01,to_publication_date:2026-12-17,is_oa:true&group_by=primary_location.source.id",
+    "retrieved_utc": "2026-12-17T09:11:54.191251+00:00",
+    "total": 1314
+  },
+  "cr-0003-2638": {
+    "url": "https://api.crossref.org/journals/0003-2638/works?filter=type:journal-article,from-pub-date:1976-01-01,until-pub-date:2026-12-17&rows=1000&select=DOI,title,published,volume,issue,page,author,container-title&cursor=*",
+    "retrieved_utc": "2026-12-17T09:13:14.802912+00:00",
+    "total": 5737
+  },
+  "cr-0004-8402": {
+    "url": "https://api.crossref.org/journals/0004-8402/works?filter=type:journal-article,from-pub-date:1976-01-01,until-pub-date:2026-12-17&rows=1000&select=DOI,title,published,volume,issue,page,author,container-title&cursor=*",
+    "retrieved_utc": "2026-12-17T09:21:28.728482+00:00",
+    "total": 3250
+  },
+  "cr-0007-0882": {
+    "url": "https://api.crossref.org/journals/0007-0882/works?filter=type:journal-article,from-pub-date:1976-01-01,until-pub-date:2026-12-17&rows=1000&select=DOI,title,published,volume,issue,page,author,container-title&cursor=*",
+    "retrieved_utc": "2026-12-17T09:23:50.480213+00:00",
+    "total": 2703
+  },
+  "cr-0014-1704": {
+    "url": "https://api.crossref.org/journals/0014-1704/works?filter=type:journal-article,from-pub-date:1976-01-01,until-pub-date:2026-12-17&rows=1000&select=DOI,title,published,volume,issue,page,author,container-title&cursor=*",
+    "retrieved_utc": "2026-12-17T09:25:42.297725+00:00",
+    "total": 4926
+  },
+  "cr-0022-3611": {
+    "url": "https://api.crossref.org/journals/0022-3611/works?filter=type:journal-article,from-pub-date:1976-01-01,until-pub-date:2026-12-17&rows=1000&select=DOI,title,published,volume,issue,page,author,container-title&cursor=*",
+    "retrieved_utc": "2026-12-17T09:24:57.905376+00:00",
+    "total": 1653
+  },
+  "cr-0022-362X": {
+    "url": "https://api.crossref.org/journals/0022-362X/works?filter=type:journal-article,from-pub-date:1976-01-01,until-pub-date:2026-12-17&rows=1000&select=DOI,title,published,volume,issue,page,author,container-title&cursor=*",
+    "retrieved_utc": "2026-12-17T09:15:59.651745+00:00",
+    "total": 3455
+  },
+  "cr-0026-4423": {
+    "url": "https://api.crossref.org/journals/0026-4423/works?filter=type:journal-article,from-pub-date:1976-01-01,until-pub-date:2026-12-17&rows=1000&select=DOI,title,published,volume,issue,page,author,container-title&cursor=*",
+    "retrieved_utc": "2026-12-17T09:14:08.252577+00:00",
+    "total": 4930
+  },
+  "cr-0029-4624": {
+    "url": "https://api.crossref.org/journals/0029-4624/works?filter=type:journal-article,from-pub-date:1976-01-01,until-pub-date:2026-12-17&rows=1000&select=DOI,title,published,volume,issue,page,author,container-title&cursor=*",
+    "retrieved_utc": "2026-12-17T09:16:59.412640+00:00",
+    "total": 2599
+  },
+  "cr-0031-8094": {
+    "url": "https://api.crossref.org/journals/0031-8094/works?filter=type:journal-article,from-pub-date:1976-01-01,until-pub-date:2026-12-17&rows=1000&select=DOI,title,published,volume,issue,page,author,container-title&cursor=*",
+    "retrieved_utc": "2026-12-17T09:18:59.980265+00:00",
+    "total": 4029
+  },
+  "cr-0031-8108": {
+    "url": "https://api.crossref.org/journals/0031-8108/works?filter=type:journal-article,from-pub-date:1976-01-01,until-pub-date:2026-12-17&rows=1000&select=DOI,title,published,volume,issue,page,author,container-title&cursor=*",
+    "retrieved_utc": "2026-12-17T09:15:09.338589+00:00",
+    "total": 3412
+  },
+  "cr-0031-8116": {
+    "url": "https://api.crossref.org/journals/0031-8116/works?filter=type:journal-article,from-pub-date:1976-01-01,until-pub-date:2026-12-17&rows=1000&select=DOI,title,published,volume,issue,page,author,container-title&cursor=*",
+    "retrieved_utc": "2026-12-17T09:20:13.609336+00:00",
+    "total": 6010
+  },
+  "cr-0031-8205": {
+    "url": "https://api.crossref.org/journals/0031-8205/works?filter=type:journal-article,from-pub-date:1976-01-01,until-pub-date:2026-12-17&rows=1000&select=DOI,title,published,volume,issue,page,author,container-title&cursor=*",
+    "retrieved_utc": "2026-12-17T09:17:55.151223+00:00",
+    "total": 4680
+  },
+  "cr-0031-8248": {
+    "url": "https://api.crossref.org/journals/0031-8248/works?filter=type:journal-article,from-pub-date:1976-01-01,until-pub-date:2026-12-17&rows=1000&select=DOI,title,published,volume,issue,page,author,container-title&cursor=*",
+    "retrieved_utc": "2026-12-17T09:24:30.299902+00:00",
+    "total": 4467
+  },
+  "cr-0039-7857": {
+    "url": "https://api.crossref.org/journals/0039-7857/works?filter=type:journal-article,from-pub-date:1976-01-01,until-pub-date:2026-12-17&rows=1000&select=DOI,title,published,volume,issue,page,author,container-title&cursor=*",
+    "retrieved_utc": "2026-12-17T09:23:22.876635+00:00",
+    "total": 7286
+  },
+  "cr-0045-5091": {
+    "url": "https://api.crossref.org/journals/0045-5091/works?filter=type:journal-article,from-pub-date:1976-01-01,until-pub-date:2026-12-17&rows=1000&select=DOI,title,published,volume,issue,page,author,container-title&cursor=*",
+    "retrieved_utc": "2026-12-17T09:22:04.072437+00:00",
+    "total": 2583
+  },
+  "cr-0048-3915": {
+    "url": "https://api.crossref.org/journals/0048-3915/works?filter=type:journal-article,from-pub-date:1976-01-01,until-pub-date:2026-12-17&rows=1000&select=DOI,title,published,volume,issue,page,author,container-title&cursor=*",
+    "retrieved_utc": "2026-12-17T09:25:55.851669+00:00",
+    "total": 684
+  },
+  "cr-0268-1064": {
+    "url": "https://api.crossref.org/journals/0268-1064/works?filter=type:journal-article,from-pub-date:1976-01-01,until-pub-date:2026-12-17&rows=500&select=DOI,title,published,volume,issue,page,author,container-title&cursor=*",
+    "retrieved_utc": "2026-12-17T09:27:33.167248+00:00",
+    "total": 1433
+  },
+  "cr-1533-628X": {
+    "url": "https://api.crossref.org/journals/1533-628X/works?filter=type:journal-article,from-pub-date:1976-01-01,until-pub-date:2026-12-17&rows=1000&select=DOI,title,published,volume,issue,page,author,container-title&cursor=*",
+    "retrieved_utc": "2026-12-17T09:26:36.989621+00:00",
+    "total": 158
+  },
+  "cr-1573-0964": {
+    "url": "https://api.crossref.org/journals/1573-0964/works?filter=type:journal-article,from-pub-date:1976-01-01,until-pub-date:2026-12-17&rows=1000&select=DOI,title,published,volume,issue,page,author,container-title&cursor=*",
+    "retrieved_utc": "2026-12-17T09:33:21.809723+00:00",
+    "total": 9536
+  },
+  "cr-1742-3600": {
+    "url": "https://api.crossref.org/journals/1742-3600/works?filter=type:journal-article,from-pub-date:1976-01-01,until-pub-date:2026-12-17&rows=1000&select=DOI,title,published,volume,issue,page,author,container-title&cursor=*",
+    "retrieved_utc": "2026-12-17T09:26:12.812502+00:00",
+    "total": 996
+  },
+  "cr-1750-0117": {
+    "url": "https://api.crossref.org/journals/1750-0117/works?filter=type:journal-article,from-pub-date:1976-01-01,until-pub-date:2026-12-17&rows=1000&select=DOI,title,published,volume,issue,page,author,container-title&cursor=*",
+    "retrieved_utc": "2026-12-17T09:33:39.949175+00:00",
+    "total": 1048
+  },
+  "cr-1911-0820": {
+    "url": "https://api.crossref.org/journals/1911-0820/works?filter=type:journal-article,from-pub-date:1976-01-01,until-pub-date:2026-12-17&rows=1000&select=DOI,title,published,volume,issue,page,author,container-title&cursor=*",
+    "retrieved_utc": "2026-12-17T09:31:50.203532+00:00",
+    "total": 2608
+  },
+  "cr-2330-4014": {
+    "url": "https://api.crossref.org/journals/2330-4014/works?filter=type:journal-article,from-pub-date:1976-01-01,until-pub-date:2026-12-17&rows=1000&select=DOI,title,published,volume,issue,page,author,container-title&cursor=*",
+    "retrieved_utc": "2026-12-17T09:26:49.930612+00:00",
+    "total": 603
+  },
+  "coverage-primary": {
+    "url": "https://api.crossref.org/works?filter=issn:0003-2638,issn:0026-4423,issn:0031-8108,issn:0022-362X,issn:0029-4624,issn:0031-8205,issn:0031-8094,issn:0031-8116,issn:0004-8402,issn:0045-5091,issn:0039-7857,issn:0007-0882,issn:0031-8248,issn:0022-3611,issn:0014-1704,issn:0268-1064,issn:0048-3915,issn:1742-3600,issn:1533-628X,issn:2330-4014,type:journal-article,from-pub-date:1976-01-01,until-pub-date:2026-12-17&rows=0&facet=issn:100",
+    "retrieved_utc": "2026-12-17T09:31:13.964642+00:00",
+    "total": 65594
+  },
+  "coverage-union": {
+    "url": "https://api.crossref.org/works?filter=issn:0003-2638,issn:0026-4423,issn:0031-8108,issn:0022-362X,issn:0029-4624,issn:0031-8205,issn:0031-8094,issn:0031-8116,issn:0004-8402,issn:0045-5091,issn:0039-7857,issn:0007-0882,issn:0031-8248,issn:0022-3611,issn:0014-1704,issn:0268-1064,issn:0048-3915,issn:1742-3600,issn:1533-628X,issn:2330-4014,issn:1467-8284,issn:1460-2113,issn:1558-1470,issn:1468-0068,issn:1933-1592,issn:1467-9213,issn:1573-0883,issn:1470-6828,issn:1471-6828,issn:1911-0820,issn:1573-0964,issn:1464-3537,issn:1539-767X,issn:1540-4684,issn:1573-0433,issn:1539-297X,issn:1468-0017,issn:1088-4963,issn:1750-0117,type:journal-article,from-pub-date:1976-01-01,until-pub-date:2026-12-17&rows=0&facet=issn:100",
+    "retrieved_utc": "2026-12-17T09:31:17.493882+00:00",
+    "total": 67921
+  },
+  "list-001": {
+    "url": "https://api.openalex.org/works?filter=primary_location.source.issn:0003-2638%7C0026-4423%7C0031-8108%7C0022-362X%7C0029-4624%7C0031-8205%7C0031-8094%7C0031-8116%7C0004-8402%7C0045-5091%7C0039-7857%7C0007-0882%7C0031-8248%7C0022-3611%7C0014-1704%7C0268-1064%7C0048-3915%7C1742-3600%7C1533-628X%7C2330-4014,type:article,from_publication_date:2021-01-01,to_publication_date:2026-12-17&select=id,doi,title,publication_date,primary_location,open_access,best_oa_location,is_paratext,is_retracted,primary_topic&per_page=200&page=1",
+    "retrieved_utc": "2026-12-17T09:19:27.969591+00:00",
+    "total": 9739
+  }
+}

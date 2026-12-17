@@ -20,7 +20,7 @@
 
 例如，[休谟在《人类理解研究》里](studies/hume-dependence.md)把“有甲时总有乙”换成了“要是没有这次甲，就不会有这次乙”。假如提示音和电脉冲各自都能点亮同一盏灯，每次响铃，灯都会亮。这次两者同时到来，消掉提示音，灯还是会亮。原句约束了响铃的情形，对消音后会发生什么却没有交代。
 
-[休谟研究内容与进度](research/hume.md)列出各段的待查问题和已有判定。也可用 `python scripts/phi.py progress --author 休谟 --audit` 核对三项计数、证据和剩余选题。
+[休谟全集研究目录](research/hume-corpus.md)按篇章列出原文、连续初筛和未列题的范围。[逐题研究内容](research/hume.md)列出前提、判定与反例，[补遗](research/hume-supplements.md)追踪书信、手稿和异本。用 `python scripts/phi.py progress --author 休谟 --audit` 核对三项计数、证据及剩余篇章。
 
 笛卡尔研究从[主要著作的系统性逻辑审查](research/descartes-corpus.md)进入。先看[六篇《沉思》逐段表](research/meditations.md)，再按争点对读七组反驳与答辩、《谈谈方法》《哲学原理》和《论灵魂的激情》。[专题进度](research/descartes.md)列出各步的 Lean 证据。例如，[两球等大](studies/descartes-impact.md)为何会决定具体的速度分配，[每项都能训练](studies/descartes-training.md)能否保证长期兼得？
 
