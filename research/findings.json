@@ -55,6 +55,34 @@
     ]
   },
   {
+    "id": "descartes-replies-i-111",
+    "unit": "descartes-keeper",
+    "location": "《第一组答辩》AT VII 111，第 9–19 行，尤其第 15–19 行。对读《第二组答辩》公理 VIII、IX",
+    "step": "从保存者有足够力量维持一个在它之外的事物，推到它更能凭自己的力量维持自己，因而无须再问第二个原因。",
+    "gap": "即使承认所有单项属性都较实体容易，仍未比较两个实体。乙能保存甲，自己却须由丙保存。丙自存，因而追问会终止，但第一步还没有到头。",
+    "scope": "只检验“更能”的难易理由。接受这句话本身为独立原则时，D03A 的一步推论成立。若证明保存者拥有上帝专属的创造力，本例就会被排除。待独立复核。",
+    "counterexamples": [
+      "LeanPhi/Descartes/Keeper.lean#middleCounterexample"
+    ],
+    "implicit": [
+      "若只靠公理 VIII，且严格较易关系可传递，要对所有遵守该规则的能力保证此步，保存乙自身须比保存甲容易。若另按统一能力上限判定，则只需不更难。"
+    ]
+  },
+  {
+    "id": "descartes-replies-ii-iii",
+    "unit": "descartes-perfections",
+    "location": "《第二组答辩》几何式陈述，命题三末段，AT VII 168–169。对读公理 VII–IX 及谈话记录 AT V 154–155",
+    "step": "由乙有能力保存我，诉诸公理 VIII、IX，推到它有能力把所认识而缺少的完满性给乙自己。",
+    "gap": "按同一实体读法，只知把单项属性赋予乙比保存乙容易。保存我与赋予乙并未得到比较。若乙能保存我而不能把这一项给自己，公理 VII 也不排除仍然缺少。",
+    "scope": "谈话记录支持同一实体的限制。命题三开头的能力推理仍成立。若允许把任一实体与任一单项属性比较，末段也成立。这里只检验该处明引的能力规则。待独立复核。",
+    "counterexamples": [
+      "LeanPhi/Descartes/Perfections.lean#narrowCounterexample"
+    ],
+    "implicit": [
+      "若只从难到易并要求这一步对所有合规则的能力都成立，把这一项完满性给乙自己，须比维持我存在更容易。这项比较不同于 D03B 中维持两个实体的比较。"
+    ]
+  },
+  {
     "id": "descartes-iii-34-present",
     "unit": "descartes-conservation",
     "location": "《第三沉思》§33 末至 §34，AT VII 49–50。对读《第一组答辩》AT VII 111",
@@ -94,6 +122,22 @@
     ]
   },
   {
+    "id": "mozi-jianai-battle",
+    "unit": "mozi-jianai-battle",
+    "location": "第十五篇首段，诸侯不惮举国进攻的说明到是故句中的必野战",
+    "step": "国与国相攻起于不相爱。只爱本国的诸侯不惮进攻。由此断定诸侯不相爱就必有野战。",
+    "gap": "即使双方都只顾本国，仍可不惮动兵而达成和议。即使已发动攻伐，也可只有攻城而无野战。两模型分别保留另一步，次段相爱不野战在两者中均成立。",
+    "scope": "限于不惮指态度、野战指攻伐中的野外交战、必指无例外。若不惮已指实际举兵，或野战泛指攻国，对应的反例和条件应撤下。上篇相恶则乱只要推出攻国便有一条依据。",
+    "counterexamples": [
+      "LeanPhi/Mozi/JianaiBattle.lean#pactCounterexample",
+      "LeanPhi/Mozi/JianaiBattle.lean#siegeCounterexample"
+    ],
+    "implicit": [
+      "在诸侯互不关爱的情形下，不惮动兵就至少会实际进攻一次。必要性与范围见 claimIffTwoSteps 的第一项。",
+      "凡有攻国，这段关系中至少会有一次野外交战。限于攻国均起于不相爱且野战属攻伐的读法，见 claimIffTwoSteps 的第二项。"
+    ]
+  },
+  {
     "id": "mozi-jianai-hatred",
     "unit": "mozi-jianai-hatred",
     "location": "第十四篇，从第二、三段的乱源总括和兼爱设问到末段后一判断",
@@ -113,6 +157,34 @@
     "scope": "只查两例能否演绎地保证无例外。第三种情境是逻辑见证，未断言历史上发生过。经验支持与后文赏罚机制另查。",
     "counterexamples": [
       "LeanPhi/Mozi/Feiming.lean#orderCounterexample"
+    ]
+  },
+  {
+    "id": "hume-t-3-1-1-25",
+    "unit": "hume-duty-circle",
+    "location": "T 3.1.1.25，SBN 467–468，对辨别能力答辩的循环指控",
+    "step": "从正确辨认过错要求过错先已存在，断定按辨别能力区分义务适用的答辩循环。",
+    "gap": "一般辨别能力可以独立认定。由能力到义务适用，再到实际辨认，没有一条边返回起点。另加相同关系足以决定所有主体的义务会产生前提冲突，但冲突本身没有给出回路。",
+    "scope": "只检验休谟的循环指控。若认定的是辨认这项真实过错的特定能力，且认定本身预设此项过错，指控成立。未判定道德的来源。",
+    "counterexamples": [
+      "LeanPhi/Hume/Circles.lean#capacityCounterexample"
+    ],
+    "implicit": [
+      "义务成立的依据链必须返回这项义务本身。在所列三节点中，要么能力认定已用到它，要么以已正确辨认它作为它成立的依据。"
+    ]
+  },
+  {
+    "id": "hume-e-4-20",
+    "unit": "hume-repetition",
+    "location": "E 4.20，SBN 36，从理性形成预期到初见一次即同样完善",
+    "step": "若结论由推理形成，休谟认为一次观察就应与一百次同样的观察给出同样完善的结论。",
+    "gap": "同值的新记录仍可排除不同的候选。目标和推理规则固定时，第 101 次成功的条件概率可以从 5/6 升高，且仍有失败的可能。",
+    "scope": "限于把“完善”理解为把握程度、允许已知抽签机制的读法。若只说推理有效性不变，反例不适用。没有据此证明自然齐一性或否定 E 4.19。",
+    "counterexamples": [
+      "LeanPhi/Hume/Repetition.lean#oneVsHundred"
+    ],
+    "implicit": [
+      "在等可能候选的有限计数模型中，要维持支持度不变，新增记录须按相同比例保留支持成功和失败的两类候选。"
     ]
   },
   {

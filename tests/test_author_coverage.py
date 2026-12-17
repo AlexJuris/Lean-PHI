@@ -69,6 +69,35 @@ class AuthorCoverage(unittest.TestCase):
         for path in ["AGENTS.md", "templates/study.md", "research/README.md"]:
             self.assertIn("研究内容", (ROOT / path).read_text(encoding="utf8"))
 
+    def test_author_pages_show_scoped_counts_and_separate_open_questions(self):
+        pages = library.views(self.data)
+        for slug, author in (("hume", "休谟"), ("aristotle", self.author), ("descartes", "笛卡尔")):
+            path = f"research/{slug}.md"
+            self.assertIn(path, pages["LIBRARY.md"])
+            report = phi.progress(self.data, author=author, audit=True)
+            page = pages[path]
+            pending, studied = page.split("## 已有研究的内容与判定")
+            self.assertIn(f"**{report['total']} 个选读单元**", page)
+            for label, n in report["counts"].items():
+                self.assertIn(f"**{label}** {n} ", page.replace("\n", " "))
+            for stage, n in report["stages"].items():
+                self.assertIn(f"**{library.STAGES[stage]}** {n} ", page.replace("\n", " "))
+            for section, items in ((pending, report["pending"]), (studied, report["studies"])):
+                for w in items:
+                    anchor = "#" + w["id"] + ")"
+                    self.assertEqual(page.count(anchor), 1)
+                    self.assertIn(anchor, section)
+                    self.assertIn(w["location"], section)
+                    self.assertIn(w["question"], section)
+            for w in report["pending"]:
+                self.assertIn(w["test"], pending)
+            for w in report["studies"]:
+                self.assertIn(w["study"], studied)
+                if "argument" in w:
+                    for premise in w["argument"]["premises"]:
+                        self.assertIn(premise, studied)
+                    self.assertIn(w["argument"]["conclusion"], studied)
+
 
 if __name__ == "__main__":
     unittest.main()

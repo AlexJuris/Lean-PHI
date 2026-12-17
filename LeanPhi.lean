@@ -5,6 +5,7 @@ import LeanPhi.Mozi.Feigong
 import LeanPhi.Mozi.Feiming
 import LeanPhi.Mozi.Jianai
 import LeanPhi.Mozi.JianaiOrder
+import LeanPhi.Mozi.JianaiBattle
 import LeanPhi.Spinoza.E1P1
 import LeanPhi.Spinoza.E1P02_08
 import LeanPhi.Spinoza.E1Tests
@@ -36,8 +37,12 @@ import LeanPhi.Descartes.Dream
 import LeanPhi.Descartes.WakingSigns
 import LeanPhi.Descartes.Cogito
 import LeanPhi.Descartes.Conservation
+import LeanPhi.Descartes.Keeper
+import LeanPhi.Descartes.Perfections
 import LeanPhi.Madhyamaka.Motion
 import LeanPhi.Hume.MissingShade
 import LeanPhi.Hume.CausalInference
 import LeanPhi.Hume.Necessity
 import LeanPhi.Hume.CommonQuality
+import LeanPhi.Hume.Circles
+import LeanPhi.Hume.Repetition

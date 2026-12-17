@@ -8,11 +8,16 @@
 
 [亚里士多德研究内容与进度](research/aristotle.md)汇总“亚里士多德”和“逍遥学派与希腊自然研究”两个目录中的本人署名条目，逐题列出段落、待检验的一步或已有判定。
 
+[休谟研究内容与进度](research/hume.md)列出待校读的篇章、检验情境，以及已有研究逐项使用的前提、结论和判定。
+
 运行 `python scripts/phi.py next --stage source` 可取一条带版本、定位与检验情境的新题。用 `python scripts/phi.py next --recheck` 回查已有笔记中尚缺明确判定的原推断，用 `python scripts/phi.py next --stage formal` 复核已有证明。下面的链接包含本地成果，GitHub 上讨论的开闭状态单独维护。
 
 | 编号 | 本地研究 | 可以继续检验 |
 | --- | --- | --- |
 | [K01](studies/kant-promise.md) | AA IV 422 中知道准则仍可能误认借款人的处境 | 403 提到的轻率相信并回敬，能独立推出承诺制度无法维持吗？ |
+| [hume-duty-circle](studies/hume-duty-circle.md) | T 3.1.1.25 中，一般能力、义务适用和实际辨认可按无环次序成立 | 休谟所引答辩须先断定此事有错，才能确认主体具备辨别能力吗？ |
+| [hume-induction](studies/hume-induction.md) | E 4.19 用已预设齐一性的经验论证证明同一原则，确实形成循环 | 仅预设局部稳定时，哪条依据会回到普遍齐一性？ |
+| [hume-repetition](studies/hume-repetition.md) | E 4.20 中规则不变，同值的新证据仍可改变预测的把握 | 第 21 段是否把问题限于没有任何关于产生机制的知识？ |
 | [hume-causation](studies/hume-causation.md) | T 1.3.14.33 的两次排中未排除有规律但初见者尚无预期 | T 2.3.1.4 的“观察”是否把心灵限定为经验充分者？ |
 | [hume-common-quality](studies/hume-common-quality.md) | T 1.3.15.7 的同果同因不能保证已发现的共同点能说明结果 | 第 11 段的逐项实验要求是否说明第五条只是一项查找规则？ |
 | [hume-dependence](studies/hume-dependence.md) | E 7.29 的正向反例在相同背景下仍成立。同类原因不可少也未排除同类替代 | “前一个对象”指一次发生、整个原因种类，还是完整条件组？ |
@@ -21,6 +26,8 @@
 | [M04](studies/mozi-feiming-order.md) | 汤与文王两例同时成立，仍可有第三次义人在位而未治 | 赏罚段有没有给出适用于每次在位的充分条件？ |
 | [M05](studies/mozi-jianai.md) | 《兼爱上》若每次行窃都起于不相爱，兼爱足以排除盗窃 | “皆”是总括每次乱事，还是所列的几类乱事？ |
 | [M06](studies/mozi-jianai-hatred.md) | 从乱事必有不相爱，到交相恶必乱，仍须排除彼此厌恶却克制的情境 | 《兼爱上》是否把内心相恶本身就算作不慈不孝？ |
+| [M07](studies/mozi-jianai-battle.md) | 《兼爱中》不惮进攻和实际进攻有别。即使进攻，若只攻城，仍未必野战 | “不惮”是否已经叙述出兵？“野战”在这里是否泛指攻国？ |
+| [M08](LIBRARY.md#mozi-jianai-ease) | 《兼爱中》答兼爱难行，保留君主提倡与互惠两条理由 | 能做到一件难事，能否说明另一件事容易实行？[全部墨家待办](research/mozi.md) |
 | [M01](studies/mozi-m01.md) | 否定的必要条件成立，查几匹是读者另问 | 相邻的爱人和乘马两例，能否交换两处肯定句的量词范围？ |
 | [S01](studies/spinoza-s01.md) | 已有 H1′ 和区分模型 | 再限于 y 为实体，能否继续放宽条件？ |
 | [S05](studies/spinoza-s05.md) | 整数链上已比较三种内容划分 | 改用两条互不相连的链，能否兼顾涉及的传递性与 I.3 的非空前件？ |
@@ -39,7 +46,9 @@
 | [A01](studies/aristotle-categories.md) | 《范畴篇》两种关系能否共用主体是读者追问 | 若认为作者从两个存在句推出同一主体，须先找到实际过渡 |
 | [D01A](studies/descartes-waking-signs.md) | 《第一沉思》§5 从过去受骗能推出从无一次能确认清醒吗？ | 对照《第六沉思》§24，记忆连续和自以为记忆连续是否相同？ |
 | [D02](studies/descartes-meditations-2.md) | 《第二沉思》§3 的“我存在”为什么在当次成立？ | 本人无意间发声也叫“由我说出”吗？发声者当下存在和理解这句话各需什么依据？ |
-| [D03A](studies/descartes-conservation.md) | 《第三沉思》§§33–34，此刻的保存关系为何必须有终点？ | 《第一组答辩》AT VII 111 从能保存他物推到能维持自身，用了怎样的能力比较？ |
+| [D03A](studies/descartes-conservation.md) | 《第三沉思》§§33–34，此刻的保存关系为何必须有终点？ | 即使追问有终点，是否第一步就能停下？见 [D03B](studies/descartes-keeper.md) |
+| [D03B](studies/descartes-keeper.md) | 《第一组答辩》AT VII 111，乙能保存甲，自己仍可能要靠丙保存 | 《第三沉思》§31 能否与谈话记录 AT V 156 合起来排除有限的直接保存者？ |
+| [D03C](studies/descartes-perfections.md) | 《第二组答辩》命题三，维持甲与给乙增添属性之间的比较 | 按公理 IV，原因以卓越方式包含结果的实在性，就须有与我相同的认识吗？ |
 | [ZL02](studies/madhyamaka-motion.md) | 《中论》第二品第 5、6 偈，从两种去到两个去者，两步能否分别成立？ | 4a21 的“一人有二去”是已排除的前提，还是待说明的过失？ |
 | [D01](studies/descartes-meditations-1.md) | 读者追问。梦醒难分时，哪些判断还有保证？ | 若眼前的题目看起来都是二加三，实际写下的数却不同，“我答对了这道题”还有保证吗？ |
 
@@ -54,6 +63,10 @@
 | 复查因果回溯 | [S03 · 追溯与无环](#s03) | 已有一般定理和两种无环模型 |
 | 复核一种更强的读法 | [S05 · 共同内容与整数链](#s05) | 已在整数链上同时检验 I.3、I.28 和 I.36 的因果要求 |
 | 读拉丁文或对照译本 | [S04 · 神存在的另证](#s04) | 区分 I.11 的三条证明路径 |
+
+## M07　《兼爱中》的“必”能支持上篇哪一步
+
+看[两种反模型](studies/mozi-jianai-battle.md)和[Lean 检验](LeanPhi/Mozi/JianaiBattle.lean)。先核对首段“不惮”的语气，再对照后文并提的攻城和野战。若否定其中一个反例，请指出另一个反例还保留了哪些条件。回查 M06 时分开是否攻国和是否野战。
 
 ## M05、M06　《兼爱上》两个方向的检验
 

@@ -3,11 +3,12 @@
   "name": "墨家",
   "difficulty": 3,
   "potential": 5,
-  "focus": "对照《兼爱上》从乱源到无盗和从相恶到乱的两个方向，再查《非攻上》的确数、《非命上》的全称和《小取》中读者补入的条件。",
+  "focus": "对照《兼爱上》的乱源总括和《兼爱中》的必然判断。分开诸侯不惮出兵、实际攻国和发生野战，再查《非攻上》的确数、《非命上》的全称和《小取》中读者补入的条件。",
   "works": [
     {
       "id": "mozi-xiaoqu",
       "title": "墨子·小取",
+      "chapter": "小取",
       "author": "墨家",
       "edition": "维基文库《墨子》简体转换本，页面版本 2637047",
       "url": "https://zh.wikisource.org/zh-hans/墨子/小取",
@@ -46,6 +47,7 @@
     {
       "id": "mozi-daqu",
       "title": "墨子·大取",
+      "chapter": "大取",
       "author": "墨家",
       "edition": "维基文库《墨子》简体转换本",
       "url": "https://zh.wikisource.org/zh-hans/墨子/大取",
@@ -65,6 +67,7 @@
     {
       "id": "mozi-jing-shang",
       "title": "墨子·经上",
+      "chapter": "经上",
       "author": "墨家",
       "edition": "维基文库《墨子》简体转换本",
       "url": "https://zh.wikisource.org/zh-hans/墨子/經上",
@@ -84,6 +87,7 @@
     {
       "id": "mozi-jing-xia",
       "title": "墨子·经下",
+      "chapter": "经下",
       "author": "墨家",
       "edition": "维基文库《墨子》简体转换本",
       "url": "https://zh.wikisource.org/zh-hans/墨子/經下",
@@ -103,6 +107,7 @@
     {
       "id": "mozi-jingshuo-shang",
       "title": "墨子·经说上",
+      "chapter": "经说上",
       "author": "墨家",
       "edition": "维基文库《墨子》简体转换本",
       "url": "https://zh.wikisource.org/zh-hans/墨子/經說上",
@@ -122,6 +127,7 @@
     {
       "id": "mozi-jingshuo-xia",
       "title": "墨子·经说下",
+      "chapter": "经说下",
       "author": "墨家",
       "edition": "维基文库《墨子》简体转换本",
       "url": "https://zh.wikisource.org/zh-hans/墨子/經說下",
@@ -142,6 +148,7 @@
       "id": "mozi-jianai",
       "case": "M05",
       "title": "墨子·兼爱上",
+      "chapter": "兼爱上",
       "author": "墨家",
       "edition": "维基文库《墨子》简体转换本，页面版本 2200468",
       "url": "https://zh.wikisource.org/zh-hans/墨子/兼愛上",
@@ -183,6 +190,7 @@
       "id": "mozi-jianai-hatred",
       "case": "M06",
       "title": "墨子·兼爱上（交相恶则乱）",
+      "chapter": "兼爱上",
       "author": "墨家",
       "edition": "维基文库《墨子》简体转换本，页面版本 2200468",
       "url": "https://zh.wikisource.org/zh-hans/墨子/兼愛上",
@@ -222,8 +230,80 @@
       }
     },
     {
+      "id": "mozi-jianai-battle",
+      "case": "M07",
+      "title": "墨子·兼爱中（诸侯与野战）",
+      "chapter": "兼爱中",
+      "author": "墨家",
+      "edition": "维基文库《墨子》简体转换本，页面版本 2200469。参校《墨子閒詁》卷四，版本 853988",
+      "url": "https://zh.wikisource.org/zh-hans/墨子/兼愛中",
+      "role": "核心",
+      "location": "第十五篇首段，从诸侯不惮举国进攻到是故句。对读次段相爱不野战及后文攻城野战",
+      "argument": {
+        "premises": [
+          "国与国相攻是天下之害，文中将这种害归因于不相爱。",
+          "诸侯只知爱本国、不爱别国，因而不惮举国进攻别国。"
+        ],
+        "conclusion": "诸侯不相爱，就必定发生野战。"
+      },
+      "question": "即使双方都只顾本国且不惮出兵，能否保证一定攻国，并且至少有一次野战？上篇的乱需要推到哪一步？",
+      "test": "先把野战放宽到任何攻国，检验不惮出兵而未攻。再给足实际进攻，检验只有攻城而无野战。查两种情境分别是否仍合原词。",
+      "terms": [
+        "不惮",
+        "攻国",
+        "野战",
+        "必然性"
+      ],
+      "stage": "formal",
+      "book": "兼爱中",
+      "study": "studies/mozi-jianai-battle.md",
+      "verdict": "不能推出",
+      "summary": "把不惮读为不畏用兵、野战限于野外交战，前文尚不能排除和议不攻、攻城无野战。相爱则无野战可以推出。上篇由攻国推出乱只需走到实际进攻。若两处词义已涵盖后一步，则须改判。",
+      "proofs": {
+        "LeanPhi/Mozi/JianaiBattle.lean": [
+          "readyOfCold",
+          "noFieldOfLove",
+          "claimIffTwoSteps",
+          "upperOfLaunch",
+          "sampleEvidence",
+          "pactCounterexample",
+          "siegeCounterexample",
+          "bothStepsWitness"
+        ]
+      }
+    },
+    {
+      "id": "mozi-jianai-ease",
+      "case": "M08",
+      "title": "墨子·兼爱中（兼爱何难）",
+      "chapter": "兼爱中",
+      "author": "墨家",
+      "edition": "维基文库《墨子》简体转换本，页面版本 2200469。参校《墨子閒詁》卷四，版本 853988",
+      "url": "https://zh.wikisource.org/zh-hans/墨子/兼愛中",
+      "role": "核心",
+      "location": "第十五篇答士君子以兼为难的异议，连读晋文公、楚灵王、越王三例及其后复述",
+      "argument": {
+        "premises": [
+          "君主喜好某些难事时，民众也能做到。文中举恶衣、少食和赴死等例子。",
+          "兼相爱、交相利有别于所举难事。爱人、利人会得到他人相应的回报。"
+        ],
+        "conclusion": "据此反问实行兼爱有何难处，并把未实行归因于在上者未用以为政、士未用以为行。"
+      },
+      "question": "君主提倡时民众能做难事，加上爱人利人会得到回报，能否推出兼爱容易实行？",
+      "test": "先查对方质疑的是做不到，还是很难做到。保留君主提倡和互惠两条理由，分别检验有人做得到、众人都能做、实行不难。",
+      "terms": [
+        "兼爱",
+        "能与难",
+        "互惠",
+        "类比"
+      ],
+      "stage": "source",
+      "book": "兼爱中"
+    },
+    {
       "id": "mozi-feigong",
       "title": "墨子·非攻上",
+      "chapter": "非攻上",
       "author": "墨家",
       "edition": "维基文库《墨子》简体转换本，页面版本 2200471",
       "url": "https://zh.wikisource.org/zh-hans/墨子/非攻上",
@@ -264,6 +344,7 @@
     {
       "id": "mozi-feiming",
       "title": "墨子·非命上",
+      "chapter": "非命上",
       "author": "墨家",
       "edition": "维基文库《墨子》简体转换本",
       "url": "https://zh.wikisource.org/zh-hans/墨子/非命上",
@@ -283,6 +364,7 @@
     {
       "id": "mozi-feiming-order",
       "title": "墨子·非命上（义人与治世）",
+      "chapter": "非命上",
       "author": "墨家",
       "edition": "维基文库《墨子》简体转换本，页面版本 2637038",
       "url": "https://zh.wikisource.org/zh-hans/墨子/非命上",
@@ -322,6 +404,7 @@
     {
       "id": "mozi-xiaoqu-love",
       "title": "墨子·小取（爱人与爱获）",
+      "chapter": "小取",
       "author": "墨家",
       "edition": "维基文库《墨子》简体转换本",
       "url": "https://zh.wikisource.org/zh-hans/墨子/小取",
@@ -352,6 +435,7 @@
     {
       "id": "mozi-xiaoqu-coverage",
       "title": "墨子·小取（第三人）",
+      "chapter": "小取",
       "author": "墨家",
       "edition": "维基文库《墨子》简体转换本",
       "url": "https://zh.wikisource.org/zh-hans/墨子/小取",
