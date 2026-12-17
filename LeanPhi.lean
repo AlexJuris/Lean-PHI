@@ -1,3 +1,9 @@
 import LeanPhi.Mozi.Xiaoqu
 import LeanPhi.Mozi.Coverage
 import LeanPhi.Spinoza.E1P1
+import LeanPhi.Spinoza.E1P02_08
+import LeanPhi.Spinoza.E1Tests
+import LeanPhi.Spinoza.E1P09_16
+import LeanPhi.Spinoza.E1P17_26
+import LeanPhi.Spinoza.E1P27_36
+import LeanPhi.Spinoza.E1Links
