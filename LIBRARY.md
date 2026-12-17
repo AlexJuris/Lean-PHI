@@ -8,7 +8,7 @@
 
 ## 原典推理检验
 
-**可定位的论证缺口** 34 · **机验反例** 39 · **未经证明的隐含前提** 21
+**可定位的论证缺口** 35 · **机验反例** 39 · **未经证明的隐含前提** 21
 
 仅计[逐项登记](research/findings.json)的发现，旧案例尚未全部回查。三项可重叠，作者自己提出的反例也可单列。机验覆盖形式推断，原文归因仍需复核。[统计口径](research/README.md#如何评价研究进度)
 
@@ -86,6 +86,13 @@
 - 机验反例　[pastCounterexample](LeanPhi/Descartes/WakingSigns.lean)
 - 未经证明的隐含前提　在醒睡二分且能穷查记录的范围内，每次清醒的全部可用线索都须能在同一个梦里一起重现。
 - 范围　仅检验“从无一次能确认清醒”的读法。若 §5 开头已经承诺每次都可整组重现，或目标只是获得暂缓同意的理由，反例不适用。待独立复核。
+
+### 墨家《墨子·大取（取大、取小与不得已）》 · 第四十四篇论权后断指存腕的两种归类，与论求后取大非不得已、取小不得已的两句合读
+
+把后文对取大和取小的两项判断，分别用于前文同一次断指存腕的选择。　[原文](<https://zh.wikisource.org/zh-hans/墨子/大取>) · [笔记](studies/mozi-daqu-necessity.md) · [单元](#mozi-daqu-necessity)（待独立复核）
+
+- 论证缺口　取大推出不出于不得已，取小推出出于不得已。若两类都包含保腕，四项不能同真。wristConflict 给出冲突，deletionWitnesses 证明逐项撤去后其余三项均能同真。
+- 范围　只在前后共用分类、同一选择且后两句逐例适用时成立。否定一概受迫或把后文取大限于新得均可避免冲突，需独立校读。四个删项模型不保留全部前提，不计为反例。M10 的两个比较基准可以并存。
 
 ### 墨家《墨子·非攻上》 · 第十七篇第二段，从一人例推到十人、百人
 
@@ -318,11 +325,11 @@
 
 ## 书目与研究阶段
 
-收录 **16 个分区、141 个哲学体系与专题、1343 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
+收录 **16 个分区、141 个哲学体系与专题、1344 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
 
-**待校读** 1292 · **待形式化** 0 · **待独立复核** 51 · **已复核** 0
+**待校读** 1291 · **待形式化** 0 · **待独立复核** 53 · **已复核** 0
 
-**原文、译本或选集** 1200 · **出版或馆藏记录** 74 · **书目检索** 69
+**原文、译本或选集** 1201 · **出版或馆藏记录** 74 · **书目检索** 69
 
 待校读项只列研究目标，版本、译名和篇章需在研读时复核。书目检索和出版记录用于寻书，全文可能需要另行获取。星级仅沿用首批选题表。有 Lean 证据的单元仍需核对解释。[构建记录](https://github.com/rravvenu-bot/Lean-PHI/actions/workflows/lean.yml)
 
@@ -330,7 +337,7 @@
 
 | 分区 | 体系与专题 | 单元 |
 | --- | ---: | ---: |
-| [先秦诸子与经传](#area-china) | 12 | 108 |
+| [先秦诸子与经传](#area-china) | 12 | 109 |
 | [两汉至清代的经学、玄学与理学](#area-dynasties) | 10 | 96 |
 | [近现代中国、朝鲜半岛、日本与东南亚](#area-east-asia) | 9 | 99 |
 | [南亚诸学派与近现代印度](#area-india) | 9 | 65 |
@@ -358,7 +365,7 @@
 | [孔门与早期儒家](library/china.md#confucian) | [《论语》](library/china.md#confucian-learning)、[《礼记》](library/china.md#confucian-great)、[《孝经》](library/china.md#confucian-filial) | 9 | 0 |
 | [孟子与思孟传统](library/china.md#mencius) | [《孟子》](library/china.md#mencius-benefit) | 7 | 0 |
 | [荀子与礼法儒学](library/china.md#xunzi) | [《荀子》](library/china.md#xunzi-learning) | 8 | 0 |
-| [墨家](#mozi) | [《小取》](#mozi-xiaoqu)、[《大取》](#mozi-daqu)、[《墨经》](#mozi-jing-shang)、[《兼爱上》](#mozi-jianai)、[《兼爱中》](#mozi-jianai-battle)、[《兼爱下》](#mozi-jianai-parents)、[《非攻上》](#mozi-feigong)、[《非命上》](#mozi-feiming) | 16 | 10 |
+| [墨家](#mozi) | [《小取》](#mozi-xiaoqu)、[《大取》](#mozi-daqu)、[《墨经》](#mozi-jing-shang)、[《兼爱上》](#mozi-jianai)、[《兼爱中》](#mozi-jianai-battle)、[《兼爱下》](#mozi-jianai-parents)、[《非攻上》](#mozi-feigong)、[《非命上》](#mozi-feiming) | 17 | 12 |
 | [名家](#names) | [《公孙龙子》](#names-white-horse)、[《尹文子》](#names-yinwen)、[《邓析子》](#names-dengxi)、[《庄子》](#names-huishi) | 9 | 1 |
 | [道家](#daoism) | [《道德经》](#daoism-laozi-2)、[《庄子》](#daoism-qiwulun)、[《老子（帛书乙本）》](#daoism-silk-b)、[《列子》](#daoism-liezi)、[《淮南子》](#daoism-huainanzi) | 9 | 0 |
 | [庄子内篇与注释传统](library/china.md#zhuang) | [《庄子》](library/china.md#zhuang-fast)、[《世说新语》](library/china.md#zhuang-comparison) | 5 | 0 |
@@ -972,17 +979,51 @@
 
 <a id="mozi-daqu"></a>
 
-### 《墨子·大取》
+### M10 《墨子·大取》
 
-`mozi-daqu` · 核心 · **待校读**
+`mozi-daqu` · 核心 · **待独立复核**
 
-墨家 · [维基文库《墨子》简体转换本](<https://zh.wikisource.org/zh-hans/墨子/大取>) · 篇首爱人与利人两例之后，断指存腕与遇盗段
+墨家 · [维基文库《墨子》简体转换本，版本 2637046。参校《墨子閒詁》卷十一，版本 1161781](<https://zh.wikisource.org/zh-hans/墨子/大取>) · 篇首爱人与利人两例之后，断指存腕与遇盗段
+
+**待核原文推断（节述）**
+
+- P1　断指保腕在所面临的损害中取了较小的一项。
+- P2　遇盗时以断指保全自身被称为利，遭逢盗贼本身仍被称为害。
+- C　在损害中取小，所取的是利。
 
 **把损害较小的行动称为有利，是相对当下可选的行动，还是相对遇险前的状态？**
 
 遇险前身体完好，遇险后仅能保腕或失腕。把同一选择分别与失腕和未遇险比较。
 
 关键词　权、利害、不得已、比较基准
+
+**可推出**　只比较当事人原有之物，若一种选择所失是另一种所失的真子集，就会多保住东西。与未遇险相比仍少一指。原文分说免身与遇盗，未见它据此断言比事前更好。
+
+[研读笔记](studies/mozi-daqu.md) · [keepMore / swapSplit / lessLostIffMoreKept / belowStart / noNewItem / accounts / baselineWitness](LeanPhi/Mozi/Daqu.lean)
+
+<a id="mozi-daqu-necessity"></a>
+
+### M11 《墨子·大取（取大、取小与不得已）》
+
+`mozi-daqu-necessity` · 核心 · **待独立复核**
+
+墨家 · [维基文库《墨子》简体转换本，版本 2637046。参校《墨子閒詁》卷十一，版本 1161781](<https://zh.wikisource.org/zh-hans/墨子/大取>) · 第四十四篇论权之后的断指存腕例，对读论求之后连说不得已及已有、未有的四句
+
+**待核原文推断（节述）**
+
+- P1　断指存腕被归为利中取大，也被归为害中取小。
+- P2　后文说利中取大并非不得已，害中取小则是不得已。
+- C　合读检验要求给这一次断指存腕作出一致的不得已判定。
+
+**同一次断指存腕能否既取大利又取小害，并同时符合后文关于不得已的两句？**
+
+先按两个无例外的通则检验，再逐句撤去。分别试验非字的范围以及取大是否专指取得新物。
+
+关键词　权、取大、取小、不得已、否定范围
+
+**前提冲突**　若两处取大、取小指同一分类，后两句又逐例适用，断指存腕就同时出于不得已和不出于不得已。四项判断任去其一均可相容。若只否定一概受迫，或后段取大限于新得，冲突不再成立。
+
+[研读笔记](studies/mozi-daqu-necessity.md) · [wristConflict / compatibleIffDisjoint / row / deletionWitnesses / notAlwaysForced / twoComparisons](LeanPhi/Mozi/DaquNecessity.lean)
 
 <a id="mozi-jing-shang"></a>
 
