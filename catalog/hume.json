@@ -1,0 +1,153 @@
+{
+  "id": "hume",
+  "name": "休谟",
+  "difficulty": 4,
+  "potential": 5,
+  "focus": "辨别经验规律、心理联想和论证根据，追问从事实过渡到预期或规范时还缺什么条件。",
+  "works": [
+    {
+      "id": "hume-impressions",
+      "title": "人性论·第一卷·观念的起源",
+      "author": "休谟",
+      "edition": "Hume Texts Online 英文，按网站段落编号",
+      "url": "https://davidhume.org/texts/t/1/1/1",
+      "role": "核心",
+      "location": "T 1.1.1.9–11，缺失的蓝色色调",
+      "question": "每一个简单观念都必须有完全对应的在先印象吗？允许在邻近色调之间补出缺项会改变什么？",
+      "test": "一人看过蓝色色阶中除某一格外的全部色调，并能想象那一格。分别检查逐一对应规则和允许内插的规则。",
+      "terms": [
+        "印象",
+        "简单观念",
+        "摹写原则",
+        "例外"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hume-causation",
+      "title": "人性论·第一卷·必然联系",
+      "author": "休谟",
+      "edition": "Hume Texts Online 英文，按网站段落编号",
+      "url": "https://davidhume.org/texts/t/1/3/14",
+      "role": "核心",
+      "location": "T 1.3.14.28–31，因果关系的两种定义",
+      "question": "同类事件的恒常结合和观察者由此及彼的联想，在哪些条件下会给出不同的因果判断？",
+      "test": "令每次甲都紧接着发生乙，固定先后与邻接。熟悉这一规律的人看见甲就想到乙，初见者没有这种联想。",
+      "terms": [
+        "因果",
+        "恒常结合",
+        "必然联系",
+        "联想"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hume-identity",
+      "title": "人性论·第一卷·人格同一性",
+      "author": "休谟",
+      "edition": "Hume Texts Online 英文，按网站段落编号",
+      "url": "https://davidhume.org/texts/t/1/4/6",
+      "role": "核心",
+      "location": "T 1.4.6.18–21，记忆、相似与因果联系",
+      "question": "记忆是人格同一性的必要条件，还是发现知觉间因果联系的一种途径？",
+      "test": "某人记得童年和昨天，忘记中间的一日。保留从童年经该日至昨天的因果链，检验同一性是否涵盖被遗忘的那一日。",
+      "terms": [
+        "人格同一性",
+        "知觉",
+        "记忆",
+        "因果链"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hume-motivation",
+      "title": "人性论·第二卷·意志的动机",
+      "author": "休谟",
+      "edition": "Hume Texts Online 英文，按网站段落编号",
+      "url": "https://davidhume.org/texts/t/2/3/3",
+      "role": "核心",
+      "location": "T 2.3.3.2–4，推理如何影响意志",
+      "question": "知道某手段能达到目标，单凭这种知识是否足以产生行动动机？",
+      "test": "两人都知道按下按钮能点亮灯。甲想读书，乙对亮暗和按键均无偏好。比较知识相同而欲求不同的两人。",
+      "terms": [
+        "理性",
+        "激情",
+        "动机",
+        "手段"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hume-ought",
+      "title": "人性论·第三卷·道德区分",
+      "author": "休谟",
+      "edition": "Hume Texts Online 英文，按网站段落编号",
+      "url": "https://davidhume.org/texts/t/3/1/1",
+      "role": "核心",
+      "location": "T 3.1.1.26–27，从事实陈述到应当的过渡",
+      "question": "“甲说过明天会还书”能否推出“甲明天应当还书”？需要怎样的规范前提？",
+      "test": "固定甲说过的话及其语境，对还书是否为义务给出相反赋值，再分别增加“此话构成承诺”和“承诺应履行”。",
+      "terms": [
+        "事实",
+        "应当",
+        "规范前提",
+        "承诺"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hume-induction",
+      "title": "人类理解研究",
+      "author": "休谟",
+      "edition": "Hume Texts Online 英文，按网站段落编号",
+      "url": "https://davidhume.org/texts/e/4",
+      "role": "延伸",
+      "location": "E 4.18–20，第四节第二部分对经验推理的考察",
+      "question": "有限次一致的经验能否演绎地确定下一次结果？若用以往的成功为这种预期辩护，又用了什么前提？",
+      "test": "两条记录在前百次试验中完全相同，第一百零一次结果不同。逐一标出排除其中一条记录所需的假设。",
+      "terms": [
+        "归纳",
+        "经验",
+        "齐一性",
+        "循环论证"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hume-justice",
+      "title": "道德原则研究",
+      "author": "休谟",
+      "edition": "Hume Texts Online 英文，按网站段落编号",
+      "url": "https://davidhume.org/texts/m/3",
+      "role": "延伸",
+      "location": "M 3.1–5，第三节第一部分的丰裕假设",
+      "question": "对一种资源划分私有份额的必要性，是否随资源的稀缺程度而变化？",
+      "test": "在一个村庄水源无限且随取随有，在另一个村庄取水会减少他人的份额。保持居民偏好一致，比较分配规则的用途。",
+      "terms": [
+        "正义",
+        "效用",
+        "财产",
+        "稀缺"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hume-dialogues",
+      "title": "自然宗教对话录",
+      "author": "休谟",
+      "edition": "Hume Texts Online 英文，按网站段落编号",
+      "url": "https://davidhume.org/texts/d/2",
+      "role": "延伸",
+      "location": "D 2.5、2.17–18，克里安西斯的机器类比与斐洛的回应",
+      "question": "两个结果在部分结构上相似，是否足以推出它们的成因也相似？",
+      "test": "让一个人工装置与一个自发形成的系统具有相同排列，分别把“有序排列”和“形成过程相似”作为类比依据。",
+      "terms": [
+        "类比",
+        "设计",
+        "经验",
+        "推理强度"
+      ],
+      "stage": "source"
+    }
+  ]
+}

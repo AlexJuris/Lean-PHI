@@ -1,5 +1,16 @@
 # 选一道题
 
+[全部体系与选读单元](LIBRARY.md) · [AI 任务队列与登记](research/README.md) · [按主题对读](LIBRARY.md#routes)
+
+运行 `python scripts/phi.py next --stage source` 可取一条带版本、定位与检验情境的新题。想复核已有结果，可用 `python scripts/phi.py next --stage formal`。下面的链接包含本地成果，GitHub 上讨论的开闭状态单独维护。
+
+| 编号 | 本地研究 | 可以继续检验 |
+| --- | --- | --- |
+| [M01](studies/mozi-m01.md) | 已有两匹马的文本分析 | 给出空论域和二马模型，比较否定的范围 |
+| [S01](studies/spinoza-s01.md) | 已有 H1′ 和区分模型 | 再限于 y 为实体，能否继续放宽条件？ |
+| [N01](studies/names-white-horse.md) | 《白马论》与《小取》共用两匹马 | 只允许成群牵马，能否判定外延相同？ |
+| [A01](studies/aristotle-categories.md) | 《范畴篇》中的两种主体关系 | 是否有文本理由排除两个关系共用一个主体？ |
+
 每项只处理一处原文或一个推理步骤。下面给出首批任务的完整问题，点击编号查看当前进度。开始前请看[开放任务](https://github.com/rravvenu-bot/Lean-PHI/issues?q=is%3Aissue%20is%3Aopen)和[在审的改动](https://github.com/rravvenu-bot/Lean-PHI/pulls)，避免重复。已关闭的题可以提出新的读法。
 
 | 我想做什么 | 从这里开始 | 交付什么 |

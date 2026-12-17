@@ -1,0 +1,163 @@
+{
+  "id": "hegel",
+  "name": "黑格尔",
+  "difficulty": 5,
+  "potential": 5,
+  "focus": "从有、无、变易的过渡入手，把不可区分、严格同一、互相依赖和过程中的转化分开检验。",
+  "works": [
+    {
+      "id": "hegel-logic-being",
+      "title": "逻辑学·存在论",
+      "author": "黑格尔",
+      "edition": "Marxists Internet Archive，A. V. Miller 英译本（1969），按网页段号",
+      "url": "https://www.marxists.org/reference/archive/hegel/works/hl/hlbeing.htm",
+      "role": "核心",
+      "location": "质，第一章 A–C，§§132–134，纯有、纯无与变易",
+      "question": "若纯有和纯无在规定性上不可区分，是否已经得到双向过渡，还是需要另给过渡规则？",
+      "test": "设两个状态在所有选定谓词上都相同，先不允许转移，再加入双向转移，比较模型能表达的变化。",
+      "terms": [
+        "纯有",
+        "纯无",
+        "变易"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hegel-logic-essence",
+      "title": "逻辑学·本质论",
+      "author": "黑格尔",
+      "edition": "Marxists Internet Archive，A. V. Miller 英译本（1969），按网页段号",
+      "url": "https://www.marxists.org/reference/archive/hegel/works/hl/hlessenc.htm",
+      "role": "核心",
+      "location": "反思规定，第二章，差异律附注，§§902–907",
+      "question": "对象在数目上有两个，是否足以推出至少一项性质不同？",
+      "test": "给两片树叶不同编号，但在限定的颜色、形状和纹理表中记录完全相同的值，分别允许和排除编号作为性质。",
+      "terms": [
+        "差异律",
+        "数的差别",
+        "规定的差别"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hegel-logic-concept",
+      "title": "逻辑学·概念论",
+      "author": "黑格尔",
+      "edition": "Marxists Internet Archive，A. V. Miller 英译本（1969），按网页段号",
+      "url": "https://www.marxists.org/reference/archive/hegel/works/hl/hlsubjec.htm",
+      "role": "核心",
+      "location": "主观性，第一章 A，普遍概念，§§1328–1333",
+      "question": "从实例中抽去差别得到的共同属性，能否承担概念对其特殊规定的说明作用？",
+      "test": "样本全是红色三角形，分别用颜色和边的构成概括样本，检验哪一种能说明等边与不等边之分。",
+      "terms": [
+        "普遍性",
+        "特殊性",
+        "抽象"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hegel-encyclopedia",
+      "title": "哲学全书·小逻辑",
+      "author": "黑格尔",
+      "edition": "Marxists Internet Archive，《小逻辑》英译网页本",
+      "url": "https://www.marxists.org/reference/archive/hegel/works/sl/sl_vi.htm",
+      "role": "对读",
+      "location": "第六节，§§79–81，逻辑的三个方面",
+      "question": "把三个方面看作互斥的篇章分类，和看作同一逻辑内容的环节，是否允许同一概念获得多个标记？",
+      "test": "令一个概念同时有固定规定及其内在否定，尝试按两种规则记录，检查何处被迫删掉一项。",
+      "terms": [
+        "知性",
+        "辩证",
+        "思辨"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hegel-phenomenology",
+      "title": "精神现象学",
+      "author": "黑格尔",
+      "edition": "Marxists Internet Archive，The Phenomenology of Mind 英译网页本",
+      "url": "https://www.marxists.org/reference/archive/hegel/works/ph/phba.htm",
+      "role": "延伸",
+      "location": "自我意识，主人与奴隶，网页段号 178–185、191–192",
+      "question": "一方获得他人的承认，是否已经具备相互承认所要求的关系？",
+      "test": "令乙承认甲为独立主体，甲只把乙当作依附者，再补入反向承认，比较两种标准。",
+      "terms": [
+        "自我意识",
+        "承认",
+        "主奴关系"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hegel-right",
+      "title": "法哲学原理",
+      "author": "黑格尔",
+      "edition": "Marxists Internet Archive，T. M. Knox 英译，契约章",
+      "url": "https://www.marxists.org/reference/archive/hegel/works/pr/prcontra.htm",
+      "role": "延伸",
+      "location": "抽象法，契约，§§78–79 及附注",
+      "question": "契约义务在共同意志已明确表达时发生，还是要等对方开始履行才发生？",
+      "test": "设双方已明确合意，交付均定于次日且尚无人履行，判断此刻是否已受约束。",
+      "terms": [
+        "契约",
+        "共同意志",
+        "履行"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hegel-abstraction",
+      "title": "谁在抽象地思维？",
+      "author": "黑格尔",
+      "edition": "Marxists Internet Archive，Walter Kaufmann 编译本（1966）",
+      "url": "https://www.marxists.org/reference/archive/hegel/works/se/abstract.htm",
+      "role": "延伸",
+      "location": "正文首例，死刑犯与围观人群，继读卖蛋者的例子",
+      "question": "用单一性质描述一个人，和以该性质排除其余一切规定，是否同样构成文中批评的抽象？",
+      "test": "甲乙都称某人为凶手，甲还承认他有绘画才能，乙据此罪名否认他有任何才能。",
+      "terms": [
+        "抽象",
+        "单一规定",
+        "具体性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hegel-history-philosophy",
+      "title": "哲学史讲演录",
+      "author": "黑格尔",
+      "edition": "Marxists Internet Archive，哲学史导论英译网页本",
+      "url": "https://www.marxists.org/reference/archive/hegel/works/hp/hpintroduction.htm",
+      "role": "延伸",
+      "location": "导论，I.2.a–b，理念的发展，种子的例子",
+      "question": "说树已自在地包含于种子中，能否据此断言枝叶已经现实展开？",
+      "test": "同一粒种子有发育潜能，却处在无法发芽的环境中，分别判断其潜能与当前形态。",
+      "terms": [
+        "自在",
+        "发展",
+        "潜能"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hegel-aesthetics",
+      "title": "美学讲演录",
+      "author": "黑格尔",
+      "edition": "Marxists Internet Archive，艺术形式导言英译网页本",
+      "url": "https://www.marxists.org/reference/archive/hegel/works/ae/intro.htm",
+      "role": "延伸",
+      "location": "各门艺术形式中理想的发展，导言第 1–3 点和小结",
+      "question": "象征型与浪漫型都可能出现形式和内容不相称，单凭不相称能否区分两者？",
+      "test": "一件作品因理念尚不确定而找不到表达，另一件因精神内容超出感性呈现而无法尽述，比较只记录结果与兼记原因的分类。",
+      "terms": [
+        "理念",
+        "感性形式",
+        "象征型",
+        "浪漫型"
+      ],
+      "stage": "source"
+    }
+  ]
+}

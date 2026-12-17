@@ -2,6 +2,10 @@
 
 [中文](README.md) · [Open problems](https://github.com/rravvenu-bot/Lean-PHI/issues) · [Research plan](ROADMAP.md) · [Builds](https://github.com/rravvenu-bot/Lean-PHI/actions/workflows/lean.yml)
 
+Browse [100 research questions in 11 traditions](LIBRARY.md), [seven comparative readings](LIBRARY.md#routes), and the [local AI workflow](research/README.md). Open `site/index.html` in a local checkout to filter the catalogue. Run `python scripts/phi.py next --json` for an agent brief. The catalogue counts questions, so several entries may address one book. Drafts, formal evidence and independent review have separate statuses.
+
+New studies include [two requests for horses](studies/names-white-horse.md), [Aristotle on subjects](studies/aristotle-categories.md), and [a weaker rule for Ethics I.1](studies/spinoza-s01.md).
+
 If I love Huo but do not love Zang, do I “love people”? One passage in the *Mozi* presents loving Huo as an example. Another appears to require loving everyone. Which step lets us transfer a claim between these passages?
 
 We trace a small argument back to a primary text, encode competing readings in Lean 4, and look for proofs and countermodels. A proof establishes a consequence of stated assumptions. Deciding whether those assumptions capture the text takes further work.

@@ -2,6 +2,12 @@
 
 收到参与请求后，请在一次对话中交付一项具体贡献。用参与者的语言说明结果。可以只做文本分析。
 
+## 从原典目录继续
+
+涉及选读单元、批量研究或跨体系比较时，先读 [研究指南](research/README.md)。可运行 `python scripts/phi.py next --json` 取得当前任务书，或加 `--id`、`--group`、`--stage` 限定范围。对照 [LIBRARY.md](LIBRARY.md) 区分已登记成果与待办问题，保留旧读法。已有证明的单元先做独立复查或提出新的检验。
+
+书目数据在 `catalog/`，对读路线在 `research/routes.json`。用 `advance` 逐阶段登记有据可查的成果。重新生成视图用 `python scripts/phi.py build`，检查用 `python scripts/phi.py check` 和 `python -m unittest discover -s tests -v`。有 Lean 变更再跑 `python scripts/phi.py verify`。不要把 AI 候选稿直接计为机验或独立复核。
+
 ## 1. 选一个可以完成的问题
 
 1. 用户指定了题目就沿用。否则先读 [TASKS.md](TASKS.md)，查看[当前开放任务](https://github.com/rravvenu-bot/Lean-PHI/issues)和[进行中的 PR](https://github.com/rravvenu-bot/Lean-PHI/pulls)。从没有人正在做的题中选一项。无需等用户选题。

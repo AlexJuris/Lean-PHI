@@ -1,0 +1,180 @@
+{
+  "id": "names",
+  "name": "名家",
+  "difficulty": 2,
+  "potential": 4,
+  "focus": "先区分物、名称、性质和请求的满足条件，再用同一组对象检查换名、计数和类推。",
+  "works": [
+    {
+      "id": "names-white-horse",
+      "title": "公孙龙子·白马论",
+      "author": "旧题公孙龙",
+      "edition": "维基文库繁体录文，正文与夹注分读",
+      "url": "https://zh.wikisource.org/wiki/公孫龍子/2",
+      "role": "核心",
+      "location": "第二篇，“有白马”与求马、求白马的问答，对读《墨子·小取》乘白马例",
+      "question": "乘白马能推出乘马，是否意味着求马与求白马在每种供给下都能互换？",
+      "test": "骑手骑过白马。先让白、黄二马都能牵来，再只让黄马到场，逐次检查两项请求能否满足。",
+      "terms": [
+        "白马非马",
+        "类包含",
+        "外延",
+        "可致"
+      ],
+      "stage": "formal",
+      "case": "N01",
+      "study": "studies/names-white-horse.md",
+      "proofs": {
+        "LeanPhi/Names/WhiteHorse.lean": [
+          "allStocksIff",
+          "compatible",
+          "twoHorses"
+        ]
+      },
+      "summary": "骑白马可以推出骑马。仅黄马在场时，两种请求的答复不同。允许逐匹检验时，所有范围下的答复相同等价于合格对象相同。"
+    },
+    {
+      "id": "names-jifu",
+      "title": "公孙龙子·迹府",
+      "author": "旧题公孙龙",
+      "edition": "维基文库繁体录文，正文与夹注分读",
+      "url": "https://zh.wikisource.org/wiki/公孫龍子/1",
+      "role": "核心",
+      "location": "第一篇，孔穿求学的第一段问答，楚王遗弓与仲尼评语",
+      "question": "去掉“楚”的限制后，改变的是对得弓者的要求，还是原命题的真假也一定改变？",
+      "test": "分别让楚人和他国人拾得同一张失弓，逐案比较“楚人得弓”与“人得弓”能否同真。",
+      "terms": [
+        "楚人",
+        "遗弓",
+        "限定",
+        "类推"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "names-zhiwu",
+      "title": "公孙龙子·指物论",
+      "author": "旧题公孙龙",
+      "edition": "维基文库繁体录文，正文与夹注分读",
+      "url": "https://zh.wikisource.org/wiki/公孫龍子/3",
+      "role": "核心",
+      "location": "第三篇首两段，物、指与谓物的关系",
+      "question": "把“物莫非指”读成每件物都可被指称，能否推出每件物自身就是一个指称行为？",
+      "test": "给两件器物各配一次指称，让器物与行为分属两个互不相交的集合，逐项核对两种读法。",
+      "terms": [
+        "指",
+        "物",
+        "指称",
+        "类型"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "names-tongbian",
+      "title": "公孙龙子·通变论",
+      "author": "旧题公孙龙",
+      "edition": "维基文库繁体录文，正文与夹注分读",
+      "url": "https://zh.wikisource.org/wiki/公孫龍子/4",
+      "role": "核心",
+      "location": "第四篇，牛羊有毛与鸡有羽之后，谓足与数足段",
+      "question": "给鸡的足命名一次，能否在数两只脚时再加一？",
+      "test": "一只鸡有左右两足和一个共用的类名。分别只数肢体、合数肢体与类名，再给类名添一个别称。",
+      "terms": [
+        "鸡足",
+        "名",
+        "数",
+        "计数单位"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "names-jianbai",
+      "title": "公孙龙子·坚白论",
+      "author": "旧题公孙龙",
+      "edition": "维基文库繁体录文，正文与夹注分读",
+      "url": "https://zh.wikisource.org/wiki/公孫龍子/5",
+      "role": "核心",
+      "location": "第五篇，目与手各有所任及坚白是否相离的问答",
+      "question": "视觉与触觉取得的信息不同，能否推出坚与白不能同属一石？",
+      "test": "设同一块石头既坚且白，隔窗只能见色，蒙眼只能摸到硬度。检查感官分工和属性共存能否同时成立。",
+      "terms": [
+        "坚白",
+        "离",
+        "感知",
+        "属性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "names-mingshi",
+      "title": "公孙龙子·名实论",
+      "author": "旧题公孙龙",
+      "edition": "维基文库繁体录文，正文与夹注分读",
+      "url": "https://zh.wikisource.org/wiki/公孫龍子/6",
+      "role": "核心",
+      "location": "第六篇，正名之后关于彼此、称谓与应答的一段",
+      "question": "被叫到的人应声，是否足以判定名称用得恰当？",
+      "test": "两人同名，叫甲时乙误以为叫自己而应声。分别按有人应声与指定对象应声判定这次称谓是否成功。",
+      "terms": [
+        "名实",
+        "彼此",
+        "正名",
+        "应答"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "names-yinwen",
+      "title": "尹文子·大道上",
+      "author": "旧题尹文",
+      "edition": "维基文库繁体录文",
+      "url": "https://zh.wikisource.org/wiki/尹文子/大道上",
+      "role": "延伸",
+      "location": "篇首论名与形，接读道、法、术、权、势之后的形名段",
+      "question": "从有形者必有名，能否反推每个名字都有相应的形体？",
+      "test": "给在场的每件器物命名，再保留一个尚未制成的器物名称。检查形到名与名到形两个方向。",
+      "terms": [
+        "形",
+        "名",
+        "空名",
+        "逆推"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "names-dengxi",
+      "title": "邓析子·无厚篇",
+      "author": "旧题邓析",
+      "edition": "维基文库繁体录文，按传世文本选读",
+      "url": "https://zh.wikisource.org/wiki/鄧析子/1",
+      "role": "延伸",
+      "location": "第一篇开篇，以善人寿夭论天与人",
+      "question": "有一位善人未能长寿，可以否定善人必寿，是否也足以否定善人更常长寿？",
+      "test": "虚设善者十人中九人长寿，其余十人中三人长寿。比较全称断言与两组比例的大小。",
+      "terms": [
+        "无厚",
+        "必然",
+        "反例",
+        "频率"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "names-huishi",
+      "title": "庄子·天下",
+      "author": "《庄子》编者转述惠施",
+      "edition": "维基文库简体转换本，属他书记述",
+      "url": "https://zh.wikisource.org/zh-hans/莊子/天下",
+      "role": "对读",
+      "location": "第三十三篇末，惠施历物诸说中的大同异与小同异，止于辩者列举之前",
+      "question": "说万物皆同又皆异，判断同异时能否换用比较标准？",
+      "test": "设两个不同的红球，同色而位置不同。比较同一标准下既同又异与按颜色、位置分开判断的结果。",
+      "terms": [
+        "惠施",
+        "同异",
+        "比较标准"
+      ],
+      "stage": "source"
+    }
+  ]
+}

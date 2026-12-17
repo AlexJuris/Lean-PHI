@@ -1,0 +1,243 @@
+{
+  "id": "mozi",
+  "name": "墨家",
+  "difficulty": 3,
+  "potential": 5,
+  "focus": "把《墨经》的名、类、故与《小取》《大取》的实例相互对照，逐步检查类推、否定和权衡的条件。",
+  "works": [
+    {
+      "id": "mozi-xiaoqu",
+      "title": "墨子·小取",
+      "author": "墨家",
+      "edition": "维基文库《墨子》简体转换本",
+      "url": "https://zh.wikisource.org/zh-hans/墨子/小取",
+      "role": "核心",
+      "location": "“一周而一不周”段，连读爱人与乘马两组正反例",
+      "question": "“不乘马”要每匹马都没骑，还是只要有一匹没骑？",
+      "test": "同一骑手在约定时段只骑了甲马，没骑乙马。分别检验两种否定能否与“乘马”同时成立。",
+      "terms": [
+        "周",
+        "否定",
+        "量词",
+        "乘马"
+      ],
+      "stage": "text",
+      "case": "M01",
+      "study": "studies/mozi-m01.md",
+      "issue": 1,
+      "summary": "只骑甲马时，存在一匹没骑的马，却不能说一匹马也没骑。段中“周”支持后一种否定范围。",
+      "book": "小取"
+    },
+    {
+      "id": "mozi-daqu",
+      "title": "墨子·大取",
+      "author": "墨家",
+      "edition": "维基文库《墨子》简体转换本",
+      "url": "https://zh.wikisource.org/zh-hans/墨子/大取",
+      "role": "核心",
+      "location": "篇首爱人与利人两例之后，断指存腕与遇盗段",
+      "question": "把损害较小的行动称为有利，是相对当下可选的行动，还是相对遇险前的状态？",
+      "test": "遇险前身体完好，遇险后仅能保腕或失腕。把同一选择分别与失腕和未遇险比较。",
+      "terms": [
+        "权",
+        "利害",
+        "不得已",
+        "比较基准"
+      ],
+      "stage": "source",
+      "book": "大取"
+    },
+    {
+      "id": "mozi-jing-shang",
+      "title": "墨子·经上",
+      "author": "墨家",
+      "edition": "维基文库《墨子》简体转换本",
+      "url": "https://zh.wikisource.org/zh-hans/墨子/經上",
+      "role": "核心",
+      "location": "《墨经》“尽”条，前后接宇、穷、始等条",
+      "question": "把“尽”解释为没有反例，是否足以推出至少有一例成立？",
+      "test": "先令圈内没有马，再放入一匹白马。每次分别检验圈内没有非白马与圈内有白马。",
+      "terms": [
+        "尽",
+        "莫不然",
+        "空类",
+        "存在"
+      ],
+      "stage": "source",
+      "book": "墨经"
+    },
+    {
+      "id": "mozi-jing-xia",
+      "title": "墨子·经下",
+      "author": "墨家",
+      "edition": "维基文库《墨子》简体转换本",
+      "url": "https://zh.wikisource.org/zh-hans/墨子/經下",
+      "role": "核心",
+      "location": "《墨经》论事物所以然、所以知与使人知的一条，接读“疑”条",
+      "question": "知道某事的依据是否必须与造成这件事的原因相同？",
+      "test": "石击窗而窗破，甲只见碎片，乙只听甲转告。依次列出物因、甲的见闻与乙的消息来源。",
+      "terms": [
+        "所以然",
+        "知",
+        "证据",
+        "因果"
+      ],
+      "stage": "source",
+      "book": "墨经"
+    },
+    {
+      "id": "mozi-jingshuo-shang",
+      "title": "墨子·经说上",
+      "author": "墨家",
+      "edition": "维基文库《墨子》简体转换本",
+      "url": "https://zh.wikisource.org/zh-hans/墨子/經說上",
+      "role": "核心",
+      "location": "《墨经》篇首释“故”条，对读《经上》首条",
+      "question": "“小故”是否必须有一个具备该条件而结果未成的例子，还是只需结果离不开它？",
+      "test": "列出灯亮必通电且通电必亮的两种开关状态，再加入已通电却灯丝断开的状态，分别判断通电能否算小故。",
+      "terms": [
+        "小故",
+        "大故",
+        "必要条件",
+        "充分条件"
+      ],
+      "stage": "source",
+      "book": "墨经"
+    },
+    {
+      "id": "mozi-jingshuo-xia",
+      "title": "墨子·经说下",
+      "author": "墨家",
+      "edition": "维基文库《墨子》简体转换本",
+      "url": "https://zh.wikisource.org/zh-hans/墨子/經說下",
+      "role": "核心",
+      "location": "《墨经》“俱”条，牛马与五指的计数例",
+      "question": "把牛马合数为一，计数单位是个体还是一组对象？",
+      "test": "将一牛一马编为一队，分别计算牲畜数和队数，再将两者拆为两队，观察哪一项改变。",
+      "terms": [
+        "俱一",
+        "牛马",
+        "整体",
+        "计数"
+      ],
+      "stage": "source",
+      "book": "墨经"
+    },
+    {
+      "id": "mozi-jianai",
+      "title": "墨子·兼爱上",
+      "author": "墨家",
+      "edition": "维基文库《墨子》简体转换本",
+      "url": "https://zh.wikisource.org/zh-hans/墨子/兼愛上",
+      "role": "延伸",
+      "location": "第十四篇，盗贼与诸侯相攻两例后的兼相爱设问",
+      "question": "关怀每个人是否已经足以排除亏人自利，还需规定各人的利益如何比较吗？",
+      "test": "甲对自己和邻人都给正权重，却把自己看得更重。让一项行动使甲得一、邻人失二，比较等权与四比一加权时的判断。",
+      "terms": [
+        "兼相爱",
+        "亏人自利",
+        "普遍性",
+        "权重"
+      ],
+      "stage": "source",
+      "book": "兼爱上"
+    },
+    {
+      "id": "mozi-feigong",
+      "title": "墨子·非攻上",
+      "author": "墨家",
+      "edition": "维基文库《墨子》简体转换本",
+      "url": "https://zh.wikisource.org/zh-hans/墨子/非攻上",
+      "role": "延伸",
+      "location": "第十七篇，从窃桃李到攻国的例组与下一段杀一人、十人之比",
+      "question": "损害越多、罪越重的排序，是否还要求罪责按受害人数成比例增加？",
+      "test": "取人数为一、十、百的三个情境，分别按人数与人数平方赋值，检查哪条规则能排除第二种赋值。",
+      "terms": [
+        "攻国",
+        "亏人",
+        "类推",
+        "单调性"
+      ],
+      "stage": "source",
+      "book": "非攻上"
+    },
+    {
+      "id": "mozi-feiming",
+      "title": "墨子·非命上",
+      "author": "墨家",
+      "edition": "维基文库《墨子》简体转换本",
+      "url": "https://zh.wikisource.org/zh-hans/墨子/非命上",
+      "role": "延伸",
+      "location": "篇首批评执有命者之后，立仪与三表段",
+      "question": "本、原、用三项必须共同满足，还是分别提供可相互权衡的理由？",
+      "test": "某项主张有古例和见闻支持，施行却伤民。令三项分别为真、真、假，比较全部通过与多数通过两条候选规则。",
+      "terms": [
+        "三表",
+        "本",
+        "原",
+        "用"
+      ],
+      "stage": "source",
+      "book": "非命上"
+    },
+    {
+      "id": "mozi-xiaoqu-love",
+      "title": "墨子·小取（爱人与爱获）",
+      "author": "墨家",
+      "edition": "维基文库《墨子》简体转换本",
+      "url": "https://zh.wikisource.org/zh-hans/墨子/小取",
+      "role": "核心",
+      "location": "“是而然”段的获、臧两例与“一周而一不周”段的“爱人”",
+      "question": "把爱获与周爱两处的“爱人”作同一判断，是否必然产生冲突？",
+      "test": "先让获、臧都被爱，再只爱获。逐项撤去前提，检查在哪一种情境下才会推出矛盾。",
+      "terms": [
+        "周爱",
+        "同义",
+        "必要条件",
+        "删去前提"
+      ],
+      "stage": "formal",
+      "case": "XQ",
+      "study": "studies/mozi-xiaoqu.md",
+      "proofs": {
+        "LeanPhi/Mozi/Xiaoqu.lean": [
+          "conflict",
+          "sameReadingAll",
+          "splitReadingWitness"
+        ]
+      },
+      "summary": "同义读法允许两人都被爱。再加入爱获而不爱臧的情境才产生冲突，分开存在与全称读法即可容纳该情境。",
+      "book": "小取"
+    },
+    {
+      "id": "mozi-xiaoqu-coverage",
+      "title": "墨子·小取（第三人）",
+      "author": "墨家",
+      "edition": "维基文库《墨子》简体转换本",
+      "url": "https://zh.wikisource.org/zh-hans/墨子/小取",
+      "role": "核心",
+      "location": "“是而然”段的获、臧两例，回查“周爱人”",
+      "question": "若有人被爱就能推出人人被爱，推导是否依赖获和臧穷尽论域？",
+      "test": "先让每个人都是获或臧。再加入第三个人，只爱第三人，保持原来的两条个例、周爱条件和同义假设。",
+      "terms": [
+        "覆盖",
+        "存在量词",
+        "全称量词",
+        "反模型"
+      ],
+      "stage": "formal",
+      "case": "M02",
+      "study": "studies/mozi-xiaoqu.md",
+      "proofs": {
+        "LeanPhi/Mozi/Coverage.lean": [
+          "universalOfCoverage",
+          "coveredPairWitness",
+          "thirdPersonCounterexample"
+        ]
+      },
+      "issue": 2,
+      "summary": "获和臧覆盖论域时可推出全称结论。只爱第三人则保留原条件，却不能推出人人被爱。",
+      "book": "小取"
+    }
+  ]
+}

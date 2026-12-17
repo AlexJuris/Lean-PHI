@@ -1,0 +1,37 @@
+[
+  {
+    "name": "一个例子够不够？",
+    "units": ["mozi-jing-shang", "aristotle-prior", "mozi-xiaoqu-coverage", "marx-feuerbach"],
+    "test": "先让某类没有实例，再加入一人，最后加入第三人。分别记录全称命题、存在命题与共同见证。跨篇只对齐量词结构。"
+  },
+  {
+    "name": "两个名称何时能互换？",
+    "units": ["names-white-horse", "mozi-xiaoqu", "madhyamaka-hundred", "hegel-logic-essence"],
+    "test": "先给定一组对象和可观察性质，再允许逐个对象测试。区分一次答案相同、外延相同与数目同一。"
+  },
+  {
+    "name": "能分开想，就能分开存在吗？",
+    "units": ["spinoza-ethics", "descartes-meditations-6", "madhyamaka-fire", "names-jianbai"],
+    "test": "让两项性质可被分别把握，却总是共同实例化。每篇分别说明从认识关系过渡到存在关系还需哪条规则。"
+  },
+  {
+    "name": "因、理由与预测",
+    "units": ["mozi-jing-xia", "aristotle-posterior", "hume-causation", "madhyamaka-conditions"],
+    "test": "固定两件事的同现记录，再改变解释方向或观察者的推断。比较可观察证据、致因与说明，暂不把各篇的“因”视为同义。"
+  },
+  {
+    "name": "承诺如何约束行动？",
+    "units": ["hume-ought", "kant-groundwork", "hegel-right", "mozi-jianai"],
+    "test": "同一次还书承诺，分别改变听者是否信任、双方是否同意与违约后果。逐篇写清哪些事实足以产生怎样的义务。"
+  },
+  {
+    "name": "总量不变，结论会变吗？",
+    "units": ["daoism-qiwulun", "marx-capital-ii", "marx-gotha", "mozi-daqu"],
+    "test": "总量固定，依次改变分配时点、部类比例、家庭人数与备选行动。分别检查偏好、实物可行性、份额和比较基准。"
+  },
+  {
+    "name": "“有”和“无”可以怎样比较？",
+    "units": ["daoism-laozi-11", "madhyamaka-truths", "hegel-logic-being"],
+    "test": "对一只空器分别询问是否留有空间、是否依条件成立、是否已经有具体规定。先判断例子能否用于该篇，再决定哪些谓词可以对齐。"
+  }
+]

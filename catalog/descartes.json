@@ -1,0 +1,170 @@
+{
+  "id": "descartes",
+  "name": "笛卡尔",
+  "difficulty": 3,
+  "potential": 5,
+  "focus": "从六则沉思追踪怀疑的范围，检验何时可以由思维中的区分推出实在的区分。",
+  "works": [
+    {
+      "id": "descartes-meditations-1",
+      "title": "第一哲学沉思集·第一沉思",
+      "author": "笛卡尔",
+      "edition": "维基文库拉丁文，Adam 与 Tannery 本",
+      "url": "https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_I",
+      "role": "核心",
+      "location": "第 2–8 段，感觉、梦境与算术",
+      "question": "单凭梦境与清醒经验难以区分，已经能动摇所有判断，还是仅能动摇其中一些判断？",
+      "test": "暂不引入更强的欺骗者假设。设两种情境的炉边体验相同，一人真坐炉边，另一人在梦中，两者都算出二加三等于五。",
+      "terms": [
+        "怀疑",
+        "梦境",
+        "确定性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "descartes-meditations-2",
+      "title": "第一哲学沉思集·第二沉思",
+      "author": "笛卡尔",
+      "edition": "维基文库拉丁文，Adam 与 Tannery 本",
+      "url": "https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_II",
+      "role": "核心",
+      "location": "第 3–6 段，受骗者的存在与思维",
+      "question": "一次当下思维能否保证同一主体在另一个时刻也存在？",
+      "test": "只指定甲在第一时刻受骗，第二时刻没有关于甲的记录。分别构造甲继续存在和甲已不存在的情境，检查哪条推论受影响。",
+      "terms": [
+        "我思",
+        "存在",
+        "时间",
+        "主体"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "descartes-meditations-3",
+      "title": "第一哲学沉思集·第三沉思",
+      "author": "笛卡尔",
+      "edition": "维基文库拉丁文，Adam 与 Tannery 本",
+      "url": "https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_III",
+      "role": "核心",
+      "location": "第 13–16 段，观念的表象内容与原因",
+      "question": "原因的实在性下限取决于观念作为思维活动的等级，还是取决于它所表象的对象的等级？",
+      "test": "设两个同等级的思维活动分别表象样态和实体。把候选原因的等级设为只及样态，比较两套约束各允许它解释哪个观念。",
+      "terms": [
+        "观念",
+        "客观实在性",
+        "形式实在性",
+        "因果"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "descartes-meditations-4",
+      "title": "第一哲学沉思集·第四沉思",
+      "author": "笛卡尔",
+      "edition": "维基文库拉丁文，Adam 与 Tannery 本",
+      "url": "https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_IV",
+      "role": "核心",
+      "location": "第 9–12 段，意志、知性与悬置判断",
+      "question": "意志超出知性范围作出判断，是否必然使判断为假，抑或只表明判断方式有误？",
+      "test": "让一人凭猜测断言盒中有石子，打开后碰巧属实。分别记录陈述的真假和作出判断的根据。",
+      "terms": [
+        "错误",
+        "意志",
+        "知性",
+        "悬置判断"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "descartes-meditations-5",
+      "title": "第一哲学沉思集·第五沉思",
+      "author": "笛卡尔",
+      "edition": "维基文库拉丁文，Adam 与 Tannery 本",
+      "url": "https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_V",
+      "role": "核心",
+      "location": "第 8–10 段，山谷类比及回应",
+      "question": "概念上不可分离能否保证现实中有实例？从山谷转到上帝时，论证还用了什么前提？",
+      "test": "先取一个没有山的世界，保留“若有山则有谷”。再把必然存在列为单独的候选条件，检查两段推理各能走到哪一步。",
+      "terms": [
+        "本质",
+        "必然存在",
+        "实例",
+        "类比"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "descartes-meditations-6",
+      "title": "第一哲学沉思集·第六沉思",
+      "author": "笛卡尔",
+      "edition": "维基文库拉丁文，Adam 与 Tannery 本",
+      "url": "https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_VI",
+      "role": "核心",
+      "location": "实在区分论证，心灵作为思维者、身体作为广延者的段落（第 10 段前）",
+      "question": "清楚分明地分开理解心与身，怎样才能推出两者能够分离存在？",
+      "test": "把可理解的情形与可实现的情形列成两张表，只在前一张允许心灵单独存在。再加入上帝能实现清楚分明之所思这一前提，核查两表能否保持原样。",
+      "terms": [
+        "心身",
+        "可设想性",
+        "可能性",
+        "实在区分"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "descartes-method",
+      "title": "谈谈方法",
+      "author": "笛卡尔",
+      "edition": "维基文库法文，Cousin 校订本（1824）",
+      "url": "https://fr.wikisource.org/wiki/Discours_de_la_m%C3%A9thode_%28%C3%A9d._Cousin%29/Deuxi%C3%A8me_partie",
+      "role": "延伸",
+      "location": "第二部分，四条规则中的第二至第四条",
+      "question": "把困难分解并按顺序解决每一部分，能否替代对遗漏的全面检查？",
+      "test": "将一个问题分成三种情形，只列出并正确解决前两种。分别检查已列情形的解答和分类是否穷尽。",
+      "terms": [
+        "方法",
+        "分解",
+        "次序",
+        "穷尽"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "descartes-principles",
+      "title": "哲学原理",
+      "author": "笛卡尔",
+      "edition": "维基文库法文，Desrez 版（1838）",
+      "url": "https://fr.wikisource.org/wiki/Principes_de_la_philosophie",
+      "role": "延伸",
+      "location": "第一部第 45–46 条，疼痛的例子",
+      "question": "清楚与分明可以互换吗？两个方向是否都成立？",
+      "test": "某人清楚地感到疼痛，同时把痛感与受伤部位的性质混为一谈。检查这能反驳哪一个方向。",
+      "terms": [
+        "清楚",
+        "分明",
+        "知觉",
+        "判断"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "descartes-passions",
+      "title": "论灵魂的激情",
+      "author": "笛卡尔",
+      "edition": "维基文库法文，Cousin 校订本（1824）",
+      "url": "https://fr.wikisource.org/wiki/Les_Passions_de_l%E2%80%99%C3%A2me/Premi%C3%A8re_partie",
+      "role": "延伸",
+      "location": "第一部第 13 条，参照第 16–18 条",
+      "question": "从身体发生了运动能否推出主体有意使它发生？",
+      "test": "比较主动闭眼与朋友佯装击打时违背意愿的闭眼。让动作相同，只改变是否有相应意愿的设定。",
+      "terms": [
+        "身体运动",
+        "意志",
+        "激情",
+        "行动"
+      ],
+      "stage": "source"
+    }
+  ]
+}

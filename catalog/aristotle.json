@@ -1,0 +1,162 @@
+{
+  "id": "aristotle",
+  "name": "亚里士多德",
+  "difficulty": 2,
+  "potential": 4,
+  "focus": "沿《工具论》六篇比较谓述、换位、证明和辩论，标明论证形式与前提资格各自承担的工作。",
+  "works": [
+    {
+      "id": "aristotle-categories",
+      "title": "工具论·范畴篇",
+      "author": "亚里士多德",
+      "edition": "MIT Internet Classics Archive，E. M. Edghill 英译",
+      "url": "https://classics.mit.edu/Aristotle/categories.1.1.html",
+      "role": "核心",
+      "location": "第 2 章，按述说主体和存在于主体作四分",
+      "question": "“能用来述说某个主体”与“存在于某个主体中”是否为同一个关系？",
+      "test": "把“人”之于某个具体的人和某一份语法知识之于某个心灵并列，分别标出哪一关系成立。",
+      "terms": [
+        "谓述",
+        "主体",
+        "内在"
+      ],
+      "stage": "formal",
+      "study": "studies/aristotle-categories.md",
+      "case": "A01",
+      "proofs": {
+        "LeanPhi/Aristotle/Categories.lean": [
+          "distinguish",
+          "sharedImpliesBoth",
+          "sharedOfTransfer",
+          "modelRows",
+          "knowledgeSharedIff",
+          "compareModels"
+        ]
+      },
+      "summary": "四类可以在同一论域中实现。知识能述说语法学，也可存在于心灵，但这两项判断不保证同一个主体同时满足两者。"
+    },
+    {
+      "id": "aristotle-interpretation",
+      "title": "工具论·解释篇",
+      "author": "亚里士多德",
+      "edition": "MIT Internet Classics Archive，E. M. Edghill 英译",
+      "url": "https://classics.mit.edu/Aristotle/interpretation.1.1.html",
+      "role": "核心",
+      "location": "第 9 章，明日海战的例子",
+      "question": "“必然发生或不发生”能否推出“必然发生，或者必然不发生”？",
+      "test": "从同一个今天分出两个可能的明天，一个有海战，一个没有。让必然性分别作用于整句和每个选项。",
+      "terms": [
+        "未来偶然命题",
+        "必然性",
+        "析取",
+        "范围"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "aristotle-prior",
+      "title": "工具论·前分析篇",
+      "author": "亚里士多德",
+      "edition": "MIT Internet Classics Archive，A. J. Jenkinson 英译",
+      "url": "https://classics.mit.edu/Aristotle/prior.1.i.html",
+      "role": "核心",
+      "location": "第一卷第 2 章的换位与第 4 章的第一格全称肯定式",
+      "question": "由所有丙都是乙、所有乙都是甲，先得所有丙都是甲，再换位为有些甲是丙。哪一步需要丙有实例？",
+      "test": "令甲、乙各有同一成员，丙为空。先将全称句解释为类包含，再要求主项非空，分别检查前提、全称结论和特称结论。",
+      "terms": [
+        "三段论",
+        "换位",
+        "存在预设",
+        "空类"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "aristotle-posterior",
+      "title": "工具论·后分析篇",
+      "author": "亚里士多德",
+      "edition": "MIT Internet Classics Archive，G. R. G. Mure 英译",
+      "url": "https://classics.mit.edu/Aristotle/posterior.1.i.html",
+      "role": "核心",
+      "location": "第一卷第 13 章，行星远近与闪烁的例子",
+      "question": "两个可互换的谓词都能充当中项时，证明事实与说明原因有何差别？",
+      "test": "沿用文中的天文学设定，暂取“近”和“不闪烁”同外延且只有前者解释后者。交换中项，检查结论真假与解释方向。",
+      "terms": [
+        "证明",
+        "中项",
+        "事实",
+        "原因"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "aristotle-topics",
+      "title": "工具论·论题篇",
+      "author": "亚里士多德",
+      "edition": "MIT Internet Classics Archive，W. A. Pickard-Cambridge 英译",
+      "url": "https://classics.mit.edu/Aristotle/topics.1.i.html",
+      "role": "核心",
+      "location": "第一卷第 1 章，证明与辩证推理的前提",
+      "question": "多数人接受的见解是否一定能取得科学证明所需的前提资格？",
+      "test": "让多数人接受一个实际为假的前提，保留有效的推理形式，分别按公认程度和前提的真值评估这段论证。",
+      "terms": [
+        "公认意见",
+        "辩证推理",
+        "证明"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "aristotle-refutations",
+      "title": "工具论·辨谬篇",
+      "author": "亚里士多德",
+      "edition": "MIT Internet Classics Archive，W. A. Pickard-Cambridge 英译",
+      "url": "https://classics.mit.edu/Aristotle/sophist_refut.1.1.html",
+      "role": "核心",
+      "location": "第 5 章，与语言无关的谬误中关于后件的一段",
+      "question": "从下雨必使地湿和地湿推出下雨，是否需要排除其他湿地原因？",
+      "test": "在一个情境中下雨，在另一个情境中只洒水，两地均湿。比较单向蕴含和双向蕴含。",
+      "terms": [
+        "后件",
+        "谬误",
+        "逆命题"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "aristotle-metaphysics",
+      "title": "形而上学",
+      "author": "亚里士多德",
+      "edition": "MIT Internet Classics Archive，W. D. Ross 英译",
+      "url": "https://classics.mit.edu/Aristotle/metaphysics.4.iv.html",
+      "role": "延伸",
+      "location": "第四卷第 3 章，同一主体、同一时间和同一方面的限定",
+      "question": "把时间或考察方面省掉后，不矛盾律会把哪些可以并存的陈述误判为冲突？",
+      "test": "同一块板正面白、背面不白，次日又把正面染黑。分别固定和放开时间、板面两个条件。",
+      "terms": [
+        "不矛盾律",
+        "同一性",
+        "时间",
+        "方面"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "aristotle-ethics",
+      "title": "尼各马可伦理学",
+      "author": "亚里士多德",
+      "edition": "MIT Internet Classics Archive，W. D. Ross 英译",
+      "url": "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
+      "role": "延伸",
+      "location": "第二卷第 6 章，训练者分配食物的例子",
+      "question": "相对于人的适量能否定义成两个极端的算术平均？",
+      "test": "把上下界固定为 10 和 2，比较同样的 6 份食物对新手和训练有素者是否都适量。",
+      "terms": [
+        "德性",
+        "中道",
+        "相对性"
+      ],
+      "stage": "source"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+  "id": "kant",
+  "name": "康德",
+  "difficulty": 4,
+  "potential": 5,
+  "focus": "以虚假承诺为共同案例，区分准则能否普遍化、对方能否同意和行动能否履行，再比较不同判断所要求的普遍性。",
+  "works": [
+    {
+      "id": "kant-groundwork",
+      "title": "道德形而上学奠基",
+      "author": "伊曼努尔·康德",
+      "edition": "波恩康德语料库，德文学院版（AA）",
+      "url": "https://korpora.org/kant/aa04/422.html",
+      "role": "核心",
+      "location": "第二章，AA IV 422，第 2 例（借款）",
+      "question": "普遍作虚假承诺的矛盾来自语句本身，还是依赖听者不再信任承诺这一条件？",
+      "test": "设所有借款人都决意不还款，出借人只凭还款承诺放贷。比较出借人尚信承诺和已知准则而不再相信时，谁能借到钱。",
+      "terms": [
+        "准则",
+        "普遍法则",
+        "虚假承诺"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "kant-humanity",
+      "title": "道德形而上学奠基·人性公式",
+      "author": "伊曼努尔·康德",
+      "edition": "波恩康德语料库，德文学院版（AA）",
+      "url": "https://korpora.org/kant/aa04/429.html",
+      "role": "核心",
+      "location": "第二章，AA IV 429–430，人性公式及对他人的义务",
+      "question": "禁止把他人用作任何手段，与禁止只把他人用作手段，会排除相同的合作吗？",
+      "test": "两人公开目的，自愿合作并相互支持对方的目标，再把一方的真实目的改为故意隐瞒，分别判定。",
+      "terms": [
+        "人性",
+        "目的自身",
+        "手段"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "kant-practical-reason",
+      "title": "实践理性批判",
+      "author": "伊曼努尔·康德",
+      "edition": "波恩康德语料库，德文学院版（AA）",
+      "url": "https://korpora.org/kant/aa05/030.html",
+      "role": "延伸",
+      "location": "分析论第一章，§6 附释末尾，AA V 30，作伪证之例",
+      "question": "从自觉应当拒绝作伪证，能推出可以拒绝，还是还能推出一定会拒绝？",
+      "test": "证人在威胁下仍有两种可行选择，承认拒绝是义务，最终却屈服，比较两种推论。",
+      "terms": [
+        "义务",
+        "自由",
+        "可能性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "kant-morals",
+      "title": "道德形而上学",
+      "author": "伊曼努尔·康德",
+      "edition": "波恩康德语料库，德文学院版（AA）",
+      "url": "https://korpora.org/kant/aa06/230.html",
+      "role": "延伸",
+      "location": "法权论导论，§B 末至 §C，AA VI 230",
+      "question": "判断交易是否合乎法权，应检查双方外在自由能否共存，还是还要保证双方目的都实现？",
+      "test": "设双方自愿订约且行为符合共同的自由法则，买方却未从交易获利，检验两项标准。",
+      "terms": [
+        "外在自由",
+        "法权",
+        "任意选择"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "kant-pure-reason",
+      "title": "纯粹理性批判",
+      "author": "伊曼努尔·康德",
+      "edition": "波恩康德语料库，德文学院版（AA）",
+      "url": "https://korpora.org/kant/aa03/108.html",
+      "role": "延伸",
+      "location": "第二版，先验演绎 §16 起首，B131–132，AA III 108",
+      "question": "规定每个表象都能伴随自我意识，是否等于规定每次都实际伴随明确的自我意识？",
+      "test": "让主体看见一束光却未当下反思，并保留当时反思的可能，分别检查实际性与可能性。",
+      "terms": [
+        "统觉",
+        "我思",
+        "表象"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "kant-prolegomena",
+      "title": "未来形而上学导论",
+      "author": "伊曼努尔·康德",
+      "edition": "波恩康德语料库，德文学院版（AA）",
+      "url": "https://korpora.org/kant/aa04/290.html",
+      "role": "延伸",
+      "location": "§13 附注三，AA IV 290–291，行星运动的例子",
+      "question": "感官呈现的现象本身已是错觉，还是要看由此作出的客观判断？",
+      "test": "两名观察者看到同一段行星视逆行，只有一人据此断定行星在原轨道上倒退。",
+      "terms": [
+        "现象",
+        "假象",
+        "判断"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "kant-judgment",
+      "title": "判断力批判",
+      "author": "伊曼努尔·康德",
+      "edition": "波恩康德语料库，德文学院版（AA）",
+      "url": "https://korpora.org/kant/aa05/212.html",
+      "role": "延伸",
+      "location": "美的分析论 §7，AA V 212–213",
+      "question": "称某物为美是在报告所有人事实上赞同，还是在要求所有人赞同？",
+      "test": "听众中有人不赞同，评论者知道这一点却仍主张此曲值得所有人赞同，检验哪一种判断被异议推翻。",
+      "terms": [
+        "鉴赏判断",
+        "主观普遍性",
+        "赞同"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "kant-enlightenment",
+      "title": "答复这个问题：什么是启蒙？",
+      "author": "伊曼努尔·康德",
+      "edition": "波恩康德语料库，德文学院版（AA）",
+      "url": "https://korpora.org/kant/aa08/037.html",
+      "role": "延伸",
+      "location": "AA VIII 37，理性公共运用与私人运用的界定",
+      "question": "区分理性的两种运用时，判断标准是实际受众人数，还是发言者承担的角色？",
+      "test": "同一人以职务身份向千人宣读命令，又以学者身份发表只有两人读到的公开批评，比较分类。",
+      "terms": [
+        "启蒙",
+        "公共运用",
+        "私人运用"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "kant-peace",
+      "title": "论永久和平",
+      "author": "伊曼努尔·康德",
+      "edition": "波恩康德语料库，德文学院版（AA）",
+      "url": "https://korpora.org/kant/aa08/358.html",
+      "role": "延伸",
+      "location": "第三项正式条款，AA VIII 357–358，普遍友好条件",
+      "question": "和平来访者享有的访问权，是否同时保证其作为宾客留居的请求？",
+      "test": "来访者可以安全离开，主人允许其交往却拒绝留宿，双方也没有特别约定，分别判定两种权利。",
+      "terms": [
+        "世界公民权",
+        "访问权",
+        "待客权"
+      ],
+      "stage": "source"
+    }
+  ]
+}

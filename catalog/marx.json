@@ -1,0 +1,183 @@
+{
+  "id": "marx",
+  "name": "马克思主义哲学",
+  "difficulty": 5,
+  "potential": 5,
+  "focus": "先标明价值表现中的方向、再生产中的部类和汇总的范围，再检验历史条件与分配原则中的必要性、充分性和量词。",
+  "works": [
+    {
+      "id": "marx-capital-i",
+      "title": "资本论·第一卷",
+      "author": "卡尔·马克思",
+      "edition": "中文马克思主义文库，中译网页本",
+      "url": "https://www.marxists.org/chinese/marx/capital/01.htm",
+      "role": "核心",
+      "location": "第一章第 3 节 A（1），价值表现的两极",
+      "question": "等值数量可以交换位置，是否意味着相对价值形式和等价形式的承担者也保持不变？",
+      "test": "把二十码麻布与一件上衣的等式倒写，分别记录等值是否成立、谁的价值借谁表现。",
+      "terms": [
+        "相对价值形式",
+        "等价形式",
+        "价值表现"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "marx-capital-ii",
+      "title": "资本论·第二卷",
+      "author": "卡尔·马克思著，弗里德里希·恩格斯编",
+      "edition": "中文马克思主义文库，《马克思恩格斯全集》第 24 卷中译网页本",
+      "url": "https://www.marxists.org/chinese/marx-engels/24/022.htm",
+      "role": "核心",
+      "location": "第二十章，Ⅱ–Ⅲ，简单再生产的两个部类及其交换",
+      "question": "年产品总价值不变能否保证简单再生产所需的部类间交换平衡？",
+      "test": "保持第一部类的 v＋m 为 2000，把第二部类的 (c,v,m) 从 (2000,500,500) 改为 (2200,400,400)，重算总额和跨部类差额。",
+      "terms": [
+        "简单再生产",
+        "生产资料",
+        "消费资料",
+        "部类交换"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "marx-capital-iii",
+      "title": "资本论·第三卷",
+      "author": "卡尔·马克思著，弗里德里希·恩格斯编",
+      "edition": "中文马克思主义文库，《马克思恩格斯全集》第 25 卷中译网页本",
+      "url": "https://www.marxists.org/chinese/marx-engels/25/010.htm",
+      "role": "核心",
+      "location": "第九章，五个生产部门的例表与价格偏离相抵的段落",
+      "question": "生产价格与价值在全体上等额，能否推出每个部门也等额？",
+      "test": "将五个部门的偏离量按正负分组，比较 2、7、17 的和与 8、18 的和，再单独检查任一部门。",
+      "terms": [
+        "平均利润率",
+        "生产价格",
+        "价值总额"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "marx-manuscripts",
+      "title": "1844年经济学哲学手稿",
+      "author": "卡尔·马克思",
+      "edition": "中文马克思主义文库，中译网页本",
+      "url": "https://www.marxists.org/chinese/marx/marxist.org-chinese-marx-1844.htm",
+      "role": "延伸",
+      "location": "第一手稿，异化劳动和私有财产，劳动产品与对象化的段落",
+      "question": "劳动成为外在产品就构成异化，还是还需要产品作为异己力量支配生产者？",
+      "test": "两位木匠各制作一张桌子，一人自主决定用途，另一人的产品脱离其控制并被用来支配其劳动。",
+      "terms": [
+        "对象化",
+        "异化",
+        "劳动产品"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "marx-feuerbach",
+      "title": "关于费尔巴哈的提纲",
+      "author": "卡尔·马克思",
+      "edition": "中文马克思主义文库，取页面前部 1845 年稿本中译，另列恩格斯整理本",
+      "url": "https://www.marxists.org/chinese/marx/marxist.org-chinese-marx-1845.htm",
+      "role": "延伸",
+      "location": "1845 年稿本第三条，连读第二、四条",
+      "question": "每个教育者也都受教育，能否推出存在一个教育所有教育者的共同主体？",
+      "test": "令甲乙互相教育且都不教自己，论域只有这两人，分别检查逐人存在与共同存在。",
+      "terms": [
+        "教育者",
+        "环境",
+        "自我改变"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "marx-german-ideology",
+      "title": "德意志意识形态",
+      "author": "卡尔·马克思、弗里德里希·恩格斯",
+      "edition": "中文马克思主义文库，中译节选本",
+      "url": "https://www.marxists.org/chinese/marx/marxist.org-chinese-marx-1846.htm",
+      "role": "延伸",
+      "location": "费尔巴哈章，第 1 节 A，现实的个人及其生活条件",
+      "question": "若两群人生产的生活资料相同，是否就能判定他们的生产方式相同？",
+      "test": "令两个群体生产等量同种粮食，一方共同劳动，另一方以雇佣劳动生产，比较按产品和按生产关系的分类。",
+      "terms": [
+        "现实的个人",
+        "物质生活条件",
+        "生产方式"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "marx-manifesto",
+      "title": "共产党宣言",
+      "author": "卡尔·马克思、弗里德里希·恩格斯",
+      "edition": "中文马克思主义文库，1848 年正文中译，网页另附各版序言",
+      "url": "https://www.marxists.org/chinese/marx/01.htm",
+      "role": "延伸",
+      "location": "第二章，无产者和共产党人，回应关于私有制的异议",
+      "question": "反对以占有来支配他人劳动，是否意味着排除一切个人占有？",
+      "test": "比较仅供个人生活的口粮与借以支配他人劳动的生产资料，逐项检查禁止条件的适用范围。",
+      "terms": [
+        "个人占有",
+        "生产资料",
+        "雇佣劳动"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "marx-preface",
+      "title": "政治经济学批判·序言",
+      "author": "卡尔·马克思",
+      "edition": "中文马克思主义文库，中译网页本",
+      "url": "https://www.marxists.org/chinese/marx/06.htm",
+      "role": "延伸",
+      "location": "1859 年序言，概述研究结果的长段，生产关系出现的条件",
+      "question": "新生产关系赖以存在的物质条件成熟，是其出现的必要条件，还是还足以保证立即出现？",
+      "test": "设物质条件在第一期成熟，新关系在第三期才出现，比较两种读法对第二期的判断。",
+      "terms": [
+        "生产力",
+        "生产关系",
+        "物质条件"
+      ],
+      "stage": "source",
+      "book": "〈政治经济学批判〉序言"
+    },
+    {
+      "id": "marx-gotha",
+      "title": "哥达纲领批判",
+      "author": "卡尔·马克思",
+      "edition": "中文马克思主义文库，中译网页本",
+      "url": "https://www.marxists.org/chinese/marx/marxist.org-chinese-marx-1875-4.htm",
+      "role": "延伸",
+      "location": "第一部分第 3 项，扣除公共基金后按劳动分配的段落",
+      "question": "按同一尺度分配能否保证各家庭成员实际获得同量消费资料？",
+      "test": "两名劳动者提供等量劳动，扣除后各得相同份额，一人独居，另一人还要抚养两名孩子，比较按劳动者与按家庭人口计算的结果。",
+      "terms": [
+        "平等权利",
+        "劳动尺度",
+        "消费资料",
+        "分配"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "marx-anti-duhring",
+      "title": "反杜林论",
+      "author": "弗里德里希·恩格斯",
+      "edition": "Marxists Internet Archive 英译网页本",
+      "url": "https://www.marxists.org/archive/marx/works/1877/anti-duhring/ch09.htm",
+      "role": "延伸",
+      "location": "第一编第十一章，自由与必然，论黑格尔之后转谈自然规律与实践的部分",
+      "question": "理解规律与有能力利用规律达到目的，在什么条件下会给出不同的自由判断？",
+      "test": "两人同样理解蒸汽膨胀规律，只有一人拥有可用的机器与燃料。分别判断两人的认识和实际调控能力。",
+      "terms": [
+        "自由",
+        "必然",
+        "认识",
+        "实践能力"
+      ],
+      "stage": "source"
+    }
+  ]
+}

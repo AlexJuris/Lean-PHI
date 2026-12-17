@@ -16,6 +16,10 @@ jobs:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
         with:
           persist-credentials: false
+      - name: Check catalogue, study references and generated views
+        run: |
+          python3 scripts/phi.py check
+          python3 -m unittest discover -s tests -v
       - uses: leanprover/lean-action@ba3fdfe5c4476c925da13bf11a005ddb47e47aee # v1
         with:
           auto-config: "false"
@@ -25,3 +29,5 @@ jobs:
         run: lake env lean Audit.lean
       - name: Replay project declarations
         run: lake env leanchecker -v LeanPhi
+      - name: Match catalogue entries to compiled theorems
+        run: python3 scripts/phi.py evidence

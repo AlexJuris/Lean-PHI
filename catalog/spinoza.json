@@ -1,0 +1,245 @@
+{
+  "id": "spinoza",
+  "name": "斯宾诺莎",
+  "difficulty": 2,
+  "potential": 5,
+  "focus": "追踪从定义到命题的每一步，区分概念依赖、因果关系与本性上的优先。",
+  "works": [
+    {
+      "id": "spinoza-ethics",
+      "title": "伦理学·第一部",
+      "author": "斯宾诺莎",
+      "edition": "维基文库拉丁文，Appuhn 校订本（1913）",
+      "url": "https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo",
+      "role": "核心",
+      "location": "论神，定义 3、5 与命题 1 的证明",
+      "question": "从“借某物构想”推到“必须借它构想”，这条规则需要覆盖一切相异对象，还是只需覆盖前者在后者之中的情况？",
+      "test": "保留实体和它的样态，再让实体也能借样态构想，却不在样态之中也不依赖它，比较两条规则。",
+      "terms": [
+        "实体",
+        "样态",
+        "概念依赖",
+        "本性在先"
+      ],
+      "stage": "formal",
+      "case": "S01",
+      "study": "studies/spinoza-s01.md",
+      "proofs": {
+        "LeanPhi/Spinoza/RestrictedThrough.lean": [
+          "restrictRule",
+          "conceptFromRestricted",
+          "natureFromRestricted",
+          "separation",
+          "reversedPriority"
+        ]
+      },
+      "issue": 3,
+      "summary": "只要求在另一物中且通过该物被构想时发生概念依赖，已经足够。二元模型分开新旧规则。本性优先另需桥接条件。"
+    },
+    {
+      "id": "spinoza-ethics-i2",
+      "title": "伦理学·第一部（属性和共同内容）",
+      "author": "斯宾诺莎",
+      "edition": "维基文库拉丁文，Appuhn 校订本（1913）",
+      "url": "https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo",
+      "role": "核心",
+      "location": "命题 2 及证明，对照定义 3、4",
+      "question": "两个实体的属性不同，能否保证没有共同的概念内容？命题二的证明明确引用了哪条定义？",
+      "test": "令两份属性表各有一个不同项，再加入一项共同属性。另试属性完全不交却有共同概念内容的情形。",
+      "terms": [
+        "属性",
+        "共同内容",
+        "实体",
+        "引证"
+      ],
+      "stage": "formal",
+      "case": "S02",
+      "study": "studies/spinoza-e1p02-08.md",
+      "proofs": {
+        "LeanPhi/Spinoza/E1P02_08.lean": [
+          "p02"
+        ],
+        "LeanPhi/Spinoza/E1Tests.lean": [
+          "disjointButCommon",
+          "differentYetShare"
+        ]
+      },
+      "issue": 4,
+      "summary": "证明明引定义三。不同的属性表仍可部分重合。即使属性完全不交，也要限制共同内容的来源才能得到较宽的结论。"
+    },
+    {
+      "id": "spinoza-ethics-2",
+      "title": "伦理学·第二部",
+      "author": "斯宾诺莎",
+      "edition": "维基文库拉丁文，Appuhn 校订本（1913）",
+      "url": "https://la.wikisource.org/wiki/Ethica/Pars_secunda_-_De_natura_et_origine_mentis",
+      "role": "核心",
+      "location": "论心灵的性质和起源，命题 7、证明与附释，回看第一部公理 4",
+      "question": "观念与事物的次序相同，要求对应关系双向保持依赖，还是只要求每条因果联系都有观念上的对应？",
+      "test": "给三件事物和三个一一对应的观念，令事物甲只引起乙，在观念侧另加一条丙到乙的依赖。",
+      "terms": [
+        "观念",
+        "因果",
+        "次序",
+        "对应"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "spinoza-ethics-3",
+      "title": "伦理学·第三部",
+      "author": "斯宾诺莎",
+      "edition": "维基文库拉丁文，Appuhn 校订本（1913）",
+      "url": "https://la.wikisource.org/wiki/Ethica/Pars_tertia_-_De_origine_et_natura_affectuum",
+      "role": "核心",
+      "location": "论情感的起源和性质，命题 4–7，尤其是命题 6 的证明",
+      "question": "排除事物自身的毁灭原因，是否已经足以推出它会积极努力维持自身？",
+      "test": "设某物只能被外力摧毁，却没有任何抵抗外力的行为。分别用被动延续和主动抵抗解释自存努力，再核对命题 6 引用的第一部条件。",
+      "terms": [
+        "自存努力",
+        "外因",
+        "能力",
+        "本质"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "spinoza-ethics-4",
+      "title": "伦理学·第四部",
+      "author": "斯宾诺莎",
+      "edition": "维基文库拉丁文，Appuhn 校订本（1913）",
+      "url": "https://la.wikisource.org/wiki/Ethica/Pars_quarta_-_De_servitute_humana_seu_de_affectuum_viribus",
+      "role": "核心",
+      "location": "论人的奴役或情感的力量，命题 7 及其推论",
+      "question": "出现更强且相反的情感是压制原情感的必要条件，还是也足以保证压制成功？",
+      "test": "设两种相反情感强度为 2 和 3，两者暂时并存且弱者未受压制，逐一检查两个方向的蕴含。",
+      "terms": [
+        "情感",
+        "压制",
+        "必要条件",
+        "充分条件"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "spinoza-ethics-5",
+      "title": "伦理学·第五部",
+      "author": "斯宾诺莎",
+      "edition": "维基文库拉丁文，Appuhn 校订本（1913）",
+      "url": "https://la.wikisource.org/wiki/Ethica/Pars_quinta_-_De_potentia_intellectus_seu_de_libertate_humana",
+      "role": "核心",
+      "location": "论理智的力量或人的自由，命题 42 及证明",
+      "question": "从享有至福推出能节制欲望，能否进一步推出每次都实际节制了欲望？",
+      "test": "同一人有两种可行行动，一种节制，一种放纵。比较“有能力选择前者”与“现实中必选前者”，再查证明能否排除后一行动。",
+      "terms": [
+        "至福",
+        "德性",
+        "能力",
+        "行动"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "spinoza-intellect",
+      "title": "知性改进论",
+      "author": "斯宾诺莎",
+      "edition": "维基文库拉丁文，页面未注明底本",
+      "url": "https://la.wikisource.org/wiki/Tractatus_de_intellectus_emendatione%2C_et_de_via_qua_optime_in_veram_rerum_cognitionem_dirigitur",
+      "role": "延伸",
+      "location": "第 19–24 节，四种认识方式与第四比例数的例子",
+      "question": "两人给出的比例数相同，能否由此判定他们有相同的认识根据？",
+      "test": "面对 2、4、3，两人都答 6。一人照传授的规则运算，另一人从比例性质证明，比较答案和根据两个判准。",
+      "terms": [
+        "认识方式",
+        "比例",
+        "证明",
+        "直观"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "spinoza-theology",
+      "title": "神学政治论",
+      "author": "斯宾诺莎",
+      "edition": "维基文库拉丁文，第二十章",
+      "url": "https://la.wikisource.org/wiki/Tractatus_theologico-politicus/Caput_XX",
+      "role": "延伸",
+      "location": "第二十章，论移交行动权与保留判断权，继以建议废法的例子",
+      "question": "同意服从共同决定是否也要求放弃公开论证某项决定有误的自由？",
+      "test": "两人都认为一项法令不合理，一人循程序请求废止且仍遵守，另一人径自行事。分别考察判断、发言和行动。",
+      "terms": [
+        "判断自由",
+        "表达",
+        "服从",
+        "行动权"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "spinoza-politics",
+      "title": "政治论",
+      "author": "斯宾诺莎",
+      "edition": "维基文库拉丁文，页面未注明底本",
+      "url": "https://la.wikisource.org/wiki/Tractatus_Politicus",
+      "role": "延伸",
+      "location": "第二章第 3–5 节，自然权利与力量",
+      "question": "自然权利的范围取决于行动能力本身，还是仅取决于受理性指导的能力？",
+      "test": "设某人确能出于盲目欲望实施一项行动，理性又不支持它。分别按两种标准判断其是否在自然权利范围内。",
+      "terms": [
+        "自然权利",
+        "力量",
+        "理性",
+        "欲望"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "spinoza-regress",
+      "title": "伦理学·第一部（无尽回溯）",
+      "author": "斯宾诺莎",
+      "edition": "维基文库拉丁文，Appuhn 校订本（1913）",
+      "url": "https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo",
+      "role": "延伸",
+      "location": "命题 28 及证明，特别是末尾的无尽追溯",
+      "question": "任意长的因果路径与任意多个互不相同的先行原因相差哪条假设？",
+      "test": "比较甲乙相互规定的循环与自然数链。在后者中令 n+1 是 n 的原因。加入无环假设后检验每条有限路径内有无重复节点。",
+      "terms": [
+        "因果",
+        "回溯",
+        "无环",
+        "有限路径"
+      ],
+      "stage": "formal",
+      "case": "S03",
+      "study": "studies/spinoza-joint.md",
+      "summary": "两点循环可以反复回溯。加上无环性，每个预定深度都能找到互不相同的先因。自然数链还给出了一条适用于所有深度的序列。",
+      "proofs": {
+        "LeanPhi/Spinoza/Joint/Regress.lean": [
+          "cycleExcluded",
+          "distinctAncestors",
+          "acyclic",
+          "infiniteChain"
+        ]
+      }
+    },
+    {
+      "id": "spinoza-aliter",
+      "title": "伦理学·第一部（命题十一的另证）",
+      "author": "斯宾诺莎",
+      "edition": "维基文库拉丁文，Appuhn 校订本（1913）",
+      "url": "https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo",
+      "role": "延伸",
+      "location": "命题 11 的首证、两段 Aliter 及其后的附释",
+      "question": "首证讨论本质，另证转向理由与能力。只保留首证的明引规则，能否复用同一条推理？",
+      "test": "让两个解释对一切本质和可构想性判断相同，仅改变不存在时能否给出阻碍理由。比较首证与第一段另证各能走到哪一步。",
+      "terms": [
+        "另证",
+        "理由",
+        "能力",
+        "必然存在"
+      ],
+      "stage": "source",
+      "case": "S04"
+    }
+  ]
+}

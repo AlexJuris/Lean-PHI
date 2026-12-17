@@ -1,5 +1,7 @@
 # 怎样贡献一条可以复查的结果
 
+从[原典总览](LIBRARY.md)接题时，先看[自动研究与登记说明](research/README.md)。可用 `python scripts/phi.py next --group hume` 获取一份任务书。改书目请编辑 `catalog/` 下相应的 JSON，再运行 `python scripts/phi.py build`、`python scripts/phi.py check` 和 `python -m unittest discover -s tests -v`。有 Lean 改动再跑 `python scripts/phi.py verify`。书目登记范围仅限本次回答的问题。
+
 欢迎中文或英文。可以只校对一个字、指出一个多余前提、提供一个反例，也可以完成整段论证。请把一项改动的范围控制在其他人可以独立复核的大小。
 
 ## 不写代码也可以
