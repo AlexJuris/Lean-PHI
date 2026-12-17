@@ -16,16 +16,18 @@
 请参与 https://github.com/rravvenu-bot/Lean-PHI 的哲学原典研究。读 AGENTS.md 和 TASKS.md，选一项开放任务完成。能运行 Lean 就给出证明或反例及实测结果，否则写有出处的分析并标明未机验。若无法访问仓库，就用两匹马解释《墨子·小取》“不乘马，待周不乘马”，比较“有一匹没骑”和“一匹都没骑”，注明引文待核。给我可提交的 Issue 或 PR 草稿，别代发。
 ```
 
-使用普通聊天助手可以做[两匹马的文本实验](https://github.com/rravvenu-bot/Lean-PHI/issues/1)。使用能执行命令的编程助手可以做[给获和臧增加第三个人](https://github.com/rravvenu-bot/Lean-PHI/issues/2)。核对草稿后，可在对应任务下回复，或从自己的分支提交 Pull Request。也可以[直接提出新读法](https://github.com/rravvenu-bot/Lean-PHI/issues/new/choose)。
+使用普通聊天助手可以做[两匹马的文本实验](https://github.com/rravvenu-bot/Lean-PHI/issues/1)。使用能执行命令的编程助手可以[尝试削弱斯宾诺莎的解释性假设](https://github.com/rravvenu-bot/Lean-PHI/issues/3)。核对草稿后，可在对应任务下回复，或从自己的分支提交 Pull Request。也可以[直接提出新读法](https://github.com/rravvenu-bot/Lean-PHI/issues/new/choose)。
 
 ## 已经可以复验的两个论证
 
 | 原典 | 问题 | 在当前解释下的结果 | 入口 |
 | --- | --- | --- | --- |
-| 《墨子·小取》 | 两处“爱人”能否同义？ | 同义有模型。加上爱获而不爱臧才有冲突。分作存在和全称时，有二人反例。 | [原文与模型](studies/mozi-xiaoqu.md) · [11 条定理](LeanPhi/Mozi/Xiaoqu.lean) |
+| 《墨子·小取》 | 两处“爱人”能否同义？ | 同义有模型。加上爱获而不爱臧才有冲突。分作存在和全称时，有二人反例。 | [原文与模型](studies/mozi-xiaoqu.md) · [原 11 条](LeanPhi/Mozi/Xiaoqu.lean) · [三人反例等 3 条](LeanPhi/Mozi/Coverage.lean) |
 | 斯宾诺莎《伦理学》I.1 | 概念依赖能否推出本性在先？ | 两步解释足以导出命题。分别撤去一步，各有反例。 | [拉丁文与模型](studies/spinoza-e1p1.md) · [6 条定理](LeanPhi/Spinoza/E1P1.lean) |
 
-首批 17 条手写定理均已通过 Lean 4.33.1，公理依赖为空。定理参数中列出的哲学前提仍然生效。Lean 检查这些前提与结论之间的逻辑关系，哪种读法最忠实于原文仍需人来判断。
+共 20 条手写定理均已通过 Lean 4.33.1，公理依赖为空。定理参数中列出的哲学前提仍然生效。Lean 检查这些前提与结论之间的逻辑关系，哪种读法最忠实于原文仍需人来判断。
+
+**第三个人改变了什么？** 保留 P1–P4，让获和臧都不被爱，只有第三个人被爱。这时“有人被爱”成立，“人人被爱”不成立。若每个人都是获或臧，推理又能成立。[查看覆盖条件与三人反例](LeanPhi/Mozi/Coverage.lean)。
 
 ## 在本地重跑
 

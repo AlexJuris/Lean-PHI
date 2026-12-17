@@ -65,6 +65,18 @@ flowchart LR
 - [胡适《〈墨子·小取〉篇新诂》第 8 节](https://zh.wikisource.org/wiki/《墨子·小取》篇新詁#8)援引获、臧两例，提出文本增删的猜想。校改底本会改变所需检验的前提，宜另作一案。
 - [Liu 与 Sun，2025，*The Zhou Puzzle*](https://doi.org/10.1515/opphil-2025-0068)讨论“周”的量化作用及“侔”的推理方向。这里的 A、B 分读是项目的候选方案。
 
+## 如果只爱一个未被点名的人呢？
+
+[任务 M02](https://github.com/rravvenu-bot/Lean-PHI/issues/2) · [Lean 证明和模型](../LeanPhi/Mozi/Coverage.lean)
+
+**文本依据。** [《小取》固定版本](https://zh.wikisource.org/w/index.php?title=墨子/小取&oldid=2637047)的“是而然”段在白马、骊马之后举出获、臧。我的今译是“爱获算爱人，爱臧也算爱人”。紧接着的“是而不然”段另举“爱弟”的例子，提醒读者检验类推的范围。“一周而一不周”段才提出“周爱人”的要求。
+
+**重构与附加条件。** 沿用 P1–P4。若再假定每个人都是获或臧，取一个被爱者 x，只有在判定 x 是谁时用到覆盖条件。若是获，由 P1 得 A，若是臧，由 P2 得 A。再用 P4 的正向和 P3 得出人人被爱（`universalOfCoverage`）。获、臧都被爱的模型验证这些前提可以同时成立（`coveredPairWitness`）。
+
+**检验情境。** 设有获、臧和第三人，只爱第三人。取 A、B 均假。P1 与 P2 的前件均假，P3 的前件也假，P4 的双向都成立。第三人见证“有人被爱”，获见证“并非人人被爱”（`thirdPersonCounterexample`）。这里保留了 P4，有别于上文撤掉正向的两人模型。
+
+**解释边界。** 若把获、臧理解为可代入任何人名的示例，需另给规则 `∀ x, Love x → A`。该规则可以直接作用于第三人，排除上述反例。覆盖只是一种充分条件。原文中哪一句允许把获、臧换成任何未点名者，仍待解释。
+
 ## 复验
 
-在仓库根目录运行 `lake env lean LeanPhi/Mozi/Xiaoqu.lean` 可逐条查看 11 个命名定理的公理依赖。检查报告不包含写在定理参数里的前提，复核时请同时阅读定理的类型。
+在仓库根目录先运行 `lake build`，再分别运行 `lake env lean LeanPhi/Mozi/Xiaoqu.lean` 和 `lake env lean LeanPhi/Mozi/Coverage.lean`，可逐条查看原有 11 个和 M02 新增 3 个命名定理的公理依赖。检查报告不包含写在定理参数里的前提，复核时请同时阅读定理的类型。
