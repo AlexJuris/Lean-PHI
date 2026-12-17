@@ -43,6 +43,9 @@ import LeanPhi.Aristotle.Endoxa
 import LeanPhi.Aristotle.Consequent
 import LeanPhi.Aristotle.Belief
 import LeanPhi.Aristotle.ChoiceTaste
+import LeanPhi.Aristotle.RelativeMean
+import LeanPhi.Aristotle.ManyCauses
+import LeanPhi.Aristotle.CircularMotion
 import LeanPhi.Descartes.Dream
 import LeanPhi.Descartes.WakingSigns
 import LeanPhi.Descartes.Cogito

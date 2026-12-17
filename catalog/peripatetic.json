@@ -5,46 +5,101 @@
   "works": [
     {
       "id": "peripatetic-physics",
+      "case": "A12",
       "title": "物理学",
       "author": "亚里士多德",
-      "edition": "MIT Internet Classics Archive 英译",
-      "url": "https://classics.mit.edu/Aristotle/physics.html",
+      "edition": "MIT Internet Classics Archive，R. P. Hardie 与 R. K. Gaye 英译，对照 Ross 1950 希腊文",
+      "url": "https://classics.mit.edu/Aristotle/physics.2.ii.html",
       "role": "核心",
-      "location": "卷二第 3 章，原因的分类",
-      "question": "同一件器物可以从哪些角度追问原因？",
+      "location": "卷二第 3 章 194b23–195a8，原因的分类和同一尊雕像的两个原因",
+      "argument": {
+        "premises": [
+          "原因有多种说法，包括材料、形式、变化的来源和目的。",
+          "同一尊雕像，就它是雕像而言，铜是其材料，造像技艺是其变化的来源。"
+        ],
+        "conclusion": "同一事物可以有多个非偶然的原因。"
+      },
+      "question": "同一件器物可以从哪些角度追问原因？从原因有多种说法到同一事物有多个原因，造像例承担哪一步？",
       "test": "逐项核对雕像、铜和制作者的例子。设两座铜像材料相同、形状不同。仅凭材料相同，能否推出使它们成为这种雕像的原因相同？先查原文区分了哪几种提问。",
       "terms": [
         "四因",
         "目的",
         "自然"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/peripatetic-physics.md",
+      "proofs": {
+        "LeanPhi/Aristotle/ManyCauses.lean": [
+          "sharedStatue",
+          "separateRoles",
+          "fourRows",
+          "passage",
+          "sameBronze"
+        ]
+      },
+      "verdict": "可推出",
+      "summary": "四类原因各有实例，仍可能分属四个对象。作者还指明铜和造像技艺都解释同一尊雕像本身，这足以推出一物可以有多个非偶然的原因。两座铜像同材料、同技艺也可有不同设计，这是读者追问。"
     },
     {
       "id": "peripatetic-heavens",
+      "case": "A13",
       "title": "论天",
       "author": "亚里士多德",
-      "edition": "MIT Internet Classics Archive 英译",
-      "url": "https://classics.mit.edu/Aristotle/heavens.html",
+      "edition": "MIT Internet Classics Archive，J. L. Stocks 英译，核对 Moraux 1965 希腊文",
+      "url": "https://classics.mit.edu/Aristotle/heavens.1.i.html",
       "role": "延伸",
-      "location": "卷一第 2–3 章，简单运动",
-      "question": "直线运动与圆周运动如何分类？",
+      "location": "卷一第 2–3 章，尤其是 269a9–18、269a32–b2 和 270a1–7，参照第 4 章 270b32 起",
+      "argument": {
+        "premises": [
+          "火自然向上，向上与向下相反，每一运动至多有一个相反者。",
+          "第一条论证假定违背本性的运动与自然运动相反。",
+          "另一路论证说圆周运动对火、土违背本性，且对一物违背本性的运动对另一物是自然的。"
+        ],
+        "conclusion": "有另一物体按本性作圆周运动。"
+      },
+      "question": "直线运动与圆周运动如何分类？两路论证中的“违背本性”若意义和适用范围相同，向上是否会有两个相反者？",
       "test": "核对向上、向下和绕中心的定义。核查作者从运动分类转到运动者种类的那一步。若同一物体先直行后转弯，哪些关于简单运动和自然运动的限定能排除这个例子？",
       "terms": [
         "运动",
         "圆周",
         "天体"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/peripatetic-heavens.md",
+      "proofs": {
+        "LeanPhi/Aristotle/CircularMotion.lean": [
+          "naturalReading",
+          "excludesCircle",
+          "otherBody",
+          "sharedMeaningConflict",
+          "occurrenceOnly",
+          "oppositeTable",
+          "threeDirections",
+          "splitMeanings",
+          "loseUniqueness",
+          "chapterThree",
+          "restrictedRule"
+        ]
+      },
+      "verdict": "前提冲突",
+      "summary": "若两段对“违背本性”用同一含义和范围，火向上的运动就有向下、圆行两个相反者，违反唯一性。后段单用转移条件能推出另一物体自然圆行。分开“与本性相反”和“不同于本性”，或限定实际运动，冲突不再强制出现。"
     },
     {
       "id": "peripatetic-generation",
+      "case": "A14",
       "title": "论生成与消灭",
       "author": "亚里士多德",
-      "edition": "MIT Internet Classics Archive 英译",
-      "url": "https://classics.mit.edu/Aristotle/gener_corr.html",
+      "edition": "MIT Internet Classics Archive，H. H. Joachim 英译",
+      "url": "https://classics.mit.edu/Aristotle/gener_corr.1.i.html",
       "role": "延伸",
-      "location": "卷一第 4 章，变化与生成",
+      "location": "卷一第 4 章 319b6–320a7，铜的形状变化与水和气的转化",
+      "argument": {
+        "premises": [
+          "同一可感主体持续存在而性质改变，如铜由球形变为有棱角，属于质变。",
+          "作者把水与气的相互转化列为没有同一可感主体留存的整体变化，尽管二者都可以透明。"
+        ],
+        "conclusion": "水与气的相互转化属于一种实体的消灭和另一种实体的生成。"
+      },
       "question": "何时可以说同一主体仍然保留？",
       "test": "检查物质转变和性质改变的例子。比较同一材料只改变颜色与原物消失两种情境。先说明认定主体仍在的依据，再检查这项依据是否预先假设了变化的类别。",
       "terms": [
