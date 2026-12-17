@@ -30,6 +30,7 @@ import LeanPhi.Aristotle.Prior
 import LeanPhi.Aristotle.VirtueAim
 import LeanPhi.Descartes.Dream
 import LeanPhi.Descartes.WakingSigns
+import LeanPhi.Descartes.Cogito
 import LeanPhi.Madhyamaka.Motion
 import LeanPhi.Hume.MissingShade
 import LeanPhi.Hume.CausalInference

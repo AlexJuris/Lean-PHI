@@ -86,17 +86,19 @@
     },
     {
       "id": "descartes-meditations-2",
+      "case": "D02",
       "title": "第一哲学沉思集·第二沉思",
       "author": "笛卡尔",
       "edition": "维基文库拉丁文，Adam 与 Tannery 本",
       "url": "https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_II",
       "role": "核心",
-      "location": "第 3 段末，AT VII 25，对读第 6 段关于思维持续多久的追问",
+      "location": "第 3 段末，AT VII 25，第 5–13 行。对读第 4、6、7 段和《第二组答辩》AT VII 140",
       "question": "从受骗时必有受骗者，到每次说出或构想“我存在”就必真，原文如何保证这两处的“我”指同一人？",
       "argument": {
         "premises": [
           "即使先前说服自己什么都没有，若我确曾说服自己，当时就有我。",
-          "假定有人竭力欺骗我。只要我还在想自己是某物，他就不能使我什么也不是。"
+          "若有人欺骗我，受骗时我就存在。",
+          "无论欺骗者如何做，只要我还在想自己是某物，他就不能使我什么也不是。"
         ],
         "conclusion": "“我在，我存在”这句话每当由我说出或在心中构想时，必然为真。"
       },
@@ -107,7 +109,23 @@
         "时间",
         "主体"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/descartes-meditations-2.md",
+      "proofs": {
+        "LeanPhi/Descartes/Cogito.lean": [
+          "coverageIff",
+          "channelsIff",
+          "firstPerson",
+          "referenceIff",
+          "allowed",
+          "laterIff",
+          "twoHistories",
+          "shiftedReadings",
+          "playback"
+        ]
+      },
+      "verdict": "可推出",
+      "summary": "按沉思者本人当下有意识地说出或构想来读，两种使用都落在 §3 已给的思及自身的保证内。若只凭行动者当下存在，要对任意行动记录保真，必须保留同一个人和同一时刻。代换主体、延续到稍后及录音回放均超出原句，不计为作者的失误。"
     },
     {
       "id": "descartes-meditations-3",
