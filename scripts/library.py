@@ -287,6 +287,10 @@ def author_page(author, groups, unit_links, rows):
              " · ".join(f"**{STAGES[k]}** {n}" for k, n in totals.items()), "",
              "待校读列的是问题和检验建议，不能据此断定作者用了这一步。Lean 核查所列前提下的推导，"
              "独立复核还要检查原文归属与假设。", ""]
+    if author == "笛卡尔":
+        lines += ["先读[五项著作的系统性逻辑审查](descartes-corpus.md)和"
+                  "[《第一哲学沉思集》六篇逐段表](meditations.md)。"
+                  "按篇、条、争点的初审与下列专题分开统计。", ""]
     if author == "休谟":
         lines += ["研究以[休谟全集](hume-corpus.md)为目标。首轮 12 题是选读，"
                   "按篇章另查连续初筛和未列题的原文。书信、手稿与异本见[补遗](hume-supplements.md)。", ""]

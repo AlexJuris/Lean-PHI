@@ -12,6 +12,8 @@
 
 休谟以[全集](research/hume-corpus.md)为目标。首轮 12 题已有 Lean 检验。[逐题研究内容](research/hume.md)列出后续选题、已有判定及复核状态。书信、散篇和异本见[补遗](research/hume-supplements.md)。从[《摘要》A 11–16](https://davidhume.org/texts/a#15)查起，排除几种证明，能否推出只有习惯让人预期未来？用 `python scripts/phi.py next --group hume --stage source` 取得当前待校读题。
 
+笛卡尔先读[五项著作审查](research/descartes-corpus.md)，再看[六篇《沉思》逐段表](research/meditations.md)。用 `python scripts/phi.py next --author 笛卡尔 --stage formal` 取待复核的专题。优先查[三处可能改变反例归属的问题](research/descartes-corpus.md#recheck)，保留能排除模型的原文读法。
+
 运行 `python scripts/phi.py next --stage source` 可取一条带版本、定位与检验情境的新题。用 `python scripts/phi.py next --recheck` 回查已有笔记中尚缺明确判定的原推断，用 `python scripts/phi.py next --stage formal` 复核已有证明。下面的链接包含本地成果，GitHub 上讨论的开闭状态单独维护。
 
 | 编号 | 本地研究 | 可以继续检验 |
@@ -73,6 +75,19 @@
 | [D03A](studies/descartes-conservation.md) | 《第三沉思》§§33–34，此刻的保存关系为何必须有终点？ | 即使追问有终点，是否第一步就能停下？见 [D03B](studies/descartes-keeper.md) |
 | [D03B](studies/descartes-keeper.md) | 《第一组答辩》AT VII 111，乙能保存甲，自己仍可能要靠丙保存 | 《第三沉思》§31 能否与谈话记录 AT V 156 合起来排除有限的直接保存者？ |
 | [D03C](studies/descartes-perfections.md) | 《第二组答辩》命题三，维持甲与给乙增添属性之间的比较 | 按公理 IV，原因以卓越方式包含结果的实在性，就须有与我相同的认识吗？ |
+| [D04](studies/descartes-judgment.md) | 《第四沉思》§12，碰巧猜对与判断得当 | §16 的习惯能否保证每次需要时都记得暂缓？ |
+| [D05](studies/descartes-essence.md) | 《第五沉思》§§7–11，必然存在与本性 | 答辩如何给出不依赖实际存在的可能性依据？ |
+| [D05A](studies/descartes-attention.md) | 《第五沉思》§§13–16，当前明见与日后回忆 | 把第三篇的理由逐项放入一次审视，哪些必须依靠已保真的记忆？ |
+| [D06](studies/descartes-separation.md) | 《第六沉思》§9，理解分离与神能实现 | 第四组答辩中对完整事物的要求如何排除仅按方面抽象的例子？ |
+| [D06A](studies/descartes-continuity.md) | 《第六沉思》§24，凭经历连续判醒 | 未判定清醒之前，怎样确认记忆中的连接真实？ |
+| [D06B](studies/descartes-parts.md) | 《第六沉思》§19，同一主体与心灵不可分 | 对读《提要》§2，“整全”是否已指直接确知绝对单纯？ |
+| [D02A](studies/descartes-wax.md) | 蜡的图像与变化规则 | 理解生成规则必定要求理智吗？ |
+| [D03D](studies/descartes-power.md) | 自我保存与反省 | 反省是不是一次运用能力的尝试？ |
+| [D06C](studies/descartes-sensation.md) | 不随意与产生感觉的能力 | 概念中有理智和发生前须有理解是否同义？ |
+| [D07](studies/descartes-method.md) · [D07A](studies/descartes-speech.md) | 《谈谈方法》分解与复查、表意能力 | 理性作为种差已排除任何程度模型吗？ |
+| [D08](studies/descartes-principles.md) · [D08A](studies/descartes-impact.md) · [D08B](studies/descartes-mechanism.md) | 《哲学原理》痛感、两球和钟表 | 法文增释把两种作用的对称当作什么地位的前提？ |
+| [D09](studies/descartes-passions.md) · [D09A](studies/descartes-training.md) | 《论灵魂的激情》闭眼与训练 | 全部支配是否要求在不同场合都能调用一套已有能力？ |
+| [D10](studies/descartes-replies.md) | 《第七组反驳与答辩》暂时弃置意见 | 重新接纳时的检查何以可靠？ |
 | [ZL02](studies/madhyamaka-motion.md) | 《中论》第二品第 5、6 偈，从两种去到两个去者，两步能否分别成立？ | 4a21 的“一人有二去”是已排除的前提，还是待说明的过失？ |
 | [D01](studies/descartes-meditations-1.md) | 读者追问。梦醒难分时，哪些判断还有保证？ | 若眼前的题目看起来都是二加三，实际写下的数却不同，“我答对了这道题”还有保证吗？ |
 
