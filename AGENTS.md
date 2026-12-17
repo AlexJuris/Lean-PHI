@@ -4,6 +4,8 @@
 
 项目优先发现原典中的逻辑问题。评价研究进度时，先报告**可定位的论证缺口、机验反例、未经证明的隐含前提**各有多少，再列书目与验证进度。按[研究指南](research/README.md#如何评价研究进度)在 `research/findings.json` 逐项登记证据。研究前后运行 `python scripts/phi.py progress --json` 比较增量。一个模型的多条辅助定理不重复计数。
 
+研究《墨子》时，参照[研究内容与待办](research/mozi.md)或运行 `python scripts/phi.py progress --group mozi`，分别报告未有专题笔记的篇数、待校读问题数及下一题要检验的推断。同篇多题分开报告，避免把一处机验算作全篇完成。
+
 ## 研究顺序
 
 1. 忠实提取原典明确给出的前提和结论。

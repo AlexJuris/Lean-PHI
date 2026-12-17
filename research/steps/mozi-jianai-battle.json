@@ -1,0 +1,59 @@
+[
+  {
+    "id": "mozi-jianai-battle",
+    "speaker": "墨子",
+    "attribution": "原文推断",
+    "force": "按必有野外交战读",
+    "tags": ["方向","模态","因果"],
+    "premises": {
+      "P1": {"kind":"明说","text":"@P1"},
+      "P2": {"kind":"明说","text":"@P2"},
+      "T1": {"kind":"让步","text":"诸侯互不关爱就都只顾己国。"},
+      "R1": {"kind":"解释","text":"所论野战限于两国间的攻伐。相爱与互不关爱不同时成立。"},
+      "T2": {"kind":"让步","text":"即使承认凡互不关爱且不惮出兵都发生进攻。"},
+      "T3": {"kind":"让步","text":"即使把每次攻国都算作发生了野战。"}
+    },
+    "conclusion": "@C",
+    "tests": [
+      {"id":"main","kind":"原检","inputs":["P1","P2","T1","R1"],"reading":"不惮按态度读。甲满足原前提，双方仍可选择和议而不进攻。","result":"不能推出","ref":"LeanPhi/Mozi/JianaiBattle.lean#pactCounterexample"},
+      {"id":"broad","kind":"补充","base":"main","inputs":["P1","P2","T1","R1","T3"],"reading":"把野战放宽到攻国，甲仍然不攻。仍用甲，不重复计数。","result":"不能推出","ref":"LeanPhi/Mozi/JianaiBattle.lean#pactCounterexample"},
+      {"id":"siege","kind":"补充","base":"main","inputs":["P1","P2","T1","R1","T2"],"reading":"乙保留攻国却仅有攻城。若野战泛指攻国，此例不适用。","result":"不能推出","ref":"LeanPhi/Mozi/JianaiBattle.lean#siegeCounterexample"},
+      {"id":"both","kind":"补充","base":"siege","inputs":["P1","P2","T1","R1","T2","T3"],"reading":"两条均给足时可推出。反过来，首段结论也要求这两个条件。","result":"可推出","ref":"LeanPhi/Mozi/JianaiBattle.lean#claimIffTwoSteps"}
+    ]
+  },
+  {
+    "id":"mozi-jianai-no-field",
+    "speaker":"墨子",
+    "attribution":"原文推断",
+    "location":"第十五篇次段，兼相爱交相利之后的诸侯例",
+    "force":"按相爱排除野战读",
+    "tags":["方向","否定"],
+    "premises":{
+      "P1":{"kind":"明说","text":"@P1"},
+      "R1":{"kind":"解释","text":"所论野战属于攻伐。相爱与互不关爱不同时成立。"}
+    },
+    "conclusion":"诸侯相爱则无野战。",
+    "tests":[
+      {"id":"main","kind":"原检","inputs":["P1","R1"],"reading":"有野战则有攻国，因而有不相爱。与相爱冲突。","result":"可推出","ref":"LeanPhi/Mozi/JianaiBattle.lean#noFieldOfLove"}
+    ]
+  },
+  {
+    "id":"mozi-jianai-upper-attack",
+    "related":["mozi-jianai-hatred"],
+    "speaker":"研究者",
+    "attribution":"读者追问",
+    "location":"对读第十五篇首段和第十四篇末段",
+    "force":"限定跨篇关系，查实际进攻是否足够",
+    "tags":["方向","依赖"],
+    "premises":{
+      "P1":{"kind":"明说","text":"@P2"},
+      "R1":{"kind":"重构","text":"天下相恶时诸侯互不关爱，诸侯攻国属于上篇的乱。"},
+      "T1":{"kind":"让步","text":"诸侯互不关爱就都只顾己国。"},
+      "T2":{"kind":"让步","text":"互不关爱且不惮出兵就会进攻。"}
+    },
+    "conclusion":"只走到攻国即足以在这些条件下推出上篇的交相恶则乱。",
+    "tests":[
+      {"id":"main","kind":"原检","inputs":["P1","R1","T1","T2"],"reading":"按两篇所述的攻国为同类行为，未用必有野战。","result":"可推出","ref":"LeanPhi/Mozi/JianaiBattle.lean#upperOfLaunch"}
+    ]
+  }
+]

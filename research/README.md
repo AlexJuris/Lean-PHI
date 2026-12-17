@@ -30,6 +30,10 @@
 
 ## 如何评价研究进度
 
+以[《墨子》研究内容与待办](mozi.md)为例，`python scripts/phi.py progress --group mozi` 输出篇章覆盖、已研究的问题与判定、待查问题和检验办法。目录署名为“墨家”，也可用 `python scripts/phi.py progress --author 墨家 --audit` 跨体系复查。加 `--json` 可读取 `research.chapters`、`research.stages` 和 `research.topics`。
+
+为墨家新增问题时，在 `catalog/mozi.json` 用 `chapter` 标明[现存篇目表](mozi-chapters.json)中的主篇名。按主篇名去重，有研读笔记才算涉及该篇。对读、旁证、同篇新增问题都不增加已研究篇数。已有笔记不代表该篇所有推理已查完。按单元统计时，待校读、待形式化、待独立复核、已复核四个阶段分列。`advance` 与 `build` 会更新清单，`check` 会检查同步情况。
+
 先看[已登记的推理检验](../LIBRARY.md#findings)。首要指标是**可定位的论证缺口、机验反例、未经证明的隐含前提**。书目规模、定理数、模型数和研究阶段另列。三项可以指向同一段，不能相加当作错误总数。
 
 | 指标 | 计数单位 | 排除项 |

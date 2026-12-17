@@ -5,6 +5,7 @@ import json
 import re
 from pathlib import Path
 from urllib.parse import urlsplit
+import mozi
 from method import (ACTIONS, FIRST_READ, INSTRUCTIONS, QUESTION, VERDICTS,
                     argument_text, recheck_reason, review_text)
 
@@ -53,6 +54,8 @@ def check_unit(root, group, w):
             f"{group} 单元字段缺失或为空")
     uid = w["id"]
     allowed = set(keys + "terms case issue study proofs review book summary access argument verdict".split())
+    if group == "mozi":
+        allowed.add("chapter")
     require(set(w) <= allowed, f"{uid} 未知字段 {set(w) - allowed}")
     require(w.get("access", "text") in ACCESS, f"{uid} 入口类型无效")
     for field in ("book", "summary"):
@@ -199,6 +202,8 @@ def sections_for(groups, root):
 def group_detail(g, base, back):
     lines = [f'<a id="{g["id"]}"></a>', "", f"## {g['name']}", "", g["focus"], "",
              f"[书目数据]({base}catalog/{g['id']}.json) · [回到总览]({back})", ""]
+    if g["id"] == "mozi":
+        lines += [f"[《墨子》研究内容、待办与全书篇目]({base}research/mozi.md)", ""]
     if "difficulty" in g:
         lines += [f"形式化难度 {'★'*g['difficulty']} · 研究潜力 {'★'*g['potential']}", ""]
     for w in g["works"]:
@@ -383,5 +388,8 @@ def views(data, root=ROOT, rows=None):
     template = (root / "templates/library.html").read_text(encoding="utf-8")
     require(template.count("<!--CATALOG-->") == 1, "模板需要唯一的数据位置")
     encoded = json.dumps(payload, ensure_ascii=False, separators=(",", ":")).replace("<", r"\u003c")
+    chapters = read_json(root / "research/mozi-chapters.json")
+    topics = next(g["works"] for g in groups if g["id"] == "mozi")
     return {**markdown(groups, units, routes, sections, rows),
+            "research/mozi.md": mozi.markdown(mozi.overview(topics, chapters), chapters, STAGES),
             "site/index.html": template.replace("<!--CATALOG-->", encoded)}

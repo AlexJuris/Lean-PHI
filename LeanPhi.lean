@@ -5,6 +5,7 @@ import LeanPhi.Mozi.Feigong
 import LeanPhi.Mozi.Feiming
 import LeanPhi.Mozi.Jianai
 import LeanPhi.Mozi.JianaiOrder
+import LeanPhi.Mozi.JianaiBattle
 import LeanPhi.Spinoza.E1P1
 import LeanPhi.Spinoza.E1P02_08
 import LeanPhi.Spinoza.E1Tests

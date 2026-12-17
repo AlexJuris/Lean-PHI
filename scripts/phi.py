@@ -7,8 +7,9 @@ import subprocess
 import sys
 from pathlib import Path
 
+import mozi
 from library import (ROOT, STAGES, by_author, check_unit, counts, load, read_findings,
-                     require, stage_counts, views)
+                     read_json, require, stage_counts, views)
 from method import first_read, shared_evidence
 from worker import ACTIONS, attempt, brief, collect, draft_dir, draft_prompt, queue
 
@@ -160,6 +161,8 @@ def progress(data, group=None, root=ROOT, audit=False, author=None):
         if audit:
             result["pending"] = [dict(w, group=g["id"]) for g in groups
                                  for w in g["works"] if w["stage"] == "source"]
+    if (group or author) and len(groups) == 1 and groups[0]["id"] == "mozi":
+        result["research"] = mozi.overview(units.values(), read_json(root / "research/mozi-chapters.json"))
     if audit:
         by_unit = {}
         for row in rows:
@@ -221,6 +224,21 @@ def main():
             if "author" in result:
                 print(f"{result['author']} · {result['total']} 个选读单元 · " +
                       " · ".join(f"{STAGES[k]} {n}" for k, n in result["stages"].items()))
+            if "research" in result:
+                info = result["research"]
+                print("\n《墨子》研究内容与待办 · research/mozi.md")
+                print("\n".join(mozi.summary(info)))
+                topics = info["topics"]
+                if args.audit:
+                    topics = [] if "pending" in result else [t for t in topics if t["stage"] == "source"]
+                for topic in sorted(topics, key=lambda w: ("study" in w, "argument" not in w)):
+                    label = topic.get("case", topic["id"])
+                    stage = STAGES[topic["stage"]]
+                    print(f"\n{label} · 《{topic['chapter']}》 · {stage}　{topic['question']}")
+                    if "study" in topic:
+                        print(topic.get("verdict", "见笔记"), topic.get("summary", topic["study"]))
+                    else:
+                        print("检验办法　" + topic["test"])
             for r in result["findings"]:
                 print(f"\n{r['id']} · {r['location']} · {STAGES[r['stage']]}\n{r['step']}")
                 if "gap" in r:
