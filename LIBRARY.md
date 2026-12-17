@@ -8,7 +8,7 @@
 
 ## 原典推理检验
 
-**可定位的论证缺口** 20 · **机验反例** 24 · **未经证明的隐含前提** 10
+**可定位的论证缺口** 23 · **机验反例** 27 · **未经证明的隐含前提** 12
 
 仅计[逐项登记](research/findings.json)的发现，旧案例尚未全部回查。三项可重叠，作者自己提出的反例也可单列。机验覆盖形式推断，原文归因仍需复核。[统计口径](research/README.md#如何评价研究进度)
 
@@ -62,6 +62,14 @@
 - 未经证明的隐含前提　在上述整数计数下，从一人至百人，每增加一位受害者，死罪项数至多增一。必要性见 totalsIffStepCap。
 - 范围　仅检验由排序和一人基准推出确数的读法。若逐人计罪已是约定，或原句只给下界，反例不适用。未否定攻国不义。
 
+### 墨家《墨子·兼爱上（交相恶则乱）》 · 第十四篇，从第二、三段的乱源总括和兼爱设问到末段后一判断
+
+各乱事皆起于不相爱，兼相爱可以排除诸乱。末段再判定交相恶则乱。　[原文](<https://zh.wikisource.org/zh-hans/墨子/兼愛上>) · [笔记](studies/mozi-jianai-hatred.md) · [单元](#mozi-jianai-hatred)（待独立复核）
+
+- 论证缺口　即使相恶使各类关系都缺少关爱，有了乱事的必要条件也未必有乱事。保留六类乱事、兼爱而治以及相恶而乱的实例，仍可另有相恶却克制的一行。
+- 机验反例　[hatredCounterexample](LeanPhi/Mozi/JianaiOrder.lean)
+- 范围　限于上篇的故字解释所举乱事、相恶指敌意而慈孝按行为判定。若故字给出普遍充分条件、相恶已包含失慈，或采用中篇不相爱必交战的条件，须重新判断。原文归因待独立复核。
+
 ### 墨家《墨子·非命上（义人与治世）》 · 举汤和文王后重申义人在上则天下必治
 
 以两位义人施政获支持、王天下的事迹，说明义人当政必有治世。　[原文](<https://zh.wikisource.org/zh-hans/墨子/非命上>) · [笔记](studies/mozi-feiming-order.md) · [单元](#mozi-feiming-order)（待独立复核）
@@ -69,6 +77,24 @@
 - 论证缺口　承认两次都治，保持两例的一切正面判断不动，另一次义人在位的情境仍可未治。存在实例不足以保证全称判断。
 - 机验反例　[orderCounterexample](LeanPhi/Mozi/Feiming.lean)
 - 范围　只查两例能否演绎地保证无例外。第三种情境是逻辑见证，未断言历史上发生过。经验支持与后文赏罚机制另查。
+
+### 休谟《人性论·第一卷·必然联系》 · T 1.3.14.33，SBN 171，第二条推论
+
+对象是否恒常结合、心灵是否形成预期各有两种可能，由此断言偶然与绝对必然之间没有中间情形。　[原文](<https://davidhume.org/texts/t/1/3/14#33>) · [笔记](studies/hume-causation.md) · [单元](#hume-causation)（待独立复核）
+
+- 论证缺口　两次排中没有排除两项不同步。面对同一稳定规律，初见者尚无预期而熟手已有预期。
+- 机验反例　[trainingCounterexample](LeanPhi/Hume/Necessity.lean)
+- 未经证明的隐含前提　即使承认没有结合就没有预期，仍须证明凡有恒常结合，所指的观察者当时就一定已形成预期。
+- 范围　按偶然要求两项皆无、预期针对具体观察者的读法。若偶然只是两项不兼具，二分成立。未把预期强弱当成必然的新种类。
+
+### 休谟《人性论·第一卷·判断因果的第五条规则》 · T 1.3.15.6–7，SBN 173–174，第四条规则到第五条规则
+
+由相同效果指向同类原因，转到把效果归于我们已经发现的共同性质。　[原文](<https://davidhume.org/texts/t/1/3/15#7>) · [笔记](studies/hume-common-quality.md) · [单元](#hume-common-quality)（待独立复核）
+
+- 论证缺口　同一类内芯稳定产生同一音高，但每张高音卡都有同面低音卡。任何覆盖全部高音卡的图案条件也覆盖全部低音卡。
+- 机验反例　[cardCounterexample](LeanPhi/Hume/CommonQuality.lean)
+- 未经证明的隐含前提　要凭已知性质至少排除一个不同结果的事例，须有一个对照的已知特征组合在全部目标事例中都没有出现。
+- 范围　固定读卡器，归因至少要能说明一次高低音之别。只检验凭已有发现作归因的读法。第 11 段要求继续试验，仍有可能找到内芯。两两相似的检验共用这一模型。
 
 ### 休谟《人类理解研究·因果定义中的改述》 · E 7.29，第一项因果定义中的“换句话说”
 
@@ -194,11 +220,11 @@
 
 ## 书目与研究阶段
 
-收录 **16 个分区、141 个哲学体系与专题、1332 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
+收录 **16 个分区、141 个哲学体系与专题、1333 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
 
-**待校读** 1307 · **待形式化** 0 · **待独立复核** 25 · **已复核** 0
+**待校读** 1304 · **待形式化** 0 · **待独立复核** 29 · **已复核** 0
 
-**原文、译本或选集** 1189 · **出版或馆藏记录** 74 · **书目检索** 69
+**原文、译本或选集** 1190 · **出版或馆藏记录** 74 · **书目检索** 69
 
 待校读项只列研究目标，版本、译名和篇章需在研读时复核。书目检索和出版记录用于寻书，全文可能需要另行获取。星级仅沿用首批选题表。有 Lean 证据的单元仍需核对解释。[构建记录](https://github.com/rravvenu-bot/Lean-PHI/actions/workflows/lean.yml)
 
@@ -206,7 +232,7 @@
 
 | 分区 | 体系与专题 | 单元 |
 | --- | ---: | ---: |
-| [先秦诸子与经传](#area-china) | 12 | 104 |
+| [先秦诸子与经传](#area-china) | 12 | 105 |
 | [两汉至清代的经学、玄学与理学](#area-dynasties) | 10 | 96 |
 | [近现代中国、朝鲜半岛、日本与东南亚](#area-east-asia) | 9 | 99 |
 | [南亚诸学派与近现代印度](#area-india) | 9 | 65 |
@@ -234,7 +260,7 @@
 | [孔门与早期儒家](library/china.md#confucian) | [《论语》](library/china.md#confucian-learning)、[《礼记》](library/china.md#confucian-great)、[《孝经》](library/china.md#confucian-filial) | 9 | 0 |
 | [孟子与思孟传统](library/china.md#mencius) | [《孟子》](library/china.md#mencius-benefit) | 7 | 0 |
 | [荀子与礼法儒学](library/china.md#xunzi) | [《荀子》](library/china.md#xunzi-learning) | 8 | 0 |
-| [墨家](#mozi) | [《小取》](#mozi-xiaoqu)、[《大取》](#mozi-daqu)、[《墨经》](#mozi-jing-shang)、[《兼爱上》](#mozi-jianai)、[《非攻上》](#mozi-feigong)、[《非命上》](#mozi-feiming) | 12 | 5 |
+| [墨家](#mozi) | [《小取》](#mozi-xiaoqu)、[《大取》](#mozi-daqu)、[《墨经》](#mozi-jing-shang)、[《兼爱上》](#mozi-jianai)、[《非攻上》](#mozi-feigong)、[《非命上》](#mozi-feiming) | 13 | 7 |
 | [名家](#names) | [《公孙龙子》](#names-white-horse)、[《尹文子》](#names-yinwen)、[《邓析子》](#names-dengxi)、[《庄子》](#names-huishi) | 9 | 1 |
 | [道家](#daoism) | [《道德经》](#daoism-laozi-2)、[《庄子》](#daoism-qiwulun)、[《老子（帛书乙本）》](#daoism-silk-b)、[《列子》](#daoism-liezi)、[《淮南子》](#daoism-huainanzi) | 9 | 0 |
 | [庄子内篇与注释传统](library/china.md#zhuang) | [《庄子》](library/china.md#zhuang-fast)、[《世说新语》](library/china.md#zhuang-comparison) | 5 | 0 |
@@ -372,7 +398,7 @@
 | [霍布斯与近代自然法](library/early-modern.md#hobbes) | [《战争与和平法》](library/early-modern.md#hobbes-war)、[《海洋自由论》](library/early-modern.md#hobbes-seas)、[《论物体》](library/early-modern.md#hobbes-body)、[《论公民》](library/early-modern.md#hobbes-citizen)、[《利维坦·自然状态》](library/early-modern.md#hobbes-state)、[《利维坦·契约》](library/early-modern.md#hobbes-covenant)、[《利维坦·人格与授权》](library/early-modern.md#hobbes-authority)、[《利维坦·臣民的自由》](library/early-modern.md#hobbes-liberty)、[《论自由与必然》](library/early-modern.md#hobbes-necessity) | 9 | 0 |
 | [洛克与经验论](library/early-modern.md#locke) | [《人类理解论·天赋原则》](library/early-modern.md#locke-innate)、[《人类理解论·观念来源》](library/early-modern.md#locke-ideas)、[《人类理解论·两类性质》](library/early-modern.md#locke-qualities)、[《人类理解论·同一与差异》](library/early-modern.md#locke-person)、[《人类理解论·种名》](library/early-modern.md#locke-language)、[《人类理解论·概率》](library/early-modern.md#locke-probability)、[《论理解力的指导》](library/early-modern.md#locke-conduct)、[《政府论·财产权》](library/early-modern.md#locke-property)、[《政府论·同意》](library/early-modern.md#locke-consent)、[《论宗教宽容》](library/early-modern.md#locke-toleration) | 10 | 0 |
 | [贝克莱与非物质论](library/early-modern.md#berkeley) | [《视觉新论·距离》](library/early-modern.md#berkeley-vision)、[《视觉新论·可见与可触》](library/early-modern.md#berkeley-touch)、[《人类知识原理·抽象》](library/early-modern.md#berkeley-abstraction)、[《人类知识原理·存在》](library/early-modern.md#berkeley-esse)、[《海拉斯与斐洛诺斯的三篇对话》](library/early-modern.md#berkeley-dialogues)、[《提问者》](library/early-modern.md#berkeley-querist) | 6 | 0 |
-| [休谟](#hume) | [《人性论》](#hume-impressions)、[《人类理解研究》](#hume-dependence)、[《道德原则研究》](#hume-justice)、[《自然宗教对话录》](#hume-dialogues) | 10 | 2 |
+| [休谟](#hume) | [《人性论》](#hume-impressions)、[《人类理解研究》](#hume-dependence)、[《道德原则研究》](#hume-justice)、[《自然宗教对话录》](#hume-dialogues) | 10 | 4 |
 | [英国道德感学派与伦理争论](library/early-modern.md#sentiments) | [《德性或功绩研究》](library/early-modern.md#sentiments-virtue)、[《论机智与幽默的自由》](library/early-modern.md#sentiments-wit)、[《蜜蜂的寓言》](library/early-modern.md#sentiments-bees)、[《论人性讲道集》](library/early-modern.md#sentiments-butler)、[《论德性或道德善观念的起源》](library/early-modern.md#sentiments-hutcheson)、[《论美、秩序、和谐与设计观念的起源》](library/early-modern.md#sentiments-beauty)、[《道德主要问题评论》](library/early-modern.md#sentiments-price)、[《道德情操论·同感》](library/early-modern.md#sentiments-smith)、[《道德情操论·自我判断》](library/early-modern.md#sentiments-spectator)、[《论同情书简》](library/early-modern.md#sentiments-grouchy) | 10 | 0 |
 | [苏格兰常识哲学与社会史](library/early-modern.md#commonsense) | [《依常识原理探究人类心灵》](library/early-modern.md#commonsense-mind)、[《人的理智能力论·记忆》](library/early-modern.md#commonsense-memory)、[《人的理智能力论·判断》](library/early-modern.md#commonsense-judgment)、[《人的行动能力论》](library/early-modern.md#commonsense-active)、[《文明社会史论》](library/early-modern.md#commonsense-civil)、[《天文学史》](library/early-modern.md#commonsense-astronomy) | 6 | 0 |
 | [法国启蒙、百科全书派与唯物论](library/early-modern.md#lumieres) | [《论法的精神》](library/early-modern.md#lumieres-laws)、[《波斯人信札》](library/early-modern.md#lumieres-letters)、[《哲学通信》](library/early-modern.md#lumieres-england)、[《论宽容》](library/early-modern.md#lumieres-tolerance)、[《老实人》](library/early-modern.md#lumieres-candide)、[《百科全书·序论》](library/early-modern.md#lumieres-encyclopedia)、[《关于盲人的信》](library/early-modern.md#lumieres-blind)、[《达朗贝尔的梦》](library/early-modern.md#lumieres-dream)、[《布干维尔航行记补篇》](library/early-modern.md#lumieres-tahiti)、[《感觉论》](library/early-modern.md#lumieres-sensation)、[《人是机器》](library/early-modern.md#lumieres-machine)、[《论精神》](library/early-modern.md#lumieres-interest)、[《自然体系》](library/early-modern.md#lumieres-nature)、[《人类精神进步史表纲要》](library/early-modern.md#lumieres-progress) | 14 | 0 |
@@ -820,7 +846,7 @@
 
 ## 墨家
 
-先查《非攻上》的数量推断、《非命上》的举例与全称结论，再回查《小取》哪些冲突依赖读者补入的条件。其余篇章沿原文追查名、类、故和权衡的依据。
+对照《兼爱上》从乱源到无盗和从相恶到乱的两个方向，再查《非攻上》的确数、《非命上》的全称和《小取》中读者补入的条件。
 
 [书目数据](catalog/mozi.json) · [回到总览](#哲学原典研究总览)
 
@@ -916,23 +942,52 @@
 
 <a id="mozi-jianai"></a>
 
-### 《墨子·兼爱上》
+### M05 《墨子·兼爱上》
 
-`mozi-jianai` · 延伸 · **待校读**
+`mozi-jianai` · 核心 · **待独立复核**
 
-墨家 · [维基文库《墨子》简体转换本](<https://zh.wikisource.org/zh-hans/墨子/兼愛上>) · 第十四篇，盗贼与诸侯相攻两例后的兼相爱设问
+墨家 · [维基文库《墨子》简体转换本，页面版本 2200468](<https://zh.wikisource.org/zh-hans/墨子/兼愛上>) · 第十四篇第二段的盗例与乱源总括，第三段视人之室的设问
 
 **待核原文推断（节述）**
 
-- P1　文中所举的盗窃为利己家而损人家。
-- P2　假定兼相爱，视他人之家如同自己之家。
+- P1　窃取别人家的财物以利自家的人，爱自家而不爱别人家。盗贼也在所举的乱事之内。
+- P2　对这些乱事，文中概括其起因都是不相爱。
+- P3　假定兼相爱，视他人之家如同自己之家。
 - C　在这种情形下，就没有人行窃。
 
-**从视人之室若其室到无人行窃，排除了哪些动机？原文有无把所举动机说成一切盗窃的必要条件？**
+**若每次盗窃都起于某处不相爱，从兼相爱到无盗还需要穷尽所有盗窃动机吗？**
 
-回查上段对乱源的总括，先保留视人如己的条件。旧题的四比一权重只表示有所关心，不能直接充当反例。
+分别保留对盗者的概括与对一切乱事的总括。另查若只保留曾有的盗例，能否断定兼爱时必定无盗。旧题的四比一权重不能充当视人如己。
 
-关键词　兼相爱、亏人自利、普遍性、权重
+关键词　兼相爱、亏人自利、乱源、必要条件
+
+**可推出**　若每次盗窃都起于不相爱，兼相爱就排除了盗窃的必要条件，无须穷尽各种动机。只保留曾有的盗例会丢掉总括，不计为反例。仍须核对该总括的范围。
+
+[研读笔记](studies/mozi-jianai.md) · [noTheftOfProfile / originOfProfile / noTheftOfOrigin / reportedTheft / inclusiveHomes / exampleOnly](LeanPhi/Mozi/Jianai.lean)
+
+<a id="mozi-jianai-hatred"></a>
+
+### M06 《墨子·兼爱上（交相恶则乱）》
+
+`mozi-jianai-hatred` · 核心 · **待独立复核**
+
+墨家 · [维基文库《墨子》简体转换本，页面版本 2200468](<https://zh.wikisource.org/zh-hans/墨子/兼愛上>) · 第十四篇第二、三段列乱事与乱源，末段以故字收束的两项判断
+
+**待核原文推断（节述）**
+
+- P1　所列不孝、不慈、盗、贼、乱家、攻国等乱事，都起于不相爱。
+- P2　若天下兼相爱，所列乱事都消失，天下治。
+- C　若天下人彼此相恶，天下就乱。
+
+**哪一步保证相恶一定通过至少一种乱事表现出来？若相恶指心中的敌意，前文能排除相恶却克制的情形吗？**
+
+保留每类乱事的实例、乱源总括和兼爱则治。区分不相爱与交相恶。分别查慈孝是否包含内心态度，以及中篇是否另给了足够的前提。
+
+关键词　交相恶、必要条件、充分条件、慈孝
+
+**不能推出**　仅按相恶指内心敌意、乱事按行为判断，所列乱事都起于不相爱，并不足以排除彼此敌视却各自克制。若相恶已包含失慈或攻伐必发，反例不适用。
+
+[研读笔记](studies/mozi-jianai-hatred.md) · [lovePreventsEach / orderOfLove / fixedEvidence / hatredCounterexample / oneRuleSuffices / warDirection / warBridge / rulesForceIff](LeanPhi/Mozi/JianaiOrder.lean)
 
 <a id="mozi-feigong"></a>
 
@@ -1759,9 +1814,9 @@
 
 ### 《人性论·第一卷·必然联系》
 
-`hume-causation` · 核心 · **待校读**
+`hume-causation` · 核心 · **待独立复核**
 
-休谟 · [Hume Texts Online 英文，按网站段落编号](<https://davidhume.org/texts/t/1/3/14>) · T 1.3.14.31–33，SBN 169–171，因果关系的两种定义及第二条推论。连读第 28–30、35 段
+休谟 · [Hume Texts Online 英文校订本，第一卷（1739），按网站段落编号](<https://davidhume.org/texts/t/1/3/14#33>) · T 1.3.14.31–33，SBN 169–171，因果关系的两种定义及第二条推论。连读第 28–30、35 段
 
 **待核原文推断（节述）**
 
@@ -1775,11 +1830,15 @@
 
 关键词　因果、恒常结合、必然联系、联想、偶然、排中律
 
+**不能推出**　若偶然要求两项皆无，分别作二分无法排除有规律而初见者尚无预期。若偶然只要求两项不同时具备，二分成立，却容许这种不同步。
+
+[研读笔记](studies/hume-causation.md) · [noMiddleIff / withIndifference / complementReading / twoTrials / trainingCounterexample / unseenRow / allTablesIff](LeanPhi/Hume/Necessity.lean)
+
 <a id="hume-common-quality"></a>
 
 ### 《人性论·第一卷·判断因果的第五条规则》
 
-`hume-common-quality` · 核心 · **待校读**
+`hume-common-quality` · 核心 · **待独立复核**
 
 休谟 · [Hume Texts Online 英文校订本，第一卷（1739），按网站段落编号](<https://davidhume.org/texts/t/1/3/15#7>) · T 1.3.15.6–7，SBN 173–174，从第四条规则到第五条。连读第 3–5、8、11 段
 
@@ -1794,6 +1853,10 @@
 分开两两相似、全体共有、已发现及起作用。即使让同一个原因种类始终决定同一种结果，已知的共同点能否区别正例与对照？
 
 关键词　同果同因、相似、共同性质、因果规则
+
+**不能推出**　同果同因可以严格成立，但共同起作用的内芯可能尚未被识别。同面卡能发不同音，单凭已知图案无法归因。若第五条只要求继续寻找共同原因，反例并不否定这项研究方法。
+
+[研读笔记](studies/hume-common-quality.md) · [contrastIff / classifiesIff / sameKind / pairwiseMarks / noSharedMark / noVisibleContrast / swapTests / cardCounterexample / inspectCore / individualIffUnique / twoContacts](LeanPhi/Hume/CommonQuality.lean)
 
 <a id="hume-identity"></a>
 

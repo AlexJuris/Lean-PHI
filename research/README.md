@@ -49,11 +49,13 @@ python scripts/phi.py progress --group hume --json
 python scripts/phi.py progress --audit --group aristotle
 ```
 
-`--audit` 追加已有笔记的逐篇判定、三项计数、发现编号和证据阶段，可与 `--json` 合用。没有笔记的选题不会混入清单。零项可以表示推断成立、作者已经反驳、读者追问或证据尚缺，须对照摘要。全任务书带回当前单元的发现及范围，供初读后逐项核对。不要把这些记录当作前提。
+`--audit` 追加已有笔记的逐篇判定、三项计数、发现编号和证据阶段，可与 `--json` 合用。没有笔记的选题不会混入清单。零项表示本单元没有单独计数，须对照摘要。若某条反例定理还登记在另一篇笔记下，`shared` 列出实际计数的位置。例如 [S08](../studies/spinoza-effect-gap.md) 的反例归入 [S07](../studies/argument-audit.md) 的 I.36 记录。完整任务书带回当前单元的发现、范围与交叉引用，供初读后核对。不要把这些记录当作前提。
 
 **反模型能否进入原论域？** [A03](../studies/aristotle-prior.md) 中的空类让两个全称句同真，但《解释篇》7 明说反对句不能同真。发现遗漏后，撤下相应判定的三项计数，在笔记保留原情境、排除依据与复验结果。[A02](../studies/aristotle-interpretation.md) 则属于“作者已反驳”。这个类别与“读者追问”均不进入发现表。
 
-先用下文的 `advance` 登记笔记及通过复验的证明。随后在 [findings.json](findings.json) 为每一步添加一条记录，填唯一编号 `id`、书目编号 `unit`、原文位置 `location`、推理步骤 `step`、归因边界 `scope`。按实际证据选填以下字段，然后运行 `build` 与 `check`。新增或更改了 Lean 证据时还须运行 `verify`。
+先用下文的 `advance` 登记笔记及通过复验的证明。在书目写明 `verdict` 和 `summary` 后再登记发现。只有“不能推出”和“前提冲突”可以登记缺口。“作者自举反例”仅能登记反例。尚未判定归属的案例留在笔记中。
+
+在 [findings.json](findings.json) 为每一步添加一条记录，填唯一编号 `id`、书目编号 `unit`、原文位置 `location`、推理步骤 `step`、归因边界 `scope`。按实际证据选填以下字段，然后运行 `build` 与 `check`。新增或更改了 Lean 证据时还须运行 `verify`。
 
 - `gap` 写这一过渡为何缺少依据。多个角度检查同一处改述，计一处。
 - `counterexamples` 列出每个反例的一条代表定理，格式为 `LeanPhi/作者/模块.lean#定理名`，须属于该单元已登记的 `proofs`。作者自己举出的例外可以只填此项。

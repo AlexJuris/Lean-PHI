@@ -8,7 +8,7 @@ import sys
 from pathlib import Path
 
 from library import ROOT, STAGES, check_unit, counts, load, read_findings, require, views
-from method import first_read
+from method import first_read, shared_evidence
 from worker import ACTIONS, attempt, brief, collect, draft_dir, draft_prompt, queue
 
 
@@ -141,7 +141,7 @@ def dispatch(args, data, root=ROOT):
 
 def progress(data, group=None, root=ROOT, audit=False):
     groups, units, _ = data
-    rows = read_findings(units, root)
+    all_rows = rows = read_findings(units, root)
     if group:
         selected = next((g for g in groups if g["id"] == group), None)
         require(selected, f"未知体系 {group}")
@@ -154,11 +154,16 @@ def progress(data, group=None, root=ROOT, audit=False):
         by_unit = {}
         for row in rows:
             by_unit.setdefault(row["unit"], []).append(row)
-        result["studies"] = [
-            dict({key: w[key] for key in ("id", "case", "title", "study", "stage", "verdict", "summary")
-                  if key in w}, findings=[r["id"] for r in by_unit.get(uid, [])],
-                 counts=counts(by_unit.get(uid, [])))
-            for uid, w in units.items() if "study" in w]
+        result["studies"] = []
+        for uid, w in units.items():
+            if "study" not in w:
+                continue
+            own = by_unit.get(uid, [])
+            fields = ("id", "case", "title", "study", "stage", "verdict", "summary")
+            summary = {key: w[key] for key in fields if key in w}
+            summary.update(findings=[r["id"] for r in own], counts=counts(own),
+                           shared=shared_evidence(w, all_rows))
+            result["studies"].append(summary)
     return result
 
 
@@ -210,11 +215,13 @@ def main():
                     print("隐含前提　" + premise)
                 print(f"{r['scope']}\n{r['study']} · {r['url']}")
             if args.audit:
-                print("\n逐篇核对（缺口 / 反例 / 隐含前提）。零项表示未计入，不能据此判定推断有效。")
+                print("\n逐篇核对（缺口 / 反例 / 隐含前提）。零项表示本单元未单独计数，不能据此判定推断有效。")
                 for w in result["studies"]:
                     numbers = " / ".join(map(str, w["counts"].values()))
-                    refs = "、".join(w["findings"]) or "未计入发现"
+                    refs = "、".join(w["findings"]) or "本单元未单独计数"
                     print(f"\n{w.get('case', w['id'])} · {w.get('verdict', '目录未列判定')} · {numbers} · {refs}")
+                    for link in w["shared"]:
+                        print(f"证据 {link['ref']} 已计入 {link['unit']} 的 {link['id']}。")
                     if "summary" in w:
                         print(w["summary"])
                     print(f"{w['study']} · {STAGES[w['stage']]}")

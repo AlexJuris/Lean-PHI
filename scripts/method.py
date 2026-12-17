@@ -51,6 +51,14 @@ def argument_text(unit):
                       f"C　{arg['conclusion']}", "先逐条核对归属和强度，再检验这一步。"])
 
 
+def shared_evidence(unit, rows):
+    """Point to a witness counted under a different study, without counting it again."""
+    refs = {f"{path}#{name}" for path, names in unit.get("proofs", {}).items() for name in names}
+    return [{"id": r["id"], "unit": r["unit"], "ref": ref}
+            for r in rows if r["unit"] != unit["id"]
+            for ref in r.get("counterexamples", []) if ref in refs]
+
+
 def review_text(unit, rows):
     """Attach only this unit's claims, including limits and non-findings."""
     lines = []
@@ -65,6 +73,8 @@ def review_text(unit, rows):
         lines.extend("机验反例　" + ref for ref in r.get("counterexamples", []))
         lines.extend("隐含前提　" + p for p in r.get("implicit", []))
         lines.append("适用范围　" + r["scope"])
+    for link in shared_evidence(unit, rows):
+        lines.append(f"本单元证据 {link['ref']} 已计入 {link['unit']} 的 {link['id']}。")
     if not lines:
         return ""
     return "\n".join(["先独立检验，再逐项复查以下记录。不得把已有判定当作前提或重复计数。", *lines])

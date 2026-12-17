@@ -148,7 +148,7 @@ def read_findings(units, root=ROOT):
         ids.add(key)
         unit = units.get(uid)
         require(unit and "study" in unit, f"{key} 缺少对应的研读笔记 {uid}")
-        require(unit.get("verdict") not in ("可推出", "尚未判定", "读者追问", "作者已反驳"),
+        require(unit.get("verdict") in ("不能推出", "前提冲突", "作者自举反例"),
                 f"{key} 单元判定不支持计入发现，请按推理步骤分开记录")
         require(unit.get("verdict") != "作者自举反例" or "gap" not in row,
                 f"{key} 作者自举反例不能直接计为论证缺口")

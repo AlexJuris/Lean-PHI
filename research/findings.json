@@ -72,6 +72,17 @@
     ]
   },
   {
+    "id": "mozi-jianai-hatred",
+    "unit": "mozi-jianai-hatred",
+    "location": "第十四篇，从第二、三段的乱源总括和兼爱设问到末段后一判断",
+    "step": "各乱事皆起于不相爱，兼相爱可以排除诸乱。末段再判定交相恶则乱。",
+    "gap": "即使相恶使各类关系都缺少关爱，有了乱事的必要条件也未必有乱事。保留六类乱事、兼爱而治以及相恶而乱的实例，仍可另有相恶却克制的一行。",
+    "scope": "限于上篇的故字解释所举乱事、相恶指敌意而慈孝按行为判定。若故字给出普遍充分条件、相恶已包含失慈，或采用中篇不相爱必交战的条件，须重新判断。原文归因待独立复核。",
+    "counterexamples": [
+      "LeanPhi/Mozi/JianaiOrder.lean#hatredCounterexample"
+    ]
+  },
+  {
     "id": "mozi-feiming-cases",
     "unit": "mozi-feiming-order",
     "location": "举汤和文王后重申义人在上则天下必治",
@@ -80,6 +91,34 @@
     "scope": "只查两例能否演绎地保证无例外。第三种情境是逻辑见证，未断言历史上发生过。经验支持与后文赏罚机制另查。",
     "counterexamples": [
       "LeanPhi/Mozi/Feiming.lean#orderCounterexample"
+    ]
+  },
+  {
+    "id": "hume-t-1-3-14-33",
+    "unit": "hume-causation",
+    "location": "T 1.3.14.33，SBN 171，第二条推论",
+    "step": "对象是否恒常结合、心灵是否形成预期各有两种可能，由此断言偶然与绝对必然之间没有中间情形。",
+    "gap": "两次排中没有排除两项不同步。面对同一稳定规律，初见者尚无预期而熟手已有预期。",
+    "scope": "按偶然要求两项皆无、预期针对具体观察者的读法。若偶然只是两项不兼具，二分成立。未把预期强弱当成必然的新种类。",
+    "counterexamples": [
+      "LeanPhi/Hume/Necessity.lean#trainingCounterexample"
+    ],
+    "implicit": [
+      "即使承认没有结合就没有预期，仍须证明凡有恒常结合，所指的观察者当时就一定已形成预期。"
+    ]
+  },
+  {
+    "id": "hume-t-1-3-15-7",
+    "unit": "hume-common-quality",
+    "location": "T 1.3.15.6–7，SBN 173–174，第四条规则到第五条规则",
+    "step": "由相同效果指向同类原因，转到把效果归于我们已经发现的共同性质。",
+    "gap": "同一类内芯稳定产生同一音高，但每张高音卡都有同面低音卡。任何覆盖全部高音卡的图案条件也覆盖全部低音卡。",
+    "scope": "固定读卡器，归因至少要能说明一次高低音之别。只检验凭已有发现作归因的读法。第 11 段要求继续试验，仍有可能找到内芯。两两相似的检验共用这一模型。",
+    "counterexamples": [
+      "LeanPhi/Hume/CommonQuality.lean#cardCounterexample"
+    ],
+    "implicit": [
+      "要凭已知性质至少排除一个不同结果的事例，须有一个对照的已知特征组合在全部目标事例中都没有出现。"
     ]
   },
   {

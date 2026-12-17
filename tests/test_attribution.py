@@ -33,6 +33,9 @@ class Attribution(unittest.TestCase):
         self.ledger.write_text(json.dumps([self.row]), encoding="utf-8")
 
     def test_proof_is_not_enough_to_count_a_rejected_or_added_inference(self):
+        self.data[1]["g-target"].pop("verdict")
+        with self.assertRaisesRegex(ValueError, "判定"):
+            phi.progress(self.data, root=self.root)
         for verdict in ("作者已反驳", "读者追问", "尚未判定", "可推出"):
             self.data[1]["g-target"]["verdict"] = verdict
             with self.subTest(verdict=verdict), self.assertRaisesRegex(ValueError, "判定"):
@@ -54,14 +57,25 @@ class Attribution(unittest.TestCase):
         self.assertEqual(withdrawn["studies"][0]["findings"], [])
         self.assertEqual(withdrawn["studies"][0]["verdict"], "可推出")
 
+    def test_witness_already_counted_elsewhere_is_linked_only(self):
+        report = phi.progress(self.data, "h", self.root, audit=True)
+        study = report["studies"][0]
+        self.assertEqual(report["counts"], library.counts([]))
+        self.assertEqual(study["findings"], [])
+        self.assertEqual(study["shared"], [
+            {"id": "target-1", "unit": "g-target", "ref": "LeanPhi/Test.lean#witness"}])
+        self.assertEqual(phi.progress(self.data, root=self.root)["counts"], library.counts([self.row]))
+
     def test_review_includes_scope_without_leaking_other_cases(self):
         w = self.data[1]["g-target"]
-        rows = [self.row, dict(self.row, id="other-step", unit="h-outside", scope="不相关的限定")]
+        rows = [self.row, dict(self.row, id="other-step", unit="h-outside", scope="不相关的限定",
+                               counterexamples=["LeanPhi/Test.lean#different"])]
         prompt = method.review_text(w, rows)
         for text in ("target-1", "甲段", "量词取全称", "LeanPhi/Test.lean#witness", "没有排除例外"):
             self.assertIn(text, prompt)
         self.assertNotIn("不相关的限定", prompt)
-        self.assertNotIn("target-1", method.review_text(self.data[1]["g-other"], rows))
+        other = dict(self.data[1]["g-other"], proofs={})
+        self.assertNotIn("target-1", method.review_text(other, rows))
 
     def test_offline_and_cli_use_the_same_review_material(self):
         data = library.load()
