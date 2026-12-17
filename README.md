@@ -22,6 +22,8 @@
 
 [休谟研究内容与进度](research/hume.md)列出各段的待查问题和已有判定。也可用 `python scripts/phi.py progress --author 休谟 --audit` 核对三项计数、证据和剩余选题。
 
+[笛卡尔研究内容与进度](research/descartes.md)列出《沉思集》与答辩的原文问题。可从 [D03A](studies/descartes-conservation.md) 追问保存关系为何会终止，再对照 [D03B](studies/descartes-keeper.md) 的自存与 [D03C](studies/descartes-perfections.md) 的自赋能力。
+
 ## 参与研究
 
 从旧证明开始时，可用 `python scripts/phi.py next --recheck --first-read` 先看原文位置。写下初判后，用 `python scripts/phi.py next --id 编号` 对照已有证据。[回查说明](research/README.md#回查旧成果)也适用于离线检索页。

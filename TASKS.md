@@ -43,7 +43,9 @@
 | [A01](studies/aristotle-categories.md) | 《范畴篇》两种关系能否共用主体是读者追问 | 若认为作者从两个存在句推出同一主体，须先找到实际过渡 |
 | [D01A](studies/descartes-waking-signs.md) | 《第一沉思》§5 从过去受骗能推出从无一次能确认清醒吗？ | 对照《第六沉思》§24，记忆连续和自以为记忆连续是否相同？ |
 | [D02](studies/descartes-meditations-2.md) | 《第二沉思》§3 的“我存在”为什么在当次成立？ | 本人无意间发声也叫“由我说出”吗？发声者当下存在和理解这句话各需什么依据？ |
-| [D03A](studies/descartes-conservation.md) | 《第三沉思》§§33–34，此刻的保存关系为何必须有终点？ | 《第一组答辩》AT VII 111 从能保存他物推到能维持自身，用了怎样的能力比较？ |
+| [D03A](studies/descartes-conservation.md) | 《第三沉思》§§33–34，此刻的保存关系为何必须有终点？ | 即使追问有终点，是否第一步就能停下？见 [D03B](studies/descartes-keeper.md) |
+| [D03B](studies/descartes-keeper.md) | 《第一组答辩》AT VII 111，乙能保存甲，自己仍可能要靠丙保存 | 《第三沉思》§31 能否与谈话记录 AT V 156 合起来排除有限的直接保存者？ |
+| [D03C](studies/descartes-perfections.md) | 《第二组答辩》命题三，维持甲与给乙增添属性之间的比较 | 按公理 IV，原因以卓越方式包含结果的实在性，就须有与我相同的认识吗？ |
 | [ZL02](studies/madhyamaka-motion.md) | 《中论》第二品第 5、6 偈，从两种去到两个去者，两步能否分别成立？ | 4a21 的“一人有二去”是已排除的前提，还是待说明的过失？ |
 | [D01](studies/descartes-meditations-1.md) | 读者追问。梦醒难分时，哪些判断还有保证？ | 若眼前的题目看起来都是二加三，实际写下的数却不同，“我答对了这道题”还有保证吗？ |
 

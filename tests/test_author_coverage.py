@@ -71,7 +71,7 @@ class AuthorCoverage(unittest.TestCase):
 
     def test_author_pages_show_scoped_counts_and_separate_open_questions(self):
         pages = library.views(self.data)
-        for slug, author in (("hume", "休谟"), ("aristotle", self.author)):
+        for slug, author in (("hume", "休谟"), ("aristotle", self.author), ("descartes", "笛卡尔")):
             path = f"research/{slug}.md"
             self.assertIn(path, pages["LIBRARY.md"])
             report = phi.progress(self.data, author=author, audit=True)

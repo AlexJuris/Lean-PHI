@@ -34,6 +34,8 @@ import LeanPhi.Descartes.Dream
 import LeanPhi.Descartes.WakingSigns
 import LeanPhi.Descartes.Cogito
 import LeanPhi.Descartes.Conservation
+import LeanPhi.Descartes.Keeper
+import LeanPhi.Descartes.Perfections
 import LeanPhi.Madhyamaka.Motion
 import LeanPhi.Hume.MissingShade
 import LeanPhi.Hume.CausalInference

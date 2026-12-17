@@ -1,6 +1,6 @@
 # 哲学原典研究总览
 
-[首页](README.md) · [AI 研究指南](research/README.md) · [跨体系对读](#routes) · [亚里士多德研究内容](research/aristotle.md) · [休谟研究内容](research/hume.md) · [离线检索页](site/index.html)（下载后用浏览器打开）
+[首页](README.md) · [AI 研究指南](research/README.md) · [跨体系对读](#routes) · [亚里士多德研究内容](research/aristotle.md) · [休谟研究内容](research/hume.md) · [笛卡尔研究内容](research/descartes.md) · [离线检索页](site/index.html)（下载后用浏览器打开）
 
 > **哲学家声称能够从这些前提推出这个结论，他真的推出来了吗？**
 
@@ -8,7 +8,7 @@
 
 ## 原典推理检验
 
-**可定位的论证缺口** 27 · **机验反例** 32 · **未经证明的隐含前提** 16
+**可定位的论证缺口** 29 · **机验反例** 34 · **未经证明的隐含前提** 18
 
 仅计[逐项登记](research/findings.json)的发现，旧案例尚未全部回查。三项可重叠，作者自己提出的反例也可单列。机验覆盖形式推断，原文归因仍需复核。[统计口径](research/README.md#如何评价研究进度)
 
@@ -43,6 +43,24 @@
 - 论证缺口　即使人人遵守准则，听者也知道规则，他仍可能把同样说会还钱的困境者当成普通借款人，相信其有意履行并放贷。
 - 机验反例　[countermodel](LeanPhi/Kant/Promise.lean)
 - 范围　只检查第二章的条件准则与意图信念。第一章 403.15–17 另提轻率相信和回敬。未处理制度性许诺是否可能。
+
+### 笛卡尔《第一组答辩（保存他者与自存）》 · 《第一组答辩》AT VII 111，第 9–19 行，尤其第 15–19 行。对读《第二组答辩》公理 VIII、IX
+
+从保存者有足够力量维持一个在它之外的事物，推到它更能凭自己的力量维持自己，因而无须再问第二个原因。　[原文](<https://fr.wikisource.org/wiki/Page:Descartes_-_%C5%92uvres,_%C3%A9d._Adam_et_Tannery,_VII.djvu/141>) · [笔记](studies/descartes-keeper.md) · [单元](#descartes-keeper)（待独立复核）
+
+- 论证缺口　即使承认所有单项属性都较实体容易，仍未比较两个实体。乙能保存甲，自己却须由丙保存。丙自存，因而追问会终止，但第一步还没有到头。
+- 机验反例　[middleCounterexample](LeanPhi/Descartes/Keeper.lean)
+- 未经证明的隐含前提　若只靠公理 VIII，且严格较易关系可传递，要对所有遵守该规则的能力保证此步，保存乙自身须比保存甲容易。若另按统一能力上限判定，则只需不更难。
+- 范围　只检验“更能”的难易理由。接受这句话本身为独立原则时，D03A 的一步推论成立。若证明保存者拥有上帝专属的创造力，本例就会被排除。待独立复核。
+
+### 笛卡尔《第二组答辩（保存我的原因与它自己的完满性）》 · 《第二组答辩》几何式陈述，命题三末段，AT VII 168–169。对读公理 VII–IX 及谈话记录 AT V 154–155
+
+由乙有能力保存我，诉诸公理 VIII、IX，推到它有能力把所认识而缺少的完满性给乙自己。　[原文](<https://fr.wikisource.org/wiki/M%C3%A9ditations_M%C3%A9taphysiques/R%C3%A9ponses_de_l%E2%80%99auteur_aux_secondes_objections>) · [笔记](studies/descartes-perfections.md) · [单元](#descartes-perfections)（待独立复核）
+
+- 论证缺口　按同一实体读法，只知把单项属性赋予乙比保存乙容易。保存我与赋予乙并未得到比较。若乙能保存我而不能把这一项给自己，公理 VII 也不排除仍然缺少。
+- 机验反例　[narrowCounterexample](LeanPhi/Descartes/Perfections.lean)
+- 未经证明的隐含前提　若只从难到易并要求这一步对所有合规则的能力都成立，把这一项完满性给乙自己，须比维持我存在更容易。这项比较不同于 D03B 中维持两个实体的比较。
+- 范围　谈话记录支持同一实体的限制。命题三开头的能力推理仍成立。若允许把任一实体与任一单项属性比较，末段也成立。这里只检验该处明引的能力规则。待独立复核。
 
 ### 笛卡尔《第一哲学沉思集·第三沉思（此刻的保存者）》 · 《第三沉思》§33 末至 §34，AT VII 49–50。对读《第一组答辩》AT VII 111
 
@@ -257,11 +275,11 @@
 
 ## 书目与研究阶段
 
-收录 **16 个分区、141 个哲学体系与专题、1339 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
+收录 **16 个分区、141 个哲学体系与专题、1341 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
 
-**待校读** 1303 · **待形式化** 0 · **待独立复核** 36 · **已复核** 0
+**待校读** 1303 · **待形式化** 0 · **待独立复核** 38 · **已复核** 0
 
-**原文、译本或选集** 1196 · **出版或馆藏记录** 74 · **书目检索** 69
+**原文、译本或选集** 1198 · **出版或馆藏记录** 74 · **书目检索** 69
 
 待校读项只列研究目标，版本、译名和篇章需在研读时复核。书目检索和出版记录用于寻书，全文可能需要另行获取。星级仅沿用首批选题表。有 Lean 证据的单元仍需核对解释。[构建记录](https://github.com/rravvenu-bot/Lean-PHI/actions/workflows/lean.yml)
 
@@ -277,7 +295,7 @@
 | [两河、古埃及、伊朗与犹太及伊斯兰思想](#area-west-asia) | 7 | 59 |
 | [古希腊与罗马](#area-classical) | 12 | 160 |
 | [教父、中世纪、文艺复兴与宗教改革](#area-medieval) | 7 | 93 |
-| [欧洲近代理性主义、经验主义与启蒙](#area-early-modern) | 14 | 146 |
+| [欧洲近代理性主义、经验主义与启蒙](#area-early-modern) | 14 | 148 |
 | [德国古典哲学与十九世纪思潮](#area-nineteenth) | 15 | 148 |
 | [马克思主义与批判理论](#area-marxism) | 4 | 37 |
 | [现象学、存在哲学、解释学与结构主义](#area-continental) | 6 | 40 |
@@ -428,7 +446,7 @@
 | 体系与专题 | 原典与对读篇目 | 单元 | 有 Lean 证据 |
 | --- | --- | ---: | ---: |
 | [培根与实验哲学](library/early-modern.md#bacon) | [《新工具·四种假象》](library/early-modern.md#bacon-organum)、[《新工具·热的形式》](library/early-modern.md#bacon-heat)、[《学术的进展》](library/early-modern.md#bacon-advancement)、[《新大西岛》](library/early-modern.md#bacon-atlantis)、[《瓦莱里乌斯·特米努斯：论自然的解释》](library/early-modern.md#bacon-terminus)、[《随笔集·论真理》](library/early-modern.md#bacon-truth)、[《怀疑派化学家》](library/early-modern.md#bacon-chymist)、[《关于颜色的实验与思考》](library/early-modern.md#bacon-colours)、[《自然哲学的数学原理》](library/early-modern.md#bacon-principia)、[《光学》](library/early-modern.md#bacon-opticks) | 10 | 0 |
-| [笛卡尔](#descartes) | [《第一哲学沉思集》](#descartes-meditations-1)、[《谈谈方法》](#descartes-method)、[《哲学原理》](#descartes-principles)、[《论灵魂的激情》](#descartes-passions) | 11 | 4 |
+| [笛卡尔](#descartes) | [《第一哲学沉思集》](#descartes-meditations-1)、[《谈谈方法》](#descartes-method)、[《哲学原理》](#descartes-principles)、[《论灵魂的激情》](#descartes-passions) | 13 | 6 |
 | [笛卡尔时代的身心、自然与信仰](library/early-modern.md#cartesians) | [《伊丽莎白与笛卡尔通信》](library/early-modern.md#cartesians-elisabeth)、[《哲学书简》](library/early-modern.md#cartesians-letters)、[《自然哲学的基础》](library/early-modern.md#cartesians-nature)、[《炽焰世界》](library/early-modern.md#cartesians-world)、[《古今哲学原理》](library/early-modern.md#cartesians-conway)、[《论爱上帝》](library/early-modern.md#cartesians-masham)、[《关于德行或基督徒生活的随想》](library/early-modern.md#cartesians-education)、[《形而上学与宗教对话录》](library/early-modern.md#cartesians-malebranche)、[《论幸福》](library/early-modern.md#cartesians-gassendi)、[《思想录》](library/early-modern.md#cartesians-pascal)、[《致外省人书简》](library/early-modern.md#cartesians-provincial) | 11 | 0 |
 | [斯宾诺莎](#spinoza) | [《伦理学》](#spinoza-ethics)、[《知性改进论》](#spinoza-intellect)、[《神学政治论》](#spinoza-theology)、[《政治论》](#spinoza-politics) | 15 | 9 |
 | [莱布尼茨与同时代论辩](library/early-modern.md#leibniz) | [《单子论》](library/early-modern.md#leibniz-monad)、[《形而上学谈话》](library/early-modern.md#leibniz-discourse)、[《论第一真理》](library/early-modern.md#leibniz-truth)、[《论偶然性》](library/early-modern.md#leibniz-contingency)、[《关于知识、真理和观念的沉思》](library/early-modern.md#leibniz-knowledge)、[《人类理智新论》](library/early-modern.md#leibniz-newessays)、[《论事物的终极根源》](library/early-modern.md#leibniz-origin)、[《以理性为基础的自然与恩典的原则》](library/early-modern.md#leibniz-grace)、[《新系统》](library/early-modern.md#leibniz-system)、[《动力学试论》](library/early-modern.md#leibniz-dynamics)、[《神义论》](library/early-modern.md#leibniz-theodicy)、[《莱布尼茨与阿尔诺通信》](library/early-modern.md#leibniz-arnauld)、[《莱布尼茨与贝尔论辩》](library/early-modern.md#leibniz-bayle)、[《莱布尼茨与克拉克通信》](library/early-modern.md#leibniz-clarke) | 14 | 0 |
@@ -1432,6 +1450,55 @@
 **不能推出**　仅凭每一步都是现在的保存关系和实在性不降，不能排除无穷多层。从 1 出发只会遇到 2、3、…，即使 0 已经自存也到不了它。《第一组答辩》另加能保存他者就能自存，这足以让第一次追问即告结束。
 
 [研读笔记](studies/descartes-conservation.md) · [propagated / reachesIffEnds / localData / traceValue / noReturn / missesZero / presentCounterexample / finiteControl / samePrefix / replyStep / replyExample / endWithoutReply](LeanPhi/Descartes/Conservation.lean)
+
+<a id="descartes-keeper"></a>
+
+### D03B 《第一组答辩（保存他者与自存）》
+
+`descartes-keeper` · 核心 · **待独立复核**
+
+笛卡尔 · [Adam 与 Tannery 编《笛卡尔全集》卷七（1904），参校法文《第一组答辩》](<https://fr.wikisource.org/wiki/Page:Descartes_-_%C5%92uvres,_%C3%A9d._Adam_et_Tannery,_VII.djvu/141>) · AT VII 111，第 9–19 行。参看第 110、112 页，《第二组答辩》公理 VIII、IX 及《第四组答辩》
+
+**待核原文推断（节述）**
+
+- P1　我现在没有维持自身存在的力量，故须由他者维持。
+- P2　我的直接保存者有足够的力量维持一个在它之外的事物。
+- C　这个保存者更能凭自己的力量维持自身，因而自存。连第二个原因也无须再问。
+
+**乙有足够的力量维持甲存在，为什么更能凭自身的力量存在？**
+
+固定同一时刻，要求每位保存者都实际有能力维持其所保存的对象。比较保存两个不同实体的难度，再查从难到易的规则究竟给了哪一个比较。用一条能到头的链排除无穷回溯的干扰。
+
+关键词　保存、自存、能力、难易、第一组答辩
+
+**不能推出**　乙能维持甲存在，仍可能要靠丙维持自己。追问在丙终止。若要只凭从难到易断定乙自存，还须比较维持乙和维持甲的难度。
+
+[研读笔记](studies/descartes-keeper.md) · [comparisonIff / thresholdIff / respectsVIII / byComparison / chainLocal / chainFits / middleCounterexample / equalDifficulty / directExample](LeanPhi/Descartes/Keeper.lean)
+
+<a id="descartes-perfections"></a>
+
+### D03C 《第二组答辩（保存我的原因与它自己的完满性）》
+
+`descartes-perfections` · 核心 · **待独立复核**
+
+笛卡尔 · [维基文库法文《第二组答辩》，对读 Adam 与 Tannery 编卷七拉丁文](<https://fr.wikisource.org/wiki/M%C3%A9ditations_M%C3%A9taphysiques/R%C3%A9ponses_de_l%E2%80%99auteur_aux_secondes_objections>) · 几何式陈述，公理 VII–IX，命题三开头及末段，AT VII 166、168–169
+
+**待核原文推断（节述）**
+
+- P1　直接保存者能够维持我存在，并有对所谈完满性的认识。
+- P2　能做更难的事就能做较容易的事。创造或保存实体比创造或保存其属性更难。
+- P3　思维者知道自己缺少某种完满性且有能力给自己，就会立即给自己。
+- C　我的保存者若缺少这些完满性，就有能力把它们给自己，故不能缺少它已认识的这些完满性。
+
+**从维持甲这一实体存在，能推出有能力给乙自己增添它所认识而缺少的完满性吗？**
+
+区分我的属性与保存者自己的属性。比较命题三开头和末段对同一公理的使用，分别检验只比较同一实体及其属性、以及允许跨实体比较的读法。
+
+关键词　公理九、完满性、实体、属性、第二组答辩
+
+**不能推出**　按谈话记录限定的同一实体读法，命题三开头的能力推断成立，末段却从维持甲转到赋予乙一项属性。若另给跨实体的难易比较，末段才可沿这条路推出。
+
+[研读笔记](studies/descartes-perfections.md) · [ownStep / transferIff / wideStep / viaSelf / noLack / possession / narrowCounterexample / changedAttribute](LeanPhi/Descartes/Perfections.lean)
 
 <a id="descartes-meditations-4"></a>
 

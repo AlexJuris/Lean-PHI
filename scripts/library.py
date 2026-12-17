@@ -320,7 +320,7 @@ def markdown(groups, units, routes, sections, rows):
     targets = {gid: "" if gid in ORDER else f"library/{section['id']}.md"
                for section in sections for gid in section["groups"]}
     unit_links = {w["id"]: targets[g["id"]] + "#" + w["id"] for g in groups for w in g["works"]}
-    authors = {"aristotle": "亚里士多德", "hume": "休谟"}
+    authors = {"aristotle": "亚里士多德", "hume": "休谟", "descartes": "笛卡尔"}
     for slug, author in authors.items():
         pages[f"research/{slug}.md"] = author_page(author, groups, unit_links, rows)
     author_links = " · ".join(f"[{author}研究内容](research/{slug}.md)" for slug, author in authors.items())
