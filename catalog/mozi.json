@@ -46,13 +46,21 @@
     },
     {
       "id": "mozi-daqu",
+      "case": "M10",
       "title": "墨子·大取",
       "chapter": "大取",
       "author": "墨家",
-      "edition": "维基文库《墨子》简体转换本",
+      "edition": "维基文库《墨子》简体转换本，版本 2637046。参校《墨子閒詁》卷十一，版本 1161781",
       "url": "https://zh.wikisource.org/zh-hans/墨子/大取",
       "role": "核心",
       "location": "篇首爱人与利人两例之后，断指存腕与遇盗段",
+      "argument": {
+        "premises": [
+          "断指保腕在所面临的损害中取了较小的一项。",
+          "遇盗时以断指保全自身被称为利，遭逢盗贼本身仍被称为害。"
+        ],
+        "conclusion": "在损害中取小，所取的是利。"
+      },
       "question": "把损害较小的行动称为有利，是相对当下可选的行动，还是相对遇险前的状态？",
       "test": "遇险前身体完好，遇险后仅能保腕或失腕。把同一选择分别与失腕和未遇险比较。",
       "terms": [
@@ -61,8 +69,64 @@
         "不得已",
         "比较基准"
       ],
-      "stage": "source",
-      "book": "大取"
+      "stage": "formal",
+      "book": "大取",
+      "study": "studies/mozi-daqu.md",
+      "verdict": "可推出",
+      "summary": "只比较当事人原有之物，若一种选择所失是另一种所失的真子集，就会多保住东西。与未遇险相比仍少一指。原文分说免身与遇盗，未见它据此断言比事前更好。",
+      "proofs": {
+        "LeanPhi/Mozi/Daqu.lean": [
+          "keepMore",
+          "swapSplit",
+          "lessLostIffMoreKept",
+          "belowStart",
+          "noNewItem",
+          "accounts",
+          "baselineWitness"
+        ]
+      }
+    },
+    {
+      "id": "mozi-daqu-necessity",
+      "case": "M11",
+      "title": "墨子·大取（取大、取小与不得已）",
+      "chapter": "大取",
+      "author": "墨家",
+      "edition": "维基文库《墨子》简体转换本，版本 2637046。参校《墨子閒詁》卷十一，版本 1161781",
+      "url": "https://zh.wikisource.org/zh-hans/墨子/大取",
+      "role": "核心",
+      "location": "第四十四篇论权之后的断指存腕例，对读论求之后连说不得已及已有、未有的四句",
+      "argument": {
+        "premises": [
+          "断指存腕被归为利中取大，也被归为害中取小。",
+          "后文说利中取大并非不得已，害中取小则是不得已。"
+        ],
+        "conclusion": "合读检验要求给这一次断指存腕作出一致的不得已判定。"
+      },
+      "question": "同一次断指存腕能否既取大利又取小害，并同时符合后文关于不得已的两句？",
+      "test": "先按两个无例外的通则检验，再逐句撤去。分别试验非字的范围以及取大是否专指取得新物。",
+      "terms": [
+        "权",
+        "取大",
+        "取小",
+        "不得已",
+        "否定范围"
+      ],
+      "stage": "formal",
+      "book": "大取",
+      "study": "studies/mozi-daqu-necessity.md",
+      "verdict": "前提冲突",
+      "summary": "若两处取大、取小指同一分类，后两句又逐例适用，断指存腕就同时出于不得已和不出于不得已。四项判断任去其一均可相容。若只否定一概受迫，或后段取大限于新得，冲突不再成立。",
+      "proofs": {
+        "LeanPhi/Mozi/DaquNecessity.lean": [
+          "wristConflict",
+          "compatibleIffDisjoint",
+          "row",
+          "deletionWitnesses",
+          "notAlwaysForced",
+          "twoComparisons"
+        ]
+      }
     },
     {
       "id": "mozi-jing-shang",

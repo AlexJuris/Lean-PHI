@@ -1,0 +1,34 @@
+[
+  {
+    "id": "mozi-daqu",
+    "speaker": "《大取》论权段",
+    "attribution": "原文推断",
+    "force": "利按在可选结果中多保住原有之物读",
+    "tags": ["比较", "方向"],
+    "premises": {
+      "P1": {"kind":"明说","text":"@P1"},
+      "R1": {"kind":"解释","text":"以同一人原有的各项为准，每项只会保住或失去。少失指两项损失严格包含。"}
+    },
+    "conclusion": "@C",
+    "tests": [
+      {"id":"main","kind":"原检","inputs":["P1","R1"],"reading":"损失严格包含时，失去较少的一项保住较多。","result":"可推出","ref":"LeanPhi/Mozi/Daqu.lean#keepMore"},
+      {"id":"reverse","kind":"反向","base":"main","inputs":["R1"],"reading":"在同一清单上，保住较多也能反推失去较少。","result":"可推出","ref":"LeanPhi/Mozi/Daqu.lean#lessLostIffMoreKept"}
+    ]
+  },
+  {
+    "id": "mozi-daqu-start",
+    "speaker": "研究者",
+    "attribution": "读者追问",
+    "force": "把利的比较起点换成事前，问有无新得",
+    "tags": ["比较", "存在"],
+    "premises": {
+      "P1": {"kind":"明说","text":"@P2"},
+      "R1": {"kind":"重构","text":"原有指、腕、身。对照失腕与未能免身两例，断指后保住腕与身。"}
+    },
+    "conclusion": "断指者有遇险前没有的所得。",
+    "tests": [
+      {"id":"main","kind":"原检","inputs":["P1","R1"],"reading":"保住的东西多于另一选项，仍可能没有新得。","result":"不能推出","ref":"LeanPhi/Mozi/Daqu.lean#baselineWitness"},
+      {"id":"before","kind":"对照","base":"main","inputs":["R1"],"reading":"若确有损失且无新得，保住的范围严格小于原有范围。","result":"可推出","ref":"LeanPhi/Mozi/Daqu.lean#belowStart"}
+    ]
+  }
+]

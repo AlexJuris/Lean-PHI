@@ -1,0 +1,28 @@
+[
+  {
+    "id": "mozi-daqu-necessity",
+    "speaker": "《大取》论权及论求之后的两段",
+    "attribution": "原文推断",
+    "force": "同一次选择、同一分类，两条判断均逐例适用",
+    "tags": ["否定", "量词", "分类"],
+    "premises": {
+      "P1": {"kind":"明说","text":"断指存腕属利中取大。"},
+      "P2": {"kind":"明说","text":"同一次断指存腕属害中取小。"},
+      "P3": {"kind":"明说","text":"利中取大，非不得已。"},
+      "P4": {"kind":"明说","text":"害中取小，不得已。"},
+      "R1": {"kind":"解释","text":"同名的分类前后相同，两个判断逐例适用，非字否定每一次的不得已。"},
+      "R2": {"kind":"解释","text":"把非理解为否定所有取大利都出于不得已。"},
+      "R3": {"kind":"解释","text":"前段按相较失腕多保住东西，后段取大仅限新得之物。重新使用 M10 的保腕结果。"}
+    },
+    "conclusion": "合读时检验这一次选择是否能得到一致的不得已判定。",
+    "tests": [
+      {"id":"main","kind":"原检","inputs":["P1","P2","P3","P4","R1"],"reading":"同一个实例同时被判为受迫和不受迫。","result":"前提冲突","ref":"LeanPhi/Mozi/DaquNecessity.lean#wristConflict"},
+      {"id":"drop-big","kind":"删除","base":"main","inputs":["P2","P3","P4","R1"],"reading":"保腕只取小害，受迫。取新物仍有实例。","result":"可满足","ref":"LeanPhi/Mozi/DaquNecessity.lean#deletionWitnesses"},
+      {"id":"drop-small","kind":"删除","base":"main","inputs":["P1","P3","P4","R1"],"reading":"保腕只取大利，不受迫。舍去旧物仍有实例。","result":"可满足","ref":"LeanPhi/Mozi/DaquNecessity.lean#deletionWitnesses"},
+      {"id":"drop-free","kind":"删除","base":"main","inputs":["P1","P2","P4","R1"],"reading":"两种归类都留，保腕受迫，取大都不受迫失效。","result":"可满足","ref":"LeanPhi/Mozi/DaquNecessity.lean#deletionWitnesses"},
+      {"id":"drop-forced","kind":"删除","base":"main","inputs":["P1","P2","P3","R1"],"reading":"两种归类都留，保腕不受迫，取小都受迫失效。","result":"可满足","ref":"LeanPhi/Mozi/DaquNecessity.lean#deletionWitnesses"},
+      {"id":"scope","kind":"改读","base":"main","inputs":["P1","P2","P3","P4","R2"],"reading":"有一件取大利的事是自愿的，保腕仍受迫。","result":"可满足","ref":"LeanPhi/Mozi/DaquNecessity.lean#notAlwaysForced"},
+      {"id":"acquire","kind":"改读","base":"main","inputs":["P1","P2","P3","P4","R3"],"reading":"后来取大限于新得，保腕只相对多保住东西。","result":"可满足","ref":"LeanPhi/Mozi/DaquNecessity.lean#twoComparisons"}
+    ]
+  }
+]
