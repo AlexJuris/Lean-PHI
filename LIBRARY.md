@@ -8,7 +8,7 @@
 
 ## 原典推理检验
 
-**可定位的论证缺口** 46 · **机验反例** 49 · **未经证明的隐含前提** 26
+**可定位的论证缺口** 41 · **机验反例** 44 · **未经证明的隐含前提** 22
 
 仅计[逐项登记](research/findings.json)的发现，旧案例尚未全部回查。三项可重叠，作者自己提出的反例也可单列。机验覆盖形式推断，原文归因仍需复核。[统计口径](research/README.md#如何评价研究进度)
 
@@ -83,75 +83,31 @@
 - 机验反例　[countermodel](LeanPhi/Kant/Promise.lean)
 - 范围　只检查第二章的条件准则与意图信念。第一章 403.15–17 另提轻率相信和回敬。未处理制度性许诺是否可能。
 
-### 笛卡尔《谈谈方法第五部分（言语与理性）》 · 《谈谈方法》第五部分，自动机之后，模仿声音、手势与同种差异一段。对读第一部分关于理性作为种差的说明
-
-动物不能有意表意，同种训练表现却有高低。既然表意只需很少理性，便判断它们全无理性。　[原文](<https://fr.wikisource.org/wiki/Discours_de_la_m%C3%A9thode_%28%C3%A9d._Cousin%29/Cinqui%C3%A8me_partie>) · [笔记](studies/descartes-speech.md) · [单元](#descartes-speech)（待独立复核）
-
-- 论证缺口　即使把训练表现的差别归给理性，两个正程度仍可同在表意门槛以下。人都过线，一个能发音的动物仍不过线，一个不能发音的人仍能表意。
-- 机验反例　[belowThreshold](LeanPhi/Descartes/Speech.lean)
-- 未经证明的隐含前提　即使本性不同，只要同种中有一个具有正程度的理性，就至少有一个达到表意所需程度。
-- 范围　只查以程度差推全无的必然性。作者另谈灵魂本性不同。若预先采纳只有人有且不可分的种差，或只谈可能性大小，就不能用这个模型反驳。待独立复核。
-
-### 笛卡尔《哲学原理第二部（第六条碰撞规则）》 · 《哲学原理》第二部 §51 法文增释，AT IX-2 第 92 页。拉丁文 AT VIII-1 第 69 页给出数值
-
-入射者四级，受撞者等大静止。以两球等大且无偏向的理由，把可转移的两级平分，推出传一级并以三级反弹。　[原文](<https://fr.wikisource.org/wiki/%C5%92uvres_de_Descartes/%C3%89dition_Adam_et_Tannery/Tome_9/Texte_entier>) · [笔记](studies/descartes-impact.md) · [单元](#descartes-impact)（待独立复核）
-
-- 论证缺口　若只要求两球互换名字后预测相应交换，入射者反弹三点五级、另一球取得半级也保留总量、部分推动和部分反弹。物体的名称互换不保证两种效果等量。
-- 机验反例　[alternative](LeanPhi/Descartes/Impact.lean)
-- 范围　限理想的孤立硬球，固定作用方向。若无偏已经指两种效果本身可互换且取值唯一，原数值成立。作者明说均分，此项不另计隐含前提。待独立复核。
-
-### 笛卡尔《论灵魂的激情第一部（训练与支配）》 · 《论灵魂的激情》第一部 §50 末。对读 §§45–46、148、211
-
-由动物能受训练，且人可以做得更好，推及即使最弱的人也能学会支配全部激情。　[原文](<https://fr.wikisource.org/wiki/Les_Passions_de_l%E2%80%99%C3%A2me/Premi%C3%A8re_partie>) · [笔记](studies/descartes-training.md) · [单元](#descartes-training)（待独立复核）
-
-- 论证缺口　即使猎犬两项都能练成，普通人也能，较弱者每项分别都能学会，仍可能换练下一项就不能保留上一项，因而没有一套兼得两项的训练结果。
-- 机验反例　[interference](LeanPhi/Descartes/Training.lean)
-- 未经证明的隐含前提　对同一人，分别可练成的两项能力可以保留在同一个训练结果中。多于两项时还需另查整体相容。
-- 范围　把做得更好读作单项更易训练，把支配全部读作同一人保有一套可在不同场合调用的能力。若前提已经保证兼得，或结论只要求逐次重练，本例失效。待独立复核。
-
-### 笛卡尔《第六沉思（看不出部分与不可分）》 · 《第六沉思》§19，AT VII 85–86，另参《提要》§2 和《第五组答辩》AT VII 390
-
-反省时辨不出心灵的部分，同一心灵行使各种机能，损失肢体也不损失心灵的一部分。由此断定心灵根本不可分。　[原文](<https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_VI>) · [笔记](studies/descartes-parts.md) · [单元](#descartes-parts)（待独立复核）
-
-- 论证缺口　若整全只指主体统一，还可有一种既不按肢体、也不按机能划分的内部构成，反省辨认不出它。两个模型对前三项完全一致，只有一个不可分。
-- 机验反例　[hiddenCut](LeanPhi/Descartes/Parts.lean)
-- 未经证明的隐含前提　若心灵有任何可行的划分，就至少能在这里的反省中分辨出一种。已知一种也辨不出时，这一条件与不可分等强。
-- 范围　只查以主体统一解释整全时从反省到不可分的一步。直接确知绝对单纯会排除这对模型。§9 的分离证明及 §19 直接比较可辨性的读法另查。待独立复核。
-
-### 笛卡尔《第一组答辩（保存他者与自存）》 · 《第一组答辩》AT VII 111，第 9–19 行，尤其第 15–19 行。对读《第二组答辩》公理 VIII、IX
+### 笛卡尔《第一组答辩（保存他者与自存）》 · 《第一组答辩》AT VII 111，第 9–19 行，尤其第 15–19 行。对读《第二组答辩》公理 VIII、IX、第四组答辩及 AT V 156
 
 从保存者有足够力量维持一个在它之外的事物，推到它更能凭自己的力量维持自己，因而无须再问第二个原因。　[原文](<https://fr.wikisource.org/wiki/Page:Descartes_-_%C5%92uvres,_%C3%A9d._Adam_et_Tannery,_VII.djvu/141>) · [笔记](studies/descartes-keeper.md) · [单元](#descartes-keeper)（待独立复核）
 
 - 论证缺口　即使承认所有单项属性都较实体容易，仍未比较两个实体。乙能保存甲，自己却须由丙保存。丙自存，因而追问会终止，但第一步还没有到头。
 - 机验反例　[middleCounterexample](LeanPhi/Descartes/Keeper.lean)
 - 未经证明的隐含前提　若只靠公理 VIII，且严格较易关系可传递，要对所有遵守该规则的能力保证此步，保存乙自身须比保存甲容易。若另按统一能力上限判定，则只需不更难。
-- 范围　只检验“更能”的难易理由。接受这句话本身为独立原则时，D03A 的一步推论成立。若证明保存者拥有上帝专属的创造力，本例就会被排除。待独立复核。
+- 范围　只检验“更能”的难易比较。若把这句作为独立原则，或由完整保存推出上帝专有的从无创造之力，便可排除依赖他者的中介。后一路线另有前提，不能凭难易规则单独得到。
 
-### 笛卡尔《第二组答辩（保存我的原因与它自己的完满性）》 · 《第二组答辩》几何式陈述，命题三末段，AT VII 168–169。对读公理 VII–IX 及谈话记录 AT V 154–155
+### 笛卡尔《第二组答辩（保存我的原因与它自己的完满性）》 · 《第二组答辩》几何式陈述，命题三末段，AT VII 168–169。对读公理 VII–IX 及谈话记录 AT V 154–155、致阿尔诺信 AT V 193–194
 
 由乙有能力保存我，诉诸公理 VIII、IX，推到它有能力把所认识而缺少的完满性给乙自己。　[原文](<https://fr.wikisource.org/wiki/M%C3%A9ditations_M%C3%A9taphysiques/R%C3%A9ponses_de_l%E2%80%99auteur_aux_secondes_objections>) · [笔记](studies/descartes-perfections.md) · [单元](#descartes-perfections)（待独立复核）
 
-- 论证缺口　按同一实体读法，只知把单项属性赋予乙比保存乙容易。保存我与赋予乙并未得到比较。若乙能保存我而不能把这一项给自己，公理 VII 也不排除仍然缺少。
-- 机验反例　[narrowCounterexample](LeanPhi/Descartes/Perfections.lean)
+- 论证缺口　在同一受者的读法下，乙能保存甲，能给甲两项善，能给自己其中一项且已具备它，却仍可能无力给自己另一项。公理 VII 在第一项确有应用，也未排除第二项欠缺。
+- 机验反例　[distinctRecipients](LeanPhi/Descartes/EndowmentReply.lean)
 - 未经证明的隐含前提　若只从难到易并要求这一步对所有合规则的能力都成立，把这一项完满性给乙自己，须比维持我存在更容易。这项比较不同于 D03B 中维持两个实体的比较。
-- 范围　谈话记录支持同一实体的限制。命题三开头的能力推理仍成立。若允许把任一实体与任一单项属性比较，末段也成立。这里只检验该处明引的能力规则。待独立复核。
+- 范围　只查命题三末段所引的能力规则。布尔曼谈话支持限于同一受者逐项比较，致阿尔诺信另分某些完善和整套完善。若允许跨受者比较或另证乙能自保，此反例失效。
 
-### 笛卡尔《第一哲学沉思集·第三沉思（此刻的保存者）》 · 《第三沉思》§33 末至 §34，AT VII 49–50。对读《第一组答辩》AT VII 111
+### 笛卡尔《第一哲学沉思集·第三沉思（此刻的保存者）》 · 《第三沉思》§33 末至 §34，AT VII 49–50。对读《第一组答辩》AT VII 111 及《第五组答辩》AT VII 369–370
 
-从每层都有当下的保存者且原因的实在性至少与结果一样多，推到沿这条依赖关系追问必能到达自存者。　[原文](<https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_III>) · [笔记](studies/descartes-conservation.md) · [单元](#descartes-conservation)（待独立复核）
+《第三沉思》明说不能无穷追问。检验当前保存、逐层依赖和实在性不降是否足以支持这个断言。　[原文](<https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_III>) · [笔记](studies/descartes-conservation.md) · [单元](#descartes-conservation)（待独立复核）
 
-- 论证缺口　各层同时成立、每次都能找到不同的合格保存者、路径没有循环，仍不保证追问会停。即使 0 自存，由 1 依次追到 2、3、… 也不会遇到它。
-- 机验反例　[presentCounterexample](LeanPhi/Descartes/Conservation.lean)
-- 范围　只检验终止断言的所给理由。若直接接受 §34 的终止断言，余下的推导成立。《第一组答辩》另加能保存他物就能自存，足以在一步内终止。没有反驳上帝存在。待独立复核。
-
-### 笛卡尔《第一哲学沉思集·第一沉思（梦醒的标志）》 · 《第一沉思》§5 末，AT VII 19，第 7–22 行
-
-从回忆过去在梦中被相似的想法骗过，推到从来不能凭确切标志分辨梦醒。　[原文](<https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_I>) · [笔记](studies/descartes-waking-signs.md) · [单元](#descartes-waking-signs)（待独立复核）
-
-- 论证缺口　只要有一对经历线索完全相同，就能排除每次都能分对的规则。但即使每一项线索都曾入梦，也没有排除两项同时出现足以在这一次确认清醒。
-- 机验反例　[pastCounterexample](LeanPhi/Descartes/WakingSigns.lean)
-- 未经证明的隐含前提　在醒睡二分且能穷查记录的范围内，每次清醒的全部可用线索都须能在同一个梦里一起重现。
-- 范围　仅检验“从无一次能确认清醒”的读法。若 §5 开头已经承诺每次都可整组重现，或目标只是获得暂缓同意的理由，反例不适用。待独立复核。
+- 论证缺口　各层同时活动，下因无上因不能活动。仍可令每个自然数由后继维持，停用前 k 层，余下各层依旧相依。没有回路，也没有可到达的根。
+- 机验反例　[ungrounded](LeanPhi/Descartes/DependenceReply.lean)
+- 范围　只检验当下从属的关系条件。第五答辩另援引伽森狄承认的从属存在因不能无穷倒退，第一答辩也有一步终止的路线。这里没有把这些主张当作未明说的前提。
 
 ### 墨家《墨子·大取（取大、取小与不得已）》 · 第四十四篇论权后断指存腕的两种归类，与论求后取大非不得已、取小不得已的两句合读
 
@@ -1551,7 +1507,7 @@
 
 ## 笛卡尔
 
-以六篇《沉思》、七组反驳与答辩及三部著作的系统审查为基础。逐项核对原文、反驳者和作者的答复，优先复查会改变结论的跨篇前提。
+从主要著作的系统审查回到原段与答辩。八项独立 AI 审读及 Lean 重检保留三项限定缺口，另五项保留读法与异议。
 
 [书目数据](catalog/descartes.json) · [回到总览](#哲学原典研究总览)
 
@@ -1591,13 +1547,13 @@
 
 **从过去做梦时也有相似想法，能推出从来没有确切的梦醒标志吗？**
 
-先区分一套每次都能分类的规则和一条仅在某次足以肯定清醒的标志。让两条线索分别在梦中出现，检验它们是否必须在同一个梦中重现。
+先区分一套每次都能分类的规则和一条仅在某次足以肯定清醒的标志。让两条线索分别在梦中出现，检验它们是否必须在同一个梦中重现。复查时，将真实接续当作充分条件，再问沉思者是否已经排除判准失效的可能。
 
 关键词　怀疑、梦境、确切标志、量词次序、记忆
 
-**不能推出**　限于 §5 的强读法。即使过去有一对梦醒经历的全部线索相同，今天的两项线索也各能入梦，仍可能只有清醒时才会同时出现这两项。过去那一对只排除了每次都能分对的规则。若原文已断言每次都能整组重现，强结论成立。
+**读者追问**　从相似梦例不能推出任何一刻都没有单向可靠标志。答霍布斯首条限定了怀疑理由的用途，末条区分自觉接续、真正接续和知道判准充分。撤下强命题的作者归因。
 
-[研读笔记](studies/descartes-waking-signs.md) · [onePair / jointBlocks / noSignIff / eachMark / pastPair / reliableNow / pastCounterexample / switchTest](LeanPhi/Descartes/WakingSigns.lean)
+[研读笔记](studies/descartes-waking-signs.md) · [onePair / jointBlocks / noSignIff / eachMark / pastPair / reliableNow / pastCounterexample / switchTest](LeanPhi/Descartes/WakingSigns.lean) · [suspend / withContinuity / apparentOverlap / warrantContrast](LeanPhi/Descartes/DreamReply.lean)
 
 <a id="descartes-meditations-2"></a>
 
@@ -1667,13 +1623,13 @@
 
 **即使承认每一步都有此刻的保存者，为什么沿同一时刻的依赖关系追问就一定能到达自存者？**
 
-先区分第 34 段提出的理由与其断言。固定同一个现在，排除循环，保留每步的等级要求。令一条依赖链持续延伸，另一条在任意预设的检查深度之后终止。再把终止性本身作为前提检验第 33 段的结论。
+先区分第 34 段提出的理由与其断言。固定同一个现在，排除循环，保留每步的等级要求。令一条依赖链持续延伸，另一条在任意预设的检查深度之后终止。再把终止性本身作为前提检验第 33 段的结论。复查时，比较允许停用任意有限前缀的无根链和具有可及性证明的有根链。
 
 关键词　保存、自存、无限回溯、最终原因、同时性
 
-**不能推出**　仅凭每一步都是现在的保存关系和实在性不降，不能排除无穷多层。从 1 出发只会遇到 2、3、…，即使 0 已经自存也到不了它。《第一组答辩》另加能保存他者就能自存，这足以让第一次追问即告结束。
+**不能推出**　在同一时刻，下因离开上因就不能活动，各层实在性不降，也不保证追问必达终点。第五答辩接受从属存在因不能无穷倒退。接受终止或第一答辩的更强主张，原反例即被排除。
 
-[研读笔记](studies/descartes-conservation.md) · [propagated / reachesIffEnds / localData / traceValue / noReturn / missesZero / presentCounterexample / finiteControl / samePrefix / replyStep / replyExample / endWithoutReply](LeanPhi/Descartes/Conservation.lean)
+[研读笔记](studies/descartes-conservation.md) · [propagated / reachesIffEnds / localData / traceValue / noReturn / missesZero / presentCounterexample / finiteControl / samePrefix / replyStep / replyExample / endWithoutReply](LeanPhi/Descartes/Conservation.lean) · [grounded / dependence / noReturn / localData / ungrounded / rootedPair](LeanPhi/Descartes/DependenceReply.lean)
 
 <a id="descartes-keeper"></a>
 
@@ -1691,13 +1647,13 @@
 
 **乙有足够的力量维持甲存在，为什么更能凭自身的力量存在？**
 
-固定同一时刻，要求每位保存者都实际有能力维持其所保存的对象。比较保存两个不同实体的难度，再查从难到易的规则究竟给了哪一个比较。用一条能到头的链排除无穷回溯的干扰。
+固定同一时刻，要求每位保存者都实际有能力维持其所保存的对象。比较保存两个不同实体的难度，再查从难到易的规则究竟给了哪一个比较。用一条能到头的链排除无穷回溯的干扰。复查时，分别令乙是需外因的中介、享有创造权的完整存在因，检查专属创造权排除了哪一种解释。
 
 关键词　保存、自存、能力、难易、第一组答辩
 
-**不能推出**　乙能维持甲存在，仍可能要靠丙维持自己。追问在丙终止。若要只凭从难到易断定乙自存，还须比较维持乙和维持甲的难度。
+**不能推出**　仅凭从难到易，不能把能维持甲换成能维持乙自己。若乙保存的是甲的存在本身，保存与从无创造等力，且唯神有这种力量，则可另从神性得到自存。
 
-[研读笔记](studies/descartes-keeper.md) · [comparisonIff / thresholdIff / respectsVIII / byComparison / chainLocal / chainFits / middleCounterexample / equalDifficulty / directExample](LeanPhi/Descartes/Keeper.lean)
+[研读笔记](studies/descartes-keeper.md) · [comparisonIff / thresholdIff / respectsVIII / byComparison / chainLocal / chainFits / middleCounterexample / equalDifficulty / directExample](LeanPhi/Descartes/Keeper.lean) · [byCreation / intermediary / completeCause / selfPowerAlone](LeanPhi/Descartes/CreationReply.lean)
 
 <a id="descartes-perfections"></a>
 
@@ -1716,13 +1672,13 @@
 
 **从维持甲这一实体存在，能推出有能力给乙自己增添它所认识而缺少的完满性吗？**
 
-区分我的属性与保存者自己的属性。比较命题三开头和末段对同一公理的使用，分别检验只比较同一实体及其属性、以及允许跨实体比较的读法。
+区分我的属性与保存者自己的属性。比较命题三开头和末段对同一公理的使用，分别检验只比较同一实体及其属性、以及允许跨实体比较的读法。复查时，用两个受者和两项善检查公理 VII 的实际应用，区分赋予某些完善、逐项赋予每项和同时赋予全体。
 
 关键词　公理九、完满性、实体、属性、第二组答辩
 
-**不能推出**　按谈话记录限定的同一实体读法，命题三开头的能力推断成立，末段却从维持甲转到赋予乙一项属性。若另给跨实体的难易比较，末段才可沿这条路推出。
+**不能推出**　按公理 IX 的同一受者、逐项读法，乙能保存甲只保证乙能给甲相应属性。乙认识两项善且能给自己其中一项，仍未保证另一项。跨受者比较或另证乙能自保，才可沿相应路径推出。
 
-[研读笔记](studies/descartes-perfections.md) · [ownStep / transferIff / wideStep / viaSelf / noLack / possession / narrowCounterexample / changedAttribute](LeanPhi/Descartes/Perfections.lean)
+[研读笔记](studies/descartes-perfections.md) · [ownStep / transferIff / wideStep / viaSelf / noLack / possession / narrowCounterexample / changedAttribute](LeanPhi/Descartes/Perfections.lean) · [sameRecipient / distinctRecipients / afterTransfer / wideControl](LeanPhi/Descartes/EndowmentReply.lean)
 
 <a id="descartes-meditations-4"></a>
 
@@ -1861,13 +1817,13 @@
 
 **反省时分辨不出心灵的部分，加上同一主体行使不同机能，能否推出心灵根本不可分？**
 
-先把整全理解为一个主体统摄活动。保留作者对肢体和机能的排除，检查是否还容许一种反省不能分辨的划分。再分别检验直接从分辨能力到区别的读法与把整全读成绝对单纯的读法。
+先把整全理解为一个主体统摄活动。保留作者对肢体和机能的排除，检查是否还容许一种反省不能分辨的划分。再分别检验直接从分辨能力到区别的读法与把整全读成绝对单纯的读法。复查时，令两个描述指向同一对象，区分描述下的可分表象与不随描述变化的对象属性。
 
 关键词　可分性、心身、部分、反省
 
-**不能推出**　若“整全”指同一主体在思维，排除按肢体和机能划分仍容许反省辨不出的一种划分。若直接确知绝对单纯，此例即被排除。此处只查从反省到不可分的一步，保留 §9 和 §19 的其他读法。
+**尚未判定**　反省无部分与主体统一不单独保证绝对单纯。若按广延分半，无广延已足以排除这种分法。若认识到的整全本来就排除任何构成，另设隐藏划分便不合前提。
 
-[研读笔记](studies/descartes-parts.md) · [detectsIff / different / hiddenCut / directTest](LeanPhi/Descartes/Parts.lean)
+[研读笔记](studies/descartes-parts.md) · [detectsIff / different / hiddenCut / directTest](LeanPhi/Descartes/Parts.lean) · [distinctReferents / objectTest / noSpatialHalf / descriptions / nonspatialQuestion](LeanPhi/Descartes/DivisionReply.lean)
 
 <a id="descartes-power"></a>
 
@@ -1959,13 +1915,13 @@
 
 **各种动物的表现即使有差异，为何最好者只要有一点理性就应达到表意门槛？**
 
-把最低门槛设得很低。保留同种差异、分属不同本性、能发音和人能用手势，检查动物是否仍可有未达门槛的能力。
+把最低门槛设得很低。保留同种差异、分属不同本性、能发音和人能用手势，检查动物是否仍可有未达门槛的能力。复查时，把眼前沉默、终生无表意能力和未能证成有思想分开，比较致纽卡斯尔与致莫尔信。
 
 关键词　表意、能力、门槛、种差
 
-**不能推出**　若按程度检验第五部分的比较理由，同种有高下、表意所需很少，仍不能保证最高者跨过门槛。把理性当成不可分的种差时，须另查这一前提。
+**读者追问**　程度门槛例不支持判定作者错误。第六答辩有很强的证明措辞，致莫尔信又区分不能证明有和能证明无。若思想必可表意且确实无此能力，否定推论成立。
 
-[研读笔记](studies/descartes-speech.md) · [exclude / thresholdIff / belowThreshold / reached](LeanPhi/Descartes/Speech.lean)
+[研读笔记](studies/descartes-speech.md) · [exclude / thresholdIff / belowThreshold / reached](LeanPhi/Descartes/Speech.lean) · [machineAlternative / twoReadings / delayedSign / noCapacity / allOccasions](LeanPhi/Descartes/SpeechReply.lean)
 
 <a id="descartes-mechanism"></a>
 
@@ -2007,13 +1963,13 @@
 
 **交换等大物体的名称与交换两种效果有相同的对称性吗？**
 
-以半级为单位。让等量、部分传递、部分反弹和交换两球名字均保持，比较不同分配。再加入两个效果均分。
+以半级为单位。让等量、部分传递、部分反弹和交换两球名字均保持，比较不同分配。再加入两个效果均分。复查时，直接交换传出与余份反弹两种效果，比较最少改变的并列最优情形和唯一分配。
 
 关键词　运动、对称、均分、碰撞
 
-**不能推出**　在把无偏理解为等大物体交换名称不影响物理结果时，仍定不出四级中的一级。若无偏已要求两种效果等分，原数值随即成立。
+**尚未判定**　改名不变不足以检验法文和书信里的均分理由。两效果互换后准许的分配集合不变，若有唯一分配，便得到三级与一级。只在一种线性度量下，最小代价没有选出唯一解。
 
-[研读笔记](studies/descartes-impact.md) · [covariance / conserved / alternative / exchangeIff](LeanPhi/Descartes/Impact.lean)
+[研读笔记](studies/descartes-impact.md) · [covariance / conserved / alternative / exchangeIff](LeanPhi/Descartes/Impact.lean) · [balanced / division / tied / symmetricMinima / uniqueExample](LeanPhi/Descartes/CollisionReply.lean)
 
 <a id="descartes-training"></a>
 
@@ -2031,13 +1987,13 @@
 
 **每项分别能练成，是否担保同一个人能保有一套兼顾全部的调节能力？**
 
-保留动物训练成功、普通人能兼得、较弱者每项能分别学会。考察最后学成一种是否可使另一种失效。
+保留动物训练成功、普通人能兼得、较弱者每项能分别学会。考察最后学成一种是否可使另一种失效。复查时，允许任意有限次重练，另用三种情境检验两两兼得，再加入保有判断自由的通用准备。
 
 关键词　训练、激情、量词、相容
 
-**不能推出**　若全部支配指一个人能够保有一套涵盖各项的调节能力，逐项可训练仍未排除后一次学习破坏前一次所得。
+**尚未判定**　分项可练和两两兼容都不保证共同掌握。致伊丽莎白信还提出通用准备。须另证最弱者也能得到这种准备，不能把分项方案的失败算作作者漏掉的唯一条件。
 
-[研读笔记](studies/descartes-training.md) · [combineIff / individual / interference / accumulation](LeanPhi/Descartes/Training.lean)
+[研读笔记](studies/descartes-training.md) · [combineIff / individual / interference / accumulation](LeanPhi/Descartes/Training.lean) · [keepList / finiteProgramme / generalPreparation / repeatedPractice / planExample / pairsNotAll](LeanPhi/Descartes/PracticeReply.lean)
 
 <a id="descartes-replies"></a>
 

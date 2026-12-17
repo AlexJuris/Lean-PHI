@@ -12,7 +12,7 @@
 
 休谟以[全集](research/hume-corpus.md)为目标。首轮 12 题已有 Lean 检验。[逐题研究内容](research/hume.md)列出后续选题、已有判定及复核状态。书信、散篇和异本见[补遗](research/hume-supplements.md)。从[《摘要》A 11–16](https://davidhume.org/texts/a#15)查起，排除几种证明，能否推出只有习惯让人预期未来？用 `python scripts/phi.py next --group hume --stage source` 取得当前待校读题。
 
-笛卡尔先读[五项著作审查](research/descartes-corpus.md)，再看[六篇《沉思》逐段表](research/meditations.md)。用 `python scripts/phi.py next --author 笛卡尔 --stage formal` 取待复核的专题。优先查[三处可能改变反例归属的问题](research/descartes-corpus.md#recheck)，保留能排除模型的原文读法。
+笛卡尔先读[八项复查](research/descartes-reassessment.md)和[原典审查](research/descartes-corpus.md)。三份独立 AI 审读已列异议与修订。用 `python scripts/phi.py next --author 笛卡尔 --stage formal --first-read` 从原文开始。D03C 优先查公理 IV 的卓越包含能否推出对自身所缺完善的知觉，再对照[六篇逐段表](research/meditations.md)。
 
 运行 `python scripts/phi.py next --stage source` 可取一条带版本、定位与检验情境的新题。用 `python scripts/phi.py next --recheck` 回查已有笔记中尚缺明确判定的原推断，用 `python scripts/phi.py next --stage formal` 复核已有证明。下面的链接包含本地成果，GitHub 上讨论的开闭状态单独维护。
 

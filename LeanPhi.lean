@@ -70,6 +70,14 @@ import LeanPhi.Descartes.Mechanism
 import LeanPhi.Descartes.Blink
 import LeanPhi.Descartes.Training
 import LeanPhi.Descartes.Reply
+import LeanPhi.Descartes.DreamReply
+import LeanPhi.Descartes.DependenceReply
+import LeanPhi.Descartes.CreationReply
+import LeanPhi.Descartes.EndowmentReply
+import LeanPhi.Descartes.DivisionReply
+import LeanPhi.Descartes.SpeechReply
+import LeanPhi.Descartes.CollisionReply
+import LeanPhi.Descartes.PracticeReply
 import LeanPhi.Madhyamaka.Motion
 import LeanPhi.Hume.MissingShade
 import LeanPhi.Hume.CausalInference
