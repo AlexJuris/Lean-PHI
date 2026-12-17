@@ -20,6 +20,8 @@
 
 例如，[休谟在《人类理解研究》里](studies/hume-dependence.md)把“有甲时总有乙”换成了“要是没有这次甲，就不会有这次乙”。假如提示音和电脉冲各自都能点亮同一盏灯，每次响铃，灯都会亮。这次两者同时到来，消掉提示音，灯还是会亮。原句约束了响铃的情形，对消音后会发生什么却没有交代。
 
+[休谟研究内容与进度](research/hume.md)列出各段的待查问题和已有判定。也可用 `python scripts/phi.py progress --author 休谟 --audit` 核对三项计数、证据和剩余选题。
+
 ## 参与研究
 
 从旧证明开始时，可用 `python scripts/phi.py next --recheck --first-read` 先看原文位置。写下初判后，用 `python scripts/phi.py next --id 编号` 对照已有证据。[回查说明](research/README.md#回查旧成果)也适用于离线检索页。

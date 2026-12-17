@@ -182,11 +182,11 @@
       "title": "人性论·第一卷·人格同一性",
       "author": "休谟",
       "edition": "Hume Texts Online 英文，按网站段落编号",
-      "url": "https://davidhume.org/texts/t/1/4/6",
+      "url": "https://davidhume.org/texts/t/1/4/6#20",
       "role": "核心",
       "location": "T 1.4.6.18–21，记忆、相似与因果联系",
-      "question": "记忆是人格同一性的必要条件，还是发现知觉间因果联系的一种途径？",
-      "test": "某人记得童年和昨天，忘记中间的一日。保留从童年经该日至昨天的因果链，检验同一性是否涵盖被遗忘的那一日。",
+      "question": "从记忆使人获得因果观念，能否推出人格同一性可以延伸到已完全遗忘的经历？",
+      "test": "某人记得童年和昨天，忘记中间的一日。区分形成因果观念需要记忆、认出这一条因果链需要记忆、链中每一环都必须记得。再查为何能把遗忘的那一天接入同一条链。",
       "terms": [
         "人格同一性",
         "知觉",
@@ -200,11 +200,11 @@
       "title": "人性论·第二卷·意志的动机",
       "author": "休谟",
       "edition": "Hume Texts Online 英文，按网站段落编号",
-      "url": "https://davidhume.org/texts/t/2/3/3",
+      "url": "https://davidhume.org/texts/t/2/3/3#3",
       "role": "核心",
-      "location": "T 2.3.3.2–4，推理如何影响意志",
-      "question": "知道某手段能达到目标，单凭这种知识是否足以产生行动动机？",
-      "test": "两人都知道按下按钮能点亮灯。甲想读书，乙对亮暗和按键均无偏好。比较知识相同而欲求不同的两人。",
+      "location": "T 2.3.3.2–4，推理如何影响意志，连读第 1 段的两项目标",
+      "question": "人若不在乎手段与结果，知道两者的因果关系也不促使他行动。由此能否推出理性永远不能单独激发行动？",
+      "test": "两人都知道按下按钮能点亮灯。甲想读书，乙对亮暗和按键均无偏好。先问手段知识是否足够，再查休谟对抽象推理和因果推理的划分能否覆盖所有可能的动机。",
       "terms": [
         "理性",
         "激情",
@@ -214,15 +214,54 @@
       "stage": "source"
     },
     {
+      "id": "hume-duty-circle",
+      "title": "人性论·第三卷·道德辨别能力与循环指控",
+      "book": "人性论",
+      "author": "休谟",
+      "edition": "Hume Texts Online 英文校订本，第三卷（1740），按网站段落编号",
+      "url": "https://davidhume.org/texts/t/3/1/1#25",
+      "role": "核心",
+      "location": "T 3.1.1.25，SBN 467–468，连读第 21–24、26–27 段",
+      "question": "将责任归于有辨别能力的主体，是否已经把待证的过错当成前提？",
+      "argument": {
+        "premises": [
+          "对方用辨别能力的有无，解释相同行为关系何以在不同主体身上得到不同判定。",
+          "休谟指出，理性要认出某项过错，该过错必须先已存在。"
+        ],
+        "conclusion": "休谟断定上述答辩显然构成循环论证。"
+      },
+      "test": "将一般能力、义务适用和实际辨认分开。检查确立能力是否用到这项义务。再让步承认相同关系足以决定同一义务，区分前提冲突与循环。",
+      "terms": [
+        "道德",
+        "理性",
+        "义务",
+        "能力",
+        "循环论证"
+      ],
+      "stage": "formal",
+      "study": "studies/hume-duty-circle.md",
+      "proofs": {
+        "LeanPhi/Hume/Circles.lean": [
+          "ranked",
+          "generalReply",
+          "circleIff",
+          "capacityCounterexample",
+          "scopeConflict"
+        ]
+      },
+      "verdict": "不能推出",
+      "summary": "一般辨别能力可先于义务适用，义务适用又先于实际辨认，全程无环。若认定能力本身已预设这项义务，才会出现返回路径。强关系论与答辩冲突也不能单独证成循环。"
+    },
+    {
       "id": "hume-ought",
       "title": "人性论·第三卷·道德区分",
       "author": "休谟",
       "edition": "Hume Texts Online 英文，按网站段落编号",
-      "url": "https://davidhume.org/texts/t/3/1/1",
+      "url": "https://davidhume.org/texts/t/3/1/1#27",
       "role": "核心",
       "location": "T 3.1.1.26–27，从事实陈述到应当的过渡",
-      "question": "“甲说过明天会还书”能否推出“甲明天应当还书”？需要怎样的规范前提？",
-      "test": "固定甲说过的话及其语境，对还书是否为义务给出相反赋值，再分别增加“此话构成承诺”和“承诺应履行”。",
+      "question": "从一些道德体系没有解释由“是”到“应当”的过渡，能否进一步推出善恶之分不能由理性察知？",
+      "test": "区分休谟要求别人给出理由和他在段末作出的判断。用研究者的还书例固定“甲说过明天会还书”及其语境，改变义务的真假。另查“此话构成承诺”和“承诺应履行”各起什么作用，回查前文是否另有依据。",
       "terms": [
         "事实",
         "应当",
@@ -235,11 +274,19 @@
       "id": "hume-induction",
       "title": "人类理解研究",
       "author": "休谟",
-      "edition": "Hume Texts Online 英文，按网站段落编号",
-      "url": "https://davidhume.org/texts/e/4",
+      "edition": "Hume Texts Online 英文校订本，1777 年版",
+      "url": "https://davidhume.org/texts/e/4#19",
       "role": "延伸",
-      "location": "E 4.18–20，第四节第二部分对经验推理的考察",
+      "location": "E 4.18–20，SBN 35–36，第四节第二部分的循环指控。连读第 16、17、21 段",
       "question": "有限次一致的经验能否演绎地确定下一次结果？若用以往的成功为这种预期辩护，又用了什么前提？",
+      "argument": {
+        "premises": [
+          "有关存在的论证以因果关系为根据。",
+          "对因果关系的知识来自经验。",
+          "所有经验结论都以未来将符合过去为预设。"
+        ],
+        "conclusion": "若再用这类论证证明同一个预设，就会循环。"
+      },
       "test": "两条记录在前百次试验中完全相同，第一百零一次结果不同。逐一标出排除其中一条记录所需的假设。",
       "terms": [
         "归纳",
@@ -247,18 +294,70 @@
         "齐一性",
         "循环论证"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/hume-induction.md",
+      "proofs": {
+        "LeanPhi/Hume/Circles.lean": [
+          "empiricalReturn",
+          "inductionLoop",
+          "forecastOnly",
+          "finitePast"
+        ]
+      },
+      "verdict": "可推出",
+      "summary": "接受所有经验推断都预设同一条齐一性原则时，用这种推断证明该原则会循环。固定该原则只预测下一个事例，并不构成这个回路。"
+    },
+    {
+      "id": "hume-repetition",
+      "title": "人类理解研究·一次与一百次",
+      "book": "人类理解研究",
+      "author": "休谟",
+      "edition": "Hume Texts Online 英文校订本，1777 年版",
+      "url": "https://davidhume.org/texts/e/4#20",
+      "role": "延伸",
+      "location": "E 4.20，SBN 36，一次和一百次相同观察。连读 E 4.19、4.21 和 6.2–3",
+      "question": "如果同一条推理规则始终有效，一次与一百次同样的观察就必须带来同样的把握吗？",
+      "argument": {
+        "premises": [
+          "从看起来相似的原因预期相似的效果。",
+          "休谟要求比较一次观察和与它没有区别的一百次观察。"
+        ],
+        "conclusion": "如果这种结论由理性形成，初见一次就应和长期经验之后一样完善。"
+      },
+      "test": "固定预测对象、备选情形与推理规则。分别比较重复读取同一记录和得到新的同值记录，检查对未来的把握能否不同。",
+      "terms": [
+        "归纳",
+        "经验",
+        "证据",
+        "概率",
+        "重复观察"
+      ],
+      "stage": "formal",
+      "study": "studies/hume-repetition.md",
+      "proofs": {
+        "LeanPhi/Hume/Repetition.lean": [
+          "allTickets",
+          "remaining",
+          "reread",
+          "copyOnly",
+          "readingCounts",
+          "equalIff",
+          "oneVsHundred"
+        ]
+      },
+      "verdict": "不能推出",
+      "summary": "若“完善”指对同一预测的把握，同一计数规则在一次与一百次同值观察后可以给出不同支持度。重读同一条记录则没有这个效果。模型预先给定抽签机制，没有证明自然齐一性。"
     },
     {
       "id": "hume-justice",
       "title": "道德原则研究",
       "author": "休谟",
       "edition": "Hume Texts Online 英文，按网站段落编号",
-      "url": "https://davidhume.org/texts/m/3",
+      "url": "https://davidhume.org/texts/m/3#3",
       "role": "延伸",
       "location": "M 3.1–5，第三节第一部分的丰裕假设",
-      "question": "对一种资源划分私有份额的必要性，是否随资源的稀缺程度而变化？",
-      "test": "在一个村庄水源无限且随取随有，在另一个村庄取水会减少他人的份额。保持居民偏好一致，比较分配规则的用途。",
+      "question": "从一切外物都充分丰裕时无需划分财产，能否推出正义在这种社会里毫无用途？",
+      "test": "先保留一切外物都能随取随有、替代物等值的设定，检查正义的所有用途是否已被排除。再只改变村庄水源的稀缺程度，比较私有份额的用途。区分单一资源与全部外物。",
       "terms": [
         "正义",
         "效用",
@@ -272,7 +371,7 @@
       "title": "自然宗教对话录",
       "author": "休谟",
       "edition": "Hume Texts Online 英文，按网站段落编号",
-      "url": "https://davidhume.org/texts/d/2",
+      "url": "https://davidhume.org/texts/d/2#5",
       "role": "延伸",
       "location": "D 2.5、2.17–18，克里安西斯的机器类比与斐洛的回应",
       "argument": {
@@ -282,8 +381,8 @@
         ],
         "conclusion": "世界的成因在某些方面与人的设计心智相似。"
       },
-      "question": "两个结果在部分结构上相似，是否足以推出它们的成因也相似？",
-      "test": "让一个人工装置与一个自发形成的系统具有相同排列，分别把“有序排列”和“形成过程相似”作为类比依据。",
+      "question": "克里安西斯从自然与机器都表现出手段和目的的配合，能在多大程度上推出自然的成因类似人的设计心智？",
+      "test": "让人工装置与自发形成的系统具有相同的功能配合。分开类比提供多少支持和能否排除其他成因。对读斐洛关于环境差异的质疑，分别标明两位说话者的主张。",
       "terms": [
         "类比",
         "设计",

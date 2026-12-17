@@ -8,11 +8,16 @@
 
 [亚里士多德研究内容与进度](research/aristotle.md)汇总“亚里士多德”和“逍遥学派与希腊自然研究”两个目录中的本人署名条目，逐题列出段落、待检验的一步或已有判定。
 
+[休谟研究内容与进度](research/hume.md)列出待校读的篇章、检验情境，以及已有研究逐项使用的前提、结论和判定。
+
 运行 `python scripts/phi.py next --stage source` 可取一条带版本、定位与检验情境的新题。用 `python scripts/phi.py next --recheck` 回查已有笔记中尚缺明确判定的原推断，用 `python scripts/phi.py next --stage formal` 复核已有证明。下面的链接包含本地成果，GitHub 上讨论的开闭状态单独维护。
 
 | 编号 | 本地研究 | 可以继续检验 |
 | --- | --- | --- |
 | [K01](studies/kant-promise.md) | AA IV 422 中知道准则仍可能误认借款人的处境 | 403 提到的轻率相信并回敬，能独立推出承诺制度无法维持吗？ |
+| [hume-duty-circle](studies/hume-duty-circle.md) | T 3.1.1.25 中，一般能力、义务适用和实际辨认可按无环次序成立 | 休谟所引答辩须先断定此事有错，才能确认主体具备辨别能力吗？ |
+| [hume-induction](studies/hume-induction.md) | E 4.19 用已预设齐一性的经验论证证明同一原则，确实形成循环 | 仅预设局部稳定时，哪条依据会回到普遍齐一性？ |
+| [hume-repetition](studies/hume-repetition.md) | E 4.20 中规则不变，同值的新证据仍可改变预测的把握 | 第 21 段是否把问题限于没有任何关于产生机制的知识？ |
 | [hume-causation](studies/hume-causation.md) | T 1.3.14.33 的两次排中未排除有规律但初见者尚无预期 | T 2.3.1.4 的“观察”是否把心灵限定为经验充分者？ |
 | [hume-common-quality](studies/hume-common-quality.md) | T 1.3.15.7 的同果同因不能保证已发现的共同点能说明结果 | 第 11 段的逐项实验要求是否说明第五条只是一项查找规则？ |
 | [hume-dependence](studies/hume-dependence.md) | E 7.29 的正向反例在相同背景下仍成立。同类原因不可少也未排除同类替代 | “前一个对象”指一次发生、整个原因种类，还是完整条件组？ |
