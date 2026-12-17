@@ -3,7 +3,7 @@
   "name": "亚里士多德",
   "difficulty": 2,
   "potential": 4,
-  "focus": "沿《工具论》六篇比较谓述、换位、证明和辩论，标明论证形式与前提资格各自承担的工作。",
+  "focus": "逐步核查原典中作者实际采用的推断。排除作者已反驳的观点和读者追问。重点检查全称换位、严格原因和由程度比较转向目标相同的论证。",
   "works": [
     {
       "id": "aristotle-categories",
@@ -33,7 +33,8 @@
           "compareModels"
         ]
       },
-      "summary": "四类可以在同一论域中实现。知识能述说语法学，也可存在于心灵，但这两项判断不保证同一个主体同时满足两者。"
+      "verdict": "读者追问",
+      "summary": "第 2 章未从两种关系各有主体推出二者共享主体。模型区分了这两个条件，未发现作者在这里作出该推断。"
     },
     {
       "id": "aristotle-interpretation",
@@ -42,7 +43,7 @@
       "edition": "MIT Internet Classics Archive，E. M. Edghill 英译",
       "url": "https://classics.mit.edu/Aristotle/interpretation.1.1.html",
       "role": "核心",
-      "location": "第 9 章，明日海战的例子",
+      "location": "第 9 章，19a23 起的必然性限定与 19a30 起的明日海战",
       "question": "“必然发生或不发生”能否推出“必然发生，或者必然不发生”？",
       "test": "从同一个今天分出两个可能的明天，一个有海战，一个没有。让必然性分别作用于整句和每个选项。",
       "terms": [
@@ -51,7 +52,22 @@
         "析取",
         "范围"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/aristotle-interpretation.md",
+      "case": "A02",
+      "proofs": {
+        "LeanPhi/Aristotle/SeaBattle.lean": [
+          "settledImpliesWhole",
+          "neitherNecessary",
+          "settledIffNoSplit",
+          "ruleIffUnique",
+          "oppositePair",
+          "seaBattle",
+          "timeStillOpen"
+        ]
+      },
+      "verdict": "作者已反驳",
+      "summary": "19a30 起作者自己否定了把必然性分给两个选项的推断。海战与无战都可能的模型支持这一反驳，不能用来指控作者犯了该错误。"
     },
     {
       "id": "aristotle-prior",
@@ -60,16 +76,46 @@
       "edition": "MIT Internet Classics Archive，A. J. Jenkinson 英译",
       "url": "https://classics.mit.edu/Aristotle/prior.1.i.html",
       "role": "核心",
-      "location": "第一卷第 2 章的换位与第 4 章的第一格全称肯定式",
-      "question": "由所有丙都是乙、所有乙都是甲，先得所有丙都是甲，再换位为有些甲是丙。哪一步需要丙有实例？",
-      "test": "令甲、乙各有同一成员，丙为空。先将全称句解释为类包含，再要求主项非空，分别检查前提、全称结论和特称结论。",
+      "location": "第一卷第 2 章 25a17–19 的全称肯定换位，回查 I.1 24b26–30，对照 I.4 25b37–40 及《解释篇》7，17b16–26",
+      "argument": {
+        "premises": [
+          "每个乙都是甲。",
+          "可用前段已经证明的全称否定换位规则。"
+        ],
+        "conclusion": "有些甲是乙。"
+      },
+      "question": "由反设换位得到“没有乙是甲”，凭什么判定它和“每个乙都是甲”矛盾？",
+      "test": "先按 I.1 末句的排除反例条件检验 I.2。再逐句核查《解释篇》7 关于反对句和矛盾句的规则，检查同一模型是否满足这些要求。I.4 的全称结论另行核查。",
       "terms": [
         "三段论",
         "换位",
         "存在预设",
         "空类"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/aristotle-prior.md",
+      "case": "A03",
+      "proofs": {
+        "LeanPhi/Aristotle/Prior.lean": [
+          "excludesException",
+          "denialIff",
+          "noneConverts",
+          "compatibleIffEmpty",
+          "barbara",
+          "emptyMinor",
+          "conversionIffWitness",
+          "anySufficientCondition",
+          "withSubject",
+          "occupiedMinor",
+          "refuteDenial",
+          "conversionFromOpposition",
+          "emptyMinorViolatesOpposition",
+          "oppositionIffWitness",
+          "oppositionExample"
+        ]
+      },
+      "verdict": "可推出",
+      "summary": "据《解释篇》7 对反对句和矛盾句的要求，反证成立。只按类包含构造的空项模型违反反对句不能同真的规则，已撤回原典缺口初判。I.2 未明引该章，跨篇适用性待独立复核。"
     },
     {
       "id": "aristotle-posterior",
@@ -86,6 +132,69 @@
         "中项",
         "事实",
         "原因"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "aristotle-virtue-aim",
+      "case": "A04",
+      "title": "尼各马可伦理学（技艺与德性）",
+      "author": "亚里士多德",
+      "edition": "MIT Internet Classics Archive，W. D. Ross 英译",
+      "url": "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
+      "role": "核心",
+      "location": "第二卷第 6 章，1106b8–16 的条件句，前接训练者例，后接情感和行动段",
+      "argument": {
+        "premises": [
+          "各门技艺做好作品时，都以相对于人的适中为目标和衡量标准。",
+          "德性如同自然，比任何技艺更精确、更好。"
+        ],
+        "conclusion": "德性也以适中为目标。"
+      },
+      "question": "精确和优良程度的比较，能否把技艺的目标传给德性？",
+      "test": "保留两种比较和每门技艺的目标，只改变德性是否以适中为目标。核查 1106b16 起是否另行给出支持结论的依据，分清类比和严格推出。",
+      "terms": [
+        "德性",
+        "技艺",
+        "中道",
+        "类比推理"
+      ],
+      "stage": "formal",
+      "study": "studies/aristotle-virtue-aim.md",
+      "proofs": {
+        "LeanPhi/Aristotle/VirtueAim.lean": [
+          "premisesUnchanged",
+          "independentGoal",
+          "samplePremises",
+          "comparisonCounterexample",
+          "noEntailment"
+        ]
+      },
+      "verdict": "不能推出",
+      "summary": "仅据 1106b8–16，技艺以适中为目标，加上德性更精确、更好，不能保证德性也以适中为目标。若此处只是类比，结论只限定其证明力。后文关于行动与情感的理由须另查。"
+    },
+    {
+      "id": "aristotle-wall",
+      "case": "A05",
+      "title": "工具论·后分析篇（墙为何不呼吸）",
+      "author": "亚里士多德",
+      "edition": "MIT Internet Classics Archive，G. R. G. Mure 英译",
+      "url": "https://classics.mit.edu/Aristotle/posterior.1.i.html",
+      "role": "核心",
+      "location": "第一卷第 13 章，78b13–28，行星和月相例之后的墙例",
+      "argument": {
+        "premises": [
+          "若非动物是墙不呼吸的严格原因，动物性就应是呼吸的原因。",
+          "有动物不呼吸。"
+        ],
+        "conclusion": "非动物并非墙不呼吸的严格原因。"
+      },
+      "question": "从存在不呼吸的动物到排除这个严格原因，用到了关于原因的哪条全称要求？",
+      "test": "先检验“呼吸者皆为动物，墙皆非动物，故墙皆不呼吸”。再就排除严格原因的另一步，回查 I.4 和 II.16–17，查明何种原因要求凡具此性者皆有此结果。保留前一判断，勿将第二格推理误判为无效。",
+      "terms": [
+        "严格原因",
+        "第二格",
+        "全称条件"
       ],
       "stage": "source"
     },

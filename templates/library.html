@@ -35,6 +35,8 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{ou
 .tools input{flex:1;min-width:240px}
 .tools select{max-width:310px}
 #clear{padding:6px 8px;color:var(--rust)}
+.reading{display:inline-flex;align-items:center;gap:8px;color:var(--teal);cursor:pointer;margin-top:8px;font-size:14px}
+.reading input{accent-color:var(--teal);margin:0}
 #guide{background:var(--tint);padding:12px 18px;border-left:3px solid var(--teal)}
 .workspace{display:grid;grid-template-columns:190px minmax(315px,1fr) minmax(380px,1.14fr);gap:24px;align-items:start;margin-top:20px}
 #groups{display:grid;gap:3px;max-height:max(460px,calc(100vh - 365px));overflow:auto;scrollbar-width:thin}
@@ -103,7 +105,8 @@ article{margin-top:18px}
 </header>
 <main>
 <div class="heading">
-<div><h1>哲学原典研究目录</h1><p id="question"></p><p class="muted" id="coverage"></p></div>
+<div><h1>哲学原典研究目录</h1><p id="question"></p><p class="muted" id="coverage"></p>
+<label class="reading"><input type="checkbox" id="firstRead">先读原典，隐藏旧问题、提示与判定</label></div>
 <div class="stats" id="stats" role="group" aria-label="按已登记的发现筛选"></div>
 </div>
 <div class="tools">
@@ -112,7 +115,7 @@ article{margin-top:18px}
 <select id="access" aria-label="资料入口"><option value="">全部资料入口</option></select>
 <select id="route" aria-label="对读路线"><option value="">全部对读路线</option></select>
 <select id="stage" aria-label="研究阶段"><option value="">全部阶段</option></select>
-<select id="verdict" aria-label="推理判定"><option value="">全部判定</option><option value="target">已列前提与结论</option></select>
+<select id="verdict" aria-label="推理判定"><option value="">全部判定</option><option value="target">已列前提与结论</option><option value="recheck">回查已有研究</option></select>
 <select id="role" aria-label="选读类型"><option value="">全部类型</option></select>
 <button id="clear">重置</button>
 </div>
@@ -127,7 +130,7 @@ article{margin-top:18px}
 <script type="application/json" id="data"><!--CATALOG--></script>
 <script>
 "use strict";
-const {groups,routes,stages,repo,sections,access,question,instructions,actions,findings,counts,verdicts,arguments:targets,locate}=JSON.parse(document.getElementById("data").textContent);
+const {groups,routes,stages,repo,sections,access,question,instructions,actions,findings,counts,verdicts,arguments:targets,checks,rechecks,locate,firstRead}=JSON.parse(document.getElementById("data").textContent);
 const $=id=>document.getElementById(id);
 const byId=new Map(groups.map(g=>[g.id,g]));
 const areas=new Map(sections.flatMap(s=>s.groups.map(gid=>[gid,s])));
@@ -170,12 +173,15 @@ function render(){
   for(const b of $("stats").children)b.setAttribute("aria-pressed",b.dataset.field===metric);
   const route=routes[$("route").value];
   const terms=$("search").value.toLowerCase().trim().split(/\s+/);
-  const info=route?.test || byId.get(group)?.focus;
+  const reading=$("firstRead").checked;
+  const info=reading?"":route?.test || byId.get(group)?.focus;
   $("guide").hidden=!info;
   $("guide").textContent=info || "";
   const verdict=$("verdict").value;
   const matches=(route?route.units.map(id=>units.get(id)):works).filter(w=>{
-    if(verdict==="target"?!w.argument:verdict&&w.verdict!==verdict)return false;
+    if(verdict==="target" && !w.argument)return false;
+    if(verdict==="recheck" && !rechecks[w.id])return false;
+    if(verdict && verdict!=="target" && verdict!=="recheck" && w.verdict!==verdict)return false;
     if(metric&&!evidence.get(w.id)?.some(row=>row[metric]))return false;
     if(["stage","role","section","access"].some(k=>$(k).value&&$(k).value!==w[k]))return false;
     return terms.every(t=>index.get(w.id).includes(t));
@@ -186,6 +192,11 @@ function render(){
   $("groups").innerHTML=[{id:"",name:"全部体系"},...visible].map(g=>
     `<button class="group" data-group="${esc(g.id)}" aria-pressed="${g.id===group}">${esc(g.name)}<small>${counts.get(g.id)||0}</small></button>`).join("");
   const items=matches.filter(w=>!group||group===w.gid);
+  // An exact case or unit code takes precedence over studies that merely cite it.
+  if(terms.length===1 && terms[0]){
+    const pos=items.findIndex(w=>w.id===terms[0] || w.case?.toLowerCase()===terms[0]);
+    if(pos>0)items.unshift(...items.splice(pos,1));
+  }
   if(!items.some(w=>w.id===selected))selected=items[0]?.id||"";
   if(location.hash && location.hash.slice(1)!==selected){
     history.replaceState(null,"",location.href.split("#")[0]+(selected?"#"+selected:""));
@@ -193,7 +204,7 @@ function render(){
   $("count").textContent="选读单元  /  "+items.length;
   $("list").innerHTML=items.map(w=>`<button class="entry" data-id="${w.id}" aria-current="${selected===w.id}">
     <div class="line"><strong>${esc(w.title)}</strong>${label(w)}</div>
-    <small>${esc(w.author)} · ${esc(byId.get(w.gid).name)} · ${esc(w.role)} ${esc(w.case||"")}${w.access==="text"?"":" · "+esc(access[w.access])}</small><p>${esc(w.question)}</p></button>`).join("")||'<p id="empty">没有匹配项，请更换关键词或重置筛选。</p>';
+    <small>${esc(w.author)} · ${esc(byId.get(w.gid).name)} · ${esc(w.role)} ${esc(w.case||"")}${w.access==="text"?"":" · "+esc(access[w.access])}</small><p>${esc(reading?w.location:w.question)}</p></button>`).join("")||'<p id="empty">没有匹配项，请更换关键词或重置筛选。</p>';
   $("list").scrollTop=0;
   detail();
   const active=$("list").querySelector('[aria-current="true"]');
@@ -205,9 +216,12 @@ function detail(){
   $("study").hidden=!w;
   if(!w)return;
   const g=byId.get(w.gid);
-  const action=actions[w.stage]||"阅读复核记录后，提出尚未检验的原文推理步骤。";
+  const action=(actions[w.stage]||"阅读复核记录后，提出尚未检验的原文推理步骤。")+(rechecks[w.id]||"");
   const lookup=w.access==="text"?"":"先取得可核对的原文或译本，注明所用版本。书目入口不能作为原文证据。";
-  const prompt=`请参与 ${repo}，先读 AGENTS.md、TASKS.md 和 research/README.md，核查开放任务与 PR。\n${instructions}\n处理 ${w.id}《${w.title}》。${w.edition}，${w.location}，${w.url}。\n${targets[w.id]||locate}\n问题为“${w.question}” 检验建议为“${w.test}” ${lookup}${action} 分开文本依据、重构和补充假设。若有代码，按贡献指南依次构建、审计、内核重放。说明实测结果和局限。资料无法核查就标待核。只交本地成果和提交草稿，不代发。`;
+  const reading=$("firstRead").checked;
+  const prompt=reading
+    ? `${w.id} · ${w.author}《${w.title}》\n${w.edition}，${w.location}\n${w.url}\n${firstRead}`
+    : `请参与 ${repo}，先读 AGENTS.md、TASKS.md 和 research/README.md，核查开放任务与 PR。\n${instructions}\n处理 ${w.id}《${w.title}》。${w.edition}，${w.location}，${w.url}。\n${targets[w.id]||locate}\n问题为“${w.question}” 检验建议为“${w.test}” ${lookup}${action} 分开文本依据、重构和补充假设。若有代码，按贡献指南依次构建、审计、内核重放。说明实测结果和局限。资料无法核查就标待核。只交本地成果和提交草稿，不代发。`+(checks[w.id]?"\n"+checks[w.id]:"");
   const links=[`<a href="${esc(w.url)}" target="_blank" rel="noopener">${esc(access[w.access])} ↗</a>`];
   if(w.study)links.push(`<a href="../${esc(w.study)}">研读笔记</a>`);
   if(w.issue)links.push(`<a href="${esc(repo)}/issues/${w.issue}" target="_blank" rel="noopener">讨论 #${w.issue} ↗</a>`);
@@ -215,11 +229,13 @@ function detail(){
   $("study").innerHTML=`<div class="line"><span class="id">${esc(w.id)}</span>${label(w)}</div>
   <h2>${esc(w.title)}</h2><p class="muted">${[...new Set([w.author,g.name,w.role])].map(esc).join("　·　")}</p>
   <div class="meta"><p>${esc(w.location)}</p><small>${esc(w.edition)}</small>
-  <div class="links">${links.join("")}</div></div>
-  ${w.argument?`<h3>待核原文推断（节述）</h3>${w.argument.premises.map((p,i)=>`<p><strong>P${i+1}</strong>　${esc(p)}</p>`).join("")}<p><strong>C</strong>　${esc(w.argument.conclusion)}</p>`:""}
+  <div class="links">${reading?links[0]:links.join("")}</div></div>
+  ${reading?`<h3>初读记录</h3>${firstRead.split("\n").slice(1).map(line=>`<p>${esc(line)}</p>`).join("")}`:`
+  ${w.argument?`<h3>${esc(targets[w.id].split("\n")[0])}</h3>${w.argument.premises.map((p,i)=>`<p><strong>P${i+1}</strong>　${esc(p)}</p>`).join("")}<p><strong>C</strong>　${esc(w.argument.conclusion)}</p>`:""}
   <h3>研究问题</h3><p class="key">${esc(w.question)}</p>
   <h3>校读与检验提示</h3><p>${esc(w.test)}</p>
   ${w.summary?"<h3>"+esc(w.verdict||"已有检验")+"</h3><p>"+esc(w.summary)+"</p>":""}
+  ${rechecks[w.id]?"<h3>回查原推断</h3><p>"+esc(rechecks[w.id])+"</p>":""}
   ${(evidence.get(w.id)||[]).map(r=>`<h3>推理检验 · ${esc(r.location)}</h3><p>${esc(r.step)}</p>
     ${r.gap?"<p><strong>缺口</strong>　"+esc(r.gap)+"</p>":""}
     ${(r.counterexamples||[]).map(ref=>{const [path,name]=ref.split("#");return `<p>机验反例　<a href="../${esc(path)}">${esc(name)}</a></p>`}).join("")}
@@ -229,7 +245,8 @@ function detail(){
   ${g.difficulty?`<small>形式化难度 ${"★".repeat(g.difficulty)}　 研究潜力 ${"★".repeat(g.potential)}</small>`:""}
   ${w.proofs?"<h3>Lean 证据</h3>":""}
   ${Object.entries(w.proofs||{}).map(([file,names])=>`<div><a href="../${esc(file)}"><code>${names.map(esc).join(" · ")}</code></a></div>`).join("")}
-  <button class="action" id="copy">复制 AI 任务</button><small id="feedback" role="status"></small>
+  `}
+  <button class="action" id="copy">${reading?"复制初读任务":"复制 AI 任务"}</button><small id="feedback" role="status"></small>
   <details id="manual"><summary>查看任务内容</summary><textarea id="prompt" readonly aria-label="AI 任务内容">${esc(prompt)}</textarea></details>`;
   $("copy").onclick=async()=>{
     try{await navigator.clipboard.writeText(prompt);$("feedback").textContent="任务已复制";}
@@ -252,7 +269,8 @@ $("list").onclick=event=>{
   if(matchMedia("(max-width:720px)").matches)$("study").scrollIntoView({block:"start"});
 };
 $("clear").onclick=()=>{reset(); selected=""; render();$("groups").scrollTo(0,0)};
-$("search").oninput=render;
+$("search").oninput=()=>{selected="";render()};
+$("firstRead").onchange=render;
 $("stage").onchange=$("role").onchange=$("access").onchange=$("verdict").onchange=render;
 $("section").onchange=()=>{group="";$("route").value="";selected="";render();$("groups").scrollTo(0,0)};
 $("route").onchange=()=>{group="";$("section").value="";selected="";render();$("groups").scrollTo(0,0)};

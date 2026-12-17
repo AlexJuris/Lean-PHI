@@ -13,6 +13,13 @@
       "url": "https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo",
       "role": "核心",
       "location": "论神，定义 3、5 与命题 1 的证明",
+      "argument": {
+        "premises": [
+          "D3 说实体在自身中，构想它无需别物的概念。",
+          "D5 说样态在另一物中，也通过那一物被构想。"
+        ],
+        "conclusion": "实体在本性上先于它的样态。"
+      },
       "question": "从“借某物构想”推到“必须借它构想”，这条规则需要覆盖一切相异对象，还是只需覆盖前者在后者之中的情况？",
       "test": "保留实体和它的样态，再让实体也能借样态构想，却不在样态之中也不依赖它，比较两条规则。",
       "terms": [
@@ -34,7 +41,8 @@
         ]
       },
       "issue": 3,
-      "summary": "只要求在另一物中且通过该物被构想时发生概念依赖，已经足够。二元模型分开新旧规则。本性优先另需桥接条件。"
+      "verdict": "不能推出",
+      "summary": "分开通过、需要和本性优先时，D3、D5 单独不足。局限于在另一物中的概念依赖规则足以得到概念优先，本性优先仍需额外依据。对应缺口已在 S07 的 I.1 登记。"
     },
     {
       "id": "spinoza-ethics-i2",
@@ -44,6 +52,13 @@
       "url": "https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo",
       "role": "核心",
       "location": "命题 2 及证明，对照定义 3、4",
+      "argument": {
+        "premises": [
+          "两实体具有不同的属性。",
+          "各实体都在自身中并通过自身构想，一个的概念不涉及另一个的概念（D3 及 I.2 证明）。"
+        ],
+        "conclusion": "两实体毫无共同之处。"
+      },
       "question": "两个实体的属性不同，能否保证没有共同的概念内容？命题二的证明明确引用了哪条定义？",
       "test": "令两份属性表各有一个不同项，再加入一项共同属性。另试属性完全不交却有共同概念内容的情形。",
       "terms": [
@@ -54,6 +69,7 @@
       ],
       "stage": "formal",
       "case": "S02",
+      "verdict": "不能推出",
       "study": "studies/spinoza-e1p02-08.md",
       "proofs": {
         "LeanPhi/Spinoza/E1P02_08.lean": [
@@ -69,12 +85,20 @@
     },
     {
       "id": "spinoza-ethics-2",
+      "case": "S09",
       "title": "伦理学·第二部",
       "author": "斯宾诺莎",
       "edition": "维基文库拉丁文，Appuhn 校订本（1913）",
       "url": "https://la.wikisource.org/wiki/Ethica/Pars_secunda_-_De_natura_et_origine_mentis",
       "role": "核心",
       "location": "论心灵的性质和起源，命题 7、证明与附释，回看第一部公理 4",
+      "argument": {
+        "premises": [
+          "对结果的认识依赖并涉及对原因的认识（I.A4）。",
+          "每一结果的观念依赖对其原因的认识（II.7 证明）。"
+        ],
+        "conclusion": "观念的次序和联系与事物的次序和联系相同。"
+      },
       "question": "观念与事物的次序相同，要求对应关系双向保持依赖，还是只要求每条因果联系都有观念上的对应？",
       "test": "给三件事物和三个一一对应的观念，令事物甲只引起乙，在观念侧另加一条丙到乙的依赖。",
       "terms": [
@@ -83,7 +107,21 @@
         "次序",
         "对应"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/spinoza-idea-order.md",
+      "verdict": "不能推出",
+      "summary": "I.A4 给出从因果到观念依赖的方向。即使一一对应，观念之间仍可多一条依赖。若同序只取前向保持，则可推出。附释的关系同一读法另查。",
+      "proofs": {
+        "LeanPhi/Spinoza/IdeaOrder.lean": [
+          "forward",
+          "missingDirection",
+          "ordered",
+          "noPairing",
+          "countermodel",
+          "commonOrder",
+          "compatible"
+        ]
+      }
     },
     {
       "id": "spinoza-ethics-3",
@@ -211,6 +249,7 @@
       ],
       "stage": "formal",
       "case": "S03",
+      "verdict": "读者追问",
       "study": "studies/spinoza-joint.md",
       "summary": "两点循环可以反复回溯。加上无环性，每个预定深度都能找到互不相同的先因。自然数链还给出了一条适用于所有深度的序列。",
       "proofs": {
@@ -240,6 +279,201 @@
       ],
       "stage": "source",
       "case": "S04"
+    },
+    {
+      "id": "spinoza-chain-content",
+      "title": "伦理学·第一部（整数链与共同内容）",
+      "author": "斯宾诺莎",
+      "edition": "维基文库拉丁文，Appuhn 校订本（1913），页面版本 248479",
+      "url": "https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo",
+      "role": "延伸",
+      "location": "公理 4、5 与命题 3 的证明，对读命题 28、36 及其证明",
+      "question": "若每个有限样态都有不同于自身的直接结果，怎样给整数链分配概念内容，既保留因果边，又让命题三的前件有实例？",
+      "test": "固定 1 → 0 → −1。让每个样态的内容都含自身和直接先因的编号，再只从 −1 的内容中删去 0。对照相邻两项和相隔两步的两项。",
+      "terms": [
+        "共同内容",
+        "有限样态",
+        "直接致因",
+        "无环回溯"
+      ],
+      "stage": "formal",
+      "case": "S05",
+      "verdict": "读者追问",
+      "study": "studies/spinoza-s05.md",
+      "summary": "每项记入自身和直接先因的编号，既保留 0 → −1，也让 1 与 −1 毫无共同内容。只从 −1 删去 0 就会与公理 4、5 冲突。若要求涉及关系可传递，链上不再有相异且无共同内容的对象对。",
+      "proofs": {
+        "LeanPhi/Spinoza/Joint/ChainContent.lean": [
+          "oldContent",
+          "admissibleIff",
+          "boundaryConflict",
+          "separated",
+          "compatible",
+          "transitiveCollapse",
+          "noTransitive",
+          "allAncestors"
+        ]
+      }
+    },
+    {
+      "id": "spinoza-strong",
+      "title": "伦理学·第一部（因果模型的界限）",
+      "location": "第一部命题 3、28、36 及证明，对照 I.25 推论、I.34、I.16",
+      "question": "I.36 最后一步能否从神性整体推出个体有作用？改用直接因果边解决了哪一个模型问题？",
+      "test": "先查所引各条是否为每一个体分配了作用。再独立比较自然数链端点和整数链上的 1、0、−1。",
+      "terms": [
+        "原证与模型",
+        "产生",
+        "作用",
+        "整数链"
+      ],
+      "case": "S06",
+      "author": "斯宾诺莎",
+      "edition": "拉丁文维基文库，Appuhn 校订本（1913），修订号 248479",
+      "url": "https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo",
+      "role": "延伸",
+      "stage": "formal",
+      "study": "studies/spinoza-s06.md",
+      "verdict": "读者追问",
+      "summary": "同一模型实现开篇条件和含加强版 I.36 的 36 项。个体有强结果等价于在图中有同方式后继，后继来自构造。原证明末步见 S07、S08。",
+      "proofs": {
+        "LeanPhi/Spinoza/Strong/Core.lean": [
+          "ordered",
+          "acyclicOf",
+          "successor"
+        ],
+        "LeanPhi/Spinoza/Strong/First.lean": [
+          "finiteContent",
+          "separated",
+          "first"
+        ],
+        "LeanPhi/Spinoza/Strong/Middle.lean": [
+          "middle",
+          "twoStages"
+        ],
+        "LeanPhi/Spinoza/Strong/Last.lean": [
+          "j36",
+          "weakOnly",
+          "last"
+        ],
+        "LeanPhi/Spinoza/Strong/All.lean": [
+          "fromEdges",
+          "edgeCriterion",
+          "definitions",
+          "principles",
+          "verified"
+        ]
+      }
+    },
+    {
+      "id": "spinoza-argument-audit",
+      "title": "伦理学·第一部（论证逐步复查）",
+      "location": "第一部命题 1–36，重点核查 I.25 正证援引公理四的一步与 I.36 末句",
+      "question": "从神不是本质因能否推出可以脱离神构想本质？从整体有结果能否推出每个表达者都有结果？",
+      "test": "依次核对明引。在同一解释下令构想依赖为真而致因为假。另给整体无限多种结果，让某一表达者没有结果。",
+      "terms": [
+        "推理方向",
+        "必要条件",
+        "整体与个体",
+        "原证明"
+      ],
+      "case": "S07",
+      "author": "斯宾诺莎",
+      "edition": "拉丁文维基文库，Appuhn 校订本（1913），修订号 248479",
+      "url": "https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo",
+      "role": "核心",
+      "stage": "formal",
+      "study": "studies/argument-audit.md",
+      "summary": "I.25 正证的逆向推断和 I.36 从整体到逐物的过渡均有局部反例。另查共同模型中哪些结果已由定义决定。I.36 的第二个模型见 S08。",
+      "verdict": "不能推出",
+      "proofs": {
+        "LeanPhi/Spinoza/EffectGap.lean": [
+          "countermodel"
+        ],
+        "LeanPhi/Spinoza/ArgumentAudit.lean": [
+          "localStepFails",
+          "localConclusionFails",
+          "j25SameRelation",
+          "j25ByDefinition",
+          "j14ByDefinition",
+          "j11ByDefinition",
+          "j33ByDefinition",
+          "j36Meaning",
+          "finiteOutputNeverCauses",
+          "noFinitePathIsResult",
+          "opposedPairs",
+          "noIndividualEffect"
+        ],
+        "LeanPhi/Spinoza/E1P1.lean": [
+          "withoutPriorityBridge",
+          "withoutNecessity"
+        ],
+        "LeanPhi/Spinoza/E1Tests.lean": [
+          "noCauseAtAll",
+          "cannotUnifyProfiles",
+          "cannotStrip"
+        ],
+        "LeanPhi/Spinoza/E1P09_16.lean": [
+          "d4WithoutComparison",
+          "Test.withoutTransfer",
+          "Test.withoutImagination",
+          "Test.withoutRealization",
+          "manyWithoutAll"
+        ],
+        "LeanPhi/Spinoza/E1P17_26.lean": [
+          "sameExpressionDifferentContents",
+          "withoutSoleCause",
+          "dependenceWithoutCause",
+          "internalPressure"
+        ],
+        "LeanPhi/Spinoza/E1P27_36.lean": [
+          "distinctGrounds",
+          "missingLocalPower",
+          "changeWithoutPreservation",
+          "localUniquenessOnly",
+          "sameFactsDifferentOrder"
+        ]
+      }
+    },
+    {
+      "id": "spinoza-effect-gap",
+      "case": "S08",
+      "title": "伦理学·第一部（每一个体都有结果吗）",
+      "author": "斯宾诺莎",
+      "edition": "拉丁文维基文库，Appuhn 校订本（1913），修订号 248479",
+      "url": "https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo",
+      "role": "核心",
+      "location": "I.36 末句引 I.16，回查 I.25 推论、I.34 和 I.28",
+      "argument": {
+        "premises": [
+          "每个存在者都以确定的方式表达神的本质（I.36 依 I.25 推论作此概括）。",
+          "神的能力就是神的本质（I.34）。",
+          "由神的本性必然以无限多种方式推出无限多的事物（I.16）。"
+        ],
+        "conclusion": "每个存在者的本性都推出某种结果。"
+      },
+      "question": "即使承认项目已有的 I.1–35，能从上述前提推出每一物都有因果结果吗？",
+      "test": "将原因与结果放入同一论域。允许因果路径经过任意有限个中介，检查每个样态都有前因时，间接无限样态能否仍没有结果。",
+      "terms": [
+        "整体与个体",
+        "因果路径",
+        "无限样态",
+        "前提充分性"
+      ],
+      "stage": "formal",
+      "study": "studies/spinoza-effect-gap.md",
+      "verdict": "不能推出",
+      "summary": "在 Joint 的开篇条件和 I.1–35 下，每物都有前因且同一方式下有别的结果，仍可能没有从自身出发的正长度因果路径。有限端点和间接无限样态均见证此事。",
+      "proofs": {
+        "LeanPhi/Spinoza/EffectGap.lean": [
+          "firstStep",
+          "through35",
+          "allExpress",
+          "incoming",
+          "noPath",
+          "obstruction",
+          "countermodel"
+        ]
+      }
     }
   ]
 }

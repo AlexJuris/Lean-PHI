@@ -9,8 +9,8 @@ import subprocess
 import tempfile
 from pathlib import Path
 
-from library import REPO, ROOT, STAGES, ROLES, evidence, require
-from method import ACTIONS, INSTRUCTIONS, argument_text
+from library import REPO, ROOT, STAGES, ROLES, evidence, read_json, require
+from method import ACTIONS, INSTRUCTIONS, argument_text, recheck_reason, review_text
 
 FIELDS = {
     "source": "版本、定位、短引和相邻论证",
@@ -32,7 +32,7 @@ SCHEMA = {
 }
 
 
-def queue(groups, gid=None, uid=None, stage=None):
+def queue(groups, gid=None, uid=None, stage=None, *, recheck=False):
     # Find attributable steps first. Review stays separate from initial research.
     candidates = []
     for i, g in enumerate(groups):
@@ -42,6 +42,8 @@ def queue(groups, gid=None, uid=None, stage=None):
             if uid and uid not in (w["id"], w.get("case")):
                 continue
             if w["stage"] not in ACTIONS or (stage and w["stage"] != stage):
+                continue
+            if recheck and not recheck_reason(w):
                 continue
             key = (w["stage"] == "formal", "argument" not in w,
                    w["stage"] == "source", ROLES.index(w["role"]), j, i)
@@ -63,8 +65,12 @@ def brief(w, root=ROOT):
         "禁止 sorry、admit、native_decide、新公理、不安全代码和放宽检查。"
         "不认领、不发消息、不提交、不推送。"
     )
-    if "verdict" in w:
-        question += f"\n已有判定（复查时先独立检验）　{w['verdict']}。{w['summary']}"
+    if reason := recheck_reason(w):
+        question += f"\n回查原推断　{reason}"
+    if "study" in w:
+        checks = review_text(w, read_json(root / "research/findings.json"))
+        if checks:
+            question += "\n" + checks
     if "issue" in w:
         question += f"\n对应讨论　{REPO}/issues/{w['issue']}"
     if "study" in w:

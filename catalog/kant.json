@@ -7,20 +7,41 @@
   "works": [
     {
       "id": "kant-groundwork",
+      "case": "K01",
       "title": "道德形而上学奠基",
       "author": "伊曼努尔·康德",
       "edition": "波恩康德语料库，德文学院版（AA）",
       "url": "https://korpora.org/kant/aa04/422.html",
       "role": "核心",
-      "location": "第二章，AA IV 422，第 2 例（借款）",
+      "location": "第二章，AA IV 422.15–36，第 2 例（借款），对照 403.6–17",
+      "argument": {
+        "premises": [
+          "借款者认为自己急需钱，知道无法偿还，又知道不明确承诺按期还钱就借不到钱。",
+          "设想把自认为陷入困境便许下无意履行的承诺这条准则普遍化。"
+        ],
+        "conclusion": "康德认为届时无人会相信这种许诺，因而许诺及借此实现其目的都会变得不可能。"
+      },
       "question": "普遍作虚假承诺的矛盾来自语句本身，还是依赖听者不再信任承诺这一条件？",
-      "test": "设所有借款人都决意不还款，出借人只凭还款承诺放贷。比较出借人尚信承诺和已知准则而不再相信时，谁能借到钱。",
+      "test": "先查从普遍化到无人相信的根据，再查由不信到目的落空。区分能说出许诺和能用许诺获得贷款。勿把康德明说的中间判断记作未提及的前提。",
       "terms": [
         "准则",
         "普遍法则",
         "虚假承诺"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/kant-promise.md",
+      "verdict": "不能推出",
+      "summary": "按普遍遵守条件准则的读法，听者即使知道规则，也可能把困境者当成普通借款人。若能看出处境且放贷要求信任，才得到本次借款失败的条件证明。",
+      "proofs": {
+        "LeanPhi/Kant/Promise.lean": [
+          "universal",
+          "countermodel",
+          "doubt",
+          "trustIff",
+          "noLoan",
+          "comparison"
+        ]
+      }
     },
     {
       "id": "kant-humanity",

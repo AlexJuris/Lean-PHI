@@ -8,6 +8,7 @@ import sys
 from pathlib import Path
 
 from library import ROOT, STAGES, check_unit, counts, load, read_findings, require, views
+from method import first_read
 from worker import ACTIONS, attempt, brief, collect, draft_dir, draft_prompt, queue
 
 
@@ -104,15 +105,18 @@ def dispatch(args, data, root=ROOT):
     if args.group:
         require(any(g["id"] == args.group for g in groups), f"未知体系 {args.group}")
     require(1 <= args.limit <= 20, "每批限 1–20 项")
-    candidates = queue(groups, args.group, args.id, args.stage)
+    recheck = getattr(args, "recheck", False)
+    require(not (recheck and args.stage == "source"), "回查限已有研读笔记的单元，请去掉 --stage source")
+    candidates = queue(groups, args.group, args.id, args.stage, recheck=recheck)
     if args.id:
         require(candidates, "编号不存在、已复核或与筛选条件不符")
     if args.command == "next":
-        picked = candidates[:args.limit]
+        picked = [first_read(w) if getattr(args, "first_read", False) else dict(w, prompt=brief(w, root))
+                  for w in candidates[:args.limit]]
         if args.json:
-            print(json.dumps([dict(w, prompt=brief(w, root)) for w in picked], ensure_ascii=False, indent=2))
+            print(json.dumps(picked, ensure_ascii=False, indent=2))
         else:
-            print("\n\n".join(brief(w, root) for w in picked) or "没有待处理单元")
+            print("\n\n".join(w["prompt"] for w in picked) or "没有待处理单元")
         return
     require(not args.retry or args.id, "--retry 需明确指定 --id")
     count = 0
@@ -135,17 +139,27 @@ def dispatch(args, data, root=ROOT):
         print("仅预览。加 --execute 将调用本机 Codex CLI。")
 
 
-def progress(data, group=None, root=ROOT):
+def progress(data, group=None, root=ROOT, audit=False):
     groups, units, _ = data
     rows = read_findings(units, root)
     if group:
         selected = next((g for g in groups if g["id"] == group), None)
         require(selected, f"未知体系 {group}")
-        ids = {w["id"] for w in selected["works"]}
-        rows = [r for r in rows if r["unit"] in ids]
-    return {"counts": counts(rows), "findings": [
+        units = {w["id"]: w for w in selected["works"]}
+        rows = [r for r in rows if r["unit"] in units]
+    result = {"counts": counts(rows), "findings": [
         dict(r, study=units[r["unit"]]["study"], url=units[r["unit"]]["url"],
              stage=units[r["unit"]]["stage"]) for r in rows]}
+    if audit:
+        by_unit = {}
+        for row in rows:
+            by_unit.setdefault(row["unit"], []).append(row)
+        result["studies"] = [
+            dict({key: w[key] for key in ("id", "case", "title", "study", "stage", "verdict", "summary")
+                  if key in w}, findings=[r["id"] for r in by_unit.get(uid, [])],
+                 counts=counts(by_unit.get(uid, [])))
+            for uid, w in units.items() if "study" in w]
+    return result
 
 
 def main():
@@ -153,6 +167,7 @@ def main():
     commands = ap.add_subparsers(dest="command", required=True)
     report = commands.add_parser("progress", help="按原文步骤列出三项指标和证据")
     report.add_argument("--group", help="体系编号，如 hume")
+    report.add_argument("--audit", action="store_true", help="同时核对全部已有笔记的判定与计数，包括未计入发现的案例")
     report.add_argument("--json", action="store_true")
     for name, help_text in [("build", "生成书目和离线页"), ("check", "离线检查数据与生成物"),
                             ("evidence", "构建后核查目录定理的声明与来源模块"),
@@ -163,11 +178,13 @@ def main():
         p.add_argument("--id", help="单元编号或案例编号")
         p.add_argument("--group", help="体系编号，如 kant")
         p.add_argument("--stage", choices=list(ACTIONS))
+        p.add_argument("--recheck", action="store_true", help="回查有笔记而目录判定缺失或尚未判定的单元")
         p.add_argument("--limit", type=int, default=1)
         if name == "run":
             p.add_argument("--execute", action="store_true", help="调用本机 Codex CLI，仅生成候选稿")
             p.add_argument("--retry", action="store_true", help="为指定单元另开一份候选稿，保留旧稿")
         else:
+            p.add_argument("--first-read", action="store_true", help="只给原典定位与初读要求，隐藏旧问题、判定和证明")
             p.add_argument("--json", action="store_true")
     adv = commands.add_parser("advance", help="逐阶段登记已检查的成果")
     adv.add_argument("--id", required=True, help="单元编号")
@@ -178,7 +195,7 @@ def main():
     args = ap.parse_args()
     data = load()
     if args.command == "progress":
-        result = progress(data, args.group)
+        result = progress(data, args.group, audit=args.audit)
         if args.json:
             print(json.dumps(result, ensure_ascii=False, indent=2))
         else:
@@ -192,6 +209,15 @@ def main():
                 for premise in r.get("implicit", []):
                     print("隐含前提　" + premise)
                 print(f"{r['scope']}\n{r['study']} · {r['url']}")
+            if args.audit:
+                print("\n逐篇核对（缺口 / 反例 / 隐含前提）。零项表示未计入，不能据此判定推断有效。")
+                for w in result["studies"]:
+                    numbers = " / ".join(map(str, w["counts"].values()))
+                    refs = "、".join(w["findings"]) or "未计入发现"
+                    print(f"\n{w.get('case', w['id'])} · {w.get('verdict', '目录未列判定')} · {numbers} · {refs}")
+                    if "summary" in w:
+                        print(w["summary"])
+                    print(f"{w['study']} · {STAGES[w['stage']]}")
     elif args.command == "advance":
         advance(data, args.id, args.study, args.proof, args.review)
     elif args.command in ("next", "run"):

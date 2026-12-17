@@ -14,7 +14,7 @@ body:
     id: question
     attributes:
       label: 这一步从什么推出什么？
-      description: 只摘必要的原文。列明作者给出的前提、引用、目标和段落。暂不增加补充条件。
+      description: 只摘必要的原文。说明作者在主张还是反驳这一步，列明前提、引用、目标和段落。暂不增加补充条件。
     validations:
       required: true
   - type: textarea

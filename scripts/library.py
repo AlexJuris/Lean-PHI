@@ -5,7 +5,8 @@ import json
 import re
 from pathlib import Path
 from urllib.parse import urlsplit
-from method import ACTIONS, INSTRUCTIONS, QUESTION, VERDICTS, argument_text
+from method import (ACTIONS, FIRST_READ, INSTRUCTIONS, QUESTION, VERDICTS,
+                    argument_text, recheck_reason, review_text)
 
 ROOT = Path(__file__).resolve().parents[1]
 ORDER = "spinoza mozi names descartes aristotle kant hume madhyamaka daoism hegel marx".split()
@@ -147,7 +148,7 @@ def read_findings(units, root=ROOT):
         ids.add(key)
         unit = units.get(uid)
         require(unit and "study" in unit, f"{key} 缺少对应的研读笔记 {uid}")
-        require(unit.get("verdict") not in ("可推出", "尚未判定", "读者追问"),
+        require(unit.get("verdict") not in ("可推出", "尚未判定", "读者追问", "作者已反驳"),
                 f"{key} 单元判定不支持计入发现，请按推理步骤分开记录")
         require(unit.get("verdict") != "作者自举反例" or "gap" not in row,
                 f"{key} 作者自举反例不能直接计为论证缺口")
@@ -206,11 +207,13 @@ def group_detail(g, base, back):
         lines += [f'<a id="{w["id"]}"></a>', "",
                   f"### {case} 《{w['title']}》".replace("###  ", "### "), "",
                   f"`{w['id']}` · {w['role']} · **{STAGES[w['stage']]}**{issue}", "",
-                  f"{w['author']} · [{w['edition']}](<{w['url']}>) · {w['location']}", "",
-                  f"**{w['question']}**", "", w["test"], "", "关键词　" + "、".join(w["terms"]), ""]
+                  f"{w['author']} · [{w['edition']}](<{w['url']}>) · {w['location']}", ""]
         if "argument" in w:
-            lines += ["> " + line for line in argument_text(w).splitlines()]
-            lines.append("")
+            arg = w["argument"]
+            lines += ["**待核原文推断（节述）**", ""]
+            lines += [f"- P{i}　{p}" for i, p in enumerate(arg["premises"], 1)]
+            lines += [f"- C　{arg['conclusion']}", ""]
+        lines += [f"**{w['question']}**", "", w["test"], "", "关键词　" + "、".join(w["terms"]), ""]
         if "study" in w:
             if "summary" in w:
                 label = w.get("verdict", "已有检验")
@@ -317,9 +320,12 @@ def views(data, root=ROOT, rows=None):
         rows = read_findings(units, root)
     sections = sections_for(groups, root)
     payload = {"groups": groups, "routes": routes, "stages": STAGES, "repo": REPO,
+               "firstRead": FIRST_READ,
                "instructions": INSTRUCTIONS, "actions": ACTIONS, "question": QUESTION,
                "findings": rows, "counts": counts(rows), "verdicts": VERDICTS,
                "arguments": {u: argument_text(w) for u, w in units.items() if "argument" in w},
+               "checks": {u: review_text(w, rows) for u, w in units.items() if "study" in w},
+               "rechecks": {u: reason for u, w in units.items() if (reason := recheck_reason(w))},
                "locate": argument_text({}),
                "sections": sections, "access": ACCESS}
     template = (root / "templates/library.html").read_text(encoding="utf-8")

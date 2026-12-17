@@ -23,6 +23,7 @@
       ],
       "stage": "formal",
       "case": "N01",
+      "verdict": "读者追问",
       "study": "studies/names-white-horse.md",
       "proofs": {
         "LeanPhi/Names/WhiteHorse.lean": [

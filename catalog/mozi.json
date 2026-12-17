@@ -3,13 +3,13 @@
   "name": "墨家",
   "difficulty": 3,
   "potential": 5,
-  "focus": "把《墨经》的名、类、故与《小取》《大取》的实例相互对照，逐步检查类推、否定和权衡的条件。",
+  "focus": "先查《非攻上》的数量推断、《非命上》的举例与全称结论，再回查《小取》哪些冲突依赖读者补入的条件。其余篇章沿原文追查名、类、故和权衡的依据。",
   "works": [
     {
       "id": "mozi-xiaoqu",
       "title": "墨子·小取",
       "author": "墨家",
-      "edition": "维基文库《墨子》简体转换本",
+      "edition": "维基文库《墨子》简体转换本，页面版本 2637047",
       "url": "https://zh.wikisource.org/zh-hans/墨子/小取",
       "role": "核心",
       "location": "“一周而一不周”段，连读爱人与乘马两组正反例",
@@ -21,12 +21,27 @@
         "量词",
         "乘马"
       ],
-      "stage": "text",
+      "stage": "formal",
       "case": "M01",
       "study": "studies/mozi-m01.md",
       "issue": 1,
-      "summary": "只骑甲马时，存在一匹没骑的马，却不能说一匹马也没骑。段中“周”支持后一种否定范围。",
-      "book": "小取"
+      "verdict": "可推出",
+      "summary": "固定骑手、时段和马群，将“不乘马”读成对“乘马”的否定。由骑过一匹便算乘马，可推出不乘马就每匹都没骑。逆向和查几匹的问题由读者另提，未发现原文此步有误。",
+      "book": "小取",
+      "proofs": {
+        "LeanPhi/Mozi/Riding.lean": [
+          "noneIffAllUnridden",
+          "allUnriddenOfNotRiding",
+          "notRidingIff",
+          "forwardOnlyCounterexample",
+          "allToSomeIffNonempty",
+          "emptyStable",
+          "mixedIffDistinct",
+          "twoHorses",
+          "checksSufficeIff",
+          "checkYiOfLinked"
+        ]
+      }
     },
     {
       "id": "mozi-daqu",
@@ -131,8 +146,15 @@
       "url": "https://zh.wikisource.org/zh-hans/墨子/兼愛上",
       "role": "延伸",
       "location": "第十四篇，盗贼与诸侯相攻两例后的兼相爱设问",
-      "question": "关怀每个人是否已经足以排除亏人自利，还需规定各人的利益如何比较吗？",
-      "test": "甲对自己和邻人都给正权重，却把自己看得更重。让一项行动使甲得一、邻人失二，比较等权与四比一加权时的判断。",
+      "argument": {
+        "premises": [
+          "文中所举的盗窃为利己家而损人家。",
+          "假定兼相爱，视他人之家如同自己之家。"
+        ],
+        "conclusion": "在这种情形下，就没有人行窃。"
+      },
+      "question": "从视人之室若其室到无人行窃，排除了哪些动机？原文有无把所举动机说成一切盗窃的必要条件？",
+      "test": "回查上段对乱源的总括，先保留视人如己的条件。旧题的四比一权重只表示有所关心，不能直接充当反例。",
       "terms": [
         "兼相爱",
         "亏人自利",
@@ -146,20 +168,41 @@
       "id": "mozi-feigong",
       "title": "墨子·非攻上",
       "author": "墨家",
-      "edition": "维基文库《墨子》简体转换本",
+      "edition": "维基文库《墨子》简体转换本，页面版本 2200471",
       "url": "https://zh.wikisource.org/zh-hans/墨子/非攻上",
       "role": "延伸",
       "location": "第十七篇，从窃桃李到攻国的例组与下一段杀一人、十人之比",
-      "question": "损害越多、罪越重的排序，是否还要求罪责按受害人数成比例增加？",
-      "test": "取人数为一、十、百的三个情境，分别按人数与人数平方赋值，检查哪条规则能排除第二种赋值。",
+      "argument": {
+        "premises": [
+          "亏人越多，罪越重。",
+          "杀一人有一死罪。"
+        ],
+        "conclusion": "推到杀十人有十死罪，杀百人有百死罪。"
+      },
+      "question": "从罪加重和一人一罪，能否推出十人与百人的确切死罪数？",
+      "test": "保留按人数计算的不义重数，单独检验死罪数。分别查至少、恰好和逐人计罪三种说法，避免把罪的轻重直接当成罪的个数。",
       "terms": [
         "攻国",
         "亏人",
         "类推",
         "单调性"
       ],
-      "stage": "source",
-      "book": "非攻上"
+      "stage": "formal",
+      "case": "M03",
+      "book": "非攻上",
+      "study": "studies/mozi-feigong.md",
+      "verdict": "不能推出",
+      "summary": "按确数读，即使让死罪项数从一开始并随人数严格递增，也只能保证下界。要得到十项和百项，还须从一至百每步至多增一。若原句已约定逐人计罪，该反例不适用。",
+      "proofs": {
+        "LeanPhi/Mozi/Feigong.lean": [
+          "lowerBound",
+          "squareCounterexample",
+          "totalsDoNotFollow",
+          "linearWitness",
+          "exactBelow",
+          "totalsIffStepCap"
+        ]
+      }
     },
     {
       "id": "mozi-feiming",
@@ -179,6 +222,45 @@
       ],
       "stage": "source",
       "book": "非命上"
+    },
+    {
+      "id": "mozi-feiming-order",
+      "title": "墨子·非命上（义人与治世）",
+      "author": "墨家",
+      "edition": "维基文库《墨子》简体转换本，页面版本 2637038",
+      "url": "https://zh.wikisource.org/zh-hans/墨子/非命上",
+      "role": "核心",
+      "location": "三表及先王之书以后，论义人在上，连读汤、文王两例至“吾用此知之”",
+      "argument": {
+        "premises": [
+          "汤推行兼爱交利，获拥戴而王天下。",
+          "文王亦施此政，获拥戴而王天下。"
+        ],
+        "conclusion": "义人在上，天下必治。"
+      },
+      "question": "即使承认汤、文王在位时天下都治，两个事例能否推出任一义人在位时天下都治？",
+      "test": "保留两例的全部正面判断，检查原文明示的理由能否排除第三位义人在位而未治的情境。分开经验支持与演绎保证。",
+      "terms": [
+        "义人",
+        "汤",
+        "文王",
+        "归纳",
+        "全称命题"
+      ],
+      "stage": "formal",
+      "case": "M04",
+      "book": "非命上",
+      "study": "studies/mozi-feiming-order.md",
+      "verdict": "不能推出",
+      "summary": "把“必”读为无例外的保证。即使汤和文王都治，单凭这两个事例仍排除不了另一次义人在位却未治的情境。经验支持的强弱另论。",
+      "proofs": {
+        "LeanPhi/Mozi/Feiming.lean": [
+          "someOrdered",
+          "thirdReign",
+          "orderCounterexample",
+          "examplesForceIffCovered"
+        ]
+      }
     },
     {
       "id": "mozi-xiaoqu-love",
@@ -206,7 +288,8 @@
           "splitReadingWitness"
         ]
       },
-      "summary": "同义读法允许两人都被爱。再加入爱获而不爱臧的情境才产生冲突，分开存在与全称读法即可容纳该情境。",
+      "verdict": "尚未判定",
+      "summary": "两处用词相同。矛盾另需前一判断可转到后一判断，且有人爱获而不爱臧。两段没有同时断言这些条件，现有模型不足以判定原文自相矛盾或偷换概念。",
       "book": "小取"
     },
     {
@@ -236,7 +319,8 @@
         ]
       },
       "issue": 2,
-      "summary": "获和臧覆盖论域时可推出全称结论。只爱第三人则保留原条件，却不能推出人人被爱。",
+      "verdict": "读者追问",
+      "summary": "只爱第三人可反驳读者从爱某个人到爱所有人的推广。原段只举获、臧，未明说此推广，不计作原典缺口。",
       "book": "小取"
     }
   ]

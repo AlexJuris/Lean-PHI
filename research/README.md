@@ -46,7 +46,12 @@
 python scripts/phi.py progress
 python scripts/phi.py progress --group hume
 python scripts/phi.py progress --group hume --json
+python scripts/phi.py progress --audit --group aristotle
 ```
+
+`--audit` 追加已有笔记的逐篇判定、三项计数、发现编号和证据阶段，可与 `--json` 合用。没有笔记的选题不会混入清单。零项可以表示推断成立、作者已经反驳、读者追问或证据尚缺，须对照摘要。全任务书带回当前单元的发现及范围，供初读后逐项核对。不要把这些记录当作前提。
+
+**反模型能否进入原论域？** [A03](../studies/aristotle-prior.md) 中的空类让两个全称句同真，但《解释篇》7 明说反对句不能同真。发现遗漏后，撤下相应判定的三项计数，在笔记保留原情境、排除依据与复验结果。[A02](../studies/aristotle-interpretation.md) 则属于“作者已反驳”。这个类别与“读者追问”均不进入发现表。
 
 先用下文的 `advance` 登记笔记及通过复验的证明。随后在 [findings.json](findings.json) 为每一步添加一条记录，填唯一编号 `id`、书目编号 `unit`、原文位置 `location`、推理步骤 `step`、归因边界 `scope`。按实际证据选填以下字段，然后运行 `build` 与 `check`。新增或更改了 Lean 证据时还须运行 `verify`。
 
@@ -76,6 +81,25 @@ python scripts/phi.py next --id mozi-xiaoqu --json
 ```
 
 `next` 按现有阶段生成任务，输出含对应版本、地址、问题与检验情境。有笔记或已登记证明时，把相关文件一起给出。编号以 [catalog](../catalog) 文件名和各条的 `id` 为准。可用 `--id S01` 这样的案例别名。默认优先取已列前提和结论的单元，同等条件下先取已有笔记的单元，最后安排独立复核。可用 `--stage formal` 直接进入复核。`next` 不看本地草稿，可重现同一份任务书。
+
+### 先读原典，再对照旧判定
+
+担心先看旧反例会影响判断时，在[离线目录](../site/index.html)勾选“先读原典”，再选篇目。列表会显示段落位置，详情和复制的任务只给出处与初读要求。写下自己的 P1、P2、I1、C 和初判，再取消勾选，对照原有证据。命令行可以对同一编号分两次取任务。
+
+```sh
+python scripts/phi.py next --id D01A --first-read --json
+python scripts/phi.py next --id D01A
+```
+
+第一条命令的 JSON 也会略去目录问题、推断节述、检验提示、判定、笔记和证明。书名、段落定位本身可能提示主题。这一步只产生初读任务，不更新进度，也不算独立复核。第二条命令会列出该单元已有的判定、已登记证据及适用范围。对照时先检查是不是在谈同一个推断，再看有没有漏读前文。
+
+例如[笛卡尔 D01A](../studies/descartes-waking-signs.md)问从相似的梦境能否推出从无一次可确认清醒。[D01](../studies/descartes-meditations-1.md)则接受梦醒难分，追问还能动摇哪些判断。后者是读者的延伸问题，不能把它的反例转记为前者的缺口。
+
+### 回查旧成果
+
+运行 `python scripts/phi.py next --recheck --limit 3`，或在离线页“推理判定”中选“回查已有研究”。两处都选有笔记且目录尚缺判定或明确为“尚未判定”的条目，限待形式化和待独立复核两个阶段。加 `--group spinoza` 可限制体系，加 `--stage formal` 可专查已有 Lean 结果。`run --recheck` 用同一范围预览草稿任务。
+
+先读笔记和发现登记，目录缺项与原文有缺口是两回事。把原文前提与旧证明逐项比对，写明撤去补充条件后哪一步仍成立。将有依据的 `verdict` 和 `summary` 写回原单元。若只回答了研究者另提的问题，标记“读者追问”。这项回查不改变研究阶段，也不自动新增发现或签署独立复核。
 
 交给能读写本地仓库的 AI 时可以直接复制下面一段。
 
@@ -107,12 +131,12 @@ python scripts/phi.py run --stage text --execute
 | `formal` 待独立复核 | 查是否漏掉前提、偷换目标、错算反例或把修补当作原证 | `reviews/` 下的独立复核记录，含范围、版本、异议及处理理由 |
 | `reviewed` 已复核 | 保留原结论与异议 | 另一个问题或读法可用新编号继续研究 |
 
-下面以《工具论·前分析篇》为例说明命令格式。文件名和定理名是假设的未来成果。先写出并复查对应内容，逐步运行，不能跳过阶段。
+以下用假设的新单元示意命令格式。请替换为尚未登记相应阶段的编号、文件名和定理名。先写出并复查对应内容，逐步运行，不能跳过阶段。
 
 ```sh
-python scripts/phi.py advance --id aristotle-prior --study studies/aristotle-prior.md
-python scripts/phi.py advance --id aristotle-prior --proof "LeanPhi/Aristotle/Prior.lean#barbara,emptyMinor"
-python scripts/phi.py advance --id aristotle-prior --review reviews/aristotle-prior.md
+python scripts/phi.py advance --id mozi-example --study studies/mozi-example.md
+python scripts/phi.py advance --id mozi-example --proof "LeanPhi/Mozi/Example.lean#counterexample"
+python scripts/phi.py advance --id mozi-example --review reviews/mozi-example.md
 ```
 
 多个 Lean 模块可重复传 `--proof`。文件路径使用仓库相对路径和正斜线。`advance` 在登记证明或复核时先依次跑版本、构建、审计、重放，任何一步失败都不推进。请同步更新笔记中每条主张的状态。登记复核需要真实的独立审查，脚本无法判断审查者身份或解释质量。发现重大修订后将相应单元退回适当阶段，保留旧读法和复核历史。
@@ -123,7 +147,9 @@ python scripts/phi.py advance --id aristotle-prior --review reviews/aristotle-pr
 
 每个选读单元须有稳定编号、书名、作者或传统、版本或检索说明、HTTPS 地址、选读类型、定位、问题、校读或检验提示、关键词和阶段。参考[名家](../catalog/names.json)和[非洲哲学](../catalog/africa.json)。资料入口 `access` 省略时为 `text`，出版或馆藏记录填 `record`，检索页填 `search`。找到可靠文本后更新地址、版本和入口类型。不要把检索页用作引文出处。
 
-可用 `argument` 登记待核的推断，其中 `premises` 是原文明说的前提列表，`conclusion` 是待检验的结论。这些字段只用于选题，不直接增加三项计数。登记笔记和 `summary` 后，可用 `verdict` 标注“可推出”“不能推出”“前提冲突”“作者自举反例”“尚未判定”或“读者追问”。
+可用 `argument` 登记待核的推断，其中 `premises` 是原文明说的前提列表，`conclusion` 是待检验的结论。先把原文推断与研究者提出的 `question`、`test` 分开。这些字段不直接增加三项计数。例见[墨家书目](../catalog/mozi.json) M03 和 M04。
+
+一个单元聚焦一步推理时，登记笔记和 `summary` 后可用 `verdict` 标注“可推出”“不能推出”“前提冲突”“作者自举反例”“作者已反驳”“尚未判定”或“读者追问”。`stage` 只说明证据进度。比如 [M01](../studies/mozi-m01.md) 的必要条件和 [M03](../studies/mozi-feigong.md) 的确数推断都经过机验，判定却不同。涉及多步且判定不同的综述，逐步登记，避免给全书下一个总判定。
 
 新增单元从 `source` 开始，未建 GitHub 任务无需填 `issue`。可用 `book` 指定总览显示的合并书名。登记笔记后可填 `summary`，简述当前读法的结论。跨体系路线在 [routes.json](routes.json) 中引用单元编号，给出共同检验情境，术语对齐另作假设。
 
