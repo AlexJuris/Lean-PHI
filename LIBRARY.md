@@ -419,7 +419,7 @@
 
 收录 **16 个分区、141 个哲学体系与专题、1371 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
 
-**待校读** 1288 · **待形式化** 0 · **待独立复核** 83 · **已复核** 0
+**待校读** 1287 · **待形式化** 0 · **待独立复核** 84 · **已复核** 0
 
 **原文、译本或选集** 1228 · **出版或馆藏记录** 74 · **书目检索** 69
 
@@ -457,7 +457,7 @@
 | [孔门与早期儒家](library/china.md#confucian) | [《论语》](library/china.md#confucian-learning)、[《礼记》](library/china.md#confucian-great)、[《孝经》](library/china.md#confucian-filial) | 9 | 0 |
 | [孟子与思孟传统](library/china.md#mencius) | [《孟子》](library/china.md#mencius-benefit) | 7 | 0 |
 | [荀子与礼法儒学](library/china.md#xunzi) | [《荀子》](library/china.md#xunzi-learning) | 8 | 0 |
-| [墨家](#mozi) | [《小取》](#mozi-xiaoqu)、[《大取》](#mozi-daqu)、[《墨经》](#mozi-jing-shang)、[《兼爱上》](#mozi-jianai)、[《兼爱中》](#mozi-jianai-battle)、[《兼爱下》](#mozi-jianai-parents)、[《非攻上》](#mozi-feigong)、[《非命上》](#mozi-feiming) | 17 | 13 |
+| [墨家](#mozi) | [《小取》](#mozi-xiaoqu)、[《大取》](#mozi-daqu)、[《墨经》](#mozi-jing-shang)、[《兼爱上》](#mozi-jianai)、[《兼爱中》](#mozi-jianai-battle)、[《兼爱下》](#mozi-jianai-parents)、[《非攻上》](#mozi-feigong)、[《非命上》](#mozi-feiming) | 17 | 14 |
 | [名家](#names) | [《公孙龙子》](#names-white-horse)、[《尹文子》](#names-yinwen)、[《邓析子》](#names-dengxi)、[《庄子》](#names-huishi) | 9 | 1 |
 | [道家](#daoism) | [《道德经》](#daoism-laozi-2)、[《庄子》](#daoism-qiwulun)、[《老子（帛书乙本）》](#daoism-silk-b)、[《列子》](#daoism-liezi)、[《淮南子》](#daoism-huainanzi) | 9 | 0 |
 | [庄子内篇与注释传统](library/china.md#zhuang) | [《庄子》](library/china.md#zhuang-fast)、[《世说新语》](library/china.md#zhuang-comparison) | 5 | 0 |
@@ -1137,17 +1137,28 @@
 
 <a id="mozi-jing-xia"></a>
 
-### 《墨子·经下》
+### M13 《墨子·经下》
 
-`mozi-jing-xia` · 核心 · **待校读**
+`mozi-jing-xia` · 核心 · **待独立复核**
 
-墨家 · [维基文库《墨子》简体转换本](<https://zh.wikisource.org/zh-hans/墨子/經下>) · 《墨经》论事物所以然、所以知与使人知的一条，接读“疑”条
+墨家 · [维基文库《墨子》简体转换本，版本 2637043。对读《经说下》版本 2637045 与《墨子閒詁》卷十版本 853994](<https://zh.wikisource.org/zh-hans/墨子/經下>) · 第四十一篇“物之所以然”至“说在病”，在“假必悖”与“疑”之间。对读《经说下》“物”条，接读“疑”条
+
+**待核原文推断（节述）**
+
+- P1　《经说下》举出有物致伤的情形。
+- P2　见而知。
+- P3　告而使人知。
+- C　物之所以然、所以知之、所以使人知之不必同。
 
 **知道某事的依据是否必须与造成这件事的原因相同？**
 
-石击窗而窗破，甲只见碎片，乙只听甲转告。依次列出物因、甲的见闻与乙的消息来源。
+石击和树枝撞击都能破窗。甲只见碎片，乙只听甲转告。比较每例中的致事、得知与告知，再问二人能否判别窗况和撞击来源。
 
-关键词　所以然、知、证据、因果
+关键词　所以然、所以知、所以使人知、不必同、说在病、知、证据、因果
+
+**可推出**　按同一次受伤中的活动比较，伤已发生而观察尚未发生的一例足以排除三者必同。单凭“不必同”还不能指定哪两项不同。石击和树枝撞击都可留下碎片，甲乙能判对窗况，仍无法单凭碎片和转告判定物因。
+
+[研读笔记](studies/mozi-jing-xia.md) · [sharedAnswerIff / oneDifference / injuryBeforeSeeing / orderedExample / injuryExample / sameResultOtherCause / columnsWithoutSplit / splitOnlyAtReport / notNecessarilyIsNotNever / throughReport / distinctActsAccurateContent / knowWhetherBroken / distinguishableButFalse / cannotIdentifyBlow / reportMayOmit](LeanPhi/Mozi/JingXia.lean)
 
 <a id="mozi-jingshuo-shang"></a>
 

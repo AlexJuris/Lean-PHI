@@ -172,23 +172,58 @@
     },
     {
       "id": "mozi-jing-xia",
+      "case": "M13",
       "title": "墨子·经下",
       "chapter": "经下",
       "author": "墨家",
-      "edition": "维基文库《墨子》简体转换本",
+      "edition": "维基文库《墨子》简体转换本，版本 2637043。对读《经说下》版本 2637045 与《墨子閒詁》卷十版本 853994",
       "url": "https://zh.wikisource.org/zh-hans/墨子/經下",
       "role": "核心",
-      "location": "《墨经》论事物所以然、所以知与使人知的一条，接读“疑”条",
+      "location": "第四十一篇“物之所以然”至“说在病”，在“假必悖”与“疑”之间。对读《经说下》“物”条，接读“疑”条",
       "question": "知道某事的依据是否必须与造成这件事的原因相同？",
-      "test": "石击窗而窗破，甲只见碎片，乙只听甲转告。依次列出物因、甲的见闻与乙的消息来源。",
+      "test": "石击和树枝撞击都能破窗。甲只见碎片，乙只听甲转告。比较每例中的致事、得知与告知，再问二人能否判别窗况和撞击来源。",
+      "argument": {
+        "premises": [
+          "《经说下》举出有物致伤的情形。",
+          "见而知。",
+          "告而使人知。"
+        ],
+        "conclusion": "物之所以然、所以知之、所以使人知之不必同。"
+      },
       "terms": [
         "所以然",
+        "所以知",
+        "所以使人知",
+        "不必同",
+        "说在病",
         "知",
         "证据",
         "因果"
       ],
-      "stage": "source",
-      "book": "墨经"
+      "stage": "formal",
+      "book": "墨经",
+      "study": "studies/mozi-jing-xia.md",
+      "verdict": "可推出",
+      "summary": "按同一次受伤中的活动比较，伤已发生而观察尚未发生的一例足以排除三者必同。单凭“不必同”还不能指定哪两项不同。石击和树枝撞击都可留下碎片，甲乙能判对窗况，仍无法单凭碎片和转告判定物因。",
+      "proofs": {
+        "LeanPhi/Mozi/JingXia.lean": [
+          "sharedAnswerIff",
+          "oneDifference",
+          "injuryBeforeSeeing",
+          "orderedExample",
+          "injuryExample",
+          "sameResultOtherCause",
+          "columnsWithoutSplit",
+          "splitOnlyAtReport",
+          "notNecessarilyIsNotNever",
+          "throughReport",
+          "distinctActsAccurateContent",
+          "knowWhetherBroken",
+          "distinguishableButFalse",
+          "cannotIdentifyBlow",
+          "reportMayOmit"
+        ]
+      }
     },
     {
       "id": "mozi-jingshuo-shang",
