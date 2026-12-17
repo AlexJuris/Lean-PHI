@@ -11,6 +11,17 @@
     ]
   },
   {
+    "id": "posterior-ii-17-cause-extent",
+    "unit": "aristotle-cause-extent",
+    "location": "《后分析篇》II.17，99a30–37，尤其是 99a35–37 的“所以”与反问",
+    "step": "若 99a32 的范围差只指 B 和每个 D 种，从凡 B 皆有 A、B 比各个 D 种更广、B 解释 D 的 A，推到 A 必须比 B 更广。",
+    "gap": "B 可以恰好覆盖两个非空种的总体。即使只有 B 解释 A，二者仍可同范围。每个种之外另有 B，并不能提供一个有 A 而没有 B 的对象。",
+    "scope": "只计上述局部前提下的推导。Mure 将两项范围差都列为前提。若采该译或已给定另一种经互斥的原因有 A，反例不适用。解释方向独立于词项的范围。原文归因待复核。",
+    "counterexamples": [
+      "LeanPhi/Aristotle/CauseExtent.lean#sameExtentCounterexample"
+    ]
+  },
+  {
     "id": "madhyamaka-2-5-moves",
     "unit": "madhyamaka-motion",
     "location": "《中论》第二品第 5 偈及释文，T30.1564.4a13–17",

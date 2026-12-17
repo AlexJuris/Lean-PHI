@@ -8,7 +8,7 @@
 
 ## 原典推理检验
 
-**可定位的论证缺口** 29 · **机验反例** 34 · **未经证明的隐含前提** 18
+**可定位的论证缺口** 30 · **机验反例** 35 · **未经证明的隐含前提** 18
 
 仅计[逐项登记](research/findings.json)的发现，旧案例尚未全部回查。三项可重叠，作者自己提出的反例也可单列。机验覆盖形式推断，原文归因仍需复核。[统计口径](research/README.md#如何评价研究进度)
 
@@ -19,6 +19,14 @@
 - 论证缺口　两个严格的程度比较均可成立，技艺的目标和作品标准也可以完全保留，却仍可改变德性是否以适中为目标。比较的两种属性没有限定第三种属性。
 - 机验反例　[comparisonCounterexample](LeanPhi/Aristotle/VirtueAim.lean)
 - 范围　只检验该条件句能否严格推出结论。若这是类比，反例只说明类比的限度。未检验 1106b16 起关于情感和行动的另一组理由。待独立复核。
+
+### 亚里士多德《工具论·后分析篇（结果一定比原因更广吗）》 · 《后分析篇》II.17，99a30–37，尤其是 99a35–37 的“所以”与反问
+
+若 99a32 的范围差只指 B 和每个 D 种，从凡 B 皆有 A、B 比各个 D 种更广、B 解释 D 的 A，推到 A 必须比 B 更广。　[原文](<https://aristotle.johnhboyer.com/APo/book/2/?loc=99a%3A36>) · [笔记](studies/aristotle-cause-extent.md) · [单元](#aristotle-cause-extent)（待独立复核）
+
+- 论证缺口　B 可以恰好覆盖两个非空种的总体。即使只有 B 解释 A，二者仍可同范围。每个种之外另有 B，并不能提供一个有 A 而没有 B 的对象。
+- 机验反例　[sameExtentCounterexample](LeanPhi/Aristotle/CauseExtent.lean)
+- 范围　只计上述局部前提下的推导。Mure 将两项范围差都列为前提。若采该译或已给定另一种经互斥的原因有 A，反例不适用。解释方向独立于词项的范围。原文归因待复核。
 
 ### 龙树造、青目释《中论·观去来品》 · 《中论》第二品第 5 偈及释文，T30.1564.4a13–17
 
@@ -275,11 +283,11 @@
 
 ## 书目与研究阶段
 
-收录 **16 个分区、141 个哲学体系与专题、1341 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
+收录 **16 个分区、141 个哲学体系与专题、1342 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
 
-**待校读** 1303 · **待形式化** 0 · **待独立复核** 38 · **已复核** 0
+**待校读** 1301 · **待形式化** 0 · **待独立复核** 41 · **已复核** 0
 
-**原文、译本或选集** 1198 · **出版或馆藏记录** 74 · **书目检索** 69
+**原文、译本或选集** 1199 · **出版或馆藏记录** 74 · **书目检索** 69
 
 待校读项只列研究目标，版本、译名和篇章需在研读时复核。书目检索和出版记录用于寻书，全文可能需要另行获取。星级仅沿用首批选题表。有 Lean 证据的单元仍需核对解释。[构建记录](https://github.com/rravvenu-bot/Lean-PHI/actions/workflows/lean.yml)
 
@@ -293,7 +301,7 @@
 | [南亚诸学派与近现代印度](#area-india) | 9 | 65 |
 | [佛教经论与跨地域传承](#area-buddhism) | 13 | 99 |
 | [两河、古埃及、伊朗与犹太及伊斯兰思想](#area-west-asia) | 7 | 59 |
-| [古希腊与罗马](#area-classical) | 12 | 160 |
+| [古希腊与罗马](#area-classical) | 12 | 161 |
 | [教父、中世纪、文艺复兴与宗教改革](#area-medieval) | 7 | 93 |
 | [欧洲近代理性主义、经验主义与启蒙](#area-early-modern) | 14 | 148 |
 | [德国古典哲学与十九世纪思潮](#area-nineteenth) | 15 | 148 |
@@ -417,7 +425,7 @@
 | [毕达哥拉斯学派与数论传统](library/classical.md#pythagorean) | [《克塞诺芬尼诗残篇·小犬》](library/classical.md#pythagorean-soul)、[《名哲言行录·毕达哥拉斯传》](library/classical.md#pythagorean-life)、[《毕达哥拉斯派论数的证言》](library/classical.md#pythagorean-number)、[《名哲言行录·菲洛劳斯传》](library/classical.md#pythagorean-philolaus)、[《名哲言行录·阿尔库塔斯传》](library/classical.md#pythagorean-archytas)、[《名哲言行录·欧多克索斯传》](library/classical.md#pythagorean-eudoxus) | 6 | 0 |
 | [苏格拉底、智者与苏格拉底诸派](library/classical.md#socratic) | [《回忆苏格拉底》](library/classical.md#socratic-memorabilia)、[《苏格拉底的申辩》](library/classical.md#socratic-apology)、[《经济论》](library/classical.md#socratic-economics)、[《会饮》](library/classical.md#socratic-symposium)、[《居鲁士的教育》](library/classical.md#socratic-cyrus)、[《名哲言行录·普罗泰戈拉传》](library/classical.md#socratic-protagoras)、[《名哲言行录·欧几里得传》](library/classical.md#socratic-megara)、[《名哲言行录·阿里斯提卜传》](library/classical.md#socratic-cyrene)、[《名哲言行录·赫格西亚派》](library/classical.md#socratic-hegesias)、[《名哲言行录·安提斯泰尼传》](library/classical.md#socratic-antisthenes)、[《名哲言行录·第欧根尼传》](library/classical.md#socratic-diogenes)、[《名哲言行录·希帕基娅传》](library/classical.md#socratic-hipparchia) | 12 | 0 |
 | [柏拉图与学园对话](library/classical.md#plato) | [《申辩篇》](library/classical.md#plato-apology)、[《游叙弗伦篇》](library/classical.md#plato-euthyphro)、[《克里同篇》](library/classical.md#plato-crito)、[《拉刻斯篇》](library/classical.md#plato-laches)、[《卡尔米德篇》](library/classical.md#plato-charmides)、[《吕西斯篇》](library/classical.md#plato-lysis)、[《伊安篇》](library/classical.md#plato-ion)、[《普罗泰戈拉篇》](library/classical.md#plato-protagoras)、[《高尔吉亚篇》](library/classical.md#plato-gorgias)、[《美诺篇》](library/classical.md#plato-meno)、[《欧绪德谟篇》](library/classical.md#plato-euthydemus)、[《克拉底鲁篇》](library/classical.md#plato-cratylus)、[《斐多篇》](library/classical.md#plato-phaedo)、[《会饮篇》](library/classical.md#plato-symposium)、[《斐德若篇》](library/classical.md#plato-phaedrus)、[《理想国·正义》](library/classical.md#plato-republic)、[《理想国·线喻》](library/classical.md#plato-republic-line)、[《理想国·洞喻》](library/classical.md#plato-republic-cave)、[《巴门尼德篇》](library/classical.md#plato-parmenides)、[《泰阿泰德篇》](library/classical.md#plato-theaetetus)、[《智者篇》](library/classical.md#plato-sophist)、[《政治家篇》](library/classical.md#plato-statesman)、[《斐勒布篇》](library/classical.md#plato-philebus)、[《蒂迈欧篇》](library/classical.md#plato-timaeus)、[《克里提亚篇》](library/classical.md#plato-critias)、[《法律篇》](library/classical.md#plato-laws)、[《第七封信》](library/classical.md#plato-letter)、[《美涅克塞努篇》](library/classical.md#plato-menexenus)、[《小希庇阿斯篇》](library/classical.md#plato-hippias)、[《阿尔基比亚德前篇》](library/classical.md#plato-alcibiades) | 30 | 0 |
-| [亚里士多德](#aristotle) | [《工具论》](#aristotle-categories)、[《尼各马可伦理学（技艺与德性）》](#aristotle-virtue-aim)、[《形而上学》](#aristotle-metaphysics)、[《尼各马可伦理学》](#aristotle-ethics) | 11 | 5 |
+| [亚里士多德](#aristotle) | [《工具论》](#aristotle-categories)、[《尼各马可伦理学（技艺与德性）》](#aristotle-virtue-aim)、[《形而上学》](#aristotle-metaphysics)、[《尼各马可伦理学》](#aristotle-ethics) | 12 | 8 |
 | [逍遥学派与希腊自然研究](library/classical.md#peripatetic) | [《物理学》](library/classical.md#peripatetic-physics)、[《论天》](library/classical.md#peripatetic-heavens)、[《论生成与消灭》](library/classical.md#peripatetic-generation)、[《气象学》](library/classical.md#peripatetic-meteorology)、[《论灵魂》](library/classical.md#peripatetic-soul)、[《论感觉与感觉对象》](library/classical.md#peripatetic-sense)、[《论记忆与回忆》](library/classical.md#peripatetic-memory)、[《论睡眠与清醒》](library/classical.md#peripatetic-sleep)、[《论梦》](library/classical.md#peripatetic-dreams)、[《论动物的部分》](library/classical.md#peripatetic-parts)、[《动物志》](library/classical.md#peripatetic-history)、[《论动物运动》](library/classical.md#peripatetic-motion)、[《政治学》](library/classical.md#peripatetic-politics)、[《雅典政制》](library/classical.md#peripatetic-constitution)、[《修辞学》](library/classical.md#peripatetic-rhetoric)、[《诗学》](library/classical.md#peripatetic-poetics)、[《性格论》](library/classical.md#peripatetic-characters)、[《论古代医学》](library/classical.md#peripatetic-ancient)、[《论神圣病》](library/classical.md#peripatetic-sacred)、[《几何原本》](library/classical.md#peripatetic-elements) | 20 | 0 |
 | [伊壁鸠鲁学派](library/classical.md#epicurean) | [《致美诺伊克斯书》](library/classical.md#epicurean-menoeceus)、[《致希罗多德书》](library/classical.md#epicurean-herodotus)、[《致皮托克勒斯书》](library/classical.md#epicurean-pythocles)、[《主要教说》](library/classical.md#epicurean-doctrines)、[《主要教说·快乐的限度》](library/classical.md#epicurean-limits)、[《物性论·微粒与偏斜》](library/classical.md#epicurean-lucretius)、[《物性论·心灵与死亡》](library/classical.md#epicurean-mortality)、[《物性论·语言的起源》](library/classical.md#epicurean-language)、[《论隐居之训》](library/classical.md#epicurean-obscurity) | 9 | 0 |
 | [早期与罗马斯多亚学派](library/classical.md#stoicism) | [《名哲言行录·芝诺传中的逻辑学》](library/classical.md#stoicism-logic)、[《名哲言行录·芝诺传中的伦理学》](library/classical.md#stoicism-ethics)、[《名哲言行录·芝诺传中的物理学》](library/classical.md#stoicism-physics)、[《名哲言行录·阿里斯顿传》](library/classical.md#stoicism-ariston)、[《论天意》](library/classical.md#stoicism-providence)、[《论愤怒》](library/classical.md#stoicism-anger)、[《论幸福生活》](library/classical.md#stoicism-happy)、[《论生命之短暂》](library/classical.md#stoicism-brevity)、[《论恩惠》](library/classical.md#stoicism-benefits)、[《论仁慈》](library/classical.md#stoicism-clemency)、[《自然问题》](library/classical.md#stoicism-nature)、[《手册》](library/classical.md#stoicism-enchiridion)、[《论说集》](library/classical.md#stoicism-discourses)、[《沉思录》](library/classical.md#stoicism-meditations) | 14 | 0 |
@@ -1674,17 +1682,27 @@
 
 <a id="aristotle-posterior"></a>
 
-### 《工具论·后分析篇》
+### A07 《工具论·后分析篇》
 
-`aristotle-posterior` · 核心 · **待校读**
+`aristotle-posterior` · 核心 · **待独立复核**
 
-亚里士多德 · [MIT Internet Classics Archive，G. R. G. Mure 英译](<https://classics.mit.edu/Aristotle/posterior.1.i.html>) · 第一卷第 13 章，行星远近与闪烁的例子
+亚里士多德 · [MIT Internet Classics Archive，G. R. G. Mure 英译，核对 Aristotle Reader 的 Ross 1964 希腊文](<https://classics.mit.edu/Aristotle/posterior.1.i.html>) · 第一卷第 13 章，78a22–78b4，行星远近与闪烁的例子，参看第一卷第 3 章对循环证明的限制
+
+**待核原文推断（节述）**
+
+- P1　行星不闪烁，凡不闪烁的天体都近。后一个前提在本例中从归纳或感知取得。
+- P2　本例还给定凡近的天体都不闪烁，近是其不闪烁的原因。
+- C　第一段推出行星近。以近为中项，第二段推出行星不闪烁，作者说这一次还给出了缘故。
 
 **两个可互换的谓词都能充当中项时，证明事实与说明原因有何差别？**
 
 沿用文中的天文学设定，暂取“近”和“不闪烁”同外延且只有前者解释后者。交换中项，检查结论真假与解释方向。
 
 关键词　证明、中项、事实、原因
+
+**可推出**　从行星不闪烁推出行星近，再以近解释不闪烁，两次推理分别有效。若原先一条行星判断也没有，仅靠互换无法起步。作者给定了起点和解释方向，未从互推本身证明哪一项是原因。
+
+[研读笔记](studies/aristotle-posterior.md) · [nearOfSteady / steadyOfNear / sound / needsStart / bothIffStart / directionUnderdetermined / observationTest](LeanPhi/Aristotle/Planets.lean)
 
 <a id="aristotle-virtue-aim"></a>
 
@@ -1738,9 +1756,9 @@
 
 ### A06 《工具论·后分析篇（原因的否定）》
 
-`aristotle-explanation-denial` · 核心 · **待校读**
+`aristotle-explanation-denial` · 核心 · **待独立复核**
 
-亚里士多德 · [MIT Internet Classics Archive，G. R. G. Mure 英译](<https://classics.mit.edu/Aristotle/posterior.1.i.html>) · 第一卷第 13 章 78b16–23 的冷热例与转换规则，连读第二卷第 16 章 98b25–38 和第 17 章
+亚里士多德 · [MIT Internet Classics Archive，G. R. G. Mure 英译，核对 Aristotle Reader 的 Ross 1964 希腊文](<https://classics.mit.edu/Aristotle/posterior.1.i.html>) · 第一卷第 13 章 78b16–23 的冷热例与转换规则，连读第二卷第 16 章 98b25–38 和第 17 章
 
 **待核原文推断（节述）**
 
@@ -1753,17 +1771,51 @@
 
 关键词　正反转换、原因、必要条件、多因一果
 
+**尚未判定**　若凡有结果者都有此条件，便能推出无此条件则无此结果。仅凭事实互推和肯定解释，仍不能选定否定解释。I.13 明说正反规则。若允许代入否定项并在解释中消去双重否定，可从前一规则得到后一规则。能否这样代入待复核。
+
+[研读笔记](studies/aristotle-explanation-denial.md) · [denialIffNoException / denialOfNecessary / necessityOfDenial / excludeBoth / rangeTest / explanationChoice / flipOnClosedTerms / closedTermsExample](LeanPhi/Aristotle/ExplanationDenial.lean)
+
+<a id="aristotle-cause-extent"></a>
+
+### A06B 《工具论·后分析篇（结果一定比原因更广吗）》
+
+`aristotle-cause-extent` · 核心 · **待独立复核**
+
+亚里士多德 · [希腊文据 Aristotle Reader 的 Ross 1964 校本，参照 MIT Internet Classics Archive 的 G. R. G. Mure 英译](<https://aristotle.johnhboyer.com/APo/book/2/?loc=99a%3A36>) · 第二卷第 17 章 99a30–37，连读 99a37–99b7 的另一个原因及第二卷第 16 章的月食例
+
+**待核原文推断（节述）**
+
+- P1　每个 B 都有 A。B 适用于各个 D 种，且比每一个单独的种更广。
+- P2　就这些 D 而言，B 是 A 的原因。
+- C　A 必须比 B 更广。
+
+**仅凭 B 解释各个 D 种的 A，能否推出至少有一个对象有 A 而没有 B？**
+
+核对 99a32 的“更广”修饰哪一项。让 B 恰好覆盖各个种的总体，再分别让另一种有、没有一例脱离 B 的 A。对照已假定多种互斥原因的读法。
+
+关键词　解释方向、外延、多因一果
+
+**不能推出**　若 99a32 只说 B 比各单独的种更广，则单凭 B 解释 A 推不出 A 比 B 更广。甲乙兼有两项、丙两项皆无就能反驳。若按 Mure 英译已给定 A 更广，或另有一类经排斥 B 的原因得到 A，反例不适用。
+
+[研读笔记](studies/aristotle-cause-extent.md) · [notWiderIffDenial / widerOfOtherKind / widerIffSeparate / sameExtentCounterexample / otherKindContrast](LeanPhi/Aristotle/CauseExtent.lean)
+
 <a id="aristotle-topics"></a>
 
-### 《工具论·论题篇》
+### A08 《工具论·论题篇》
 
 `aristotle-topics` · 核心 · **待校读**
 
-亚里士多德 · [MIT Internet Classics Archive，W. A. Pickard-Cambridge 英译](<https://classics.mit.edu/Aristotle/topics.1.i.html>) · 第一卷第 1 章，证明与辩证推理的前提
+亚里士多德 · [MIT Internet Classics Archive，W. A. Pickard-Cambridge 英译](<https://classics.mit.edu/Aristotle/topics.1.i.html>) · 第一卷第 1 章 100b18–101a5，从公认意见的界定到争辩推理的两种情形
 
-**多数人接受的见解是否一定能取得科学证明所需的前提资格？**
+**待核原文推断（节述）**
 
-让多数人接受一个实际为假的前提，保留有效的推理形式，分别按公认程度和前提的真值评估这段论证。
+- P1　真正公认的意见没有一个仅凭极浅表的假象取得认同。
+- P2　作者以争辩推理的前提作对照，说其虚假通常很快就能看出。
+- C　并非一切看似公认的意见都真正公认。
+
+**作者凭什么从争辩推理的前提出发，断定存在看似公认而实际不公认的意见？**
+
+分开两类争辩推理。先找一个看似公认的具体前提，核对“通常”修饰什么，检查是否已由定义预设要找的实例。再对照原问题。多数人接受的见解是否一定能取得科学证明所需的前提资格？让多数人接受一个实际为假的前提，分别核查认同和真值。
 
 关键词　公认意见、辩证推理、证明
 
