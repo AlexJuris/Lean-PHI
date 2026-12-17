@@ -154,6 +154,54 @@
       "stage": "source"
     },
     {
+      "id": "descartes-conservation",
+      "case": "D03A",
+      "title": "第一哲学沉思集·第三沉思（此刻的保存者）",
+      "book": "第一哲学沉思集",
+      "author": "笛卡尔",
+      "edition": "维基文库拉丁文，核对 Adam 与 Tannery 本第七卷（1904）",
+      "url": "https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_III",
+      "role": "核心",
+      "location": "第 31–35 段，尤其第 33 段末和第 34 段，AT VII 49–50",
+      "question": "即使承认每一步都有此刻的保存者，为什么沿同一时刻的依赖关系追问就一定能到达自存者？",
+      "argument": {
+        "premises": [
+          "早先存在不足以保证现在存在。我没有自己维持存在的能力，须依赖一个与我不同的存在者。",
+          "保存者至少要有结果那么多的实在性。笛卡尔由此断言，保存者也思维且有关于上帝的全部完满性的观念。",
+          "若该存在者依自身而存在，笛卡尔判定它就是上帝。若依赖他者，便可对后者重问同样的问题。"
+        ],
+        "conclusion": "如此追问终将到达最终原因。第 34 段明说不能无限追溯，特别指出这里问的是此刻维持我存在的原因。"
+      },
+      "test": "先区分第 34 段提出的理由与其断言。固定同一个现在，排除循环，保留每步的等级要求。令一条依赖链持续延伸，另一条在任意预设的检查深度之后终止。再把终止性本身作为前提检验第 33 段的结论。",
+      "terms": [
+        "保存",
+        "自存",
+        "无限回溯",
+        "最终原因",
+        "同时性"
+      ],
+      "stage": "formal",
+      "study": "studies/descartes-conservation.md",
+      "proofs": {
+        "LeanPhi/Descartes/Conservation.lean": [
+          "propagated",
+          "reachesIffEnds",
+          "localData",
+          "traceValue",
+          "noReturn",
+          "missesZero",
+          "presentCounterexample",
+          "finiteControl",
+          "samePrefix",
+          "replyStep",
+          "replyExample",
+          "endWithoutReply"
+        ]
+      },
+      "verdict": "不能推出",
+      "summary": "仅凭每一步都是现在的保存关系和实在性不降，不能排除无穷多层。从 1 出发只会遇到 2、3、…，即使 0 已经自存也到不了它。《第一组答辩》另加能保存他者就能自存，这足以让第一次追问即告结束。"
+    },
+    {
       "id": "descartes-meditations-4",
       "title": "第一哲学沉思集·第四沉思",
       "author": "笛卡尔",

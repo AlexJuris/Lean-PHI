@@ -8,7 +8,7 @@
 
 ## 原典推理检验
 
-**可定位的论证缺口** 23 · **机验反例** 27 · **未经证明的隐含前提** 12
+**可定位的论证缺口** 24 · **机验反例** 28 · **未经证明的隐含前提** 12
 
 仅计[逐项登记](research/findings.json)的发现，旧案例尚未全部回查。三项可重叠，作者自己提出的反例也可单列。机验覆盖形式推断，原文归因仍需复核。[统计口径](research/README.md#如何评价研究进度)
 
@@ -43,6 +43,14 @@
 - 论证缺口　即使人人遵守准则，听者也知道规则，他仍可能把同样说会还钱的困境者当成普通借款人，相信其有意履行并放贷。
 - 机验反例　[countermodel](LeanPhi/Kant/Promise.lean)
 - 范围　只检查第二章的条件准则与意图信念。第一章 403.15–17 另提轻率相信和回敬。未处理制度性许诺是否可能。
+
+### 笛卡尔《第一哲学沉思集·第三沉思（此刻的保存者）》 · 《第三沉思》§33 末至 §34，AT VII 49–50。对读《第一组答辩》AT VII 111
+
+从每层都有当下的保存者且原因的实在性至少与结果一样多，推到沿这条依赖关系追问必能到达自存者。　[原文](<https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_III>) · [笔记](studies/descartes-conservation.md) · [单元](#descartes-conservation)（待独立复核）
+
+- 论证缺口　各层同时成立、每次都能找到不同的合格保存者、路径没有循环，仍不保证追问会停。即使 0 自存，由 1 依次追到 2、3、… 也不会遇到它。
+- 机验反例　[presentCounterexample](LeanPhi/Descartes/Conservation.lean)
+- 范围　只检验终止断言的所给理由。若直接接受 §34 的终止断言，余下的推导成立。《第一组答辩》另加能保存他物就能自存，足以在一步内终止。没有反驳上帝存在。待独立复核。
 
 ### 笛卡尔《第一哲学沉思集·第一沉思（梦醒的标志）》 · 《第一沉思》§5 末，AT VII 19，第 7–22 行
 
@@ -220,11 +228,11 @@
 
 ## 书目与研究阶段
 
-收录 **16 个分区、141 个哲学体系与专题、1333 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
+收录 **16 个分区、141 个哲学体系与专题、1334 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
 
-**待校读** 1303 · **待形式化** 0 · **待独立复核** 30 · **已复核** 0
+**待校读** 1303 · **待形式化** 0 · **待独立复核** 31 · **已复核** 0
 
-**原文、译本或选集** 1190 · **出版或馆藏记录** 74 · **书目检索** 69
+**原文、译本或选集** 1191 · **出版或馆藏记录** 74 · **书目检索** 69
 
 待校读项只列研究目标，版本、译名和篇章需在研读时复核。书目检索和出版记录用于寻书，全文可能需要另行获取。星级仅沿用首批选题表。有 Lean 证据的单元仍需核对解释。[构建记录](https://github.com/rravvenu-bot/Lean-PHI/actions/workflows/lean.yml)
 
@@ -240,7 +248,7 @@
 | [两河、古埃及、伊朗与犹太及伊斯兰思想](#area-west-asia) | 7 | 59 |
 | [古希腊与罗马](#area-classical) | 12 | 159 |
 | [教父、中世纪、文艺复兴与宗教改革](#area-medieval) | 7 | 93 |
-| [欧洲近代理性主义、经验主义与启蒙](#area-early-modern) | 14 | 143 |
+| [欧洲近代理性主义、经验主义与启蒙](#area-early-modern) | 14 | 144 |
 | [德国古典哲学与十九世纪思潮](#area-nineteenth) | 15 | 148 |
 | [马克思主义与批判理论](#area-marxism) | 4 | 37 |
 | [现象学、存在哲学、解释学与结构主义](#area-continental) | 6 | 40 |
@@ -391,7 +399,7 @@
 | 体系与专题 | 原典与对读篇目 | 单元 | 有 Lean 证据 |
 | --- | --- | ---: | ---: |
 | [培根与实验哲学](library/early-modern.md#bacon) | [《新工具·四种假象》](library/early-modern.md#bacon-organum)、[《新工具·热的形式》](library/early-modern.md#bacon-heat)、[《学术的进展》](library/early-modern.md#bacon-advancement)、[《新大西岛》](library/early-modern.md#bacon-atlantis)、[《瓦莱里乌斯·特米努斯：论自然的解释》](library/early-modern.md#bacon-terminus)、[《随笔集·论真理》](library/early-modern.md#bacon-truth)、[《怀疑派化学家》](library/early-modern.md#bacon-chymist)、[《关于颜色的实验与思考》](library/early-modern.md#bacon-colours)、[《自然哲学的数学原理》](library/early-modern.md#bacon-principia)、[《光学》](library/early-modern.md#bacon-opticks) | 10 | 0 |
-| [笛卡尔](#descartes) | [《第一哲学沉思集》](#descartes-meditations-1)、[《谈谈方法》](#descartes-method)、[《哲学原理》](#descartes-principles)、[《论灵魂的激情》](#descartes-passions) | 10 | 3 |
+| [笛卡尔](#descartes) | [《第一哲学沉思集》](#descartes-meditations-1)、[《谈谈方法》](#descartes-method)、[《哲学原理》](#descartes-principles)、[《论灵魂的激情》](#descartes-passions) | 11 | 4 |
 | [笛卡尔时代的身心、自然与信仰](library/early-modern.md#cartesians) | [《伊丽莎白与笛卡尔通信》](library/early-modern.md#cartesians-elisabeth)、[《哲学书简》](library/early-modern.md#cartesians-letters)、[《自然哲学的基础》](library/early-modern.md#cartesians-nature)、[《炽焰世界》](library/early-modern.md#cartesians-world)、[《古今哲学原理》](library/early-modern.md#cartesians-conway)、[《论爱上帝》](library/early-modern.md#cartesians-masham)、[《关于德行或基督徒生活的随想》](library/early-modern.md#cartesians-education)、[《形而上学与宗教对话录》](library/early-modern.md#cartesians-malebranche)、[《论幸福》](library/early-modern.md#cartesians-gassendi)、[《思想录》](library/early-modern.md#cartesians-pascal)、[《致外省人书简》](library/early-modern.md#cartesians-provincial) | 11 | 0 |
 | [斯宾诺莎](#spinoza) | [《伦理学》](#spinoza-ethics)、[《知性改进论》](#spinoza-intellect)、[《神学政治论》](#spinoza-theology)、[《政治论》](#spinoza-politics) | 15 | 9 |
 | [莱布尼茨与同时代论辩](library/early-modern.md#leibniz) | [《单子论》](library/early-modern.md#leibniz-monad)、[《形而上学谈话》](library/early-modern.md#leibniz-discourse)、[《论第一真理》](library/early-modern.md#leibniz-truth)、[《论偶然性》](library/early-modern.md#leibniz-contingency)、[《关于知识、真理和观念的沉思》](library/early-modern.md#leibniz-knowledge)、[《人类理智新论》](library/early-modern.md#leibniz-newessays)、[《论事物的终极根源》](library/early-modern.md#leibniz-origin)、[《以理性为基础的自然与恩典的原则》](library/early-modern.md#leibniz-grace)、[《新系统》](library/early-modern.md#leibniz-system)、[《动力学试论》](library/early-modern.md#leibniz-dynamics)、[《神义论》](library/early-modern.md#leibniz-theodicy)、[《莱布尼茨与阿尔诺通信》](library/early-modern.md#leibniz-arnauld)、[《莱布尼茨与贝尔论辩》](library/early-modern.md#leibniz-bayle)、[《莱布尼茨与克拉克通信》](library/early-modern.md#leibniz-clarke) | 14 | 0 |
@@ -1324,6 +1332,31 @@
 把活动的等级和表象的等级分开。令两次同等级的思维分别表象样态和实体，检查只及样态的原因。标出哪一步需要跨两种等级作比较，查第 14 段是论证了这一比较、直接主张它，还是仅排除了无因产生。
 
 关键词　观念、客观实在性、形式实在性、因果
+
+<a id="descartes-conservation"></a>
+
+### D03A 《第一哲学沉思集·第三沉思（此刻的保存者）》
+
+`descartes-conservation` · 核心 · **待独立复核**
+
+笛卡尔 · [维基文库拉丁文，核对 Adam 与 Tannery 本第七卷（1904）](<https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_III>) · 第 31–35 段，尤其第 33 段末和第 34 段，AT VII 49–50
+
+**待核原文推断（节述）**
+
+- P1　早先存在不足以保证现在存在。我没有自己维持存在的能力，须依赖一个与我不同的存在者。
+- P2　保存者至少要有结果那么多的实在性。笛卡尔由此断言，保存者也思维且有关于上帝的全部完满性的观念。
+- P3　若该存在者依自身而存在，笛卡尔判定它就是上帝。若依赖他者，便可对后者重问同样的问题。
+- C　如此追问终将到达最终原因。第 34 段明说不能无限追溯，特别指出这里问的是此刻维持我存在的原因。
+
+**即使承认每一步都有此刻的保存者，为什么沿同一时刻的依赖关系追问就一定能到达自存者？**
+
+先区分第 34 段提出的理由与其断言。固定同一个现在，排除循环，保留每步的等级要求。令一条依赖链持续延伸，另一条在任意预设的检查深度之后终止。再把终止性本身作为前提检验第 33 段的结论。
+
+关键词　保存、自存、无限回溯、最终原因、同时性
+
+**不能推出**　仅凭每一步都是现在的保存关系和实在性不降，不能排除无穷多层。从 1 出发只会遇到 2、3、…，即使 0 已经自存也到不了它。《第一组答辩》另加能保存他者就能自存，这足以让第一次追问即告结束。
+
+[研读笔记](studies/descartes-conservation.md) · [propagated / reachesIffEnds / localData / traceValue / noReturn / missesZero / presentCounterexample / finiteControl / samePrefix / replyStep / replyExample / endWithoutReply](LeanPhi/Descartes/Conservation.lean)
 
 <a id="descartes-meditations-4"></a>
 

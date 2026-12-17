@@ -44,6 +44,17 @@
     ]
   },
   {
+    "id": "descartes-iii-34-present",
+    "unit": "descartes-conservation",
+    "location": "《第三沉思》§33 末至 §34，AT VII 49–50。对读《第一组答辩》AT VII 111",
+    "step": "从每层都有当下的保存者且原因的实在性至少与结果一样多，推到沿这条依赖关系追问必能到达自存者。",
+    "gap": "各层同时成立、每次都能找到不同的合格保存者、路径没有循环，仍不保证追问会停。即使 0 自存，由 1 依次追到 2、3、… 也不会遇到它。",
+    "scope": "只检验终止断言的所给理由。若直接接受 §34 的终止断言，余下的推导成立。《第一组答辩》另加能保存他物就能自存，足以在一步内终止。没有反驳上帝存在。待独立复核。",
+    "counterexamples": [
+      "LeanPhi/Descartes/Conservation.lean#presentCounterexample"
+    ]
+  },
+  {
     "id": "descartes-i-5-signs",
     "unit": "descartes-waking-signs",
     "location": "《第一沉思》§5 末，AT VII 19，第 7–22 行",
