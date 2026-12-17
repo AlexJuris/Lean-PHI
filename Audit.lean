@@ -11,11 +11,25 @@ This is a dependency check, not a sandbox or a check of textual fidelity.
 
 open Lean
 
+-- The proposition index is a coverage check. It says nothing about textual fidelity.
+private def ethicsResult (n : Nat) : Name :=
+  if n == 1 then `LeanPhi.Spinoza.E1P1.naturalPriority
+  else
+    let sectionName := if n ≤ 8 then "E1P02_08" else if n ≤ 16 then "E1P09_16"
+      else if n ≤ 26 then "E1P17_26" else "E1P27_36"
+    let label := if n < 10 then s!"p0{n}" else s!"p{n}"
+    Name.str (Name.str `LeanPhi.Spinoza sectionName) label
+
 run_cmd do
   let env ← getEnv
   let modules := env.header.moduleNames
   let mut errors : Nat := 0
   let mut total : Nat := 0
+  for i in [1:37] do
+    let result := ethicsResult i
+    unless (env.find? result).any (·.isTheorem) do
+      logError m!"Missing Ethics I.{i} result: {result}"
+      errors := errors + 1
   for path in (← System.FilePath.walkDir "LeanPhi") do
     if path.extension != some "lean" then continue
     let modName := String.intercalate "." (path.withExtension "").components
@@ -41,3 +55,4 @@ run_cmd do
   if total == 0 then throwError "No theorem declarations found"
   if errors != 0 then throwError "Audit failed with {errors} error(s)"
   logInfo m!"PASS: {total} theorem declarations (including generated ones), no axiom dependencies. All case modules imported."
+  logInfo "Ethics I: 36/36 indexed theorem names present. Interpretations require separate review."

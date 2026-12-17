@@ -18,14 +18,16 @@
 
 使用普通聊天助手可以做[两匹马的文本实验](https://github.com/rravvenu-bot/Lean-PHI/issues/1)。使用能执行命令的编程助手可以[尝试削弱斯宾诺莎的解释性假设](https://github.com/rravvenu-bot/Lean-PHI/issues/3)。核对草稿后，可在对应任务下回复，或从自己的分支提交 Pull Request。也可以[直接提出新读法](https://github.com/rravvenu-bot/Lean-PHI/issues/new/choose)。
 
-## 已经可以复验的两个论证
+## 已经可以复验的研究
+
+**[斯宾诺莎《伦理学》第一部 · 36 个命题逐条索引](studies/spinoza-e1.md)**　点击编号可以直接定位 Lean 证明。先读 [I.2–8 的实体论证](studies/spinoza-e1p02-08.md)，或查看 [I.28 的两点循环反例](studies/spinoza-e1p27-36.md)。
 
 | 原典 | 问题 | 在当前解释下的结果 | 入口 |
 | --- | --- | --- | --- |
 | 《墨子·小取》 | 两处“爱人”能否同义？ | 同义有模型。加上爱获而不爱臧才有冲突。分作存在和全称时，有二人反例。 | [原文与模型](studies/mozi-xiaoqu.md) · [原 11 条](LeanPhi/Mozi/Xiaoqu.lean) · [三人反例等 3 条](LeanPhi/Mozi/Coverage.lean) |
-| 斯宾诺莎《伦理学》I.1 | 概念依赖能否推出本性在先？ | 两步解释足以导出命题。分别撤去一步，各有反例。 | [拉丁文与模型](studies/spinoza-e1p1.md) · [6 条定理](LeanPhi/Spinoza/E1P1.lean) |
+| 斯宾诺莎《伦理学》I.1–36 | 证明明引的依据够用吗？ | 36 条核心结果涵盖条件证明、局部读法和等价检验。尚无全书共同模型。 | [I.1 入门](studies/spinoza-e1p1.md) · [97 条定理的研究索引](studies/spinoza-e1.md) · [跨节检验](LeanPhi/Spinoza/E1Links.lean) |
 
-共 20 条手写定理均已通过 Lean 4.33.1，公理依赖为空。定理参数中列出的哲学前提仍然生效。Lean 检查这些前提与结论之间的逻辑关系，哪种读法最忠实于原文仍需人来判断。
+上述两组共 111 条手写定理已通过 Lean 4.33.1，公理依赖为空。定理参数中列出的哲学前提仍然生效。Lean 检查这些前提与结论之间的逻辑关系，哪种读法最忠实于原文仍需人来判断。
 
 **第三个人改变了什么？** 保留 P1–P4，让获和臧都不被爱，只有第三个人被爱。这时“有人被爱”成立，“人人被爱”不成立。若每个人都是获或臧，推理又能成立。[查看覆盖条件与三人反例](LeanPhi/Mozi/Coverage.lean)。
 

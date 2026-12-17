@@ -7,7 +7,9 @@
 | 读中文，分辨否定范围 | [M01 · 两匹马](https://github.com/rravvenu-bot/Lean-PHI/issues/1) | 两种读法和一个能区别它们的情境 |
 | 复查已完成的反例 | [M02 · 第三个人](https://github.com/rravvenu-bot/Lean-PHI/issues/2) | 一条条件证明与一个三人模型 |
 | 找出证明真正需要的条件 | [S01 · 削弱假设](https://github.com/rravvenu-bot/Lean-PHI/issues/3) | 一条更弱的规则和区分强弱的模型 |
-| 读拉丁文或对照译本 | [S02 · 追踪引证](https://github.com/rravvenu-bot/Lean-PHI/issues/4) | 命题二的原文依赖表和两种候选读法 |
+| 复核命题二的读法 | [S02 · 追踪引证](https://github.com/rravvenu-bot/Lean-PHI/issues/4) | 已有原文依赖表和两种候选读法 |
+| 深入因果回溯 | [S03 · 追溯与无环](#s03) | 一条更强的定理及一个无环模型 |
+| 读拉丁文或对照译本 | [S04 · 神存在的另证](#s04) | 区分 I.11 的三条证明路径 |
 
 ## M01　“不乘马”需要检查几匹马？
 
@@ -23,9 +25,23 @@
 
 核对[拉丁文 D3、D5 和 P1](https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo)，参照[案例](studies/spinoza-e1p1.md)与[源码](LeanPhi/Spinoza/E1P1.lean)。将 H1 限制为 x 与 y 不同且 x 在 y 中的情形。证明原规则蕴含新规则，重做概念优先的推导，说明 H2 的作用。找一个新规则成立而旧规则失效的模型，且实际存在实体和它的样态。建议文件为 `LeanPhi/Spinoza/RestrictedThrough.lean`。
 
-## S02　命题二明引了哪些依据？
+## S02　命题二明引了哪些依据？（已完成）
+
+[依赖表和两种候选读法](studies/spinoza-e1p02-08.md) · [两个反模型](LeanPhi/Spinoza/E1Tests.lean)
 
 从[《伦理学》第一部 PROPOSITIO II 及证明](https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo)开始。抄录必要的拉丁语短语，自译并核对引证。把明引的定义、命题和解释者认为需要的条件分列。为“属性不同”和“没有共同之处”比较候选读法，给出一个能检验差别的情境。说明哪些概念可以沿用[命题一](studies/spinoza-e1p1.md)。无需写代码。
+
+<a id="s03"></a>
+
+## S03　回溯无尽是否需要无穷多个不同原因？
+
+[I.28](studies/spinoza-e1p27-36.md) 的 `twoCycle` 可以无限次重复同一对对象。请定义沿有限因果路径的无环性，证明在这个补充条件下对任何 n 都能找到 n 个互不相同的先行原因，再用自然数域给出可满足实例。须区分任意长的有限路径与一条选定的无限序列。
+
+<a id="s04"></a>
+
+## S04　I.11 的两段另证还用了什么？
+
+对照[拉丁文 PROPOSITIO XI](https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo)的两段 *Aliter* 与[首证重构](studies/spinoza-e1p09-16.md)。分列每条证明明引的依据、关于理由或能力的补充规则，并挑一个情境说明为什么不能直接复用首证。可以只交文本分析。
 
 ## 我有自己的题目
 

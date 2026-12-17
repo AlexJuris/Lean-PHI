@@ -14,16 +14,16 @@ Paste the following into an AI assistant. You can contribute in English or Chine
 Help me contribute to https://github.com/rravvenu-bot/Lean-PHI. Read AGENTS.md and TASKS.md, choose an open task and complete it. Give a Lean proof or countermodel with actual check results if possible, otherwise a sourced analysis marked unverified. If the repository is unavailable, use two horses to compare “one horse was not ridden” and “no horse was ridden” in the Mozi, Xiaoqu passage 不乘马，待周不乘马. Flag the quote for verification. Return an issue or pull request draft in English without publishing.
 ```
 
-You can also [compare two readings of negation](https://github.com/rravvenu-bot/Lean-PHI/issues/1) or [trace the references in Ethics I.2](https://github.com/rravvenu-bot/Lean-PHI/issues/4) without writing code. Add a comment to the relevant task or [open a new question](https://github.com/rravvenu-bot/Lean-PHI/issues/new/choose).
+You can also [compare two readings of negation](https://github.com/rravvenu-bot/Lean-PHI/issues/1) or [review the reconstruction of Ethics I.2](studies/spinoza-e1p02-08.md) without writing code. Add a comment to the relevant task or [open a new question](https://github.com/rravvenu-bot/Lean-PHI/issues/new/choose).
 
 ## Two starting points
 
 | Passage | What the current reconstruction shows | Explore |
 | --- | --- | --- |
 | [*Mozi*, Xiaoqu](https://zh.wikisource.org/zh-hans/墨子/小取) | The shared reading has models. It conflicts with the test case of loving Huo but not Zang. An existential reading in the first passage and a universal reading in the second admit this case. | [11 theorems](LeanPhi/Mozi/Xiaoqu.lean) · [Notes](studies/mozi-xiaoqu.md) · [3 more results including a three-person countermodel](LeanPhi/Mozi/Coverage.lean) |
-| [Spinoza, *Ethics* I.1](https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo) | Under one reading, two extra rules connect conception through another thing to dependence and then to priority in nature. Dropping each rule admits a countermodel. | [6 theorems](LeanPhi/Spinoza/E1P1.lean) · [Notes](studies/spinoza-e1p1.md) · [Weaken one rule](https://github.com/rravvenu-bot/Lean-PHI/issues/3) |
+| [Spinoza, *Ethics* I.1–36](https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo) | Each numbered proposition has a local Lean result. Some cover only one implication or one of several arguments. These 97 theorems include witnesses, countermodels and proofs connecting sections. | [Index of all 36](studies/spinoza-e1.md) · [Start with I.1](studies/spinoza-e1p1.md) · [Cross-section proofs](LeanPhi/Spinoza/E1Links.lean) |
 
-Our longer-term targets include all 36 propositions of *Ethics* Part I, a study of quantification across the later Mohist texts, and comparisons across traditions under shared assumptions. We study consistency, satisfiability, derivability, independence, redundancy, implicit assumptions and unexpected consequences.
+An open question is whether a shared interpretation can satisfy the premises across Part I. Other targets include quantification in the later Mohist texts and comparisons across traditions under shared assumptions. We study consistency, satisfiability, derivability, independence, redundancy, implicit assumptions and unexpected consequences.
 
 ## Reproduce
 
@@ -37,6 +37,6 @@ lake env lean Audit.lean
 lake env leanchecker -v LeanPhi
 ```
 
-The 20 named results have no axiom dependencies. Their explicit hypotheses still matter. The audit also counts compiler-generated theorems and checks that the import tree covers every study module.
+The 111 named results in these two studies have no axiom dependencies. Their explicit hypotheses still matter. The audit also counts compiler-generated theorems and checks that the import tree covers every study module and the 36 indexed results are present.
 
 For a new formal contribution, add a module under `LeanPhi/`, import it in [LeanPhi.lean](LeanPhi.lean), and add a note under `studies/`. Cite a primary passage, identify interpretive decisions and test cases, state assumptions as parameters, check `#print axioms` and report the commands you ran. Preserve existing readings and give an explicit model where possible. See [CONTRIBUTING.md](CONTRIBUTING.md) for the full review procedure.
