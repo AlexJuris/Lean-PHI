@@ -480,7 +480,7 @@
       "case": "A11",
       "title": "尼各马可伦理学",
       "author": "亚里士多德",
-      "edition": "MIT Internet Classics Archive，W. D. Ross 英译",
+      "edition": "MIT Internet Classics Archive，W. D. Ross 英译，核对 Bywater 1890 希腊文",
       "url": "https://classics.mit.edu/Aristotle/nicomachaen.2.ii.html",
       "role": "延伸",
       "location": "第二卷第 6 章 1106a26–b7，训练者分配食物的例子及紧随其后的技艺通则",
@@ -498,7 +498,22 @@
         "中道",
         "相对性"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/aristotle-ethics.md",
+      "proofs": {
+        "LeanPhi/Aristotle/RelativeMean.lean": [
+          "separate",
+          "trainer",
+          "instancesAlone",
+          "successIffAim",
+          "allExamples",
+          "generalIff",
+          "expertCounterexample",
+          "rightResult"
+        ]
+      },
+      "verdict": "不能推出",
+      "summary": "六份太少或太多是作者自己的反例。即使食量、跑步和摔跤全都选对，仍不能单凭这些例子推出每个行家实际都追求和选择适量。掌握合适速度的乐师可以有意选快。若仅说明通常表现或成功施艺的标准，这个偏例不能反驳该概括。"
     }
   ]
 }

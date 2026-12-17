@@ -1106,39 +1106,66 @@
 
 <a id="peripatetic-physics"></a>
 
-### 《物理学》
+### A12 《物理学》
 
-`peripatetic-physics` · 核心 · **待校读**
+`peripatetic-physics` · 核心 · **待独立复核**
 
-亚里士多德 · [MIT Internet Classics Archive 英译](<https://classics.mit.edu/Aristotle/physics.html>) · 卷二第 3 章，原因的分类
+亚里士多德 · [MIT Internet Classics Archive，R. P. Hardie 与 R. K. Gaye 英译，对照 Ross 1950 希腊文](<https://classics.mit.edu/Aristotle/physics.2.ii.html>) · 卷二第 3 章 194b23–195a8，原因的分类和同一尊雕像的两个原因
 
-**同一件器物可以从哪些角度追问原因？**
+**待核原文推断（节述）**
+
+- P1　原因有多种说法，包括材料、形式、变化的来源和目的。
+- P2　同一尊雕像，就它是雕像而言，铜是其材料，造像技艺是其变化的来源。
+- C　同一事物可以有多个非偶然的原因。
+
+**同一件器物可以从哪些角度追问原因？从原因有多种说法到同一事物有多个原因，造像例承担哪一步？**
 
 逐项核对雕像、铜和制作者的例子。设两座铜像材料相同、形状不同。仅凭材料相同，能否推出使它们成为这种雕像的原因相同？先查原文区分了哪几种提问。
 
 关键词　四因、目的、自然
 
+**可推出**　四类原因各有实例，仍可能分属四个对象。作者还指明铜和造像技艺都解释同一尊雕像本身，这足以推出一物可以有多个非偶然的原因。两座铜像同材料、同技艺也可有不同设计，这是读者追问。
+
+[研读笔记](../studies/peripatetic-physics.md) · [sharedStatue / separateRoles / fourRows / passage / sameBronze](../LeanPhi/Aristotle/ManyCauses.lean)
+
 <a id="peripatetic-heavens"></a>
 
-### 《论天》
+### A13 《论天》
 
-`peripatetic-heavens` · 延伸 · **待校读**
+`peripatetic-heavens` · 延伸 · **待独立复核**
 
-亚里士多德 · [MIT Internet Classics Archive 英译](<https://classics.mit.edu/Aristotle/heavens.html>) · 卷一第 2–3 章，简单运动
+亚里士多德 · [MIT Internet Classics Archive，J. L. Stocks 英译，核对 Moraux 1965 希腊文](<https://classics.mit.edu/Aristotle/heavens.1.i.html>) · 卷一第 2–3 章，尤其是 269a9–18、269a32–b2 和 270a1–7，参照第 4 章 270b32 起
 
-**直线运动与圆周运动如何分类？**
+**待核原文推断（节述）**
+
+- P1　火自然向上，向上与向下相反，每一运动至多有一个相反者。
+- P2　第一条论证假定违背本性的运动与自然运动相反。
+- P3　另一路论证说圆周运动对火、土违背本性，且对一物违背本性的运动对另一物是自然的。
+- C　有另一物体按本性作圆周运动。
+
+**直线运动与圆周运动如何分类？两路论证中的“违背本性”若意义和适用范围相同，向上是否会有两个相反者？**
 
 核对向上、向下和绕中心的定义。核查作者从运动分类转到运动者种类的那一步。若同一物体先直行后转弯，哪些关于简单运动和自然运动的限定能排除这个例子？
 
 关键词　运动、圆周、天体
 
+**前提冲突**　若两段对“违背本性”用同一含义和范围，火向上的运动就有向下、圆行两个相反者，违反唯一性。后段单用转移条件能推出另一物体自然圆行。分开“与本性相反”和“不同于本性”，或限定实际运动，冲突不再强制出现。
+
+[研读笔记](../studies/peripatetic-heavens.md) · [naturalReading / excludesCircle / otherBody / sharedMeaningConflict / occurrenceOnly / oppositeTable / threeDirections / splitMeanings / loseUniqueness / chapterThree / restrictedRule](../LeanPhi/Aristotle/CircularMotion.lean)
+
 <a id="peripatetic-generation"></a>
 
-### 《论生成与消灭》
+### A14 《论生成与消灭》
 
 `peripatetic-generation` · 延伸 · **待校读**
 
-亚里士多德 · [MIT Internet Classics Archive 英译](<https://classics.mit.edu/Aristotle/gener_corr.html>) · 卷一第 4 章，变化与生成
+亚里士多德 · [MIT Internet Classics Archive，H. H. Joachim 英译](<https://classics.mit.edu/Aristotle/gener_corr.1.i.html>) · 卷一第 4 章 319b6–320a7，铜的形状变化与水和气的转化
+
+**待核原文推断（节述）**
+
+- P1　同一可感主体持续存在而性质改变，如铜由球形变为有棱角，属于质变。
+- P2　作者把水与气的相互转化列为没有同一可感主体留存的整体变化，尽管二者都可以透明。
+- C　水与气的相互转化属于一种实体的消灭和另一种实体的生成。
 
 **何时可以说同一主体仍然保留？**
 
