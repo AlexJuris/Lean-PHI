@@ -227,6 +227,27 @@ end Regress
 section Order
 open LeanPhi.Spinoza.E1P27_36
 
+/-- 若将前面两个情境中样态的存在记入 I.29 所量化的事实，
+    任何满足 I.29 这组规定规则的解释都必须让两个情境的神性有别。 -/
+theorem modeForcesDifferentNatures {N F : Type} (t : Worlds Bool N F)
+    (d : Determination t) (fact : F)
+    (records : ∀ w, t.holds w fact ↔ Test.present Object.mode w) :
+    t.nature true ≠ t.nature false := by
+  intro same
+  have actual := (records true).mpr PairModel.integrated.2.1
+  have fixed := (p29 t d true false same fact).mp actual
+  exact PairModel.integrated.2.2.1 ((records false).mp fixed)
+
+/-- 两个情境各自唯一仍可记录这次变化。缺少的是跨情境的同一性。 -/
+theorem compatibleWithVariation :
+    Determination varyingNature ∧ UniqueWithin varyingNature ∧
+    (∀ w, varyingNature.holds w () ↔ Test.present Object.mode w) ∧
+    varyingNature.nature true ≠ varyingNature.nature false := by
+  have record : ∀ w, varyingNature.holds w () ↔ Test.present Object.mode w :=
+    fun _ => ⟨Or.inr, fun h => h.elim Object.noConfusion id⟩
+  exact ⟨localUniquenessOnly.1, localUniquenessOnly.2.1, record,
+    modeForcesDifferentNatures _ localUniquenessOnly.1 () record⟩
+
 /-- 将神性以承载它的实体为指标。这里的跨情境可实现性用 I.11 证明，
     情境内唯一性用 I.14 证明。由事实确定秩序仍要单列。 -/
 theorem orderFromExistence {F : Type} (t : Worlds W X F)
@@ -262,6 +283,8 @@ end Order
 #print axioms causesFromScope
 #print axioms scopeWitness
 #print axioms regressFromModes
+#print axioms modeForcesDifferentNatures
+#print axioms compatibleWithVariation
 #print axioms orderFromExistence
 
 end LeanPhi.Spinoza.E1Links

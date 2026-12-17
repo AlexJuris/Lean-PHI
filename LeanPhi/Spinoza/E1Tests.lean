@@ -146,6 +146,37 @@ theorem cannotStrip :
   exact ⟨p1, whole, leftSub, rightSub, ne, share,
     fun strip => p05 onlyMode p1 whole strip leftSub rightSub ne share⟩
 
+/-- 每个实体仅具有自己的属性，两者可以直接通过属性区分。 -/
+def independent : Grounds isolated own where
+  mark d x y := d = x ∧ x ≠ y
+  classify x := .inl (bothSubstances x)
+  discern _ _ ne := ⟨_, rfl, ne⟩
+  byAttribute _ x _ h _ := ⟨x, .inl ⟨rfl, fun eq => h.2 (Eq.symm eq)⟩⟩
+  byMode := fun _ _ _ _ _ _ mode => (mode.1 mode.2.1).elim
+
+/-- I.6 的非空检验。两个不同实体各自为因，无共同属性，A5 的前件确实成立。
+    此模型只检验正证明，不同时采用另证的产生依赖规则。 -/
+theorem twoSubstances :
+    Substance isolated false ∧ Substance isolated true ∧ false ≠ true ∧
+    ¬ Shared own false true ∧
+    ∃ cause : Bool → Bool → Prop, A4 cause Eq ∧ A5 own Eq ∧
+      cause false false ∧ cause true true ∧ ¬ cause false true := by
+  have p1 := conceptualPriority isolated (fun _ _ ne h => ne h)
+  have whole : WholeProfile isolated own := by
+    rintro x y _ _ ⟨a, hx, hy⟩ b
+    have same : x = y := Eq.trans hx (Eq.symm hy)
+    cases same
+    exact Iff.rfl
+  have strip : Strip independent (ConceptPrior isolated) := by
+    rintro _ _ _ _ ⟨d, h⟩
+    exact ⟨d, fun _ _ after => after.1, h⟩
+  have a4 : A4 (@Eq Bool) Eq := fun _ _ h => h.symm
+  have a5 : A5 own Eq := fun x _ none h => none ⟨x, rfl, h⟩
+  have ne : false ≠ true := fun e => Bool.noConfusion e
+  exact ⟨bothSubstances _, bothSubstances _, ne, disjointButCommon.2.2.1,
+    Eq, a4, a5, rfl, rfl, p06 independent p1 whole strip
+      (fun _ _ h => .inl h) a4 a5 (fun _ _ => id) (bothSubstances _) (bothSubstances _) ne⟩
+
 #print axioms bothSubstances
 #print axioms disjointButCommon
 #print axioms differentYetShare
@@ -155,5 +186,6 @@ theorem cannotStrip :
 #print axioms rightSub
 #print axioms leftMode
 #print axioms cannotStrip
+#print axioms twoSubstances
 
 end LeanPhi.Spinoza.E1Tests
