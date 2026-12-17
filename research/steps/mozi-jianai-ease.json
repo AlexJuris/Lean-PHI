@@ -1,0 +1,41 @@
+[
+  {
+    "id": "mozi-jianai-ease",
+    "speaker": "墨子",
+    "attribution": "原文推断",
+    "force": "把何难读作排除行兼仍很费力",
+    "tags": ["比较", "模态", "类比", "量词"],
+    "premises": {
+      "P1": {"kind": "明说", "text": "@P1"},
+      "P2": {"kind": "明说", "text": "@P2"},
+      "R1": {"kind": "解释", "text": "固定君主提倡的条件，逐人用同一尺度区分平常不费力和尽力能做，回助抵减负担。"},
+      "T1": {"kind": "让步", "text": "每项难事每人都能做。爱、利、恶、害在分开的试验中都有同类回应。"},
+      "T2": {"kind": "让步", "text": "兼爱互利的净负担对每人都严格低于每项难事。参看下篇末段的比较。"}
+    },
+    "conclusion": "在上者提倡时，实行兼爱没有困难。只取何难的反问，另置未实行的归因。",
+    "tests": [
+      {"id":"main","kind":"原检","inputs":["P1","P2","R1","T1"],"reading":"两户都有回助且都能做，仍可同样费力。","result":"不能推出","ref":"LeanPhi/Mozi/JianaiEase.lean#effortCounterexample"},
+      {"id":"lighter","kind":"补充","base":"main","inputs":["P1","P2","R1","T1","T2"],"reading":"即使逐人比较都更轻，甲仍满足全部条件。","result":"不能推出","ref":"LeanPhi/Mozi/JianaiEase.lean#effortCounterexample"},
+      {"id":"able","kind":"改读","base":"lighter","inputs":["P1","P2","R1","T1","T2"],"reading":"只要求每个人有能力行兼。每人有一项更难而能做的事就够了。","result":"可推出","ref":"LeanPhi/Mozi/JianaiEase.lean#canOfComparison"},
+      {"id":"aid","kind":"对照","base":"lighter","inputs":["P1","P2","R1","T1","T2"],"reading":"只增回助，乙中人人轻松可做。","result":"可满足","ref":"LeanPhi/Mozi/JianaiEase.lean#reliefWitness"}
+    ]
+  },
+  {
+    "id": "mozi-jianai-ease-some",
+    "speaker": "研究者",
+    "attribution": "读者追问",
+    "location": "第十五篇三例之后的众能为之，比较有人和人人",
+    "force": "不假定行兼逐人较轻，另问有人能否推出人人",
+    "tags": ["量词", "存在"],
+    "premises": {
+      "P1": {"kind": "明说", "text": "@P1"},
+      "P2": {"kind": "明说", "text": "@P2"},
+      "R1": {"kind": "解释", "text": "每人有各自的能力上限，负担已计入回助。"},
+      "T1": {"kind": "让步", "text": "有人能实行兼爱。"}
+    },
+    "conclusion": "人人能实行兼爱。",
+    "tests": [
+      {"id":"main","kind":"原检","inputs":["P1","P2","R1","T1"],"reading":"丙中第二户有回助却仍超出能力。不能据此反驳逐人比较的读法。","result":"不能推出","ref":"LeanPhi/Mozi/JianaiEase.lean#someWithoutAll"}
+    ]
+  }
+]

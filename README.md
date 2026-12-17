@@ -22,7 +22,7 @@
 
 [休谟研究内容与进度](research/hume.md)列出各段的待查问题和已有判定。也可用 `python scripts/phi.py progress --author 休谟 --audit` 核对三项计数、证据和剩余选题。
 
-[笛卡尔研究内容与进度](research/descartes.md)列出《沉思集》与答辩的原文问题。可从 [D03A](studies/descartes-conservation.md) 追问保存关系为何会终止，再对照 [D03B](studies/descartes-keeper.md) 的自存与 [D03C](studies/descartes-perfections.md) 的自赋能力。
+[笛卡尔研究内容与进度](research/descartes.md)列出《沉思集》与答辩的原文问题。[D03](studies/descartes-adequacy.md) 追问观念的内容需要怎样的原因。[D03A](studies/descartes-conservation.md) 另问此刻的保存关系为何会终止，可对照 [D03B](studies/descartes-keeper.md) 的自存与 [D03C](studies/descartes-perfections.md) 的自赋能力。
 
 ## 参与研究
 

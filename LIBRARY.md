@@ -8,7 +8,7 @@
 
 ## 原典推理检验
 
-**可定位的论证缺口** 30 · **机验反例** 35 · **未经证明的隐含前提** 18
+**可定位的论证缺口** 34 · **机验反例** 39 · **未经证明的隐含前提** 21
 
 仅计[逐项登记](research/findings.json)的发现，旧案例尚未全部回查。三项可重叠，作者自己提出的反例也可单列。机验覆盖形式推断，原文归因仍需复核。[统计口径](research/README.md#如何评价研究进度)
 
@@ -107,6 +107,23 @@
 - 未经证明的隐含前提　凡有攻国，这段关系中至少会有一次野外交战。限于攻国均起于不相爱且野战属攻伐的读法，见 claimIffTwoSteps 的第二项。
 - 范围　限于不惮指态度、野战指攻伐中的野外交战、必指无例外。若不惮已指实际举兵，或野战泛指攻国，对应的反例和条件应撤下。上篇相恶则乱只要推出攻国便有一条依据。
 
+### 墨家《墨子·兼爱中（兼爱何难）》 · 第十五篇答士君子以兼为难的异议，三例前后两次以何难作结的反问
+
+君主提倡时，众人能做公认的难事，爱人利人也会得到回应。由此反问行兼有什么难处。　[原文](<https://zh.wikisource.org/zh-hans/墨子/兼愛中>) · [笔记](studies/mozi-jianai-ease.md) · [单元](#mozi-jianai-ease)（待独立复核）
+
+- 论证缺口　即使每个人所得的回助都能减轻负担，剩下的活也可能比每项难事轻、比平常轻松能做的量重。能做到和比较轻仍未排除人人都费力。
+- 机验反例　[effortCounterexample](LeanPhi/Mozi/JianaiEase.lean)
+- 范围　只检验难指费力、反问要求排除困难的读法。若只求可行，逐人同尺度比较就足够。没有把下篇的易为当作中篇的依据，未检验奖惩或未推行的原因。回助量的界限仅是模型内换算。
+
+### 墨家《墨子·兼爱下（孝子的回报）》 · 第十六篇答孝子为亲打算，善待和恶待的设问之后断言必先爱利人之亲，随后援引《大雅》
+
+由两种做法的比较和施德有报，推到要得到惠及自己双亲的回报，就必须先爱利他人的双亲。　[原文](<https://zh.wikisource.org/zh-hans/墨子/兼愛下>) · [笔记](studies/mozi-jianai-parents.md) · [单元](#mozi-jianai-parents)（待独立复核）
+
+- 论证缺口　只在原问两项中选择，排除恶待即可。若要涵盖其他做法，甲只救了乙，乙报答甲并给甲亲送药，仍有先前的善行，却没有先爱利乙亲。
+- 机验反例　[rescueCounterexample](LeanPhi/Mozi/JianaiParents.lean)
+- 未经证明的隐含前提　仅曾救助对方本人，未曾善待或恶待他人双亲时，不能换来对方为报恩而照料我的双亲。限于三项且排除恶待得善报时，这项条件也充分，见 necessityIffExclusion。
+- 范围　限于必先指必要条件且报允许惠及施助者双亲。若只劝人在两项中择优，或报限于对双方双亲的同类照料，则撤去这一缺口。引诗所述的正向回报已保留。
+
 ### 墨家《墨子·兼爱上（交相恶则乱）》 · 第十四篇，从第二、三段的乱源总括和兼爱设问到末段后一判断
 
 各乱事皆起于不相爱，兼相爱可以排除诸乱。末段再判定交相恶则乱。　[原文](<https://zh.wikisource.org/zh-hans/墨子/兼愛上>) · [笔记](studies/mozi-jianai-hatred.md) · [单元](#mozi-jianai-hatred)（待独立复核）
@@ -122,6 +139,24 @@
 - 论证缺口　承认两次都治，保持两例的一切正面判断不动，另一次义人在位的情境仍可未治。存在实例不足以保证全称判断。
 - 机验反例　[orderCounterexample](LeanPhi/Mozi/Feiming.lean)
 - 范围　只查两例能否演绎地保证无例外。第三种情境是逻辑见证，未断言历史上发生过。经验支持与后文赏罚机制另查。
+
+### 休谟《人性论·第三卷·道德区分》 · T 2.3.3.4，SBN 415，循 T 3.1.1.8 注 67 回查理性的职权
+
+从理性实际只能辅助激情，过渡到只有辅助才是理性正当的实践职能。　[原文](<https://davidhume.org/texts/t/3/1/1#27>) · [笔记](studies/hume-ought.md) · [单元](#hume-ought)（待独立复核）
+
+- 论证缺口　若“应当”限定正当职权，实际能做什么仍未决定获准做什么。两种制度都承认理性可以辅助且不能独立主导，只有一种不许可独立主导。
+- 机验反例　[officeCounterexample](LeanPhi/Hume/Ought.lean)
+- 未经证明的隐含前提　在辅助可行而独立主导不可行的两种实践职能中，获准担任某一职能要求理性实际有能力履行它。
+- 范围　只检验职权许可的读法。若只是重述功能或职权概念已排除做不到的事，反例不适用。未断定两卷矛盾。第 27 段省略理由、还书和账目例均未另计。
+
+### 休谟《道德原则研究》 · M 3.2–3，SBN 183–184，普遍丰裕与正义的全部用途
+
+一切外物都能立即等值替换，因而不必为避免取物损失划分财产，进而断定正义完全无用。　[原文](<https://davidhume.org/texts/m/3#3>) · [笔记](studies/hume-justice.md) · [单元](#hume-justice)（待独立复核）
+
+- 论证缺口　取物不造成损失，未必已经有可靠的合作保证。两人可以完全不缺乐器、乐谱和场地，仍从遵守约定、共同演奏中获益。附录三第 7 段把守诺列为正义的一部分。
+- 机验反例　[abundanceCounterexample](LeanPhi/Hume/Justice.lean)
+- 未经证明的隐含前提　在合奏模型中，要由外物充分丰裕排除守诺的额外效用，还须保证没有守诺惯例时也已有同等的合作保障。
+- 范围　限于丰裕只保证外物可得且正义包含守诺的读法。若连对方赴约都已普遍保证，或只断定财产划分无用，反例不适用。
 
 ### 休谟《人性论·第三卷·道德辨别能力与循环指控》 · T 3.1.1.25，SBN 467–468，对辨别能力答辩的循环指控
 
@@ -283,11 +318,11 @@
 
 ## 书目与研究阶段
 
-收录 **16 个分区、141 个哲学体系与专题、1342 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
+收录 **16 个分区、141 个哲学体系与专题、1343 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
 
-**待校读** 1299 · **待形式化** 0 · **待独立复核** 43 · **已复核** 0
+**待校读** 1292 · **待形式化** 0 · **待独立复核** 51 · **已复核** 0
 
-**原文、译本或选集** 1199 · **出版或馆藏记录** 74 · **书目检索** 69
+**原文、译本或选集** 1200 · **出版或馆藏记录** 74 · **书目检索** 69
 
 待校读项只列研究目标，版本、译名和篇章需在研读时复核。书目检索和出版记录用于寻书，全文可能需要另行获取。星级仅沿用首批选题表。有 Lean 证据的单元仍需核对解释。[构建记录](https://github.com/rravvenu-bot/Lean-PHI/actions/workflows/lean.yml)
 
@@ -295,7 +330,7 @@
 
 | 分区 | 体系与专题 | 单元 |
 | --- | ---: | ---: |
-| [先秦诸子与经传](#area-china) | 12 | 107 |
+| [先秦诸子与经传](#area-china) | 12 | 108 |
 | [两汉至清代的经学、玄学与理学](#area-dynasties) | 10 | 96 |
 | [近现代中国、朝鲜半岛、日本与东南亚](#area-east-asia) | 9 | 99 |
 | [南亚诸学派与近现代印度](#area-india) | 9 | 65 |
@@ -323,7 +358,7 @@
 | [孔门与早期儒家](library/china.md#confucian) | [《论语》](library/china.md#confucian-learning)、[《礼记》](library/china.md#confucian-great)、[《孝经》](library/china.md#confucian-filial) | 9 | 0 |
 | [孟子与思孟传统](library/china.md#mencius) | [《孟子》](library/china.md#mencius-benefit) | 7 | 0 |
 | [荀子与礼法儒学](library/china.md#xunzi) | [《荀子》](library/china.md#xunzi-learning) | 8 | 0 |
-| [墨家](#mozi) | [《小取》](#mozi-xiaoqu)、[《大取》](#mozi-daqu)、[《墨经》](#mozi-jing-shang)、[《兼爱上》](#mozi-jianai)、[《兼爱中》](#mozi-jianai-battle)、[《非攻上》](#mozi-feigong)、[《非命上》](#mozi-feiming) | 15 | 8 |
+| [墨家](#mozi) | [《小取》](#mozi-xiaoqu)、[《大取》](#mozi-daqu)、[《墨经》](#mozi-jing-shang)、[《兼爱上》](#mozi-jianai)、[《兼爱中》](#mozi-jianai-battle)、[《兼爱下》](#mozi-jianai-parents)、[《非攻上》](#mozi-feigong)、[《非命上》](#mozi-feiming) | 16 | 10 |
 | [名家](#names) | [《公孙龙子》](#names-white-horse)、[《尹文子》](#names-yinwen)、[《邓析子》](#names-dengxi)、[《庄子》](#names-huishi) | 9 | 1 |
 | [道家](#daoism) | [《道德经》](#daoism-laozi-2)、[《庄子》](#daoism-qiwulun)、[《老子（帛书乙本）》](#daoism-silk-b)、[《列子》](#daoism-liezi)、[《淮南子》](#daoism-huainanzi) | 9 | 0 |
 | [庄子内篇与注释传统](library/china.md#zhuang) | [《庄子》](library/china.md#zhuang-fast)、[《世说新语》](library/china.md#zhuang-comparison) | 5 | 0 |
@@ -454,14 +489,14 @@
 | 体系与专题 | 原典与对读篇目 | 单元 | 有 Lean 证据 |
 | --- | --- | ---: | ---: |
 | [培根与实验哲学](library/early-modern.md#bacon) | [《新工具·四种假象》](library/early-modern.md#bacon-organum)、[《新工具·热的形式》](library/early-modern.md#bacon-heat)、[《学术的进展》](library/early-modern.md#bacon-advancement)、[《新大西岛》](library/early-modern.md#bacon-atlantis)、[《瓦莱里乌斯·特米努斯：论自然的解释》](library/early-modern.md#bacon-terminus)、[《随笔集·论真理》](library/early-modern.md#bacon-truth)、[《怀疑派化学家》](library/early-modern.md#bacon-chymist)、[《关于颜色的实验与思考》](library/early-modern.md#bacon-colours)、[《自然哲学的数学原理》](library/early-modern.md#bacon-principia)、[《光学》](library/early-modern.md#bacon-opticks) | 10 | 0 |
-| [笛卡尔](#descartes) | [《第一哲学沉思集》](#descartes-meditations-1)、[《谈谈方法》](#descartes-method)、[《哲学原理》](#descartes-principles)、[《论灵魂的激情》](#descartes-passions) | 13 | 6 |
+| [笛卡尔](#descartes) | [《第一哲学沉思集》](#descartes-meditations-1)、[《谈谈方法》](#descartes-method)、[《哲学原理》](#descartes-principles)、[《论灵魂的激情》](#descartes-passions) | 13 | 7 |
 | [笛卡尔时代的身心、自然与信仰](library/early-modern.md#cartesians) | [《伊丽莎白与笛卡尔通信》](library/early-modern.md#cartesians-elisabeth)、[《哲学书简》](library/early-modern.md#cartesians-letters)、[《自然哲学的基础》](library/early-modern.md#cartesians-nature)、[《炽焰世界》](library/early-modern.md#cartesians-world)、[《古今哲学原理》](library/early-modern.md#cartesians-conway)、[《论爱上帝》](library/early-modern.md#cartesians-masham)、[《关于德行或基督徒生活的随想》](library/early-modern.md#cartesians-education)、[《形而上学与宗教对话录》](library/early-modern.md#cartesians-malebranche)、[《论幸福》](library/early-modern.md#cartesians-gassendi)、[《思想录》](library/early-modern.md#cartesians-pascal)、[《致外省人书简》](library/early-modern.md#cartesians-provincial) | 11 | 0 |
 | [斯宾诺莎](#spinoza) | [《伦理学》](#spinoza-ethics)、[《知性改进论》](#spinoza-intellect)、[《神学政治论》](#spinoza-theology)、[《政治论》](#spinoza-politics) | 15 | 9 |
 | [莱布尼茨与同时代论辩](library/early-modern.md#leibniz) | [《单子论》](library/early-modern.md#leibniz-monad)、[《形而上学谈话》](library/early-modern.md#leibniz-discourse)、[《论第一真理》](library/early-modern.md#leibniz-truth)、[《论偶然性》](library/early-modern.md#leibniz-contingency)、[《关于知识、真理和观念的沉思》](library/early-modern.md#leibniz-knowledge)、[《人类理智新论》](library/early-modern.md#leibniz-newessays)、[《论事物的终极根源》](library/early-modern.md#leibniz-origin)、[《以理性为基础的自然与恩典的原则》](library/early-modern.md#leibniz-grace)、[《新系统》](library/early-modern.md#leibniz-system)、[《动力学试论》](library/early-modern.md#leibniz-dynamics)、[《神义论》](library/early-modern.md#leibniz-theodicy)、[《莱布尼茨与阿尔诺通信》](library/early-modern.md#leibniz-arnauld)、[《莱布尼茨与贝尔论辩》](library/early-modern.md#leibniz-bayle)、[《莱布尼茨与克拉克通信》](library/early-modern.md#leibniz-clarke) | 14 | 0 |
 | [霍布斯与近代自然法](library/early-modern.md#hobbes) | [《战争与和平法》](library/early-modern.md#hobbes-war)、[《海洋自由论》](library/early-modern.md#hobbes-seas)、[《论物体》](library/early-modern.md#hobbes-body)、[《论公民》](library/early-modern.md#hobbes-citizen)、[《利维坦·自然状态》](library/early-modern.md#hobbes-state)、[《利维坦·契约》](library/early-modern.md#hobbes-covenant)、[《利维坦·人格与授权》](library/early-modern.md#hobbes-authority)、[《利维坦·臣民的自由》](library/early-modern.md#hobbes-liberty)、[《论自由与必然》](library/early-modern.md#hobbes-necessity) | 9 | 0 |
 | [洛克与经验论](library/early-modern.md#locke) | [《人类理解论·天赋原则》](library/early-modern.md#locke-innate)、[《人类理解论·观念来源》](library/early-modern.md#locke-ideas)、[《人类理解论·两类性质》](library/early-modern.md#locke-qualities)、[《人类理解论·同一与差异》](library/early-modern.md#locke-person)、[《人类理解论·种名》](library/early-modern.md#locke-language)、[《人类理解论·概率》](library/early-modern.md#locke-probability)、[《论理解力的指导》](library/early-modern.md#locke-conduct)、[《政府论·财产权》](library/early-modern.md#locke-property)、[《政府论·同意》](library/early-modern.md#locke-consent)、[《论宗教宽容》](library/early-modern.md#locke-toleration) | 10 | 0 |
 | [贝克莱与非物质论](library/early-modern.md#berkeley) | [《视觉新论·距离》](library/early-modern.md#berkeley-vision)、[《视觉新论·可见与可触》](library/early-modern.md#berkeley-touch)、[《人类知识原理·抽象》](library/early-modern.md#berkeley-abstraction)、[《人类知识原理·存在》](library/early-modern.md#berkeley-esse)、[《海拉斯与斐洛诺斯的三篇对话》](library/early-modern.md#berkeley-dialogues)、[《提问者》](library/early-modern.md#berkeley-querist) | 6 | 0 |
-| [休谟](#hume) | [《人性论》](#hume-impressions)、[《人类理解研究》](#hume-dependence)、[《道德原则研究》](#hume-justice)、[《自然宗教对话录》](#hume-dialogues) | 12 | 7 |
+| [休谟](#hume) | [《人性论》](#hume-impressions)、[《人类理解研究》](#hume-dependence)、[《道德原则研究》](#hume-justice)、[《自然宗教对话录》](#hume-dialogues) | 12 | 12 |
 | [英国道德感学派与伦理争论](library/early-modern.md#sentiments) | [《德性或功绩研究》](library/early-modern.md#sentiments-virtue)、[《论机智与幽默的自由》](library/early-modern.md#sentiments-wit)、[《蜜蜂的寓言》](library/early-modern.md#sentiments-bees)、[《论人性讲道集》](library/early-modern.md#sentiments-butler)、[《论德性或道德善观念的起源》](library/early-modern.md#sentiments-hutcheson)、[《论美、秩序、和谐与设计观念的起源》](library/early-modern.md#sentiments-beauty)、[《道德主要问题评论》](library/early-modern.md#sentiments-price)、[《道德情操论·同感》](library/early-modern.md#sentiments-smith)、[《道德情操论·自我判断》](library/early-modern.md#sentiments-spectator)、[《论同情书简》](library/early-modern.md#sentiments-grouchy) | 10 | 0 |
 | [苏格兰常识哲学与社会史](library/early-modern.md#commonsense) | [《依常识原理探究人类心灵》](library/early-modern.md#commonsense-mind)、[《人的理智能力论·记忆》](library/early-modern.md#commonsense-memory)、[《人的理智能力论·判断》](library/early-modern.md#commonsense-judgment)、[《人的行动能力论》](library/early-modern.md#commonsense-active)、[《文明社会史论》](library/early-modern.md#commonsense-civil)、[《天文学史》](library/early-modern.md#commonsense-astronomy) | 6 | 0 |
 | [法国启蒙、百科全书派与唯物论](library/early-modern.md#lumieres) | [《论法的精神》](library/early-modern.md#lumieres-laws)、[《波斯人信札》](library/early-modern.md#lumieres-letters)、[《哲学通信》](library/early-modern.md#lumieres-england)、[《论宽容》](library/early-modern.md#lumieres-tolerance)、[《老实人》](library/early-modern.md#lumieres-candide)、[《百科全书·序论》](library/early-modern.md#lumieres-encyclopedia)、[《关于盲人的信》](library/early-modern.md#lumieres-blind)、[《达朗贝尔的梦》](library/early-modern.md#lumieres-dream)、[《布干维尔航行记补篇》](library/early-modern.md#lumieres-tahiti)、[《感觉论》](library/early-modern.md#lumieres-sensation)、[《人是机器》](library/early-modern.md#lumieres-machine)、[《论精神》](library/early-modern.md#lumieres-interest)、[《自然体系》](library/early-modern.md#lumieres-nature)、[《人类精神进步史表纲要》](library/early-modern.md#lumieres-progress) | 14 | 0 |
@@ -1082,7 +1117,7 @@
 
 ### M08 《墨子·兼爱中（兼爱何难）》
 
-`mozi-jianai-ease` · 核心 · **待校读**
+`mozi-jianai-ease` · 核心 · **待独立复核**
 
 墨家 · [维基文库《墨子》简体转换本，页面版本 2200469。参校《墨子閒詁》卷四，版本 853988](<https://zh.wikisource.org/zh-hans/墨子/兼愛中>) · 第十五篇答士君子以兼为难的异议，连读晋文公、楚灵王、越王三例及其后复述
 
@@ -1097,6 +1132,34 @@
 先查对方质疑的是做不到，还是很难做到。保留君主提倡和互惠两条理由，分别检验有人做得到、众人都能做、实行不难。
 
 关键词　兼爱、能与难、互惠、类比
+
+**不能推出**　若逐人比较同一尺度上的负担，能做更难的事可推出有能力实行兼爱。即使人人受到回助，净负担低于各项难事，也可人人都还费力。若反问只求说明可行，前一推断成立。未判定未实行的原因。
+
+[研读笔记](studies/mozi-jianai-ease.md) · [canOfComparison / canOfEasy / easyIffAidCovers / pairGrounds / effortCounterexample / reliefWitness / someWithoutAll](LeanPhi/Mozi/JianaiEase.lean)
+
+<a id="mozi-jianai-parents"></a>
+
+### M09 《墨子·兼爱下（孝子的回报）》
+
+`mozi-jianai-parents` · 核心 · **待独立复核**
+
+墨家 · [维基文库《墨子》简体转换本，版本 2370666。参校《墨子閒詁》卷四，版本 853988，回查《诗经·大雅·抑》版本 10649202](<https://zh.wikisource.org/zh-hans/墨子/兼愛下>) · 第十六篇答兼爱是否妨碍孝道，从孝子为亲打算的设问读到引《大雅》及其解释
+
+**待核原文推断（节述）**
+
+- P1　孝子希望别人爱利自己的双亲。墨子让他在先爱利别人的双亲和先恶贼别人的双亲之间比较。
+- P2　下文引用《大雅》，说施德有报，爱人、恶人也各有相应的回应。
+- C　要得到别人以爱利我亲来回报我，我就必须先爱利别人的双亲。
+
+**孝子若要得到惠及自己双亲的回报，是否只能先帮对方的双亲？**
+
+先限于原问的两种行为，再允许只帮对方本人。保留善恶都有回应，检查回报能否惠及最初施助者的双亲。
+
+关键词　孝子、互惠、先后、必要条件
+
+**不能推出**　给定恶待对方双亲得不到善报，限于原问两项时能选出善待。若声称别无他法，尚可只救对方本人，由对方为报恩给我的双亲送药。若报仅指双方双亲之间同类照料的回报，这一反例不适用。
+
+[研读笔记](studies/mozi-jianai-parents.md) · [withinPair / necessityIffExclusion / priorBenefit / commonGrounds / casesActive / rescueCounterexample / sameBeneficiaryWitness](LeanPhi/Mozi/JianaiParents.lean)
 
 <a id="mozi-feigong"></a>
 
@@ -1415,9 +1478,9 @@
 
 <a id="descartes-meditations-3"></a>
 
-### 《第一哲学沉思集·第三沉思》
+### D03 《第一哲学沉思集·第三沉思》
 
-`descartes-meditations-3` · 核心 · **待校读**
+`descartes-meditations-3` · 核心 · **待独立复核**
 
 笛卡尔 · [维基文库拉丁文，Adam 与 Tannery 本](<https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_III>) · 第 13–16 段，尤其第 14 段从一般因果原则到观念的表象内容，AT VII 40–42
 
@@ -1426,13 +1489,18 @@
 - P1　各观念就思维样态看没有显出的等级差异，就所表象的东西看却有客观实在性的差别。
 - P2　完全的动力因至少须有和结果一样多的实在性。笛卡尔把这条原则也用于观念。
 - P3　若观念中有某项在原因中全无，它就来自虚无。但在理智中作为表象而存在并非全无。
+- P4　首要原因仅仅也以该物为表象对象还不够。即使一个观念来自另一个，最终也须追到有原型作原因的最初观念。
 - C　观念之所以含有这种而非另一种客观实在性，须有一个形式实在性至少与之相当的原因。
 
 **从观念所表象的内容并非虚无，怎样推出原因的形式实在性至少要达到该内容的客观实在性？**
 
 把活动的等级和表象的等级分开。令两次同等级的思维分别表象样态和实体，检查只及样态的原因。标出哪一步需要跨两种等级作比较，查第 14 段是论证了这一比较、直接主张它，还是仅排除了无因产生。
 
-关键词　观念、客观实在性、形式实在性、因果
+关键词　观念、客观实在性、形式实在性、因果、因果充分性、卓越地包含
+
+**可推出**　按 §§14–15 逐项追问所表象的完满性，可得原因等级的下界。只排除思维活动来自无，或只保留两组等级各自的次序，都不够。单项且以等级足够解释具有时，缺项条件已与目标等强。§16 另须排除我自身，所得是另一原因存在。
+
+[研读笔记](studies/descartes-adequacy.md) · [cannotLack / itemBound / missingIff / oneItemIff / objectiveBound / forcesIff / traceBound / otherCause / otherByRank / testIff / orderOnly / sameScale / actsOnly / objectiveOnly / finiteCopies / beyondMe / machineExample / machineContrast](LeanPhi/Descartes/Adequacy.lean)
 
 <a id="descartes-conservation"></a>
 
@@ -2138,9 +2206,15 @@
 
 ### 《人性论·第一卷·人格同一性》
 
-`hume-identity` · 核心 · **待校读**
+`hume-identity` · 核心 · **待独立复核**
 
-休谟 · [Hume Texts Online 英文，按网站段落编号](<https://davidhume.org/texts/t/1/4/6#20>) · T 1.4.6.18–21，记忆、相似与因果联系
+休谟 · [Hume Texts Online 英文校订本，第一卷（1739），按网站段落编号](<https://davidhume.org/texts/t/1/4/6#20>) · T 1.4.6.18–21，SBN 260–262，记忆、相似与因果联系。对读 T App.20–21
+
+**待核原文推断（节述）**
+
+- P1　第 18 段说记忆唤起相似意象，促进知觉之间的过渡。第 19 段把心灵描述为有因果联系的知觉系统。
+- P2　第 20 段说我们靠记忆获得因果观念，也承认有些完全忘却的日子属于自己的过去。
+- C　可以把同一条因果链及人格同一性延伸到记忆以外。在考察因果关系时，记忆主要帮助发现同一性。
 
 **从记忆使人获得因果观念，能否推出人格同一性可以延伸到已完全遗忘的经历？**
 
@@ -2148,19 +2222,34 @@
 
 关键词　人格同一性、知觉、记忆、因果链
 
+**可推出**　若已把遗忘的一日纳入同一知觉系统，逐项记得就不是归属的必要条件。两段历史可以有相同的记忆而中间经历不同。仅凭因果观念不能认定某一件往事。
+
+[研读笔记](studies/hume-identity.md) · [followChain / beyondRecall / preserves / eachHistory / noCommonMiddle / facultyContrast](LeanPhi/Hume/Memory.lean)
+
 <a id="hume-motivation"></a>
 
 ### 《人性论·第二卷·意志的动机》
 
-`hume-motivation` · 核心 · **待校读**
+`hume-motivation` · 核心 · **待独立复核**
 
-休谟 · [Hume Texts Online 英文，按网站段落编号](<https://davidhume.org/texts/t/2/3/3#3>) · T 2.3.3.2–4，推理如何影响意志，连读第 1 段的两项目标
+休谟 · [Hume Texts Online 英文校订本，第二卷（1739），按网站段落编号](<https://davidhume.org/texts/t/2/3/3#3>) · T 2.3.3.1–4，SBN 413–415，意志的动机与直接对抗。连读第 5–7 段
+
+**待核原文推断（节述）**
+
+- P1　第 2 段将推理分为论证与经验推理，并断言抽象论证对行动的影响只经由对因果的判断。
+- P2　第 3 段说经验推理发现因果联系。若对象本身都不引起关切，发现联系也不会产生冲动。
+- P3　第 4 段说直接对抗激情需要反向冲动，这个冲动若单独作用也能发动意志。
+- C　理性单独不能发动意志，因而也不能以自己的反向冲动直接对抗激情。
 
 **人若不在乎手段与结果，知道两者的因果关系也不促使他行动。由此能否推出理性永远不能单独激发行动？**
 
 两人都知道按下按钮能点亮灯。甲想读书，乙对亮暗和按键均无偏好。先问手段知识是否足够，再查休谟对抽象推理和因果推理的划分能否覆盖所有可能的动机。
 
 关键词　理性、激情、动机、手段
+
+**可推出**　在明说的两分和因果判断限制下，两种推理都不能在毫无关切时发动行动。纠正错误的手段判断可以使人停手，无须产生相反欲求。关于理性职权的规范判断另见事实与应当单元。
+
+[研读笔记](studies/hume-motivation.md) · [noIndependentStart / deletion / noDirectOpposition / lamp / correction / twoRoutes](LeanPhi/Hume/Motivation.lean)
 
 <a id="hume-duty-circle"></a>
 
@@ -2190,15 +2279,25 @@
 
 ### 《人性论·第三卷·道德区分》
 
-`hume-ought` · 核心 · **待校读**
+`hume-ought` · 核心 · **待独立复核**
 
-休谟 · [Hume Texts Online 英文，按网站段落编号](<https://davidhume.org/texts/t/3/1/1#27>) · T 3.1.1.26–27，从事实陈述到应当的过渡
+休谟 · [Hume Texts Online 英文校订本，第三卷（1740），按网站段落编号](<https://davidhume.org/texts/t/3/1/1#27>) · T 3.1.1.26–27，SBN 468–470，从事实到应当。循第 8 段注 67 对读 T 2.3.3.4
+
+**待核原文推断（节述）**
+
+- P1　第 27 段指出所见道德体系往往由事实叙述转入应当判断，没有交代新的关系如何得出。
+- P2　休谟要求解释这一过渡，并说明如何从完全不同的关系推出它。
+- C　段末说注意这一点将使人看出，善恶之分并非只奠基于对象关系，也不由理性察知。
 
 **从一些道德体系没有解释由“是”到“应当”的过渡，能否进一步推出善恶之分不能由理性察知？**
 
 区分休谟要求别人给出理由和他在段末作出的判断。用研究者的还书例固定“甲说过明天会还书”及其语境，改变义务的真假。另查“此话构成承诺”和“承诺应履行”各起什么作用，回查前文是否另有依据。
 
 关键词　事实、应当、规范前提、承诺
+
+**不能推出**　单凭省略理由不能排除另有比较标准，前文另有论证。沿注 67 回查第二卷，若“应当”限定正当职权，从理性实际只能辅助到理性只应辅助，少了职权受能力限制的依据。只计这一有条件的缺口。
+
+[研读笔记](studies/hume-ought.md) · [withBoth / deleteEither / matchIff / bareFacts / balanceFits / byCancellation / unspokenStandard / localCounterexample / earlierFork / officeIff / officeCounterexample](LeanPhi/Hume/Ought.lean)
 
 <a id="hume-induction"></a>
 
@@ -2253,9 +2352,15 @@
 
 ### 《道德原则研究》
 
-`hume-justice` · 延伸 · **待校读**
+`hume-justice` · 延伸 · **待独立复核**
 
-休谟 · [Hume Texts Online 英文，按网站段落编号](<https://davidhume.org/texts/m/3#3>) · M 3.1–5，第三节第一部分的丰裕假设
+休谟 · [Hume Texts Online 英文校订本，1777 年版，按网站段落编号](<https://davidhume.org/texts/m/3#3>) · M 3.1–5，SBN 183–184，普遍丰裕与正义。对读 M 3.6、3.12、附录三第 7–8 段
+
+**待核原文推断（节述）**
+
+- P1　每个人都不费力地取得所欲的外物，别人取走某物也能立即得到等值替代品。
+- P2　在这样的条件下，防止取物损失无需划分私人财产。
+- C　休谟由此称正义全无用处，不能在德目中占一席之地。
 
 **从一切外物都充分丰裕时无需划分财产，能否推出正义在这种社会里毫无用途？**
 
@@ -2263,25 +2368,33 @@
 
 关键词　正义、效用、财产、稀缺
 
+**不能推出**　外物完全可替代，两人仍可能需要可靠的约定才会合奏。守诺也是休谟列出的正义内容。若把丰裕扩大到保证他人合作，或只讨论财物划分，这个反例不适用。
+
+[研读笔记](studies/hume-justice.md) · [replacement / incentives / plan / redundantIff / partitionNeutral / abundanceCounterexample / restricted](LeanPhi/Hume/Justice.lean)
+
 <a id="hume-dialogues"></a>
 
 ### 《自然宗教对话录》
 
-`hume-dialogues` · 延伸 · **待校读**
+`hume-dialogues` · 延伸 · **待独立复核**
 
-休谟 · [Hume Texts Online 英文，按网站段落编号](<https://davidhume.org/texts/d/2#5>) · D 2.5、2.17–18，克里安西斯的机器类比与斐洛的回应
+休谟 · [Hume Texts Online 英文校订本，1779 年初版，按网站段落编号](<https://davidhume.org/texts/d/2#5>) · D 2.5、2.17–18，KS 143、147，对读第 7–9、14–16、21–24 段
 
 **待核原文推断（节述）**
 
-- P1　克里安西斯把自然中手段与目的的配合比作人工机器的安排。
-- P2　他按经验类比，从相似结果推相似原因。
-- C　世界的成因在某些方面与人的设计心智相似。
+- P1　克里安西斯认为，自然与人工机器在手段配合目的这一点十分相似。
+- P2　他援用从相似结果推相似原因的经验类比，斐洛追问局部经验能否移用于世界整体。
+- C　克里安西斯推断，自然的成因在某些方面类似人的设计心智。
 
 **克里安西斯从自然与机器都表现出手段和目的的配合，能在多大程度上推出自然的成因类似人的设计心智？**
 
 让人工装置与自发形成的系统具有相同的功能配合。分开类比提供多少支持和能否排除其他成因。对读斐洛关于环境差异的质疑，分别标明两位说话者的主张。
 
 关键词　类比、设计、经验、推理强度
+
+**不能推出**　保持人工制品经验不变，世界中同一种功能配合对类人原因的支持可以升高、持平或下降。若接受证据方向可跨域保留，方向才确定。检验的是克里安西斯的类推，未计为休谟本人的缺口。
+
+[研读笔记](studies/hume-dialogues.md) · [direction / threeExtensions / notCertain / notForced / transport / weakerThanMatching](LeanPhi/Hume/Analogy.lean)
 
 <a id="madhyamaka"></a>
 

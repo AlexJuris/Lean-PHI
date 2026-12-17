@@ -1,0 +1,25 @@
+[
+  {
+    "id": "mozi-jianai-parents",
+    "speaker": "墨子",
+    "attribution": "原文推断",
+    "force": "把必先读作得到这种回报的必要条件",
+    "tags": ["方向", "量词", "分类"],
+    "premises": {
+      "P1": {"kind": "明说", "text": "@P1"},
+      "P2": {"kind": "明引", "text": "@P2"},
+      "R1": {"kind": "解释", "text": "固定孝子为亲打算。先做的事与后来受报的对象分开，答谢本人和照料双亲可以同时发生。"},
+      "T1": {"kind": "让步", "text": "先善待乙亲就能得到惠及甲亲的回报，先恶待乙亲就得不到这种回报。"},
+      "R2": {"kind": "解释", "text": "只在原问的善待和恶待之间二选一。"},
+      "H1": {"kind": "修补", "text": "只救乙本人不能换来乙报恩照料甲亲。"}
+    },
+    "conclusion": "@C",
+    "tests": [
+      {"id":"main","kind":"原检","inputs":["P1","P2","R1","T1"],"reading":"若必要条件适用于所有办法，它也应适用于只救乙本人的情形。乙答谢甲并给甲亲送药。","result":"不能推出","ref":"LeanPhi/Mozi/JianaiParents.lean#rescueCounterexample"},
+      {"id":"pair","kind":"改读","base":"main","inputs":["P1","P2","R1","T1","R2"],"reading":"限于原问两项，排除恶待即可。","result":"可推出","ref":"LeanPhi/Mozi/JianaiParents.lean#withinPair"},
+      {"id":"benefit","kind":"改读","base":"main","inputs":["P1","P2","R1","T1"],"reading":"在三种起手中，问能否断定先有善行，不指定当初救助的对象。","result":"可推出","ref":"LeanPhi/Mozi/JianaiParents.lean#priorBenefit"},
+      {"id":"exclusion","kind":"修补","base":"main","inputs":["P1","P2","R1","T1","H1"],"reading":"仅在三项内，排除救人后报恩照料其双亲，恰能恢复必要条件。","result":"可推出","ref":"LeanPhi/Mozi/JianaiParents.lean#necessityIffExclusion"},
+      {"id":"control","kind":"对照","base":"main","inputs":["P1","P2","R1","T1"],"reading":"仅删去第三行的送药。答谢甲本人仍成立，必要条件可以为真。","result":"可满足","ref":"LeanPhi/Mozi/JianaiParents.lean#sameBeneficiaryWitness"}
+    ]
+  }
+]

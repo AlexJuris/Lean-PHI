@@ -1,0 +1,44 @@
+[
+  {
+    "id": "descartes-iii-14-adequacy",
+    "speaker": "笛卡尔",
+    "attribution": "原文推断",
+    "force": "观念的首要原因是否至少达到所表象内容的等级",
+    "tags": ["因果","比较","观念","实在性"],
+    "premises": {
+      "P1": {"kind":"明说","text":"@P1"},
+      "P2": {"kind":"明说","text":"@P2"},
+      "P3": {"kind":"明说","text":"@P3"},
+      "P4": {"kind":"明说","text":"@P4"},
+      "R1": {"kind":"重构","text":"原因若具有某项正面规定，便至少达到具有该项所要求的等级。"},
+      "R2": {"kind":"解释","text":"待解释项包括按所表象者的等级来考察的内容。"},
+      "R3": {"kind":"解释","text":"只用思维活动的等级衡量所需的原因。"},
+      "R4": {"kind":"重构","text":"待解释项的要求随表象等级严格递增，但不要求两套等级相同。"},
+      "R5": {"kind":"解释","text":"原因也表象该项就算具有它。第 15 段拒绝这种回答。"}
+    },
+    "conclusion": "@C",
+    "tests": [
+      {"id":"main","kind":"原检","inputs":["P3","P4","R1","R2"],"reading":"逐项排除缺失，再取按所表象者的等级追问的一项。没有将 P2 后半的推广直接用作前提。","result":"可推出","ref":"LeanPhi/Descartes/Adequacy.lean#objectiveBound"},
+      {"id":"act","kind":"改读","base":"main","inputs":["P1","P3","R1","R3"],"reading":"若只检验作为样态的活动，形状和石头两次思考都可得到支持，实体等级仍未达到。","result":"不能推出","ref":"LeanPhi/Descartes/Adequacy.lean#actsOnly"},
+      {"id":"order","kind":"改读","base":"main","inputs":["P1","P3","R1","R4"],"reading":"保持内容和解释要求各自的严格次序，最高项仍可能达不到表象的等级。","result":"不能推出","ref":"LeanPhi/Descartes/Adequacy.lean#orderOnly"},
+      {"id":"thought","kind":"改读","base":"main","inputs":["P3","R1","R5"],"reading":"容许仅仅也想到该项时，既有表象又缺少相应实际完满性仍然可能。","result":"不能推出","ref":"LeanPhi/Descartes/Adequacy.lean#objectiveOnly"}
+    ]
+  },
+  {
+    "id": "descartes-iii-16-other",
+    "speaker": "笛卡尔",
+    "attribution": "原文推断",
+    "force": "排除我具有所需完满性后的存在结论",
+    "tags": ["因果","存在","观念"],
+    "premises": {
+      "P1": {"kind":"明说","text":"至少有一个解释该观念内容的原因。"},
+      "P2": {"kind":"明说","text":"若原因欠缺观念中的某项正面规定，这一项就来自无。但它不能来自无。"},
+      "P3": {"kind":"明说","text":"我确知自己既不形式地也不卓越地具有这一项。"},
+      "R1": {"kind":"解释","text":"只检验已知事实的后果，保留对知识来源的追问。"}
+    },
+    "conclusion": "至少存在一个不同于我的原因。",
+    "tests": [
+      {"id":"main","kind":"原检","inputs":["P1","P2","P3","R1"],"reading":"任取实际原因。若它是我，便与已排除缺项相冲突。","result":"可推出","ref":"LeanPhi/Descartes/Adequacy.lean#otherCause"}
+    ]
+  }
+]

@@ -1,0 +1,66 @@
+[
+  {
+    "id": "hume-t-1-4-6-20",
+    "location": "T 1.4.6.18–20，SBN 260–262",
+    "speaker": "休谟",
+    "attribution": "原文推断",
+    "force": "承认同一经历链时可超出逐项回忆",
+    "tags": ["同一", "因果", "传递", "量词"],
+    "premises": {
+      "P1": {
+        "kind": "上下文",
+        "text": "@P1"
+      },
+      "P2": {
+        "kind": "明说",
+        "text": "@P2"
+      },
+      "R1": {
+        "kind": "解释",
+        "text": "只沿已认定同属一个知觉系统的承接传递归属。"
+      },
+      "R2": {
+        "kind": "重构",
+        "text": "记忆能力是作出任何归属判断的条件。"
+      }
+    },
+    "conclusion": "@C",
+    "tests": [
+      {
+        "id": "main",
+        "kind": "原检",
+        "inputs": ["P1", "P2", "R1"],
+        "reading": "若已忘记的经历与现在同在这一条链内，则同一性不要求逐项回忆。",
+        "result": "可推出",
+        "ref": "LeanPhi/Hume/Memory.lean#beyondRecall"
+      },
+      {
+        "id": "histories",
+        "kind": "对照",
+        "base": "main",
+        "inputs": ["P1", "P2", "R1"],
+        "reading": "给出记忆两端相同而具体中间环节不同的两段历史。",
+        "result": "可满足",
+        "ref": "LeanPhi/Hume/Memory.lean#eachHistory"
+      },
+      {
+        "id": "unique",
+        "kind": "改读",
+        "base": "main",
+        "inputs": ["P1", "P2", "R1"],
+        "reading": "把各有一环加强为能认定共同的某件事。",
+        "result": "不能推出",
+        "ref": "LeanPhi/Hume/Memory.lean#noCommonMiddle"
+      },
+      {
+        "id": "faculty",
+        "kind": "对照",
+        "base": "main",
+        "inputs": ["P1", "P2", "R1", "R2"],
+        "reading": "每次判断都需要记忆能力，仍可归属一段不记得的经历。",
+        "result": "可满足",
+        "ref": "LeanPhi/Hume/Memory.lean#facultyContrast"
+      }
+    ]
+  }
+]

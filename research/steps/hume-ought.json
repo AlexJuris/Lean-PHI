@@ -1,0 +1,172 @@
+[
+  {
+    "id": "hume-t-3-1-1-27",
+    "location": "T 3.1.1.26–27，SBN 468–470",
+    "speaker": "休谟",
+    "attribution": "原文推断",
+    "force": "单看段末追加观察的证明力",
+    "tags": ["方向", "比较", "依赖"],
+    "premises": {
+      "P1": {
+        "kind": "明说",
+        "text": "@P1"
+      },
+      "P2": {
+        "kind": "明说",
+        "text": "@P2"
+      },
+      "R1": {
+        "kind": "重构",
+        "text": "比较两行未列评价标准的收还记录，另查评价随成对消去是否不变。"
+      },
+      "P3": {
+        "kind": "上下文",
+        "text": "第 18 段的两分和第 19–26 段对两条路线的排除。"
+      }
+    },
+    "conclusion": "@C",
+    "tests": [
+      {
+        "id": "main",
+        "kind": "原检",
+        "inputs": ["P1", "P2"],
+        "reading": "仅由省略没有排除另有比较标准。完整的道德认识问题仍需查前文。",
+        "result": "不能推出"
+      },
+      {
+        "id": "ledger",
+        "kind": "对照",
+        "base": "main",
+        "inputs": ["P1", "P2", "R1"],
+        "reading": "已见两行不能决定通则，与存在统一的判别程序相容。",
+        "result": "可满足",
+        "ref": "LeanPhi/Hume/Ought.lean#localCounterexample"
+      },
+      {
+        "id": "fork",
+        "kind": "回查",
+        "base": "main",
+        "inputs": ["P1", "P2", "P3"],
+        "reading": "接受两路穷尽且均被排除时，理性单独辨别的结论可以排除。",
+        "result": "可推出",
+        "ref": "LeanPhi/Hume/Ought.lean#earlierFork"
+      }
+    ]
+  },
+  {
+    "id": "hume-t-2-3-3-4-office",
+    "location": "T 2.3.3.4，SBN 415，循 T 3.1.1.8 注 67 回查",
+    "speaker": "休谟",
+    "attribution": "原文推断",
+    "force": "能力范围能否限定正当职权",
+    "tags": ["模态", "方向", "依赖"],
+    "premises": {
+      "P1": {
+        "kind": "明说",
+        "text": "理性可以辅助，不能独立主导意志。"
+      },
+      "R1": {
+        "kind": "解释",
+        "text": "将应当读为正当职能的许可范围。"
+      },
+      "R2": {
+        "kind": "解释",
+        "text": "只陈述实际能执行的辅助功能。"
+      },
+      "H1": {
+        "kind": "修补",
+        "text": "正当职权必须能实际行使。"
+      }
+    },
+    "conclusion": "理性的正当职权只含辅助。",
+    "related": ["hume-motivation"],
+    "tests": [
+      {
+        "id": "main",
+        "kind": "原检",
+        "inputs": ["P1", "R1"],
+        "reading": "实际能力相同，两种许可均承认辅助，但仅一种排除独立主导。",
+        "result": "不能推出",
+        "ref": "LeanPhi/Hume/Ought.lean#officeCounterexample"
+      },
+      {
+        "id": "function",
+        "kind": "改读",
+        "base": "main",
+        "inputs": ["P1", "R2"],
+        "reading": "若仅重述实际功能限制，不引入许可。",
+        "result": "可推出",
+        "ref": "LeanPhi/Hume/Ought.lean#officeCounterexample"
+      },
+      {
+        "id": "license",
+        "kind": "修补",
+        "base": "main",
+        "inputs": ["P1", "R1", "H1"],
+        "reading": "正当职权以实际能力为限，在本模型中是必要且充分的。",
+        "result": "可推出",
+        "ref": "LeanPhi/Hume/Ought.lean#officeIff"
+      }
+    ]
+  },
+  {
+    "id": "hume-return-example",
+    "location": "T 3.1.1.27 的读者例子",
+    "speaker": "研究者",
+    "attribution": "读者追问",
+    "force": "事实陈述到归还义务",
+    "tags": ["依赖", "方向"],
+    "premises": {
+      "P1": {
+        "kind": "重构",
+        "text": "甲在给定语境说过明天还书。"
+      },
+      "H1": {
+        "kind": "修补",
+        "text": "此话构成承诺。"
+      },
+      "H2": {
+        "kind": "修补",
+        "text": "这种承诺应当履行。"
+      }
+    },
+    "conclusion": "甲明天应当还书。",
+    "tests": [
+      {
+        "id": "main",
+        "kind": "原检",
+        "inputs": ["P1"],
+        "reading": "评价未受约束时，相同事实容许不同评价。",
+        "result": "不能推出",
+        "ref": "LeanPhi/Hume/Ought.lean#bareFacts"
+      },
+      {
+        "id": "one",
+        "kind": "修补",
+        "base": "main",
+        "inputs": ["P1", "H1"],
+        "reading": "只认定承诺，没有履约原则。",
+        "result": "不能推出",
+        "ref": "LeanPhi/Hume/Ought.lean#deleteEither"
+      },
+      {
+        "id": "two",
+        "kind": "修补",
+        "base": "main",
+        "inputs": ["P1", "H2"],
+        "reading": "只给履约原则，没有承诺。",
+        "result": "不能推出",
+        "ref": "LeanPhi/Hume/Ought.lean#deleteEither"
+      },
+      {
+        "id": "both",
+        "kind": "修补",
+        "base": "main",
+        "inputs": ["P1", "H1", "H2"],
+        "reading": "加入两条条件再行推导。",
+        "result": "可推出",
+        "ref": "LeanPhi/Hume/Ought.lean#withBoth"
+      }
+    ]
+  }
+]
