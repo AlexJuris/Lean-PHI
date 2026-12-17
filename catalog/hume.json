@@ -96,8 +96,8 @@
       "id": "hume-causation",
       "title": "人性论·第一卷·必然联系",
       "author": "休谟",
-      "edition": "Hume Texts Online 英文，按网站段落编号",
-      "url": "https://davidhume.org/texts/t/1/3/14",
+      "edition": "Hume Texts Online 英文校订本，第一卷（1739），按网站段落编号",
+      "url": "https://davidhume.org/texts/t/1/3/14#33",
       "role": "核心",
       "location": "T 1.3.14.31–33，SBN 169–171，因果关系的两种定义及第二条推论。连读第 28–30、35 段",
       "question": "对象是否结合、心灵是否形成预期各有两种可能，能否推出偶然与绝对必然之间没有中间情形？",
@@ -117,7 +117,21 @@
         "偶然",
         "排中律"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/hume-causation.md",
+      "proofs": {
+        "LeanPhi/Hume/Necessity.lean": [
+          "noMiddleIff",
+          "withIndifference",
+          "complementReading",
+          "twoTrials",
+          "trainingCounterexample",
+          "unseenRow",
+          "allTablesIff"
+        ]
+      },
+      "verdict": "不能推出",
+      "summary": "若偶然要求两项皆无，分别作二分无法排除有规律而初见者尚无预期。若偶然只要求两项不同时具备，二分成立，却容许这种不同步。"
     },
     {
       "id": "hume-common-quality",
@@ -137,8 +151,31 @@
         "conclusion": "这些对象必定通过我们发现它们共有的某种性质产生该效果。"
       },
       "test": "分开两两相似、全体共有、已发现及起作用。即使让同一个原因种类始终决定同一种结果，已知的共同点能否区别正例与对照？",
-      "terms": ["同果同因", "相似", "共同性质", "因果规则"],
-      "stage": "source"
+      "terms": [
+        "同果同因",
+        "相似",
+        "共同性质",
+        "因果规则"
+      ],
+      "stage": "formal",
+      "study": "studies/hume-common-quality.md",
+      "proofs": {
+        "LeanPhi/Hume/CommonQuality.lean": [
+          "contrastIff",
+          "classifiesIff",
+          "sameKind",
+          "pairwiseMarks",
+          "noSharedMark",
+          "noVisibleContrast",
+          "swapTests",
+          "cardCounterexample",
+          "inspectCore",
+          "individualIffUnique",
+          "twoContacts"
+        ]
+      },
+      "verdict": "不能推出",
+      "summary": "同果同因可以严格成立，但共同起作用的内芯可能尚未被识别。同面卡能发不同音，单凭已知图案无法归因。若第五条只要求继续寻找共同原因，反例并不否定这项研究方法。"
     },
     {
       "id": "hume-identity",
@@ -239,7 +276,10 @@
       "role": "延伸",
       "location": "D 2.5、2.17–18，克里安西斯的机器类比与斐洛的回应",
       "argument": {
-        "premises": ["克里安西斯把自然中手段与目的的配合比作人工机器的安排。", "他按经验类比，从相似结果推相似原因。"],
+        "premises": [
+          "克里安西斯把自然中手段与目的的配合比作人工机器的安排。",
+          "他按经验类比，从相似结果推相似原因。"
+        ],
         "conclusion": "世界的成因在某些方面与人的设计心智相似。"
       },
       "question": "两个结果在部分结构上相似，是否足以推出它们的成因也相似？",

@@ -45,7 +45,7 @@
 
 ### 第二阶段　纵向读完一条论证链
 
-**墨家**　先查从轻重到确数的[《非攻上》](studies/mozi-feigong.md)与从两例到全称的[《非命上》](studies/mozi-feiming-order.md)。下一步查[《兼爱上》](LIBRARY.md#mozi-jianai)由视人如己排除盗窃时，是否已经说明列出的动机穷尽所有情形。保留[《小取》](studies/mozi-xiaoqu.md)的同义假设、[空马群](studies/mozi-m01.md)等对照，单独核查冲突由谁引入。
+**墨家**　对照《兼爱上》的[兼爱无盗](studies/mozi-jianai.md)与[相恶则乱](studies/mozi-jianai-hatred.md)。先核对上篇从不相爱到攻国的语气，再查中篇的“必”能否作为同一条依据。继续复核[《非攻上》](studies/mozi-feigong.md)的确数、[《非命上》](studies/mozi-feiming-order.md)的全称。保留[《小取》](studies/mozi-xiaoqu.md)的同义假设、[空马群](studies/mozi-m01.md)等对照，单独核查冲突由谁引入。
 
 **斯宾诺莎**　从[逐条复查](studies/spinoza-steps.md)选定一个推断，核对[第一轮](studies/spinoza-e1.md)的明引与[第二轮](studies/spinoza-joint.md)的定义。对 I.36，[反例](studies/spinoza-effect-gap.md)保留前 35 项，[加强模型](studies/spinoza-s06.md)给每个体安排后继。接下来查 I.16 的“性质”是否足以充当 I.36 的“结果”。对 [II.7](studies/spinoza-idea-order.md)，查附释是否能独立论证反向依赖。下表是整部重构仍须满足的要求。
 

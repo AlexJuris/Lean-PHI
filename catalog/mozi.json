@@ -3,7 +3,7 @@
   "name": "墨家",
   "difficulty": 3,
   "potential": 5,
-  "focus": "先查《非攻上》的数量推断、《非命上》的举例与全称结论，再回查《小取》哪些冲突依赖读者补入的条件。其余篇章沿原文追查名、类、故和权衡的依据。",
+  "focus": "对照《兼爱上》从乱源到无盗和从相恶到乱的两个方向，再查《非攻上》的确数、《非命上》的全称和《小取》中读者补入的条件。",
   "works": [
     {
       "id": "mozi-xiaoqu",
@@ -140,29 +140,86 @@
     },
     {
       "id": "mozi-jianai",
+      "case": "M05",
       "title": "墨子·兼爱上",
       "author": "墨家",
-      "edition": "维基文库《墨子》简体转换本",
+      "edition": "维基文库《墨子》简体转换本，页面版本 2200468",
       "url": "https://zh.wikisource.org/zh-hans/墨子/兼愛上",
-      "role": "延伸",
-      "location": "第十四篇，盗贼与诸侯相攻两例后的兼相爱设问",
+      "role": "核心",
+      "location": "第十四篇第二段的盗例与乱源总括，第三段视人之室的设问",
       "argument": {
         "premises": [
-          "文中所举的盗窃为利己家而损人家。",
+          "窃取别人家的财物以利自家的人，爱自家而不爱别人家。盗贼也在所举的乱事之内。",
+          "对这些乱事，文中概括其起因都是不相爱。",
           "假定兼相爱，视他人之家如同自己之家。"
         ],
         "conclusion": "在这种情形下，就没有人行窃。"
       },
-      "question": "从视人之室若其室到无人行窃，排除了哪些动机？原文有无把所举动机说成一切盗窃的必要条件？",
-      "test": "回查上段对乱源的总括，先保留视人如己的条件。旧题的四比一权重只表示有所关心，不能直接充当反例。",
+      "question": "若每次盗窃都起于某处不相爱，从兼相爱到无盗还需要穷尽所有盗窃动机吗？",
+      "test": "分别保留对盗者的概括与对一切乱事的总括。另查若只保留曾有的盗例，能否断定兼爱时必定无盗。旧题的四比一权重不能充当视人如己。",
       "terms": [
         "兼相爱",
         "亏人自利",
-        "普遍性",
-        "权重"
+        "乱源",
+        "必要条件"
       ],
-      "stage": "source",
-      "book": "兼爱上"
+      "stage": "formal",
+      "book": "兼爱上",
+      "study": "studies/mozi-jianai.md",
+      "verdict": "可推出",
+      "summary": "若每次盗窃都起于不相爱，兼相爱就排除了盗窃的必要条件，无须穷尽各种动机。只保留曾有的盗例会丢掉总括，不计为反例。仍须核对该总括的范围。",
+      "proofs": {
+        "LeanPhi/Mozi/Jianai.lean": [
+          "noTheftOfProfile",
+          "originOfProfile",
+          "noTheftOfOrigin",
+          "reportedTheft",
+          "inclusiveHomes",
+          "exampleOnly"
+        ]
+      }
+    },
+    {
+      "id": "mozi-jianai-hatred",
+      "case": "M06",
+      "title": "墨子·兼爱上（交相恶则乱）",
+      "author": "墨家",
+      "edition": "维基文库《墨子》简体转换本，页面版本 2200468",
+      "url": "https://zh.wikisource.org/zh-hans/墨子/兼愛上",
+      "role": "核心",
+      "location": "第十四篇第二、三段列乱事与乱源，末段以故字收束的两项判断",
+      "argument": {
+        "premises": [
+          "所列不孝、不慈、盗、贼、乱家、攻国等乱事，都起于不相爱。",
+          "若天下兼相爱，所列乱事都消失，天下治。"
+        ],
+        "conclusion": "若天下人彼此相恶，天下就乱。"
+      },
+      "question": "哪一步保证相恶一定通过至少一种乱事表现出来？若相恶指心中的敌意，前文能排除相恶却克制的情形吗？",
+      "test": "保留每类乱事的实例、乱源总括和兼爱则治。区分不相爱与交相恶。分别查慈孝是否包含内心态度，以及中篇是否另给了足够的前提。",
+      "terms": [
+        "交相恶",
+        "必要条件",
+        "充分条件",
+        "慈孝"
+      ],
+      "stage": "formal",
+      "book": "兼爱上",
+      "study": "studies/mozi-jianai-hatred.md",
+      "verdict": "不能推出",
+      "summary": "仅按相恶指内心敌意、乱事按行为判断，所列乱事都起于不相爱，并不足以排除彼此敌视却各自克制。若相恶已包含失慈或攻伐必发，反例不适用。",
+      "proofs": {
+        "LeanPhi/Mozi/JianaiOrder.lean": [
+          "lovePreventsEach",
+          "orderOfLove",
+          "fixedEvidence",
+          "hatredCounterexample",
+          "oneRuleSuffices",
+          "warDirection",
+          "warBridge",
+          "rulesForceIff"
+        ]
+      }
     },
     {
       "id": "mozi-feigong",
