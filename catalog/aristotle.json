@@ -119,12 +119,20 @@
     },
     {
       "id": "aristotle-posterior",
+      "case": "A07",
       "title": "工具论·后分析篇",
       "author": "亚里士多德",
-      "edition": "MIT Internet Classics Archive，G. R. G. Mure 英译",
+      "edition": "MIT Internet Classics Archive，G. R. G. Mure 英译，核对 Aristotle Reader 的 Ross 1964 希腊文",
       "url": "https://classics.mit.edu/Aristotle/posterior.1.i.html",
       "role": "核心",
-      "location": "第一卷第 13 章，行星远近与闪烁的例子",
+      "location": "第一卷第 13 章，78a22–78b4，行星远近与闪烁的例子，参看第一卷第 3 章对循环证明的限制",
+      "argument": {
+        "premises": [
+          "行星不闪烁，凡不闪烁的天体都近。后一个前提在本例中从归纳或感知取得。",
+          "本例还给定凡近的天体都不闪烁，近是其不闪烁的原因。"
+        ],
+        "conclusion": "第一段推出行星近。以近为中项，第二段推出行星不闪烁，作者说这一次还给出了缘故。"
+      },
       "question": "两个可互换的谓词都能充当中项时，证明事实与说明原因有何差别？",
       "test": "沿用文中的天文学设定，暂取“近”和“不闪烁”同外延且只有前者解释后者。交换中项，检查结论真假与解释方向。",
       "terms": [
@@ -133,7 +141,21 @@
         "事实",
         "原因"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/aristotle-posterior.md",
+      "proofs": {
+        "LeanPhi/Aristotle/Planets.lean": [
+          "nearOfSteady",
+          "steadyOfNear",
+          "sound",
+          "needsStart",
+          "bothIffStart",
+          "directionUnderdetermined",
+          "observationTest"
+        ]
+      },
+      "verdict": "可推出",
+      "summary": "从行星不闪烁推出行星近，再以近解释不闪烁，两次推理分别有效。若原先一条行星判断也没有，仅靠互换无法起步。作者给定了起点和解释方向，未从互推本身证明哪一项是原因。"
     },
     {
       "id": "aristotle-virtue-aim",
@@ -221,7 +243,7 @@
       "case": "A06",
       "title": "工具论·后分析篇（原因的否定）",
       "author": "亚里士多德",
-      "edition": "MIT Internet Classics Archive，G. R. G. Mure 英译",
+      "edition": "MIT Internet Classics Archive，G. R. G. Mure 英译，核对 Aristotle Reader 的 Ross 1964 希腊文",
       "url": "https://classics.mit.edu/Aristotle/posterior.1.i.html",
       "role": "核心",
       "location": "第一卷第 13 章 78b16–23 的冷热例与转换规则，连读第二卷第 16 章 98b25–38 和第 17 章",
@@ -239,18 +261,78 @@
         "必要条件",
         "多因一果"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/aristotle-explanation-denial.md",
+      "proofs": {
+        "LeanPhi/Aristotle/ExplanationDenial.lean": [
+          "denialIffNoException",
+          "denialOfNecessary",
+          "necessityOfDenial",
+          "excludeBoth",
+          "rangeTest",
+          "explanationChoice",
+          "flipOnClosedTerms",
+          "closedTermsExample"
+        ]
+      },
+      "verdict": "尚未判定",
+      "summary": "若凡有结果者都有此条件，便能推出无此条件则无此结果。仅凭事实互推和肯定解释，仍不能选定否定解释。I.13 明说正反规则。若允许代入否定项并在解释中消去双重否定，可从前一规则得到后一规则。能否这样代入待复核。"
+    },
+    {
+      "id": "aristotle-cause-extent",
+      "case": "A06B",
+      "title": "工具论·后分析篇（结果一定比原因更广吗）",
+      "author": "亚里士多德",
+      "edition": "希腊文据 Aristotle Reader 的 Ross 1964 校本，参照 MIT Internet Classics Archive 的 G. R. G. Mure 英译",
+      "url": "https://aristotle.johnhboyer.com/APo/book/2/?loc=99a%3A36",
+      "role": "核心",
+      "location": "第二卷第 17 章 99a30–37，连读 99a37–99b7 的另一个原因及第二卷第 16 章的月食例",
+      "argument": {
+        "premises": [
+          "每个 B 都有 A。B 适用于各个 D 种，且比每一个单独的种更广。",
+          "就这些 D 而言，B 是 A 的原因。"
+        ],
+        "conclusion": "A 必须比 B 更广。"
+      },
+      "question": "仅凭 B 解释各个 D 种的 A，能否推出至少有一个对象有 A 而没有 B？",
+      "test": "核对 99a32 的“更广”修饰哪一项。让 B 恰好覆盖各个种的总体，再分别让另一种有、没有一例脱离 B 的 A。对照已假定多种互斥原因的读法。",
+      "terms": [
+        "解释方向",
+        "外延",
+        "多因一果"
+      ],
+      "stage": "formal",
+      "study": "studies/aristotle-cause-extent.md",
+      "proofs": {
+        "LeanPhi/Aristotle/CauseExtent.lean": [
+          "notWiderIffDenial",
+          "widerOfOtherKind",
+          "widerIffSeparate",
+          "sameExtentCounterexample",
+          "otherKindContrast"
+        ]
+      },
+      "verdict": "不能推出",
+      "summary": "若 99a32 只说 B 比各单独的种更广，则单凭 B 解释 A 推不出 A 比 B 更广。甲乙兼有两项、丙两项皆无就能反驳。若按 Mure 英译已给定 A 更广，或另有一类经排斥 B 的原因得到 A，反例不适用。"
     },
     {
       "id": "aristotle-topics",
+      "case": "A08",
       "title": "工具论·论题篇",
       "author": "亚里士多德",
       "edition": "MIT Internet Classics Archive，W. A. Pickard-Cambridge 英译",
       "url": "https://classics.mit.edu/Aristotle/topics.1.i.html",
       "role": "核心",
-      "location": "第一卷第 1 章，证明与辩证推理的前提",
-      "question": "多数人接受的见解是否一定能取得科学证明所需的前提资格？",
-      "test": "让多数人接受一个实际为假的前提，保留有效的推理形式，分别按公认程度和前提的真值评估这段论证。",
+      "location": "第一卷第 1 章 100b18–101a5，从公认意见的界定到争辩推理的两种情形",
+      "argument": {
+        "premises": [
+          "真正公认的意见没有一个仅凭极浅表的假象取得认同。",
+          "作者以争辩推理的前提作对照，说其虚假通常很快就能看出。"
+        ],
+        "conclusion": "并非一切看似公认的意见都真正公认。"
+      },
+      "question": "作者凭什么从争辩推理的前提出发，断定存在看似公认而实际不公认的意见？",
+      "test": "分开两类争辩推理。先找一个看似公认的具体前提，核对“通常”修饰什么，检查是否已由定义预设要找的实例。再对照原问题。多数人接受的见解是否一定能取得科学证明所需的前提资格？让多数人接受一个实际为假的前提，分别核查认同和真值。",
       "terms": [
         "公认意见",
         "辩证推理",

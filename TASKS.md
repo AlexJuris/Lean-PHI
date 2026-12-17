@@ -36,7 +36,10 @@
 | [S08](studies/spinoza-effect-gap.md) | 保留 Joint 的 I.1–35 仍有无结果者，对照 [S06](studies/spinoza-s06.md) 的加强模型 | I.16 证明中由定义推出的性质可否算作 I.36 的结果？ |
 | [S09](studies/spinoza-idea-order.md) | II.7 明引给出前向对应，逆向有三对象反例 | 附释中同一物的两种表达能否独立排除额外依赖？ |
 | [N01](studies/names-white-horse.md) | 《白马论》与《小取》共用两匹马 | 只允许成群牵马，能否判定外延相同？ |
-| [A06](LIBRARY.md#aristotle-explanation-denial) | 《后分析篇》I.13，待查从肯定原因到否定原因的反向规则 | II.16 的多因讨论是否容许在同一论域内有另一条途径产生同一结果？ |
+| [A08](LIBRARY.md#aristotle-topics) | 《论题篇》I.1，待查作者如何证明有些意见只是看似公认 | 100b18–101a5 是否给出了独立于争辩推理定义的实例？多数人的认同能保证真值吗？ |
+| [A07](studies/aristotle-posterior.md) | 《后分析篇》I.13，行星例的两次推理都有效。交换中项无法提供起点或判定原因 | 原文对归纳或感知的说明具体覆盖哪个前提？ |
+| [A06B](studies/aristotle-cause-extent.md) | II.17，若仅凭单向解释要求结果比原因更广，三对象反例成立 | 99a32 的“更广”是否兼指 A 与 B？99a37 以后另一类的互斥原因是否已给定？ |
+| [A06](studies/aristotle-explanation-denial.md) | I.13，“无此因则无此果”需要反向的事实关系。解释规则仍待判定 | 墙例所用规则能否代入已经否定的项，并在解释关系中消去双重否定？ |
 | [A05](studies/aristotle-wall.md) | 墙不呼吸的推断成立。排除严格原因要求不呼吸的动物在所查范围内 | 78b21–23 的全称范围与 II.16 树木落叶例的范围要求是否一致？ |
 | [A04](studies/aristotle-virtue-aim.md) | 《尼各马可伦理学》II.6，两项程度比较没有限定德性的目标 | “更精确”是否已经限定同一种目标？查 1106b16 起的另一组理由 |
 | [A03](studies/aristotle-prior.md) | 《前分析篇》I.2 的空类反例违反《解释篇》7 的反对关系，初判已撤回 | 17b16–26 的对当规则是否适用于这里的全部词项？ |
