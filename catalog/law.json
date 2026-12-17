@@ -1,0 +1,204 @@
+{
+  "id": "law",
+  "name": "法哲学与现代法理学",
+  "focus": "选读法律实证主义、规范理论、法与道德之争、原则及司法解释。",
+  "works": [
+    {
+      "id": "law-austin",
+      "title": "法理学的范围",
+      "author": "约翰·奥斯丁",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.4324/9780429398018",
+      "access": "record",
+      "role": "核心",
+      "location": "第一讲，命令、义务和制裁",
+      "question": "命令与请求的区分取决于什么条件？",
+      "test": "核对表达愿望、施加不利后果和承担义务的主体。",
+      "terms": [
+        "命令",
+        "制裁",
+        "法律实证主义"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "law-pound",
+      "title": "法哲学导论",
+      "author": "罗斯科·庞德",
+      "edition": "Project Gutenberg #32168，英文版",
+      "url": "https://www.gutenberg.org/cache/epub/32168/pg32168-images.html#Page_59",
+      "role": "延伸",
+      "location": "第二讲，法律的目的",
+      "question": "不同历史叙述怎样陈述法律要实现的目标？",
+      "test": "摘录关于维持和平和协调利益的段落，注明历史语境。",
+      "terms": [
+        "社会法学",
+        "法律目的",
+        "利益"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "law-kelsen",
+      "title": "纯粹法理论",
+      "author": "汉斯·凯尔森",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1525/9780520312296",
+      "access": "record",
+      "role": "核心",
+      "location": "第五章，法律秩序的效力根据与基础规范",
+      "question": "追问规范效力时何处需要区分授权和事实？",
+      "test": "沿一次法律行为逐层列出所援引的上位规范。",
+      "terms": [
+        "基础规范",
+        "效力",
+        "规范层级"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "law-radbruch",
+      "title": "制定法的不法与超制定法的法",
+      "author": "古斯塔夫·拉德布鲁赫",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1093/ojls/gqi041",
+      "access": "record",
+      "role": "核心",
+      "location": "1946 年文章，法的安定性与正义冲突的段落",
+      "question": "何种程度的不正义被单独提出来讨论？",
+      "test": "对照不可忍受的冲突与刻意否定平等的措辞。",
+      "terms": [
+        "正义",
+        "法的安定性",
+        "制定法"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "law-hart",
+      "title": "法律的概念",
+      "author": "赫伯特·哈特",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1093/he/9780199644704.001.0001",
+      "access": "record",
+      "role": "核心",
+      "location": "第三版第五、六章，初级规则与次级规则",
+      "question": "承认规则与改变规则分别用于处理哪些困难？",
+      "test": "将只有初级规则的设定与其后提出的制度对照。",
+      "terms": [
+        "承认规则",
+        "次级规则",
+        "效力"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "law-separation",
+      "title": "实证主义与法律和道德的分离",
+      "author": "赫伯特·哈特",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.2307/1338225",
+      "access": "record",
+      "role": "延伸",
+      "location": "1958 年论文，公园禁止车辆的例子",
+      "question": "如何区分规则措辞适用时的核心与边缘情形？",
+      "test": "逐一记录文中列举的交通工具及提问方式。",
+      "terms": [
+        "规则",
+        "解释",
+        "分离命题"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "law-fidelity",
+      "title": "实证主义与忠于法律",
+      "author": "朗·富勒",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.2307/1338226",
+      "access": "record",
+      "role": "对读",
+      "location": "答哈特一文中讨论告密者案件与法律解释的部分",
+      "question": "评价法官的决定需要回查制定和适用法律的哪些事实？",
+      "test": "对读哈特的案例叙述，分清历史裁决与作者建议。",
+      "terms": [
+        "法与道德",
+        "忠于法律",
+        "解释"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "law-fuller",
+      "title": "法律的道德性",
+      "author": "朗·富勒",
+      "edition": "WorldCat 作者与书名检索，版本待选",
+      "url": "https://search.worldcat.org/search?q=Lon+Fuller+The+Morality+of+Law",
+      "access": "search",
+      "role": "核心",
+      "location": "第二章，雷克斯国王立法失败的故事",
+      "question": "八次失败分别发生在制定、公布还是适用阶段？",
+      "test": "把每项失败与相应的立法要求相配。",
+      "terms": [
+        "法治",
+        "内在道德",
+        "公布"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "law-cave",
+      "title": "洞穴奇案",
+      "author": "朗·富勒",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.2307/1336025",
+      "access": "record",
+      "role": "延伸",
+      "location": "1949 年虚构判决，首席法官与其后四份意见",
+      "question": "同一组事实被用于提出哪些裁判理由？",
+      "test": "按法官分列法律适用、赦免建议及最终投票。",
+      "terms": [
+        "虚构判决",
+        "紧急避险",
+        "裁判"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "law-dworkin",
+      "title": "规则模式",
+      "author": "罗纳德·德沃金",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.2307/1598947",
+      "access": "record",
+      "role": "核心",
+      "location": "1967 年论文，里格斯诉帕尔默案及原则与规则的区分",
+      "question": "不从自己的过错中获利在判决中怎样被援引？",
+      "test": "列出继承规则、所引原则与法官处理冲突的措辞。",
+      "terms": [
+        "法律原则",
+        "规则",
+        "权重"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "law-raz",
+      "title": "法律的权威",
+      "author": "约瑟夫·拉兹",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1093/acprof:oso/9780198253457.001.0001",
+      "access": "record",
+      "role": "核心",
+      "location": "首篇 Legitimate Authority，命令与行动理由",
+      "question": "服从权威时应如何处理原有行动理由？",
+      "test": "核对命令提供的理由和被排除的理由各指什么。",
+      "terms": [
+        "权威",
+        "行动理由",
+        "服从"
+      ],
+      "stage": "source"
+    }
+  ]
+}

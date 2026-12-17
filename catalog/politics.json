@@ -1,0 +1,186 @@
+{
+  "id": "politics",
+  "name": "二十世纪政治哲学与公共制度",
+  "focus": "选读行动、政治区分、自由、知识分散、社会正义、共同体与公共资源的制度安排。",
+  "works": [
+    {
+      "id": "politics-arendt",
+      "title": "人的境况",
+      "author": "汉娜·阿伦特",
+      "edition": "芝加哥大学出版社，第二版书目",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/H/bo29137972.html",
+      "access": "record",
+      "role": "核心",
+      "location": "第一章第 1–3 节及第五章开头",
+      "question": "劳动、工作与行动分别对应哪些生活条件？",
+      "test": "对照第一章的区分和第五章关于言说者身份的段落。",
+      "terms": [
+        "行动",
+        "复数性",
+        "公共领域"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "politics-schmitt",
+      "title": "政治的概念",
+      "author": "卡尔·施米特",
+      "edition": "芝加哥大学出版社，扩充版书目",
+      "url": "https://press.uchicago.edu/ucp/books/book/chicago/C/bo5458073.html",
+      "access": "record",
+      "role": "核心",
+      "location": "1932 年正文第 2–3 节，敌友之分",
+      "question": "政治上的敌人与私人仇敌怎样区分？",
+      "test": "分别核对公共性与个人好恶的限定语。",
+      "terms": [
+        "敌友",
+        "政治",
+        "公共性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "politics-berlin",
+      "title": "两种自由概念",
+      "author": "以赛亚·伯林",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1093/019924989X.003.0004",
+      "access": "record",
+      "role": "核心",
+      "location": "开头关于消极自由与积极自由的两节",
+      "question": "两种自由分别要回答什么问题？",
+      "test": "依次标出谈干涉范围和谈控制来源的问句。",
+      "terms": [
+        "自由",
+        "干涉",
+        "自主"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "politics-hayek",
+      "title": "知识在社会中的运用",
+      "author": "弗里德里希·哈耶克",
+      "edition": "Econlib，1945 年英文论文",
+      "url": "https://www.econlib.org/library/Essays/hykKnw.html",
+      "role": "核心",
+      "location": "第 III–VI 节，特定时地的知识与锡的例子",
+      "question": "价格变化的原因需要被哪些人知道？",
+      "test": "对照供给减少与新用途出现两种设定。",
+      "terms": [
+        "分散知识",
+        "价格",
+        "协调"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "politics-rawls",
+      "title": "正义论",
+      "author": "约翰·罗尔斯",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.4159/9780674042582",
+      "access": "record",
+      "role": "核心",
+      "location": "1999 年修订版第 11、24 节，两项原则与无知之幕",
+      "question": "原初状态中的当事人可以知道哪些事实？",
+      "test": "将个人处境和社会一般知识列成两栏，回查原则表述。",
+      "terms": [
+        "公平正义",
+        "原初状态",
+        "无知之幕"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "politics-nozick",
+      "title": "无政府、国家与乌托邦",
+      "author": "罗伯特·诺齐克",
+      "edition": "Hachette 出版书目",
+      "url": "https://www.hachettebookgroup.com/titles/robert-nozick/anarchy-state-and-utopia/9780465051007/",
+      "access": "record",
+      "role": "核心",
+      "location": "第七章第一部分，张伯伦的例子",
+      "question": "观众付款前后的财物分布如何记述？",
+      "test": "核对起初的分配、个人支付和最后持有的条件。",
+      "terms": [
+        "持有正义",
+        "转让",
+        "分配"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "politics-walzer",
+      "title": "正义诸领域",
+      "author": "迈克尔·沃尔泽",
+      "edition": "WorldCat 作者与书名检索，版本待选",
+      "url": "https://search.worldcat.org/search?q=Michael+Walzer+Spheres+of+Justice",
+      "access": "search",
+      "role": "核心",
+      "location": "第一章，复杂平等与支配",
+      "question": "一种社会物品如何影响另一种物品的分配？",
+      "test": "按物品、分配标准和交换条件记录例子。",
+      "terms": [
+        "复杂平等",
+        "支配",
+        "分配"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "politics-sandel",
+      "title": "自由主义与正义的局限",
+      "author": "迈克尔·桑德尔",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1017/CBO9780511810152",
+      "access": "record",
+      "role": "核心",
+      "location": "第一章 Justice and the Moral Subject",
+      "question": "谈到选择目的时预设了怎样的选择主体？",
+      "test": "区分作者对罗尔斯的引述、复述和追问。",
+      "terms": [
+        "社群主义",
+        "主体",
+        "正义"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "politics-ostrom",
+      "title": "公共事物的治理之道",
+      "author": "埃莉诺·奥斯特罗姆",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1017/CBO9781316423936",
+      "access": "record",
+      "role": "核心",
+      "location": "第三章，长期存续的公共池资源制度及设计原则",
+      "question": "哪些制度安排界定资源边界和使用资格？",
+      "test": "各取一处牧场与灌溉案例，核对规则由谁制定和监督。",
+      "terms": [
+        "公共池资源",
+        "自治",
+        "制度"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "politics-pettit",
+      "title": "共和主义",
+      "author": "菲利普·佩蒂特",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1093/0198296428.001.0001",
+      "access": "record",
+      "role": "核心",
+      "location": "第二章，自由即免于支配",
+      "question": "拥有干涉能力与实际实施干涉有何区别？",
+      "test": "对照主人不干涉和无权任意干涉两种情境。",
+      "terms": [
+        "共和主义",
+        "非支配",
+        "自由"
+      ],
+      "stage": "source"
+    }
+  ]
+}

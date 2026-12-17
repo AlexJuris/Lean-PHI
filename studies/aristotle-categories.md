@@ -2,6 +2,8 @@
 
 **已机验证明与反模型，解释待复核。** [选读单元](../LIBRARY.md#aristotle-categories) · [六条定理](../LeanPhi/Aristotle/Categories.lean)
 
+**原典复查 · 读者追问。** 第 2 章给“知识”举出的两个主体是语法学和心灵。作者没有从“各有一个主体”推出“共有同一主体”。`compareModels` 反驳的正是读者追加的这一步。另一个模型没有编码前文的存在依赖，也不能据它断言作者认可同一主体。保留下列试验，原典缺口、机验反例和未经证明的隐含前提均不增加。
+
 ## 版本与上下文
 
 查[希腊文《范畴篇》第二章](https://physics.ntua.gr/~mourmouras/greats/aristoteles/kathgoriai.html)及 [E. M. Edghill 英译，Section 1, Part 2](https://classics.mit.edu/Aristotle/categories.1.1.html)。第一章涉及名称的几种用法。第二章先区分简单与复合的表达，再给出下列四类。第三章由人、动物和某个具体的人讨论述说的传递。以下围绕第二章，不把第三章的规则写进模型。

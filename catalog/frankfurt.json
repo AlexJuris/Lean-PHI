@@ -1,0 +1,146 @@
+{
+  "id": "frankfurt",
+  "name": "法兰克福学派与批判理论",
+  "focus": "哲学的社会功能、文化工业、社会性格与知识旨趣。",
+  "works": [
+    {
+      "id": "frankfurt-function",
+      "title": "哲学的社会功能",
+      "author": "霍克海默",
+      "edition": "MIA 英文选读 · The Social Function of Philosophy",
+      "url": "https://www.marxists.org/reference/archive/horkheimer/1939/social-function.htm",
+      "role": "核心",
+      "location": "1939年论文开篇",
+      "question": "作者如何谈到哲学与专业科学的差异？",
+      "test": "找出列举的社会期待。",
+      "terms": [
+        "哲学",
+        "社会功能",
+        "批判"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "frankfurt-culture",
+      "title": "启蒙辩证法·文化工业",
+      "author": "霍克海默、阿多诺",
+      "edition": "MIA 英文选读 · The Culture Industry",
+      "url": "https://www.marxists.org/reference/archive/adorno/1944/culture-industry.htm",
+      "role": "核心",
+      "location": "文化工业一章英译节选",
+      "question": "电影与广播怎样并列？",
+      "test": "分列有关生产和接受的实例。",
+      "terms": [
+        "大众文化",
+        "标准化",
+        "娱乐"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "frankfurt-art",
+      "title": "机械复制时代的艺术作品",
+      "author": "本雅明",
+      "edition": "MIA 英文选读 · Work of Art in Age of Mechanical Reproduction",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/ge/benjamin.htm",
+      "role": "核心",
+      "location": "英译本开头数节",
+      "question": "技术复制的历史有哪些节点？",
+      "test": "按版次核对小节编号和实例。",
+      "terms": [
+        "灵韵",
+        "复制",
+        "原真性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "frankfurt-reason",
+      "title": "理性与革命",
+      "author": "马尔库塞",
+      "edition": "MIA 英文选读 · Reason and Revolution",
+      "url": "https://www.marxists.org/reference/archive/marcuse/works/reason/index.htm",
+      "role": "核心",
+      "location": "黑格尔早期体系选段",
+      "question": "作者按什么次序介绍黑格尔的概念？",
+      "test": "标记原引文与评述的边界。",
+      "terms": [
+        "理性",
+        "否定",
+        "黑格尔"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "frankfurt-character",
+      "title": "逃避自由·性格与社会过程",
+      "author": "弗洛姆",
+      "edition": "MIA 英文选读 · Character and the Social Process",
+      "url": "https://www.marxists.org/archive/fromm/works/1942/character.htm",
+      "role": "延伸",
+      "location": "附录，社会性格",
+      "question": "社会性格和个体性格各指何种范围？",
+      "test": "核对作者的定义和例外。",
+      "terms": [
+        "社会性格",
+        "个体",
+        "需要"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "frankfurt-interest",
+      "title": "认识与兴趣（Knowledge and Human Interests）",
+      "author": "哈贝马斯",
+      "edition": "MIA 英文选读 · The Theory of Knowledge as Social Theory",
+      "url": "https://www.marxists.org/reference/archive/habermas/1968/theory-knowledge.htm",
+      "role": "核心",
+      "location": "第三章，作为社会理论的认识论",
+      "question": "本章如何转述马克思对黑格尔的解释？",
+      "test": "分列前人命题与作者追问。",
+      "terms": [
+        "认识",
+        "社会理论",
+        "劳动"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "frankfurt-communication",
+      "title": "交往行为理论",
+      "author": "哈贝马斯",
+      "edition": "WorldCat 书目检索，版本待选 · Jurgen Habermas Theory of Communicative Action volume 1",
+      "url": "https://search.worldcat.org/search?q=Jurgen+Habermas+Theory+of+Communicative+Action+volume+1",
+      "role": "核心",
+      "location": "第一卷第三章，社会行动与交往",
+      "question": "行动协调分别依赖哪些条件？",
+      "test": "对照策略行动与交往行动的例子。",
+      "terms": [
+        "交往",
+        "合理性",
+        "有效性"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "frankfurt-recognition",
+      "title": "为承认而斗争",
+      "author": "霍耐特",
+      "edition": "WorldCat 书目检索，版本待选 · Axel Honneth Struggle for Recognition",
+      "url": "https://search.worldcat.org/search?q=Axel+Honneth+Struggle+for+Recognition",
+      "role": "核心",
+      "location": "第五章，主体间承认的模式",
+      "question": "各承认模式对应什么关系？",
+      "test": "核对三者的例子与比较表。",
+      "terms": [
+        "承认",
+        "爱",
+        "权利",
+        "团结"
+      ],
+      "stage": "source",
+      "access": "search"
+    }
+  ]
+}

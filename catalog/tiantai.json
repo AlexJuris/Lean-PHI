@@ -1,0 +1,126 @@
+{
+  "id": "tiantai",
+  "name": "天台宗与教观传统",
+  "focus": "选读天台三大部、止观小部和高丽谛观的判教纲要。",
+  "works": [
+    {
+      "id": "tiantai-lotus",
+      "title": "妙法莲华经玄义",
+      "author": "智顗说，灌顶记",
+      "edition": "CBETA《大正藏》T33n1716_p0681c29",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T33n1716_p0681c29",
+      "role": "核心",
+      "location": "卷首释名、辨体、明宗、论用、判教五章",
+      "question": "五章的通释和别释各以什么为对象？",
+      "test": "先核题名次序，再找一例对读通与别。",
+      "terms": [
+        "五重玄义",
+        "法华经",
+        "通别"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "tiantai-phrases",
+      "title": "妙法莲华经文句",
+      "author": "智顗说，灌顶记",
+      "edition": "CBETA《大正藏》T34n1718_p0003a14",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T34n1718_p0003a14",
+      "role": "核心",
+      "location": "卷一，四意消文段",
+      "question": "解释同一经句时列出哪些不同角度？",
+      "test": "核录因缘、约教、本迹、观心各自的例句。",
+      "terms": [
+        "四释",
+        "本迹",
+        "观心"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "tiantai-modes",
+      "title": "摩诃止观",
+      "author": "智顗说，灌顶记",
+      "edition": "CBETA《大正藏》T46n1911_p0001c02",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T46n1911_p0001c02",
+      "role": "核心",
+      "location": "卷一上，三种止观",
+      "question": "渐次、不定、圆顿所用比喻分别强调哪些次序？",
+      "test": "列出三种止观的共同称谓和各自譬喻。",
+      "terms": [
+        "渐次",
+        "不定",
+        "圆顿"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "tiantai-worlds",
+      "title": "摩诃止观（一念三千）",
+      "author": "智顗说，灌顶记",
+      "edition": "CBETA《大正藏》T46n1911_p0054a05",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T46n1911_p0054a05",
+      "role": "核心",
+      "location": "观不思议境段，一心与十法界",
+      "question": "十界、百界与三千世间各按什么单位列举？",
+      "test": "逐层核对数字及其后关于前后的设问。",
+      "terms": [
+        "一念三千",
+        "十法界",
+        "世间"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "tiantai-small",
+      "title": "修习止观坐禅法要",
+      "author": "智顗述",
+      "edition": "CBETA《大正藏》T46n1915_p0462b08",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T46n1915_p0462b08",
+      "role": "延伸",
+      "location": "开篇论止与观的功用",
+      "question": "定与慧分别在哪些句子中与止观对应？",
+      "test": "对照伏结、断惑及后文偏修一边的例子。",
+      "terms": [
+        "小止观",
+        "定慧",
+        "止观"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "tiantai-six",
+      "title": "六妙法门",
+      "author": "智顗",
+      "edition": "CBETA《大正藏》T46n1917_p0549a06",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T46n1917_p0549a06",
+      "role": "延伸",
+      "location": "开篇数、随、止、观、还、净的列举",
+      "question": "六门的列举与后文次第相生的说明如何相接？",
+      "test": "核对六项名称和前两项的解释顺序。",
+      "terms": [
+        "六妙门",
+        "次第",
+        "安般"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "tiantai-classification",
+      "title": "天台四教仪",
+      "author": "高丽谛观",
+      "edition": "CBETA《大正藏》T46n1931_p0774c13",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T46n1931_p0774c13",
+      "role": "对读",
+      "location": "开篇五时八教总说",
+      "question": "五时和八教各依据什么项目分组？",
+      "test": "把化仪四教与化法四教分列，再核对五时所举经名。",
+      "terms": [
+        "五时八教",
+        "判教",
+        "谛观"
+      ],
+      "stage": "source"
+    }
+  ]
+}

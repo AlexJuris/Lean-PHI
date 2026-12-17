@@ -1,0 +1,211 @@
+{
+  "id": "neoplatonism",
+  "name": "新柏拉图主义",
+  "focus": "选读普罗提诺、波菲利、扬布利科与普罗克洛的本体论、注释及宗教哲学文本。",
+  "works": [
+    {
+      "id": "neoplatonism-beauty",
+      "title": "九章集·论美",
+      "author": "普罗提诺",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Plotinus/enneads.html",
+      "role": "核心",
+      "location": "I.6 §§1–3，美与比例",
+      "question": "哪些美的例子被用来追问比例说？",
+      "test": "将单一颜色、光与复合形体的例子并列。",
+      "terms": [
+        "美",
+        "比例",
+        "形式"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "neoplatonism-evil",
+      "title": "九章集·恶是什么",
+      "author": "普罗提诺",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Plotinus/enneads.html",
+      "role": "延伸",
+      "location": "I.8 §§1–5，认识恶与善的起点",
+      "question": "论述恶之前先提出了哪些认识问题？",
+      "test": "找出无尺度、缺乏和质料的相邻措辞。",
+      "terms": [
+        "恶",
+        "缺乏",
+        "质料"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "neoplatonism-time",
+      "title": "九章集·永恒与时间",
+      "author": "普罗提诺",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Plotinus/enneads.html",
+      "role": "延伸",
+      "location": "III.7 §§7–13，关于时间的诸说与灵魂的活动",
+      "question": "时间被分别解释成运动、尺度或什么活动？",
+      "test": "逐说标出举例和回应的起点。",
+      "terms": [
+        "时间",
+        "永恒",
+        "灵魂"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "neoplatonism-hypostases",
+      "title": "九章集·三个首要本体",
+      "author": "普罗提诺",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Plotinus/enneads.html",
+      "role": "核心",
+      "location": "V.1 §§6–8，太一、理智与灵魂",
+      "question": "三者之间的次序以哪些比喻表达？",
+      "test": "依比喻分别记录发出者、所发者和回向对象。",
+      "terms": [
+        "太一",
+        "理智",
+        "灵魂"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "neoplatonism-one",
+      "title": "九章集·论善或太一",
+      "author": "普罗提诺",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Plotinus/enneads.html",
+      "role": "延伸",
+      "location": "VI.9 §§1–4，事物之一与太一",
+      "question": "军队、合唱队和个体各怎样被说成一？",
+      "test": "对照聚合物与灵魂的统一性措辞。",
+      "terms": [
+        "一",
+        "多",
+        "善"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "neoplatonism-isagoge",
+      "title": "导论",
+      "author": "波菲利",
+      "edition": "Graeco-Arabic Studies 阿拉伯文译本，Badawī 1952 年校本",
+      "url": "https://www.graeco-arabic-studies.org/view/porph.isagoge-transl-ar2",
+      "role": "核心",
+      "location": "序言关于属、种的三问及属的界说",
+      "question": "哪些关于共相的追问被暂时搁置？",
+      "test": "将序言的问题与五项可述谓者的名单分开。",
+      "terms": [
+        "属",
+        "种",
+        "共相"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "neoplatonism-abstinence",
+      "title": "论戒食动物",
+      "author": "波菲利",
+      "edition": "Project Gutenberg #77014，英译",
+      "url": "https://www.gutenberg.org/cache/epub/77014/pg77014-images.html#ON_ABSTINENCE_FROM_ANIMAL_FOOD_3",
+      "role": "延伸",
+      "location": "卷三开头，动物的言语与理性",
+      "question": "不能理解一种声音可否用来判断发声者没有理性？",
+      "test": "对照异族语言与动物叫声的举例。",
+      "terms": [
+        "动物",
+        "理性",
+        "正义"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "neoplatonism-cave",
+      "title": "论宁芙的洞窟",
+      "author": "波菲利",
+      "edition": "Project Gutenberg #77014，英译",
+      "url": "https://www.gutenberg.org/cache/epub/77014/pg77014-images.html#ON_THE_CAVE_OF_THE_NYMPHS",
+      "role": "延伸",
+      "location": "开篇所引《奥德赛》卷十三及两扇门的说明",
+      "question": "洞窟的门分别面向谁开放？",
+      "test": "逐项配对所引诗句与后续的象征解释。",
+      "terms": [
+        "荷马",
+        "寓意",
+        "诠释"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "neoplatonism-anebo",
+      "title": "致阿涅波书",
+      "author": "波菲利",
+      "edition": "Project Gutenberg #72815，英译",
+      "url": "https://www.gutenberg.org/cache/epub/72815/pg72815-images.html",
+      "role": "对读",
+      "location": "《论秘仪》英译所附书信开头，神与精灵的区分",
+      "question": "波菲利要求区分哪些类属？",
+      "test": "将书信的首批问题与答书第一节逐项对照。",
+      "terms": [
+        "神",
+        "精灵",
+        "类属"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "neoplatonism-mysteries",
+      "title": "论秘仪",
+      "author": "扬布利科，托名阿巴蒙作答",
+      "edition": "Project Gutenberg #72815，英译",
+      "url": "https://www.gutenberg.org/cache/epub/72815/pg72815-images.html",
+      "role": "核心",
+      "location": "第二节第 11 章，神术与思维",
+      "question": "仪式中的符号和人的理解各起什么作用？",
+      "test": "找出论行动、知识和神圣符号的相邻句。",
+      "terms": [
+        "神术",
+        "符号",
+        "知识"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "neoplatonism-platonic",
+      "title": "柏拉图神学",
+      "author": "普罗克洛",
+      "edition": "Project Gutenberg #77393，英译",
+      "url": "https://www.gutenberg.org/cache/epub/77393/pg77393-images.html",
+      "role": "核心",
+      "location": "第一卷，讨论《巴门尼德篇》第一假设的章节",
+      "question": "否定式如何用于谈论首要原则？",
+      "test": "逐项记录引用的对话和注释中的否定词。",
+      "terms": [
+        "否定",
+        "太一",
+        "注释"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "neoplatonism-euclid",
+      "title": "欧几里得〈几何原本〉第一卷注",
+      "author": "普罗克洛",
+      "edition": "Project Gutenberg #74253，英译",
+      "url": "https://www.gutenberg.org/cache/epub/74253/pg74253-images.html",
+      "role": "延伸",
+      "location": "第一序论，数学对象及数学的用途",
+      "question": "数学对象由哪种认识能力考察？",
+      "test": "核对对数学用途的两组反对意见及答复。",
+      "terms": [
+        "数学对象",
+        "辩证法",
+        "几何"
+      ],
+      "stage": "source"
+    }
+  ]
+}

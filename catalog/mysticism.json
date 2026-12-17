@@ -1,0 +1,177 @@
+{
+  "id": "mysticism",
+  "name": "基督教神秘哲学与默观传统",
+  "focus": "从神名、否定神学和心灵上升的论著读到修院讲道、书信与自传。",
+  "works": [
+    {
+      "id": "mysticism-names",
+      "title": "论神名",
+      "author": "伪狄奥尼修斯",
+      "edition": "Tertullian.org，J. Parker 英译，1897 年",
+      "url": "https://www.tertullian.org/fathers/areopagite_03_divine_names.htm",
+      "role": "核心",
+      "location": "第一章，神名与不可言说者",
+      "question": "在什么条件下可以谈论超越言说者？",
+      "test": "对照谈无名和谈多种名称的语句。",
+      "terms": [
+        "神名",
+        "命名",
+        "超越"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "mysticism-theology",
+      "title": "神秘神学",
+      "author": "伪狄奥尼修斯",
+      "edition": "Tertullian.org，J. Parker 英译，1897 年",
+      "url": "https://www.tertullian.org/fathers/areopagite_06_mystic_theology.htm",
+      "role": "核心",
+      "location": "第一、三章，肯定、否定与沉默",
+      "question": "上升与下降的次序如何影响言说？",
+      "test": "核对摩西登山叙事和第三章的次序说明。",
+      "terms": [
+        "否定神学",
+        "沉默",
+        "上升"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "mysticism-heaven",
+      "title": "天阶体系",
+      "author": "伪狄奥尼修斯",
+      "edition": "Tertullian.org，J. Parker 英译，1899 年",
+      "url": "https://www.tertullian.org/fathers/areopagite_13_heavenly_hierarchy.htm",
+      "role": "延伸",
+      "location": "第二章，不相似的象征",
+      "question": "为何讨论用低微事物比拟天上存在者？",
+      "test": "并列相似与不相似的两类图像。",
+      "terms": [
+        "象征",
+        "图像",
+        "等级"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "mysticism-bonaventure",
+      "title": "心灵向上帝的旅程",
+      "author": "波那文图拉",
+      "edition": "Ad Fontes Library 拉丁文与英文目录",
+      "url": "https://adfonteslibrary.org/work-bonaventure-itinerarium",
+      "role": "核心",
+      "location": "第一至三章，从外物的痕迹到内心的形象",
+      "question": "论述在哪一步转向心灵内部？",
+      "test": "按痕迹、形象与认识能力记录每章的对象。",
+      "terms": [
+        "默观",
+        "痕迹",
+        "形象"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "mysticism-eckhart",
+      "title": "讲道集·灵魂的能力",
+      "author": "埃克哈特大师",
+      "edition": "Ad Fontes Library 英译选篇，编号从该本",
+      "url": "https://adfonteslibrary.org/work-eckhart-sermons",
+      "role": "核心",
+      "location": "英译选本第 LXVIII 篇 The Powers of the Soul",
+      "question": "讲道怎样描述灵魂的多种能力？",
+      "test": "对照第 LXXX 篇开头关于一种能力的措辞。",
+      "terms": [
+        "灵魂",
+        "能力",
+        "讲道"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "mysticism-julian",
+      "title": "神爱启示录",
+      "author": "诺里奇的朱利安",
+      "edition": "Project Gutenberg #52958，英文",
+      "url": "https://www.gutenberg.org/cache/epub/52958/pg52958-images.html",
+      "role": "核心",
+      "location": "第 5 章，手中如榛果般大小的事物",
+      "question": "叙述者向这个微小对象提出什么问题？",
+      "test": "依次标出所见、所问和得到的回答。",
+      "terms": [
+        "神爱",
+        "创造",
+        "榛果"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "mysticism-catherine",
+      "title": "神圣天意对话录",
+      "author": "锡耶纳的凯瑟琳",
+      "edition": "Project Gutenberg #26961，意大利文",
+      "url": "https://www.gutenberg.org/cache/epub/26961/pg26961-images.html",
+      "role": "核心",
+      "location": "第 1 章，祈祷中的四项请求",
+      "question": "四个请求分别关乎谁？",
+      "test": "按自我、他人和教会等对象整理原文次序。",
+      "terms": [
+        "祈祷",
+        "默观",
+        "共同体"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "mysticism-letters",
+      "title": "凯瑟琳书信集",
+      "author": "锡耶纳的凯瑟琳",
+      "edition": "Project Gutenberg #7403，英译",
+      "url": "https://www.gutenberg.org/cache/epub/7403/pg7403-images.html",
+      "role": "延伸",
+      "location": "英译本致格列高利十一世诸信",
+      "question": "劝告收信人时怎样诉诸其职分？",
+      "test": "对读两封同一收信人的信，记录称呼和请求。",
+      "terms": [
+        "书信",
+        "权威",
+        "责任"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "mysticism-imitation",
+      "title": "效法基督",
+      "author": "传统归于肯皮斯的托马斯",
+      "edition": "Project Gutenberg #1653，英译",
+      "url": "https://www.gutenberg.org/cache/epub/1653/pg1653-images.html",
+      "role": "延伸",
+      "location": "第一卷第 1–3 章，知识与谦卑",
+      "question": "熟知定义和过某种生活如何并置？",
+      "test": "摘出开头有关学习、谈论和实践的例子。",
+      "terms": [
+        "谦卑",
+        "知识",
+        "实践"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "mysticism-teresa",
+      "title": "自传",
+      "author": "阿维拉的德肋撒",
+      "edition": "Project Gutenberg #8120，英译",
+      "url": "https://www.gutenberg.org/cache/epub/8120/pg8120-images.html",
+      "role": "延伸",
+      "location": "第 11 章，园圃的四种灌溉方式",
+      "question": "取水所需的劳力在比喻中怎样变化？",
+      "test": "核对井、水车、水流和降雨的比喻顺序。",
+      "terms": [
+        "祈祷",
+        "意志",
+        "恩典"
+      ],
+      "stage": "source"
+    }
+  ]
+}

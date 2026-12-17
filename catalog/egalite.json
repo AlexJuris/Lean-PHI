@@ -1,0 +1,177 @@
+{
+  "id": "egalite",
+  "name": "近代女性哲学与平权论争",
+  "focus": "从女子教育、婚姻制度和公民资格延伸到投票、工作与社会平等，选读十七至十九世纪法英美论著。",
+  "works": [
+    {
+      "id": "egalite-proposal",
+      "title": "给女士们的严肃建议",
+      "author": "玛丽·阿斯特尔",
+      "edition": "Project Gutenberg 英文电子书 № 54984",
+      "url": "https://www.gutenberg.org/ebooks/54984",
+      "role": "核心",
+      "location": "第一部，女子研习共同体的提议",
+      "question": "拟议的共同体要改变女性的哪些学习条件？",
+      "test": "分列读书、交谈与日常安排。",
+      "terms": [
+        "女子教育",
+        "理性",
+        "学习共同体"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "egalite-marriage",
+      "title": "婚姻反思",
+      "author": "玛丽·阿斯特尔",
+      "edition": "Project Gutenberg 英文电子书 № 61143",
+      "url": "https://www.gutenberg.org/ebooks/61143",
+      "role": "核心",
+      "location": "增订版序言，自由与服从的对照",
+      "question": "在政治和家庭语境中，绝对服从的要求有何差异？",
+      "test": "核查关于自由出生和婚后依附的措辞。",
+      "terms": [
+        "婚姻",
+        "自由",
+        "权威"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "egalite-woman",
+      "title": "妇女和女性公民权利宣言",
+      "author": "奥兰普·德·古热",
+      "edition": "Project Gutenberg 法文电子书 № 53595",
+      "url": "https://www.gutenberg.org/ebooks/53595",
+      "role": "核心",
+      "location": "宣言第1、6、10及13条",
+      "question": "公共负担与政治参与在哪些条款中相连？",
+      "test": "核对受刑、发言和纳税的主体。",
+      "terms": [
+        "公民权",
+        "平等",
+        "代表"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "egalite-condorcet",
+      "title": "论准许妇女享有公民权",
+      "author": "孔多塞",
+      "edition": "Project Gutenberg 英文电子书 № 31550（Vickery 译）",
+      "url": "https://www.gutenberg.org/ebooks/31550",
+      "role": "对读",
+      "location": "正文开篇，享有自然权利的条件",
+      "question": "被用来排除女性的理由也适用于哪些男性？",
+      "test": "逐一核对关于能力、教育和身体条件的反驳。",
+      "terms": [
+        "政治权利",
+        "性别",
+        "自然权利"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "egalite-rights",
+      "title": "女权辩护",
+      "author": "玛丽·沃斯通克拉夫特",
+      "edition": "Project Gutenberg 英文电子书 № 3420",
+      "url": "https://www.gutenberg.org/ebooks/3420",
+      "role": "核心",
+      "location": "第二章，关于性格与养育的讨论",
+      "question": "什么样的教育会影响所谓天性差异的判断？",
+      "test": "分列对男孩和女孩提出的德性要求。",
+      "terms": [
+        "女权",
+        "教育",
+        "德性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "egalite-men",
+      "title": "人权辩护",
+      "author": "玛丽·沃斯通克拉夫特",
+      "edition": "Project Gutenberg 英文电子书 № 62757",
+      "url": "https://www.gutenberg.org/ebooks/62757",
+      "role": "延伸",
+      "location": "致柏克书，世袭权利与财产段",
+      "question": "长期传承能否独立构成权利根据？",
+      "test": "核对对祖先惯例和当代人的不同诉求。",
+      "terms": [
+        "世袭",
+        "财产",
+        "权利"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "egalite-grimke",
+      "title": "论两性平等与妇女处境书简",
+      "author": "萨拉·格里姆克",
+      "edition": "Project Gutenberg 英文电子书 № 69485",
+      "url": "https://www.gutenberg.org/ebooks/69485",
+      "role": "延伸",
+      "location": "第一封信，关于最初平等的论说",
+      "question": "作者如何从创世叙述中确定双方责任？",
+      "test": "分录经文、译文争议与写信人的解释。",
+      "terms": [
+        "平等",
+        "释经",
+        "性别"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "egalite-vote",
+      "title": "妇女参政权",
+      "author": "哈丽雅特·泰勒·穆勒",
+      "edition": "Project Gutenberg 英文电子书 № 73404",
+      "url": "https://www.gutenberg.org/ebooks/73404",
+      "role": "核心",
+      "location": "开篇关于美国妇女权利大会与代表权的讨论",
+      "question": "谁能代表没有投票权者的利益？",
+      "test": "查作者如何处理丈夫代家人表达意愿的主张。",
+      "terms": [
+        "选举权",
+        "代表",
+        "家庭"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "egalite-mill",
+      "title": "妇女的屈从地位",
+      "author": "约翰·斯图亚特·穆勒",
+      "edition": "Project Gutenberg 英文电子书 № 27083",
+      "url": "https://www.gutenberg.org/ebooks/27083",
+      "role": "对读",
+      "location": "第一章，习俗与经验的证明力",
+      "question": "在选择受限时怎样判断个人能力？",
+      "test": "标出作者要求具备的比较条件。",
+      "terms": [
+        "习俗",
+        "平等",
+        "能力"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "egalite-bebel",
+      "title": "妇女与社会主义",
+      "author": "奥古斯特·倍倍尔",
+      "edition": "Project Gutenberg 英文电子书 № 47244（Lilienthal 译）",
+      "url": "https://www.gutenberg.org/ebooks/47244",
+      "role": "延伸",
+      "location": "未来社会中的妇女一节",
+      "question": "经济独立怎样进入对未来家庭的设想？",
+      "test": "查工作机会、照护和婚姻选择的安排。",
+      "terms": [
+        "劳动",
+        "经济独立",
+        "家庭"
+      ],
+      "stage": "source"
+    }
+  ]
+}

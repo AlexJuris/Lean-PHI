@@ -1,0 +1,242 @@
+{
+  "id": "classics",
+  "name": "易学、诗书与礼经",
+  "focus": "选读《周易》经传、《尚书》《诗经》与三礼，按卦爻、篇章和礼仪环节定位。",
+  "works": [
+    {
+      "id": "classics-qian",
+      "title": "周易·乾",
+      "author": "《周易》经传",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/周易/乾",
+      "role": "核心",
+      "location": "乾卦初九、九二及相应《象》辞",
+      "question": "同为龙象，两爻分别指向何种时机？",
+      "test": "将潜龙和见龙的爻辞与传文分栏摘录。",
+      "terms": [
+        "乾卦",
+        "时位",
+        "象传"
+      ],
+      "stage": "source",
+      "book": "周易"
+    },
+    {
+      "id": "classics-xici",
+      "title": "周易·系辞上传",
+      "author": "《易传》",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/周易/繫辭上",
+      "role": "核心",
+      "location": "第一章天地尊卑至动静刚柔段",
+      "question": "动静、刚柔和吉凶各在何处引入？",
+      "test": "核对三组用语所配的动词。",
+      "terms": [
+        "阴阳",
+        "刚柔",
+        "系辞"
+      ],
+      "stage": "source",
+      "book": "周易"
+    },
+    {
+      "id": "classics-trigrams",
+      "title": "周易·说卦传",
+      "author": "《易传》",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/周易/說卦",
+      "role": "延伸",
+      "location": "第三章天地定位及后文八卦取象",
+      "question": "乾坤分别取象于哪些层次？",
+      "test": "分列天地、父母和身体部位的对应词。",
+      "terms": [
+        "八卦",
+        "取象",
+        "乾坤"
+      ],
+      "stage": "source",
+      "book": "周易"
+    },
+    {
+      "id": "classics-hongfan",
+      "title": "尚书·洪范",
+      "author": "《尚书》周书",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/尚書/洪範",
+      "role": "核心",
+      "location": "洪范九畴第一、第二畴",
+      "question": "五行与五事所列各项的说明形式是否相同？",
+      "test": "对照水与貌两项，再核其他八项。",
+      "terms": [
+        "洪范",
+        "五行",
+        "五事"
+      ],
+      "stage": "source",
+      "book": "尚书"
+    },
+    {
+      "id": "classics-kanggao",
+      "title": "尚书·康诰",
+      "author": "《尚书》周书",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/尚書/康誥",
+      "role": "延伸",
+      "location": "小罪与大罪、故犯和过失段",
+      "question": "罪行大小与是否有意如何进入刑罚判断？",
+      "test": "核对小罪而故犯、大罪而过失两例。",
+      "terms": [
+        "明德",
+        "慎罚",
+        "过失"
+      ],
+      "stage": "source",
+      "book": "尚书"
+    },
+    {
+      "id": "classics-guanju",
+      "title": "诗经·关雎",
+      "author": "《诗经》及传诗诸家",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/詩經/關雎",
+      "role": "核心",
+      "location": "周南首篇，连读毛诗序与诗句",
+      "question": "诗序用哪些词说明诗中求偶与礼的关系？",
+      "test": "把琴瑟、钟鼓的诗句与序中评语分别标出。",
+      "terms": [
+        "关雎",
+        "诗教",
+        "毛诗序"
+      ],
+      "stage": "source",
+      "book": "诗经"
+    },
+    {
+      "id": "classics-rat",
+      "title": "诗经·硕鼠",
+      "author": "《诗经》魏风",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/詩經/碩鼠",
+      "role": "对读",
+      "location": "三章重唱及小序",
+      "question": "离去者如何描述可以安居的地方？",
+      "test": "核对乐土、乐国、乐郊之后的不同说法。",
+      "terms": [
+        "重敛",
+        "乐土",
+        "国风"
+      ],
+      "stage": "source",
+      "book": "诗经"
+    },
+    {
+      "id": "classics-offices",
+      "title": "周礼·天官冢宰",
+      "author": "《周礼》编者",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/周禮/天官冢宰",
+      "role": "核心",
+      "location": "大宰之职，六典与八法",
+      "question": "治理邦国和治理官府各用哪些条目？",
+      "test": "将治典与官属两项放回各自的列举中。",
+      "terms": [
+        "六典",
+        "八法",
+        "官制"
+      ],
+      "stage": "source",
+      "book": "周礼"
+    },
+    {
+      "id": "classics-crafts",
+      "title": "周礼·冬官考工记",
+      "author": "《考工记》编者",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/周禮/冬官考工記",
+      "role": "延伸",
+      "location": "篇首六职与天时、地气、材美、工巧段",
+      "question": "良器的评价涉及哪些人力以外的条件？",
+      "test": "查找异地制作同类器物的例子。",
+      "terms": [
+        "百工",
+        "工巧",
+        "天时",
+        "地气"
+      ],
+      "stage": "source",
+      "book": "周礼"
+    },
+    {
+      "id": "classics-cap",
+      "title": "仪礼·士冠礼",
+      "author": "《仪礼》编者",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/儀禮/士冠禮",
+      "role": "延伸",
+      "location": "始加、再加、三加的祝辞",
+      "question": "三次加冠祝辞中的成人责任如何表述？",
+      "test": "逐次标出衣冠、德行与寿考用语。",
+      "terms": [
+        "冠礼",
+        "成人",
+        "祝辞"
+      ],
+      "stage": "source",
+      "book": "仪礼"
+    },
+    {
+      "id": "classics-liji",
+      "title": "礼记·礼运",
+      "author": "《礼记》编者",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/禮記/禮運",
+      "role": "核心",
+      "location": "篇首孔子答言偃，大同与小康两段",
+      "question": "天下为公与天下为家各配有哪些制度和行为？",
+      "test": "逐项核对亲属、财货、用力和推举贤能的叙述。",
+      "terms": [
+        "大同",
+        "小康",
+        "天下为公"
+      ],
+      "stage": "source",
+      "book": "礼记"
+    },
+    {
+      "id": "classics-music",
+      "title": "礼记·乐记",
+      "author": "《礼记》编者",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/禮記/樂記",
+      "role": "核心",
+      "location": "篇首论物感、人心、声、音、乐",
+      "question": "从声到音再到乐各出现哪些条件？",
+      "test": "标出成文、干戚、羽旄所在句。",
+      "terms": [
+        "礼乐",
+        "感物",
+        "声音"
+      ],
+      "stage": "source",
+      "book": "礼记"
+    },
+    {
+      "id": "classics-school",
+      "title": "礼记·学记",
+      "author": "《礼记》编者",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/禮記/學記",
+      "role": "延伸",
+      "location": "嘉肴与至道、教学相长段",
+      "question": "学与教各怎样使人发现自身不足？",
+      "test": "分别记录学后和教后的自我判断。",
+      "terms": [
+        "教学相长",
+        "教育",
+        "自反"
+      ],
+      "stage": "source",
+      "book": "礼记"
+    }
+  ]
+}

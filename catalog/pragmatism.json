@@ -1,0 +1,194 @@
+{
+  "id": "pragmatism",
+  "name": "实用主义与新实用主义",
+  "focus": "皮尔士、詹姆斯、杜威、米德、罗蒂及同时代争论。",
+  "works": [
+    {
+      "id": "pragmatism-fix",
+      "title": "信念的确定",
+      "author": "皮尔士",
+      "edition": "Project Gutenberg 英文电子书",
+      "url": "https://www.gutenberg.org/ebooks/65274",
+      "role": "核心",
+      "location": "文集《偶然、爱与逻辑》所收同名文，第四至五节",
+      "question": "确定信念有哪几种方法？",
+      "test": "按小节登记事例及方法名称。",
+      "terms": [
+        "探究",
+        "怀疑",
+        "信念"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pragmatism-clear",
+      "title": "怎样使我们的观念清楚",
+      "author": "皮尔士",
+      "edition": "MIA 英文选读 · How to Make our Ideas Clear",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/us/peirce.htm",
+      "role": "核心",
+      "location": "硬度、重量和力的例子",
+      "question": "钻石的设想改变了哪些条件？",
+      "test": "对照硬度定义前后的两次表述。",
+      "terms": [
+        "实用准则",
+        "效果",
+        "概念"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pragmatism-sign",
+      "title": "什么是符号",
+      "author": "皮尔士",
+      "edition": "MIA 英文选读 · What is a Sign?",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/us/peirce1.htm",
+      "role": "核心",
+      "location": "符号类别及例子",
+      "question": "三类符号分别以何为例？",
+      "test": "核对文中图示与说明的次序。",
+      "terms": [
+        "像似符",
+        "指示符",
+        "象征符"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pragmatism-option",
+      "title": "信仰的意志",
+      "author": "威廉·詹姆斯",
+      "edition": "Project Gutenberg 英文电子书",
+      "url": "https://www.gutenberg.org/ebooks/26659",
+      "role": "核心",
+      "location": "同名讲演第一节",
+      "question": "哪些选项被称作真正的选项？",
+      "test": "依三组区分登记例子。",
+      "terms": [
+        "选择",
+        "信念",
+        "假设"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pragmatism-squirrel",
+      "title": "实用主义",
+      "author": "威廉·詹姆斯",
+      "edition": "MIA 英文选读 · What Pragmatism Means",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/us/james.htm",
+      "role": "核心",
+      "location": "第二讲，松鼠之争",
+      "question": "争论者各在问哪一种绕行？",
+      "test": "定位讲者追问实际差别的句子。",
+      "terms": [
+        "实际差别",
+        "争论",
+        "绕行"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pragmatism-inquiry",
+      "title": "我们怎样思维",
+      "author": "杜威",
+      "edition": "Project Gutenberg 英文电子书",
+      "url": "https://www.gutenberg.org/ebooks/37423",
+      "role": "核心",
+      "location": "第六章，完整思维活动",
+      "question": "几个思考实例各从何种困难开始？",
+      "test": "把事例与后续步骤表对齐。",
+      "terms": [
+        "反省",
+        "困难",
+        "探究"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pragmatism-learning",
+      "title": "民主主义与教育",
+      "author": "杜威",
+      "edition": "Project Gutenberg 英文电子书",
+      "url": "https://www.gutenberg.org/ebooks/852",
+      "role": "核心",
+      "location": "第七章，民主的教育观",
+      "question": "评价共同体时提出哪两个问题？",
+      "test": "查找检验这两个问题的实例。",
+      "terms": [
+        "教育",
+        "共同利益",
+        "民主"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pragmatism-certainty",
+      "title": "确定性的寻求",
+      "author": "杜威",
+      "edition": "MIA 英文选读 · The Philosopher's Search for the Immutable",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/us/dewey.htm",
+      "role": "核心",
+      "location": "第二章，对不变者的追求",
+      "question": "关于知识与信念的区分引自何处？",
+      "test": "核对本章提及的哲学家与例证。",
+      "terms": [
+        "知识",
+        "实践",
+        "确定性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pragmatism-perspective",
+      "title": "科学与视角的客观性",
+      "author": "米德",
+      "edition": "MIA 英文选读 · The Objectivity of Perspectives",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/us/mead.htm",
+      "role": "延伸",
+      "location": "论文起首及结段",
+      "question": "不同视角如何进入同一研究对象的描述？",
+      "test": "登记文中的空间实例。",
+      "terms": [
+        "视角",
+        "客观性",
+        "社会性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pragmatism-truth",
+      "title": "实用主义与社会学",
+      "author": "涂尔干",
+      "edition": "MIA 英文选读 · Pragmatism & Sociology",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/fr/durkheim.htm",
+      "role": "对读",
+      "location": "真理问题选段",
+      "question": "哪些语句在转述实用主义？",
+      "test": "把转述与评价分别标出。",
+      "terms": [
+        "社会学",
+        "真理",
+        "实用主义"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "pragmatism-consequences",
+      "title": "实用主义的后果",
+      "author": "罗蒂",
+      "edition": "MIA 英文选读 · Consequences of Pragmatism",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/us/rorty.htm",
+      "role": "延伸",
+      "location": "导言，柏拉图主义者、实证主义者和实用主义者",
+      "question": "导言用什么问题排列三种立场？",
+      "test": "核查对话中的引语归属。",
+      "terms": [
+        "新实用主义",
+        "哲学",
+        "真理"
+      ],
+      "stage": "source"
+    }
+  ]
+}

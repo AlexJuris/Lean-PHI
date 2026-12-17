@@ -1,0 +1,381 @@
+{
+  "id": "renaissance",
+  "name": "文艺复兴人文主义、政治与自然哲学",
+  "focus": "选读从但丁、彼特拉克到蒙田的伦理和政治写作，以及库萨、布鲁诺和近代天文学的原典。",
+  "works": [
+    {
+      "id": "renaissance-dante",
+      "title": "神曲·炼狱篇",
+      "author": "但丁",
+      "edition": "Project Gutenberg #1004，英译",
+      "url": "https://www.gutenberg.org/cache/epub/1004/pg1004-images.html",
+      "role": "核心",
+      "location": "第十六歌，马可·隆巴多谈天体与自由意志",
+      "question": "人类的过失被追溯到哪些可能原因？",
+      "test": "分开标记关于天体影响与关于选择的诗句。",
+      "terms": [
+        "自由意志",
+        "天体",
+        "责任"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "renaissance-petrarch",
+      "title": "登旺图山记",
+      "author": "彼特拉克",
+      "edition": "福坦莫大学 Internet History Sourcebooks 英译",
+      "url": "https://sourcebooks.fordham.edu/source/petrarch-ventoux.asp",
+      "role": "核心",
+      "location": "行至峰顶、翻阅《忏悔录》及下山段",
+      "question": "叙述者在哪里从观景转向自省？",
+      "test": "核对书信的引文边界与其后第一人称的反应。",
+      "terms": [
+        "自省",
+        "自然",
+        "阅读"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "renaissance-secret",
+      "title": "我的秘密",
+      "author": "彼特拉克",
+      "edition": "Project Gutenberg #49450，英译",
+      "url": "https://www.gutenberg.org/cache/epub/49450/pg49450-images.html",
+      "role": "延伸",
+      "location": "第三次对话，谈爱与荣誉的两道锁链",
+      "question": "两位对话者如何称呼所执着的对象？",
+      "test": "分别摘录弗朗切斯科的辩护和奥古斯丁的追问。",
+      "terms": [
+        "爱",
+        "荣誉",
+        "自知"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "renaissance-christine",
+      "title": "论〈玫瑰传奇〉的书信",
+      "author": "克里斯蒂娜·德·皮桑",
+      "edition": "Project Gutenberg #64706，法文材料选集",
+      "url": "https://www.gutenberg.org/cache/epub/64706/pg64706-images.html",
+      "role": "核心",
+      "location": "文献第 IV、VII 项，致蒙特勒伊与答贡捷·科尔",
+      "question": "书信怎样质疑文本对女性的概括？",
+      "test": "对照作者转引的字句与她自己的评价。",
+      "terms": [
+        "女性",
+        "修辞",
+        "诠释"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "renaissance-treasure",
+      "title": "女士之城的珍宝",
+      "author": "克里斯蒂娜·德·皮桑",
+      "edition": "Project Gutenberg #26608，法文",
+      "url": "https://www.gutenberg.org/cache/epub/26608/pg26608-images.html",
+      "role": "延伸",
+      "location": "序言及第一部开篇，德性形象与对女性的教诲",
+      "question": "作品以谁的名义向哪些读者发言？",
+      "test": "将序中发言者和目录中的读者身份对照。",
+      "terms": [
+        "德性",
+        "教育",
+        "女性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "renaissance-cusa",
+      "title": "论有学识的无知",
+      "author": "库萨的尼古拉",
+      "edition": "Acuity Library，J. Hopkins 英译",
+      "url": "https://acuity.institute/library/on-learned-ignorance/",
+      "role": "核心",
+      "location": "卷一第 1–4 章，可知者、比例与最大者",
+      "question": "以多边形逼近圆的比较怎样被提出？",
+      "test": "记录边数、形状和精确性各处的限定词。",
+      "terms": [
+        "无限",
+        "比例",
+        "无知"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "renaissance-pico",
+      "title": "论人的尊严",
+      "author": "皮科·德拉·米兰多拉",
+      "edition": "福坦莫大学 Internet History Sourcebooks 英译",
+      "url": "https://sourcebooks.fordham.edu/med/oration.asp",
+      "role": "核心",
+      "location": "开篇，造物者对亚当的讲话",
+      "question": "人的位置和能力如何在讲话中被规定？",
+      "test": "区分作者的开场引文和造物者的直接发言。",
+      "terms": [
+        "尊严",
+        "自由",
+        "人文主义"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "renaissance-prince",
+      "title": "君主论",
+      "author": "马基雅维利",
+      "edition": "Project Gutenberg #1232，英译",
+      "url": "https://www.gutenberg.org/cache/epub/1232/pg1232-images.html",
+      "role": "核心",
+      "location": "第 17–18 章，爱、畏惧和守信",
+      "question": "君主在什么条件下被要求改变行动方式？",
+      "test": "分别列出两章给出的例外条件。",
+      "terms": [
+        "权力",
+        "畏惧",
+        "信义"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "renaissance-discourses",
+      "title": "论李维",
+      "author": "马基雅维利",
+      "edition": "Project Gutenberg #10827，英译",
+      "url": "https://www.gutenberg.org/cache/epub/10827/pg10827-images.html",
+      "role": "核心",
+      "location": "卷一第 4 章，罗马平民与元老院的冲突",
+      "question": "对罗马内部冲突的批评依据什么现象？",
+      "test": "对照争吵场面和随后的法律举例。",
+      "terms": [
+        "共和",
+        "冲突",
+        "自由"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "renaissance-utopia",
+      "title": "乌托邦",
+      "author": "托马斯·莫尔",
+      "edition": "Project Gutenberg #2130，英译",
+      "url": "https://www.gutenberg.org/cache/epub/2130/pg2130-images.html",
+      "role": "核心",
+      "location": "第一卷，围地、盗窃和刑罚的讨论",
+      "question": "对盗窃的不同解释怎样影响惩罚主张？",
+      "test": "标明餐桌谈话中各方引用的社会情形。",
+      "terms": [
+        "财产",
+        "惩罚",
+        "贫困"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "renaissance-sun",
+      "title": "太阳城",
+      "author": "康帕内拉",
+      "edition": "Project Gutenberg #2816，英译",
+      "url": "https://www.gutenberg.org/cache/epub/2816/pg2816-images.html",
+      "role": "延伸",
+      "location": "航海者介绍公共生活、儿童教育和城墙图画的段落",
+      "question": "城墙上的图画怎样安排学习内容？",
+      "test": "按城墙、图像和讲授者记录教育场景。",
+      "terms": [
+        "共有",
+        "教育",
+        "理想城邦"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "renaissance-folly",
+      "title": "愚人颂",
+      "author": "伊拉斯谟",
+      "edition": "Project Gutenberg #30201，英译",
+      "url": "https://www.gutenberg.org/cache/epub/30201/pg30201-images.html",
+      "role": "延伸",
+      "location": "献给莫尔的书信与愚人登场的自我介绍",
+      "question": "称赞自己的发言者在何时改变？",
+      "test": "辨别献辞作者、拟人化发言者和听众。",
+      "terms": [
+        "讽刺",
+        "愚人",
+        "修辞"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "renaissance-courtier",
+      "title": "宫廷人",
+      "author": "卡斯蒂廖内",
+      "edition": "Project Gutenberg #67799，英译",
+      "url": "https://www.gutenberg.org/cache/epub/67799/pg67799-images.html",
+      "role": "延伸",
+      "location": "第一卷关于举止自然、不露用力的对话",
+      "question": "刻意练习与显得轻松如何同时被谈论？",
+      "test": "核对文中舞蹈、音乐等技艺的例子。",
+      "terms": [
+        "风度",
+        "技艺",
+        "自然"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "renaissance-servitude",
+      "title": "论自愿为奴",
+      "author": "拉波哀西",
+      "edition": "Project Gutenberg #62051，法文",
+      "url": "https://www.gutenberg.org/cache/epub/62051/pg62051-images.html",
+      "role": "核心",
+      "location": "正文开篇，一人与众多服从者的对照",
+      "question": "作者怎样追问众人持续服从的缘由？",
+      "test": "标出开篇疑问与随后关于习惯的段落。",
+      "terms": [
+        "服从",
+        "权力",
+        "习惯"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "renaissance-montaigne",
+      "title": "随笔集·论食人者",
+      "author": "蒙田",
+      "edition": "Project Gutenberg #3600，英译",
+      "url": "https://www.gutenberg.org/cache/epub/3600/pg3600-images.html",
+      "role": "核心",
+      "location": "卷一 Of Cannibals，英译本章号与部分法文本不同",
+      "question": "说某种习俗野蛮时以谁的习俗为标准？",
+      "test": "区别目击者的传述和作者的跨地比较。",
+      "terms": [
+        "习俗",
+        "判断",
+        "见证"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "renaissance-apology",
+      "title": "随笔集·为雷蒙·塞邦辩护",
+      "author": "蒙田",
+      "edition": "Project Gutenberg #3600，英译",
+      "url": "https://www.gutenberg.org/cache/epub/3600/pg3600-images.html",
+      "role": "延伸",
+      "location": "卷二第 12 章，人和动物交流的段落",
+      "question": "无法互相理解时该将障碍归于哪一方？",
+      "test": "对读与猫游戏的问句和其他动物的例子。",
+      "terms": [
+        "怀疑论",
+        "动物",
+        "语言"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "renaissance-bruno",
+      "title": "论英雄的激情",
+      "author": "焦尔达诺·布鲁诺",
+      "edition": "Project Gutenberg #19817，英译",
+      "url": "https://www.gutenberg.org/cache/epub/19817/pg19817-images.html",
+      "role": "核心",
+      "location": "第一部，阿克泰翁狩猎的十四行诗与随后的对话",
+      "question": "猎人与猎物的关系在诗中何时变化？",
+      "test": "分别记录诗歌中的意象和对话者的释义。",
+      "terms": [
+        "爱欲",
+        "认识",
+        "变形"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "renaissance-copernicus",
+      "title": "天体运行论·献辞",
+      "author": "哥白尼",
+      "edition": "Project Gutenberg #77076，W. S. Knickerbocker 编，英译节选",
+      "url": "https://www.gutenberg.org/cache/epub/77076/pg77076-images.html#II",
+      "role": "核心",
+      "location": "选集第 II 篇，致教宗保禄三世的文字",
+      "question": "作者怎样叙述重新考察地球运动的理由？",
+      "test": "标出献辞起点，勿将选集编者小传并入原文。",
+      "terms": [
+        "地动说",
+        "模型",
+        "天文学"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "renaissance-kepler",
+      "title": "哥白尼天文学概要",
+      "author": "开普勒",
+      "edition": "Project Gutenberg #77076，W. S. Knickerbocker 编，英译节选",
+      "url": "https://www.gutenberg.org/cache/epub/77076/pg77076-images.html#III",
+      "role": "延伸",
+      "location": "选集第 III 篇 On the Principles of Astronomy",
+      "question": "开普勒怎样界定天文学的任务？",
+      "test": "核对关于天文学对象与方法的开头问答。",
+      "terms": [
+        "天文学",
+        "方法",
+        "原理"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "renaissance-messenger",
+      "title": "星际信使",
+      "author": "伽利略",
+      "edition": "Project Gutenberg #46036，英译",
+      "url": "https://www.gutenberg.org/cache/epub/46036/pg46036-images.html",
+      "role": "核心",
+      "location": "月面明暗界线及山峰高度的说明",
+      "question": "由明暗图样如何提出关于月面起伏的问题？",
+      "test": "对照望远镜观测的描述与随后几何图解。",
+      "terms": [
+        "观察",
+        "推断",
+        "图像"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "renaissance-galileo",
+      "title": "关于两大世界体系的对话",
+      "author": "伽利略",
+      "edition": "Project Gutenberg #77076，W. S. Knickerbocker 编，英译节选",
+      "url": "https://www.gutenberg.org/cache/epub/77076/pg77076-images.html#IV",
+      "role": "延伸",
+      "location": "选集第 IV 篇，两种天文学体系的对话节选",
+      "question": "对话者各自要求提供怎样的证据？",
+      "test": "按人物标明异议和答复，区分选编者文字。",
+      "terms": [
+        "宇宙体系",
+        "证据",
+        "对话"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "renaissance-floating",
+      "title": "论浮体",
+      "author": "伽利略",
+      "edition": "Project Gutenberg #37729，英译",
+      "url": "https://www.gutenberg.org/cache/epub/37729/pg37729-images.html",
+      "role": "延伸",
+      "location": "开篇争论，物体的形状及沉浮",
+      "question": "改变形状时还需要记录哪些条件？",
+      "test": "查找冰块和薄片的例子并对照所列变量。",
+      "terms": [
+        "实验",
+        "浮力",
+        "形状"
+      ],
+      "stage": "source"
+    }
+  ]
+}

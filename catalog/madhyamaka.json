@@ -28,19 +28,43 @@
       "id": "madhyamaka-motion",
       "title": "中论·观去来品",
       "author": "龙树造、青目释",
-      "edition": "维基文库鸠摩罗什汉译，分读偈颂与释文",
+      "edition": "鸠摩罗什汉译，维基文库转录，核对 SAT《大正藏》第 30 册第 1564 号",
       "url": "https://zh.wikisource.org/wiki/中論_%28佛教%29/卷第一",
       "role": "核心",
-      "location": "卷一第二品开头，已去、未去、去时三分及两种去的诘问",
-      "question": "先用行走来界定“去时”，再说去时有行走，是否需要两次行走？",
-      "test": "只给一次过桥事件，用这次事件划出时段。分别允许和禁止描述时段的事件与时段内的事件相同。",
+      "location": "卷一〈观去来品第二〉第 5、6 偈及青目释，T30.1564.4a13–22。参读第 2–4 偈",
+      "question": "先用行走来界定“去时”，再说去时有行走，是否需要两次行走？即使有两次，又凭什么说有两位行者？",
+      "argument": {
+        "premises": [
+          "问者以动作可见为由，主张去时有去。答者认为离去法便无从得到去时。",
+          "答者分别列出据以称作去时的去和在去时中的去，称为二种去。",
+          "答者说，离开行者便不能有去法。"
+        ],
+        "conclusion": "答者以二去法推出二去者，借此反驳问者。"
+      },
+      "test": "先让同一次过桥既界定时段又发生在其中。再承认有两个不同动作，只更换第二个动作的行者。回查释文是否已经明说一人不得有二去。",
       "terms": [
         "去时",
         "去法",
         "事件同一",
         "时间"
       ],
-      "stage": "source"
+      "case": "ZL02",
+      "stage": "formal",
+      "study": "studies/madhyamaka-motion.md",
+      "proofs": {
+        "LeanPhi/Madhyamaka/Motion.lean": [
+          "witnesses",
+          "oneMoveCounterexample",
+          "pairData",
+          "pairIff",
+          "sharedWalkerCounterexample",
+          "splitMoves",
+          "splitWalkers",
+          "distinctExample"
+        ]
+      },
+      "verdict": "不能推出",
+      "summary": "限于按动作和行者数目读第 5、6 偈。一次过桥可以既划出时段又发生在其中。即使动作有二，各有一位行者，也可以都是甲。若释文已排除一人在同一去时有二去，第二步有了额外依据。"
     },
     {
       "id": "madhyamaka-fire",

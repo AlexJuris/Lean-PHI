@@ -1,0 +1,94 @@
+{
+  "id": "standpoint",
+  "name": "女性主义知识论与社会批判",
+  "focus": "知识位置、客观性、语言、需要与主体的相关论争。",
+  "works": [
+    {
+      "id": "standpoint-situation",
+      "title": "情境知识",
+      "author": "唐娜·哈拉维",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.2307/3178066",
+      "role": "核心",
+      "location": "关于视觉和局部视角的论述",
+      "question": "文中用哪些视觉技术为例？",
+      "test": "对照观察者在各处的位置。",
+      "terms": [
+        "位置",
+        "客观性",
+        "视角"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "standpoint-strong",
+      "title": "再思立场认识论",
+      "author": "桑德拉·哈丁",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1093/oso/9780198751458.003.0016",
+      "role": "核心",
+      "location": "强客观性部分",
+      "question": "客观性的要求分别指向哪些对象？",
+      "test": "定位涉及研究者的段落。",
+      "terms": [
+        "立场",
+        "客观性",
+        "探究主体"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "standpoint-speech",
+      "title": "男人创造的语言",
+      "author": "戴尔·斯彭德",
+      "edition": "MIA 英文选读 · Man Made Language",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/ot/spender.htm",
+      "role": "核心",
+      "location": "导言",
+      "question": "导言讨论谁拥有命名条件？",
+      "test": "标记代词和例词的用法。",
+      "terms": [
+        "命名",
+        "语言",
+        "权力"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "standpoint-needs",
+      "title": "为需要而斗争",
+      "author": "南希·弗雷泽",
+      "edition": "MIA 英文选读 · Needs Talk",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/us/fraser-needs.htm",
+      "role": "核心",
+      "location": "结论选段",
+      "question": "谁有资格解释需要这一问题如何提出？",
+      "test": "梳理几类话语的名称。",
+      "terms": [
+        "需要",
+        "解释",
+        "话语"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "standpoint-alliance",
+      "title": "女性主义与后现代主义",
+      "author": "塞拉·本哈比布",
+      "edition": "MIA 英文选读 · Feminism and Postmodernism: An Uneasy Alliance",
+      "url": "https://www.marxists.org/subject/women/authors/benhabib-seyla/uneasy-alliance.htm",
+      "role": "延伸",
+      "location": "关于主体、历史与形而上学的讨论",
+      "question": "各项主张的不同强度如何标记？",
+      "test": "按主题核对限定语。",
+      "terms": [
+        "主体",
+        "现代性",
+        "后现代主义"
+      ],
+      "stage": "source"
+    }
+  ]
+}

@@ -3,43 +3,179 @@
   "name": "休谟",
   "difficulty": 4,
   "potential": 5,
-  "focus": "辨别经验规律、心理联想和论证根据，追问从事实过渡到预期或规范时还缺什么条件。",
+  "focus": "逐步检验休谟从经验到因果、预期或规范的推断。区分作者承认的例外、论证缺口和解释者提出的加强。",
   "works": [
     {
       "id": "hume-impressions",
       "title": "人性论·第一卷·观念的起源",
       "author": "休谟",
-      "edition": "Hume Texts Online 英文，按网站段落编号",
+      "edition": "Hume Texts Online 英文校订本，第一卷（1739），按网站段落编号",
       "url": "https://davidhume.org/texts/t/1/1/1",
       "role": "核心",
-      "location": "T 1.1.1.9–11，缺失的蓝色色调",
-      "question": "每一个简单观念都必须有完全对应的在先印象吗？允许在邻近色调之间补出缺项会改变什么？",
-      "test": "一人看过蓝色色阶中除某一格外的全部色调，并能想象那一格。分别检查逐一对应规则和允许内插的规则。",
+      "location": "T 1.1.1.9–11，SBN 5–7，缺失的蓝色色调，连读第 5–8、12 段",
+      "question": "每个简单观念初现前都已有对应印象吗？休谟自己提出的缺色例在什么条件下反驳这一全称断言？",
+      "argument": {
+        "premises": [
+          "T 1.1.1.8 分别诉诸简单印象与观念的恒常配对、对应印象在先的观察。",
+          "T 1.1.1.9 以感官缺失或未接触对象时缺少对应观念为佐证。"
+        ],
+        "conclusion": "T 1.1.1.7 提出简单观念初次出现时来自对应印象。第 10 段由作者自己提出一个例外。"
+      },
+      "test": "分开察觉空缺、可能补出和实际补出。检查第 8 段是否另有先后观察，第 10 段是否报告实际发生的事，并核对下一节对例外的说明。",
       "terms": [
         "印象",
         "简单观念",
         "摹写原则",
-        "例外"
+        "例外",
+        "内插",
+        "缺失的蓝色"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/hume-impressions.md",
+      "proofs": {
+        "LeanPhi/Hume/MissingShade.lean": [
+          "strictToInterpolation",
+          "rulesAgreeIff",
+          "adjacentSource",
+          "fillTwice",
+          "sharedPairs",
+          "gapEvidence",
+          "middleFirstIff",
+          "interpolationTrial",
+          "strictTrialIff",
+          "compareTrials"
+        ]
+      },
+      "verdict": "作者自举反例",
+      "summary": "在补色成功的情境中，缺色观念先于同色印象，严格全称命题失败。休谟本人承认例外。能够设想成功不能证明实际成功，也不能由此断言原文自相矛盾。"
+    },
+    {
+      "id": "hume-dependence",
+      "title": "人类理解研究·因果定义中的改述",
+      "book": "人类理解研究",
+      "author": "休谟",
+      "edition": "Hume Texts Online 英文校订本，1777 年版",
+      "url": "https://davidhume.org/texts/e/7#29",
+      "role": "核心",
+      "location": "E 7.29，SBN 76–77，第一项定义的改述。连读 E 7.28、7.30 和注 17",
+      "question": "所有同类甲之后都有同类乙，是否等于若没有这一次甲，这一次乙就不会发生？",
+      "argument": {
+        "premises": [
+          "E 7.29 在本次事例中，甲出现，接着乙出现。",
+          "与甲相似的各对象之后，都有与乙相似的对象出现。"
+        ],
+        "conclusion": "休谟随即改述，若前一个对象没有出现，后一个也就不会出现。"
+      },
+      "test": "保留实际的甲先乙后。逐一检查相似事例的全称条件，再固定背景撤去本次甲。检验原文改述的两个方向，另查《人性论》T 1.1.1.8 的依赖推断。",
+      "terms": [
+        "因果",
+        "恒常结合",
+        "反事实",
+        "必要条件",
+        "充分条件"
+      ],
+      "stage": "formal",
+      "study": "studies/hume-dependence.md",
+      "proofs": {
+        "LeanPhi/Hume/CausalInference.lean": [
+          "forwardCounterexample",
+          "reverseCounterexample",
+          "forwardWithin",
+          "reverseWithinIff",
+          "unobservedRows",
+          "regularIffStableWith",
+          "butForIffStableWithout",
+          "fourCombinations",
+          "commonSource"
+        ]
+      },
+      "verdict": "不能推出",
+      "summary": "有甲时总有乙，撤去甲后仍可能有别的途径产生乙。即使只比较相同背景，正向推断仍失败。反过来，本次乙离不开甲，也不能保证同类甲在其他背景下一定足够。"
     },
     {
       "id": "hume-causation",
       "title": "人性论·第一卷·必然联系",
       "author": "休谟",
-      "edition": "Hume Texts Online 英文，按网站段落编号",
-      "url": "https://davidhume.org/texts/t/1/3/14",
+      "edition": "Hume Texts Online 英文校订本，第一卷（1739），按网站段落编号",
+      "url": "https://davidhume.org/texts/t/1/3/14#33",
       "role": "核心",
-      "location": "T 1.3.14.28–31，因果关系的两种定义",
-      "question": "同类事件的恒常结合和观察者由此及彼的联想，在哪些条件下会给出不同的因果判断？",
-      "test": "令每次甲都紧接着发生乙，固定先后与邻接。熟悉这一规律的人看见甲就想到乙，初见者没有这种联想。",
+      "location": "T 1.3.14.31–33，SBN 169–171，因果关系的两种定义及第二条推论。连读第 28–30、35 段",
+      "question": "对象是否结合、心灵是否形成预期各有两种可能，能否推出偶然与绝对必然之间没有中间情形？",
+      "argument": {
+        "premises": [
+          "T 1.3.14.33 把对象恒常结合与心灵的过渡合起来称为物理必然，撤去这些便是偶然。",
+          "对象或结合或不结合，心灵或被决定从一个过渡到另一个，或没有这样被决定。"
+        ],
+        "conclusion": "不可能在偶然与绝对必然之间容许中间情形。"
+      },
+      "test": "同类事件的恒常结合和观察者由此及彼的联想，在哪些条件下会给出不同的因果判断？令每次甲都紧接着发生乙，固定先后与邻接。熟悉这一规律的人看见甲就想到乙，初见者没有这种联想。核对“撤去这些”指两项皆无还是不再兼具。",
       "terms": [
         "因果",
         "恒常结合",
         "必然联系",
-        "联想"
+        "联想",
+        "偶然",
+        "排中律"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/hume-causation.md",
+      "proofs": {
+        "LeanPhi/Hume/Necessity.lean": [
+          "noMiddleIff",
+          "withIndifference",
+          "complementReading",
+          "twoTrials",
+          "trainingCounterexample",
+          "unseenRow",
+          "allTablesIff"
+        ]
+      },
+      "verdict": "不能推出",
+      "summary": "若偶然要求两项皆无，分别作二分无法排除有规律而初见者尚无预期。若偶然只要求两项不同时具备，二分成立，却容许这种不同步。"
+    },
+    {
+      "id": "hume-common-quality",
+      "title": "人性论·第一卷·判断因果的第五条规则",
+      "book": "人性论",
+      "author": "休谟",
+      "edition": "Hume Texts Online 英文校订本，第一卷（1739），按网站段落编号",
+      "url": "https://davidhume.org/texts/t/1/3/15#7",
+      "role": "核心",
+      "location": "T 1.3.15.6–7，SBN 173–174，从第四条规则到第五条。连读第 3–5、8、11 段",
+      "question": "同果同因能保证在已经发现的相似之处找到共同起作用的性质吗？",
+      "argument": {
+        "premises": [
+          "第四条规则要求同因同果，同果同因。",
+          "几个不同对象产生同一效果。第五条的理由是相似的效果意味着相似的原因。"
+        ],
+        "conclusion": "这些对象必定通过我们发现它们共有的某种性质产生该效果。"
+      },
+      "test": "分开两两相似、全体共有、已发现及起作用。即使让同一个原因种类始终决定同一种结果，已知的共同点能否区别正例与对照？",
+      "terms": [
+        "同果同因",
+        "相似",
+        "共同性质",
+        "因果规则"
+      ],
+      "stage": "formal",
+      "study": "studies/hume-common-quality.md",
+      "proofs": {
+        "LeanPhi/Hume/CommonQuality.lean": [
+          "contrastIff",
+          "classifiesIff",
+          "sameKind",
+          "pairwiseMarks",
+          "noSharedMark",
+          "noVisibleContrast",
+          "swapTests",
+          "cardCounterexample",
+          "inspectCore",
+          "individualIffUnique",
+          "twoContacts"
+        ]
+      },
+      "verdict": "不能推出",
+      "summary": "同果同因可以严格成立，但共同起作用的内芯可能尚未被识别。同面卡能发不同音，单凭已知图案无法归因。若第五条只要求继续寻找共同原因，反例并不否定这项研究方法。"
     },
     {
       "id": "hume-identity",
@@ -139,6 +275,13 @@
       "url": "https://davidhume.org/texts/d/2",
       "role": "延伸",
       "location": "D 2.5、2.17–18，克里安西斯的机器类比与斐洛的回应",
+      "argument": {
+        "premises": [
+          "克里安西斯把自然中手段与目的的配合比作人工机器的安排。",
+          "他按经验类比，从相似结果推相似原因。"
+        ],
+        "conclusion": "世界的成因在某些方面与人的设计心智相似。"
+      },
       "question": "两个结果在部分结构上相似，是否足以推出它们的成因也相似？",
       "test": "让一个人工装置与一个自发形成的系统具有相同排列，分别把“有序排列”和“形成过程相似”作为类比依据。",
       "terms": [

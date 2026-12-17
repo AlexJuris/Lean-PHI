@@ -1,0 +1,245 @@
+{
+  "id": "leibniz",
+  "name": "莱布尼茨与同时代论辩",
+  "focus": "从个体概念、偶然性和充足理由读到单子、动力学、神义论及三组通信。",
+  "works": [
+    {
+      "id": "leibniz-monad",
+      "title": "单子论",
+      "author": "莱布尼茨",
+      "edition": "Project Gutenberg 法文电子书 № 17641",
+      "url": "https://www.gutenberg.org/ebooks/17641",
+      "role": "核心",
+      "location": "第1–18节，单纯实体、知觉与欲求",
+      "question": "没有部分的实体怎样发生变化？",
+      "test": "对照复合物的分解和单子内部状态的更迭。",
+      "terms": [
+        "单子",
+        "知觉",
+        "欲求"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "leibniz-discourse",
+      "title": "形而上学谈话",
+      "author": "莱布尼茨",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/leibniz1686d.pdf",
+      "role": "核心",
+      "location": "第8–13节，个体概念与凯撒",
+      "question": "完整概念包含未来谓词时，行动还可能是偶然的吗？",
+      "test": "按原文分别标出确定、必然和自由的用处。",
+      "terms": [
+        "完整概念",
+        "谓词",
+        "偶然性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "leibniz-truth",
+      "title": "论第一真理",
+      "author": "莱布尼茨",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/leibniz1686c.pdf",
+      "role": "核心",
+      "location": "篇首，同一命题与主谓关系",
+      "question": "普通真命题如何还原到同一命题？",
+      "test": "核对显明包含和隐含包含的用例。",
+      "terms": [
+        "同一律",
+        "主谓关系",
+        "真理"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "leibniz-contingency",
+      "title": "论偶然性",
+      "author": "莱布尼茨",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/leibniz1686b.pdf",
+      "role": "核心",
+      "location": "必然真理与无限分析段",
+      "question": "必然命题和偶然命题的分析各在何处终止？",
+      "test": "先核正方形的定义，再找作者如何处理事实命题。",
+      "terms": [
+        "无限分析",
+        "偶然",
+        "必然"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "leibniz-knowledge",
+      "title": "关于知识、真理和观念的沉思",
+      "author": "莱布尼茨",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/leibniz1684.pdf",
+      "role": "延伸",
+      "location": "开篇关于清楚与分明的分类",
+      "question": "能可靠辨认某物是否就能给出判别标志？",
+      "test": "核对颜色与贵金属的辨识实例。",
+      "terms": [
+        "清楚",
+        "分明",
+        "直观"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "leibniz-newessays",
+      "title": "人类理智新论",
+      "author": "莱布尼茨",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/leibniz1705book1.pdf",
+      "role": "延伸",
+      "location": "第一卷第一章，天赋原则之争",
+      "question": "尚未被意识到的倾向能否称为天赋？",
+      "test": "分列斐拉莱特和德奥菲勒对普遍同意的要求。",
+      "terms": [
+        "天赋",
+        "倾向",
+        "洛克"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "leibniz-origin",
+      "title": "论事物的终极根源",
+      "author": "莱布尼茨",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/leibniz1697b.pdf",
+      "role": "核心",
+      "location": "篇首，永远抄传的几何书",
+      "question": "无限追溯抄本能否说明为什么有这部书？",
+      "test": "区分解释某一本抄本和解释整串抄本的段落。",
+      "terms": [
+        "充足理由",
+        "世界",
+        "存在"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "leibniz-grace",
+      "title": "以理性为基础的自然与恩典的原则",
+      "author": "莱布尼茨",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/leibniz1714a.pdf",
+      "role": "延伸",
+      "location": "第7–10节，存在与秩序",
+      "question": "为何要在众多可能秩序中选择其一？",
+      "test": "记录可能世界、存在理由与完善性的出现次序。",
+      "terms": [
+        "恩典",
+        "完善",
+        "可能世界"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "leibniz-system",
+      "title": "新系统",
+      "author": "莱布尼茨",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/leibniz1695c.pdf",
+      "role": "延伸",
+      "location": "后半篇，实体沟通与身心结合",
+      "question": "身心的一致是否要求彼此传递作用？",
+      "test": "把文中的几种协调方式分别归给相应主张。",
+      "terms": [
+        "前定和谐",
+        "实体",
+        "身心"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "leibniz-dynamics",
+      "title": "动力学试论",
+      "author": "莱布尼茨",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/leibniz1695b.pdf",
+      "role": "延伸",
+      "location": "开篇关于力的分类",
+      "question": "主动与被动力的区别和原始与派生力的区别如何交叉？",
+      "test": "按文中的实例整理两个划分的适用对象。",
+      "terms": [
+        "力",
+        "动力学",
+        "实体"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "leibniz-theodicy",
+      "title": "神义论",
+      "author": "莱布尼茨",
+      "edition": "Project Gutenberg 英文电子书 № 17147（Huggard 译）",
+      "url": "https://www.gutenberg.org/ebooks/17147",
+      "role": "核心",
+      "location": "第一部第20–23节，三种恶",
+      "question": "形而上学的恶、物理的恶和道德的恶分别指什么？",
+      "test": "登记不完善、受苦和犯罪在文中的分类。",
+      "terms": [
+        "恶",
+        "神义论",
+        "自由"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "leibniz-arnauld",
+      "title": "莱布尼茨与阿尔诺通信",
+      "author": "莱布尼茨、阿尔诺",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/leibniz1686a.pdf",
+      "role": "对读",
+      "location": "1686年关于亚当的完整概念的往返书信",
+      "question": "谈论另一个可能的亚当需要保留哪些规定？",
+      "test": "检查双方如何改变亚当及其后代的设定。",
+      "terms": [
+        "亚当",
+        "个体同一",
+        "可能性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "leibniz-bayle",
+      "title": "莱布尼茨与贝尔论辩",
+      "author": "皮埃尔·贝尔、莱布尼茨",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/leibniz1697a.pdf",
+      "role": "对读",
+      "location": "贝尔《罗拉里乌斯》条注H与1698年答复",
+      "question": "动物突然受痛给预先协调提出了什么问题？",
+      "test": "核查狗被击打前后的知觉次序。",
+      "terms": [
+        "前定和谐",
+        "动物",
+        "贝尔"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "leibniz-clarke",
+      "title": "莱布尼茨与克拉克通信",
+      "author": "莱布尼茨、塞缪尔·克拉克",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/leibniz1715.pdf",
+      "role": "对读",
+      "location": "第三封文书及回信，空间与位置",
+      "question": "若整体平移世界，是否得到另一种安排？",
+      "test": "核对双方关于空间中两处位置的选择理由。",
+      "terms": [
+        "空间",
+        "关系",
+        "充足理由"
+      ],
+      "stage": "source"
+    }
+  ]
+}

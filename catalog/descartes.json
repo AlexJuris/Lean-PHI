@@ -3,42 +3,129 @@
   "name": "笛卡尔",
   "difficulty": 3,
   "potential": 5,
-  "focus": "从六则沉思追踪怀疑的范围，检验何时可以由思维中的区分推出实在的区分。",
+  "focus": "逐步追问笛卡尔怎样从以往受骗推到梦醒难分，从当下思维推到存在，从分开理解推到实在区分。先检验每一步的明说依据，再看后文是否补足条件。",
   "works": [
     {
       "id": "descartes-meditations-1",
       "title": "第一哲学沉思集·第一沉思",
       "author": "笛卡尔",
-      "edition": "维基文库拉丁文，Adam 与 Tannery 本",
+      "edition": "维基文库拉丁文，修订号 83387，对照 Adam 与 Tannery 本第七卷（1904）",
       "url": "https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_I",
       "role": "核心",
-      "location": "第 2–8 段，感觉、梦境与算术",
+      "location": "第 2–8 段，感觉、梦境与算术，AT VII 18–20，参照第 9 段（第 21 页）",
       "question": "单凭梦境与清醒经验难以区分，已经能动摇所有判断，还是仅能动摇其中一些判断？",
-      "test": "暂不引入更强的欺骗者假设。设两种情境的炉边体验相同，一人真坐炉边，另一人在梦中，两者都算出二加三等于五。",
+      "test": "暂不引入更强的欺骗者假设。清醒时坐在炉边，睡着时也梦见自己坐在炉边，两次都算出二加三等于五。让做梦的人先躺在床上，再改为坐在炉边打盹，比较两种结果。",
       "terms": [
         "怀疑",
         "梦境",
-        "确定性"
+        "确定性",
+        "算术"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/descartes-meditations-1.md",
+      "case": "D01",
+      "proofs": {
+        "LeanPhi/Descartes/Dream.lean": [
+          "supportedIff",
+          "addDreamsIff",
+          "neitherSide",
+          "jointIff",
+          "firesideIff",
+          "answerIff",
+          "bedCase",
+          "scopeCounterexample",
+          "chairCase",
+          "refinedCase"
+        ]
+      },
+      "verdict": "读者追问",
+      "summary": "§8 暂时保留加法等式。躺在床上做梦能动摇“我坐在炉边”，坐在炉边打盹却保留了这个判断。两种情境都保留二加三等于五。“梦醒难分就能动摇每一项判断”是读者的加强，不能将此反例算作笛卡尔的错误。"
+    },
+    {
+      "id": "descartes-waking-signs",
+      "title": "第一哲学沉思集·第一沉思（梦醒的标志）",
+      "book": "第一哲学沉思集",
+      "author": "笛卡尔",
+      "edition": "维基文库拉丁文，修订号 83387，核对 Adam 与 Tannery 本第七卷（1904）",
+      "url": "https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_I",
+      "role": "核心",
+      "location": "第一沉思第 5 段末，AT VII 19，第 7–22 行。对读第六沉思第 7、24 段",
+      "question": "从过去做梦时也有相似想法，能推出从来没有确切的梦醒标志吗？",
+      "argument": {
+        "premises": [
+          "我常在梦里确信自己穿衣坐在炉边，实际却躺在床上。",
+          "此刻我自以为清醒地看纸并有意伸手。回想起来，以前在梦中也曾被相似的想法骗过。"
+        ],
+        "conclusion": "我细想后看出，凭确切的标志从来不能分辨清醒与睡梦。"
+      },
+      "test": "先区分一套每次都能分类的规则和一条仅在某次足以肯定清醒的标志。让两条线索分别在梦中出现，检验它们是否必须在同一个梦中重现。",
+      "terms": [
+        "怀疑",
+        "梦境",
+        "确切标志",
+        "量词次序",
+        "记忆"
+      ],
+      "case": "D01A",
+      "stage": "formal",
+      "study": "studies/descartes-waking-signs.md",
+      "proofs": {
+        "LeanPhi/Descartes/WakingSigns.lean": [
+          "onePair",
+          "jointBlocks",
+          "noSignIff",
+          "eachMark",
+          "pastPair",
+          "reliableNow",
+          "pastCounterexample",
+          "switchTest"
+        ]
+      },
+      "verdict": "不能推出",
+      "summary": "限于 §5 的强读法。即使过去有一对梦醒经历的全部线索相同，今天的两项线索也各能入梦，仍可能只有清醒时才会同时出现这两项。过去那一对只排除了每次都能分对的规则。若原文已断言每次都能整组重现，强结论成立。"
     },
     {
       "id": "descartes-meditations-2",
+      "case": "D02",
       "title": "第一哲学沉思集·第二沉思",
       "author": "笛卡尔",
       "edition": "维基文库拉丁文，Adam 与 Tannery 本",
       "url": "https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_II",
       "role": "核心",
-      "location": "第 3–6 段，受骗者的存在与思维",
-      "question": "一次当下思维能否保证同一主体在另一个时刻也存在？",
-      "test": "只指定甲在第一时刻受骗，第二时刻没有关于甲的记录。分别构造甲继续存在和甲已不存在的情境，检查哪条推论受影响。",
+      "location": "第 3 段末，AT VII 25，第 5–13 行。对读第 4、6、7 段和《第二组答辩》AT VII 140",
+      "question": "从受骗时必有受骗者，到每次说出或构想“我存在”就必真，原文如何保证这两处的“我”指同一人？",
+      "argument": {
+        "premises": [
+          "即使先前说服自己什么都没有，若我确曾说服自己，当时就有我。",
+          "若有人欺骗我，受骗时我就存在。",
+          "无论欺骗者如何做，只要我还在想自己是某物，他就不能使我什么也不是。"
+        ],
+        "conclusion": "“我在，我存在”这句话每当由我说出或在心中构想时，必然为真。"
+      },
+      "test": "先查发言者、思维者和代词所指如何确定。若形式化已限定只有存在者才能发言，要交代结论是否来自这条约定。再保留旧追问，比较当下受骗者在下一时刻继续存在或已不存在，区分每次思维当下与跨时持续。",
       "terms": [
         "我思",
         "存在",
         "时间",
         "主体"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/descartes-meditations-2.md",
+      "proofs": {
+        "LeanPhi/Descartes/Cogito.lean": [
+          "coverageIff",
+          "channelsIff",
+          "firstPerson",
+          "referenceIff",
+          "allowed",
+          "laterIff",
+          "twoHistories",
+          "shiftedReadings",
+          "playback"
+        ]
+      },
+      "verdict": "可推出",
+      "summary": "按沉思者本人当下有意识地说出或构想来读，两种使用都落在 §3 已给的思及自身的保证内。若只凭行动者当下存在，要对任意行动记录保真，必须保留同一个人和同一时刻。代换主体、延续到稍后及录音回放均超出原句，不计为作者的失误。"
     },
     {
       "id": "descartes-meditations-3",
@@ -47,9 +134,17 @@
       "edition": "维基文库拉丁文，Adam 与 Tannery 本",
       "url": "https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_III",
       "role": "核心",
-      "location": "第 13–16 段，观念的表象内容与原因",
-      "question": "原因的实在性下限取决于观念作为思维活动的等级，还是取决于它所表象的对象的等级？",
-      "test": "设两个同等级的思维活动分别表象样态和实体。把候选原因的等级设为只及样态，比较两套约束各允许它解释哪个观念。",
+      "location": "第 13–16 段，尤其第 14 段从一般因果原则到观念的表象内容，AT VII 40–42",
+      "question": "从观念所表象的内容并非虚无，怎样推出原因的形式实在性至少要达到该内容的客观实在性？",
+      "argument": {
+        "premises": [
+          "各观念就思维样态看没有显出的等级差异，就所表象的东西看却有客观实在性的差别。",
+          "完全的动力因至少须有和结果一样多的实在性。笛卡尔把这条原则也用于观念。",
+          "若观念中有某项在原因中全无，它就来自虚无。但在理智中作为表象而存在并非全无。"
+        ],
+        "conclusion": "观念之所以含有这种而非另一种客观实在性，须有一个形式实在性至少与之相当的原因。"
+      },
+      "test": "把活动的等级和表象的等级分开。令两次同等级的思维分别表象样态和实体，检查只及样态的原因。标出哪一步需要跨两种等级作比较，查第 14 段是论证了这一比较、直接主张它，还是仅排除了无因产生。",
       "terms": [
         "观念",
         "客观实在性",
@@ -59,15 +154,70 @@
       "stage": "source"
     },
     {
+      "id": "descartes-conservation",
+      "case": "D03A",
+      "title": "第一哲学沉思集·第三沉思（此刻的保存者）",
+      "book": "第一哲学沉思集",
+      "author": "笛卡尔",
+      "edition": "维基文库拉丁文，核对 Adam 与 Tannery 本第七卷（1904）",
+      "url": "https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_III",
+      "role": "核心",
+      "location": "第 31–35 段，尤其第 33 段末和第 34 段，AT VII 49–50",
+      "question": "即使承认每一步都有此刻的保存者，为什么沿同一时刻的依赖关系追问就一定能到达自存者？",
+      "argument": {
+        "premises": [
+          "早先存在不足以保证现在存在。我没有自己维持存在的能力，须依赖一个与我不同的存在者。",
+          "保存者至少要有结果那么多的实在性。笛卡尔由此断言，保存者也思维且有关于上帝的全部完满性的观念。",
+          "若该存在者依自身而存在，笛卡尔判定它就是上帝。若依赖他者，便可对后者重问同样的问题。"
+        ],
+        "conclusion": "如此追问终将到达最终原因。第 34 段明说不能无限追溯，特别指出这里问的是此刻维持我存在的原因。"
+      },
+      "test": "先区分第 34 段提出的理由与其断言。固定同一个现在，排除循环，保留每步的等级要求。令一条依赖链持续延伸，另一条在任意预设的检查深度之后终止。再把终止性本身作为前提检验第 33 段的结论。",
+      "terms": [
+        "保存",
+        "自存",
+        "无限回溯",
+        "最终原因",
+        "同时性"
+      ],
+      "stage": "formal",
+      "study": "studies/descartes-conservation.md",
+      "proofs": {
+        "LeanPhi/Descartes/Conservation.lean": [
+          "propagated",
+          "reachesIffEnds",
+          "localData",
+          "traceValue",
+          "noReturn",
+          "missesZero",
+          "presentCounterexample",
+          "finiteControl",
+          "samePrefix",
+          "replyStep",
+          "replyExample",
+          "endWithoutReply"
+        ]
+      },
+      "verdict": "不能推出",
+      "summary": "仅凭每一步都是现在的保存关系和实在性不降，不能排除无穷多层。从 1 出发只会遇到 2、3、…，即使 0 已经自存也到不了它。《第一组答辩》另加能保存他者就能自存，这足以让第一次追问即告结束。"
+    },
+    {
       "id": "descartes-meditations-4",
       "title": "第一哲学沉思集·第四沉思",
       "author": "笛卡尔",
       "edition": "维基文库拉丁文，Adam 与 Tannery 本",
       "url": "https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_IV",
       "role": "核心",
-      "location": "第 9–12 段，意志、知性与悬置判断",
-      "question": "意志超出知性范围作出判断，是否必然使判断为假，抑或只表明判断方式有误？",
-      "test": "让一人凭猜测断言盒中有石子，打开后碰巧属实。分别记录陈述的真假和作出判断的根据。",
+      "location": "第 9–12 段，尤其第 12 段关于偶然猜对的让步，AT VII 59–60",
+      "question": "第 12 段明说判断可能碰巧为真。由知性的领会应先于意志决定，怎样推出把握不够清楚时即使猜对也有过失？",
+      "argument": {
+        "premises": [
+          "我对真相的领会还不够清楚分明，此时仍可以肯定、否定或暂不判断。",
+          "按自然之光，知性的领会应当总是先于意志的决定。"
+        ],
+        "conclusion": "此时作出肯定或否定就没有正确使用自由意志，即使偶然选对也不能免于过失。"
+      },
+      "test": "保留盒中石子的例子，让猜测碰巧属实。再比较事先已有少量证据与已有清楚分明领会。查“先于”只说时间顺序，还是还要求领会达到某种程度。不得把作者承认的猜对当成对他的反例。",
       "terms": [
         "错误",
         "意志",
@@ -83,9 +233,16 @@
       "edition": "维基文库拉丁文，Adam 与 Tannery 本",
       "url": "https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_V",
       "role": "核心",
-      "location": "第 8–10 段，山谷类比及回应",
-      "question": "概念上不可分离能否保证现实中有实例？从山谷转到上帝时，论证还用了什么前提？",
-      "test": "先取一个没有山的世界，保留“若有山则有谷”。再把必然存在列为单独的候选条件，检查两段推理各能走到哪一步。",
+      "location": "第 7–11 段，尤其是第 9 段的异议与第 10、11 段的回应",
+      "question": "从存在与上帝的本质不可分离到上帝现实存在，凭什么多走一步？作者自己承认山谷不可分离不能证明世上有山。",
+      "argument": {
+        "premises": [
+          "我有最完满者的观念。凡清楚分明地认识到属于某物的性质，确实属于它。",
+          "每当思考最完满者，就必须把一切完满性归给他。存在是一种完满性，我清楚分明地理解永远存在属于他的本性。"
+        ],
+        "conclusion": "存在与上帝不可分离，因而上帝确实存在。"
+      },
+      "test": "先在无山而保留山谷不可分离的情境下检验第 9 段异议。逐条保留第 7、10、11 段的回应，查“事物本身的必然性决定我这样想”究竟有独立根据，还是已经用了所求。不能只反驳作者也拒绝的山谷推断。",
       "terms": [
         "本质",
         "必然存在",
@@ -101,9 +258,16 @@
       "edition": "维基文库拉丁文，Adam 与 Tannery 本",
       "url": "https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_VI",
       "role": "核心",
-      "location": "实在区分论证，心灵作为思维者、身体作为广延者的段落（第 10 段前）",
+      "location": "第 9 段，AT VII 78，实在区分论证",
       "question": "清楚分明地分开理解心与身，怎样才能推出两者能够分离存在？",
-      "test": "把可理解的情形与可实现的情形列成两张表，只在前一张允许心灵单独存在。再加入上帝能实现清楚分明之所思这一前提，核查两表能否保持原样。",
+      "argument": {
+        "premises": [
+          "我清楚分明地理解的东西，上帝都能按照我这样理解的样子使之成立。",
+          "我对自己有一个清楚分明的观念，即只是思维而无广延的东西。对身体也有一个分明的观念，即只是广延而不思维的东西。"
+        ],
+        "conclusion": "我和我的身体实在有别，我可以离开身体而存在。"
+      },
+      "test": "原文已明说上帝能实现清楚分明之所思。先保留这条前提，查“分别理解两组属性”是否已是“理解一方能不带另一方存在”。再用旧题的两张表比较可理解和可实现的情形，标出哪种反例违反了明说的前提。",
       "terms": [
         "心身",
         "可设想性",

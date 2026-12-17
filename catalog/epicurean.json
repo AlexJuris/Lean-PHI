@@ -1,0 +1,160 @@
+{
+  "id": "epicurean",
+  "name": "伊壁鸠鲁学派",
+  "focus": "选读三封传世书信、格言集及卢克莱修的哲理诗。",
+  "works": [
+    {
+      "id": "epicurean-menoeceus",
+      "title": "致美诺伊克斯书",
+      "author": "伊壁鸠鲁",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Epicurus/menoec.html",
+      "role": "核心",
+      "location": "论死亡与感觉段、欲望分类段",
+      "question": "死亡与对死亡的预期如何分别表述？",
+      "test": "逐句标明谈生者、死者和等待死亡者的位置。",
+      "terms": [
+        "死亡",
+        "感觉",
+        "恐惧"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "epicurean-herodotus",
+      "title": "致希罗多德书",
+      "author": "伊壁鸠鲁，拉尔修卷十所收",
+      "edition": "Project Gutenberg #57342，英译，C. D. Yonge 译《名哲言行录》",
+      "url": "https://www.gutenberg.org/cache/epub/57342/pg57342-images.html#Page_436",
+      "role": "核心",
+      "location": "书信开头，语词的初义、物体与虚空",
+      "question": "讨论不可见事物前需要先核对什么？",
+      "test": "依次摘出词义、感觉和推论所依据的材料。",
+      "terms": [
+        "词义",
+        "原子",
+        "虚空"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "epicurean-pythocles",
+      "title": "致皮托克勒斯书",
+      "author": "伊壁鸠鲁，拉尔修卷十所收",
+      "edition": "Project Gutenberg #57342，英译，C. D. Yonge 译《名哲言行录》",
+      "url": "https://www.gutenberg.org/cache/epub/57342/pg57342-images.html#Page_455",
+      "role": "核心",
+      "location": "书信前段，天象研究及月相的可能解释",
+      "question": "同一现象可以保留几种解释？",
+      "test": "并列关于月光或月相的备选说法及筛选条件。",
+      "terms": [
+        "天象",
+        "多重解释",
+        "证据"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "epicurean-doctrines",
+      "title": "主要教说",
+      "author": "伊壁鸠鲁",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Epicurus/princdoc.html",
+      "role": "核心",
+      "location": "第 31–38 条，正义与相互约定",
+      "question": "约定的效用改变时如何评价旧法？",
+      "test": "对照约定仍有用和用途改变的条文。",
+      "terms": [
+        "正义",
+        "约定",
+        "互利"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "epicurean-limits",
+      "title": "主要教说·快乐的限度",
+      "author": "伊壁鸠鲁",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Epicurus/princdoc.html",
+      "role": "延伸",
+      "location": "第 3–5、18–21 条",
+      "question": "快乐的强度和持续时间分别在何处出现？",
+      "test": "把谈痛苦消除和谈时间长短的格言分列。",
+      "terms": [
+        "快乐",
+        "痛苦",
+        "限度"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "epicurean-lucretius",
+      "title": "物性论·微粒与偏斜",
+      "author": "卢克莱修",
+      "edition": "Project Gutenberg #785，英译",
+      "url": "https://www.gutenberg.org/cache/epub/785/pg785-images.html",
+      "role": "核心",
+      "location": "卷二，雨滴般下落、碰撞与偏斜的诗行",
+      "question": "诗人怎样从运动叙述转向意志问题？",
+      "test": "找出直落、碰撞及赛马例的过渡语。",
+      "terms": [
+        "原子",
+        "偏斜",
+        "意志"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "epicurean-mortality",
+      "title": "物性论·心灵与死亡",
+      "author": "卢克莱修",
+      "edition": "Project Gutenberg #785，英译",
+      "url": "https://www.gutenberg.org/cache/epub/785/pg785-images.html",
+      "role": "延伸",
+      "location": "卷三末，出生之前与死亡之后的比较",
+      "question": "镜像比喻让读者比较哪两个时段？",
+      "test": "分列诗人、想象的听众与自然之声的发言。",
+      "terms": [
+        "死亡",
+        "时间",
+        "对称"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "epicurean-language",
+      "title": "物性论·语言的起源",
+      "author": "卢克莱修",
+      "edition": "Project Gutenberg #785，英译",
+      "url": "https://www.gutenberg.org/cache/epub/785/pg785-images.html",
+      "role": "延伸",
+      "location": "卷五，名称的出现与动物发声段",
+      "question": "最早的命名被设想成谁的活动？",
+      "test": "对照儿童指物、动物鸣叫和单独立名者的例子。",
+      "terms": [
+        "语言",
+        "起源",
+        "命名"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "epicurean-obscurity",
+      "title": "论隐居之训",
+      "author": "普鲁塔克",
+      "edition": "Project Gutenberg #23639，英译",
+      "url": "https://www.gutenberg.org/cache/epub/23639/pg23639-images.html#Page_373a",
+      "role": "对读",
+      "location": "《道德论集》所收 Whether “Live Unknown” Be a Wise Precept",
+      "question": "批评者怎样向主张隐居的人发问？",
+      "test": "核对作者列举的公开活动和默默行善的情境。",
+      "terms": [
+        "隐居",
+        "声誉",
+        "学派论争"
+      ],
+      "stage": "source"
+    }
+  ]
+}

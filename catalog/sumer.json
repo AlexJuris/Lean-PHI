@@ -1,0 +1,58 @@
+{
+  "id": "sumer",
+  "name": "苏美尔训诫与论辩文学",
+  "focus": "苏美尔语训诫、祈诉与辩论诗，依牛津电子文献集编号检索。",
+  "works": [
+    {
+      "id": "sumer-counsel",
+      "title": "舒鲁帕克训诫",
+      "author": "苏美尔训诫传统",
+      "edition": "牛津 ETCSL 英译 5.6.1",
+      "url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.5.6.1",
+      "role": "核心",
+      "location": "第一次父子训诫",
+      "question": "首组劝诫涉及哪些关系？",
+      "test": "分开叙述框架、禁令和劝告。",
+      "terms": [
+        "忠告",
+        "财物",
+        "交往"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "sumer-suffering",
+      "title": "人与他的神",
+      "author": "苏美尔祈诉诗传统",
+      "edition": "牛津 ETCSL 英译 5.2.4",
+      "url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.5.2.4",
+      "role": "核心",
+      "location": "哀诉及篇末回应",
+      "question": "叙事人称在何处变化？",
+      "test": "核对祈诉者与叙述者的语句。",
+      "terms": [
+        "受苦",
+        "神义",
+        "祈诉"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "sumer-debate",
+      "title": "羊与谷物之辩",
+      "author": "苏美尔辩论诗传统",
+      "edition": "牛津 ETCSL 英译 5.3.2",
+      "url": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=t.5.3.2",
+      "role": "核心",
+      "location": "双方争辩与神祇裁断",
+      "question": "双方以什么贡献争取优先地位？",
+      "test": "各选一个事例定位最终裁断。",
+      "terms": [
+        "争辩",
+        "价值",
+        "劳作"
+      ],
+      "stage": "source"
+    }
+  ]
+}

@@ -1,0 +1,246 @@
+{
+  "id": "jewish",
+  "name": "犹太思想、律法与卡巴拉",
+  "focus": "从智慧书到拉比论述、犹太哲学及神秘主义著作。",
+  "works": [
+    {
+      "id": "jewish-job",
+      "title": "约伯记",
+      "author": "希伯来圣经",
+      "edition": "Sefaria 在线文本，译本随页面选项",
+      "url": "https://www.sefaria.org/Job.3",
+      "role": "核心",
+      "location": "第3–5章，约伯与以利法",
+      "question": "第一位友人如何回应约伯？",
+      "test": "标出诘问、经验与劝告的段落。",
+      "terms": [
+        "苦难",
+        "公义",
+        "申诉"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "jewish-time",
+      "title": "传道书",
+      "author": "希伯来圣经",
+      "edition": "Sefaria 在线文本，译本随页面选项",
+      "url": "https://www.sefaria.org/Ecclesiastes.3",
+      "role": "核心",
+      "location": "第3章",
+      "question": "成对活动之后接着什么问题？",
+      "test": "核对诗行和随后的叙述。",
+      "terms": [
+        "时间",
+        "劳碌",
+        "得益"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "jewish-fathers",
+      "title": "先贤篇",
+      "author": "密示拿传统",
+      "edition": "Sefaria 在线文本，译本随页面选项",
+      "url": "https://www.sefaria.org/Pirkei_Avot.1",
+      "role": "核心",
+      "location": "第一章传承链与格言",
+      "question": "哪些格言以三项并列？",
+      "test": "按传承顺序标记说话者。",
+      "terms": [
+        "传承",
+        "律法",
+        "训诫"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "jewish-saadia",
+      "title": "信仰与意见之书",
+      "author": "萨阿迪亚·高昂",
+      "edition": "Sefaria 在线文本，译本随页面选项",
+      "url": "https://www.sefaria.org/HaEmunot_veHaDeot",
+      "role": "核心",
+      "location": "导言，认识的来源",
+      "question": "导言区分几种知识来源？",
+      "test": "核查对传统的说明位置。",
+      "terms": [
+        "理性",
+        "传承",
+        "知识"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "jewish-heart",
+      "title": "心灵的义务",
+      "author": "巴赫亚·伊本·帕库达",
+      "edition": "Sefaria 在线文本，译本随页面选项",
+      "url": "https://www.sefaria.org/Duties_of_the_Heart",
+      "role": "核心",
+      "location": "导言及第一门",
+      "question": "内在义务与身体行为怎样并列？",
+      "test": "对照导言和首门的任务清单。",
+      "terms": [
+        "心灵",
+        "行为",
+        "义务"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "jewish-dialogue",
+      "title": "库扎里",
+      "author": "犹大·哈列维",
+      "edition": "Sefaria 在线文本，译本随页面选项",
+      "url": "https://www.sefaria.org/Kuzari",
+      "role": "核心",
+      "location": "第一卷，国王初次问答",
+      "question": "国王向不同答者分别提出什么要求？",
+      "test": "记录梦境与问答的先后。",
+      "terms": [
+        "启示",
+        "哲学家",
+        "行为"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "jewish-guide",
+      "title": "迷途指津",
+      "author": "迈蒙尼德",
+      "edition": "Sefaria 在线文本，译本随页面选项",
+      "url": "https://www.sefaria.org/Guide_for_the_Perplexed%2C_Part_1",
+      "role": "核心",
+      "location": "第一部第1–3章",
+      "question": "哪些词出现了多种用法？",
+      "test": "把每个用法和引证的经句配对。",
+      "terms": [
+        "形象",
+        "相似",
+        "多义"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "jewish-ethics",
+      "title": "八章篇",
+      "author": "迈蒙尼德",
+      "edition": "Sefaria 在线文本，译本随页面选项",
+      "url": "https://www.sefaria.org/Eight_Chapters.1",
+      "role": "核心",
+      "location": "第一章，灵魂的能力",
+      "question": "灵魂的活动分为几类？",
+      "test": "核对每一类的名称和例子。",
+      "terms": [
+        "灵魂",
+        "能力",
+        "德性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "jewish-law",
+      "title": "密西拿托拉·律法根基",
+      "author": "迈蒙尼德",
+      "edition": "Sefaria 在线文本，译本随页面选项",
+      "url": "https://www.sefaria.org/Mishneh_Torah%2C_Foundations_of_the_Torah.1",
+      "role": "延伸",
+      "location": "第一章第1–6节",
+      "question": "关于存在的论说如何引入诫命？",
+      "test": "找出规范式语句的起点。",
+      "terms": [
+        "存在",
+        "根基",
+        "诫命"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "jewish-roots",
+      "title": "根本原理书",
+      "author": "约瑟夫·阿尔博",
+      "edition": "Sefaria 在线文本，译本随页面选项",
+      "url": "https://www.sefaria.org/Sefer_HaIkkarim",
+      "role": "延伸",
+      "location": "第一篇，信仰根本的数目",
+      "question": "作者回顾哪些既有清单？",
+      "test": "先对照各自的分类标准。",
+      "terms": [
+        "信条",
+        "根本",
+        "立法"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "jewish-creation",
+      "title": "形成之书",
+      "author": "犹太神秘主义传本",
+      "edition": "Sefaria 在线文本，译本随页面选项",
+      "url": "https://www.sefaria.org/Sefer_Yetzirah.1",
+      "role": "核心",
+      "location": "第一章",
+      "question": "智慧之路如何分项计数？",
+      "test": "对照十和二十二的表述。",
+      "terms": [
+        "创造",
+        "字母",
+        "数"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "jewish-radiance",
+      "title": "光辉之书",
+      "author": "卡巴拉传统",
+      "edition": "Sefaria 在线文本，译本随页面选项",
+      "url": "https://www.sefaria.org/Zohar%2C_Introduction",
+      "role": "核心",
+      "location": "序篇起首，玫瑰之喻",
+      "question": "譬喻引用哪些经句？",
+      "test": "核对引用与解释的交替位置。",
+      "terms": [
+        "卡巴拉",
+        "玫瑰",
+        "象征"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "jewish-tanya",
+      "title": "坦雅",
+      "author": "施纽尔·扎尔曼",
+      "edition": "Sefaria 在线文本，译本随页面选项",
+      "url": "https://www.sefaria.org/Tanya",
+      "role": "延伸",
+      "location": "第一部第1–2章",
+      "question": "首章借哪些称呼提出疑问？",
+      "test": "对照第二章关于灵魂的措辞。",
+      "terms": [
+        "哈西德",
+        "灵魂",
+        "义人"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "jewish-jerusalem",
+      "title": "耶路撒冷，或论宗教权力和犹太教",
+      "author": "摩西·门德尔松",
+      "edition": "WorldCat 书目检索，版本待选 · Moses Mendelssohn Jerusalem religious power Judaism",
+      "url": "https://search.worldcat.org/search?q=Moses+Mendelssohn+Jerusalem+religious+power+Judaism",
+      "role": "对读",
+      "location": "第一部，宗教与国家",
+      "question": "讨论权力时列出哪些手段？",
+      "test": "按国家与宗教团体分别查找。",
+      "terms": [
+        "宗教自由",
+        "强制",
+        "信念"
+      ],
+      "stage": "source",
+      "access": "search"
+    }
+  ]
+}

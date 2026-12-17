@@ -1,0 +1,143 @@
+{
+  "id": "rousseau",
+  "name": "卢梭与启蒙时期的社会批判",
+  "focus": "从两篇论说和社会契约读到教育和自述，保留各类文体的区别。",
+  "works": [
+    {
+      "id": "rousseau-arts",
+      "title": "论科学与艺术",
+      "author": "卢梭",
+      "edition": "Project Gutenberg 英文电子书 № 46333（Cole 译）",
+      "url": "https://www.gutenberg.org/ebooks/46333",
+      "role": "核心",
+      "location": "英译合集中第一篇论说，第一部分",
+      "question": "礼貌和知识的增长怎样影响对品行的判断？",
+      "test": "区分表面风尚与作者引用的历史事例。",
+      "terms": [
+        "科学",
+        "艺术",
+        "风俗"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "rousseau-inequality",
+      "title": "论人类不平等的起源和基础",
+      "author": "卢梭",
+      "edition": "Project Gutenberg 英文电子书 № 11136",
+      "url": "https://www.gutenberg.org/ebooks/11136",
+      "role": "核心",
+      "location": "第一部分末至第二部分开头，圈地例",
+      "question": "把土地圈起来与建立财产权相隔哪些条件？",
+      "test": "核对围地者和相信其宣称的人分别做了什么。",
+      "terms": [
+        "自然状态",
+        "财产权",
+        "不平等"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "rousseau-contract",
+      "title": "社会契约论·社会公约",
+      "author": "卢梭",
+      "edition": "Project Gutenberg 英文电子书 № 46333（Cole 译）",
+      "url": "https://www.gutenberg.org/ebooks/46333",
+      "role": "核心",
+      "location": "第一卷第六至八章",
+      "question": "个人加入共同体时交出了什么，又获得了什么？",
+      "test": "分别列出自然自由、公民自由与道德自由的条件。",
+      "terms": [
+        "社会契约",
+        "自由",
+        "公民"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "rousseau-will",
+      "title": "社会契约论·公意",
+      "author": "卢梭",
+      "edition": "Project Gutenberg 英文电子书 № 46333（Cole 译）",
+      "url": "https://www.gutenberg.org/ebooks/46333",
+      "role": "核心",
+      "location": "第二卷第一至四章",
+      "question": "所有成员都表达意见时，派系会怎样影响判断？",
+      "test": "对照独立投票和团体预先协调两种情况。",
+      "terms": [
+        "公意",
+        "众意",
+        "主权"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "rousseau-religion",
+      "title": "社会契约论·公民宗教",
+      "author": "卢梭",
+      "edition": "Project Gutenberg 英文电子书 № 46333（Cole 译）",
+      "url": "https://www.gutenberg.org/ebooks/46333",
+      "role": "延伸",
+      "location": "第四卷第八章",
+      "question": "共同体可以要求成员公开认可哪些信念？",
+      "test": "分别登记信条清单和不宽容的条款。",
+      "terms": [
+        "公民宗教",
+        "宽容",
+        "主权"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "rousseau-emile",
+      "title": "爱弥儿",
+      "author": "卢梭",
+      "edition": "Project Gutenberg 英文电子书 № 5427",
+      "url": "https://www.gutenberg.org/ebooks/5427",
+      "role": "核心",
+      "location": "第二卷，消极教育和儿童学习",
+      "question": "教师怎样在不直接下令时安排儿童的经验？",
+      "test": "追踪儿童、园丁和种植地的故事。",
+      "terms": [
+        "消极教育",
+        "自然",
+        "儿童"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "rousseau-confessions",
+      "title": "忏悔录",
+      "author": "卢梭",
+      "edition": "Project Gutenberg 英文电子书 № 3913",
+      "url": "https://www.gutenberg.org/ebooks/3913",
+      "role": "延伸",
+      "location": "第二卷，丝带事件",
+      "question": "叙述者怎样交代错误指控他人的动机？",
+      "test": "分别记录事件当时的说法与回忆中的判断。",
+      "terms": [
+        "羞耻",
+        "记忆",
+        "责任"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "rousseau-reveries",
+      "title": "一个孤独漫步者的遐想",
+      "author": "卢梭",
+      "edition": "Project Gutenberg 法文电子书 № 65434",
+      "url": "https://www.gutenberg.org/ebooks/65434",
+      "role": "延伸",
+      "location": "第五次漫步，圣皮埃尔岛",
+      "question": "怎样描述没有明确欲求时的存在感？",
+      "test": "核对湖水节奏、时间感和回忆的关系。",
+      "terms": [
+        "自我",
+        "时间",
+        "幸福"
+      ],
+      "stage": "source"
+    }
+  ]
+}

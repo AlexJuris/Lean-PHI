@@ -1,0 +1,181 @@
+{
+  "id": "latin",
+  "name": "拉丁美洲的自主、教育与解放哲学",
+  "focus": "从殖民时代书信到独立、身份、教育与去殖民化问题。",
+  "works": [
+    {
+      "id": "latin-letter",
+      "title": "答索尔·菲洛特娅修女书",
+      "author": "索尔·胡安娜·伊内斯·德拉克鲁斯",
+      "edition": "西班牙语维基文库",
+      "url": "https://es.wikisource.org/wiki/Respuesta_a_sor_Filotea_de_la_Cruz",
+      "role": "核心",
+      "location": "自述求学经历与为女性读书辩护的段落",
+      "question": "书信援引了哪些女性读者？",
+      "test": "区分亲历、传记事例和经文。",
+      "terms": [
+        "女性",
+        "求知",
+        "权威"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "latin-jamaica",
+      "title": "牙买加书简",
+      "author": "玻利瓦尔",
+      "edition": "西班牙语维基文库",
+      "url": "https://es.wikisource.org/wiki/Carta_de_Jamaica",
+      "role": "核心",
+      "location": "1815年书信，关于未来政体的答复",
+      "question": "作者分地区讨论了哪些政体？",
+      "test": "核对预测中的条件和保留用语。",
+      "terms": [
+        "独立",
+        "联合",
+        "政体"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "latin-grammar",
+      "title": "供美洲人使用的卡斯蒂利亚语语法",
+      "author": "安德烈斯·贝略",
+      "edition": "西班牙语维基文库",
+      "url": "https://es.wikisource.org/wiki/Gramática_de_la_lengua_castellana_destinada_al_uso_de_los_americanos/Nociones_preliminares",
+      "role": "核心",
+      "location": "预备概念",
+      "question": "何种言语用法被拿来界定语法？",
+      "test": "查找作者和使用者各自的称谓。",
+      "terms": [
+        "语言",
+        "习惯",
+        "规范"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "latin-america",
+      "title": "我们的美洲",
+      "author": "何塞·马蒂",
+      "edition": "西班牙语维基文库",
+      "url": "https://es.wikisource.org/wiki/Nuestra_América",
+      "role": "核心",
+      "location": "论治理者应知本国的段落",
+      "question": "文章怎样并置本地与外来的知识？",
+      "test": "追踪其中关于大学的例子。",
+      "terms": [
+        "本土知识",
+        "治理",
+        "教育"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "latin-ariel",
+      "title": "爱丽儿",
+      "author": "何塞·恩里克·罗多",
+      "edition": "塞万提斯虚拟图书馆西班牙文作品页",
+      "url": "https://cervantesvirtual.com/obra/ariel--0/",
+      "role": "核心",
+      "location": "普洛斯彼罗告别学生的开篇",
+      "question": "讲者如何介绍爱丽儿的形象？",
+      "test": "核对雕像、人物和听众的关系。",
+      "terms": [
+        "教育",
+        "青年",
+        "理想"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "latin-peru",
+      "title": "关于秘鲁现实的七篇论文",
+      "author": "马里亚特吉",
+      "edition": "MIA 英文选读",
+      "url": "https://www.marxists.org/archive/mariateg/works/7-interpretive-essays/essay02.htm",
+      "role": "核心",
+      "location": "第二篇，原住民问题",
+      "question": "作者依次检视哪些解释路径？",
+      "test": "与第三篇的土地问题对照。",
+      "terms": [
+        "土地",
+        "原住民",
+        "秘鲁"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "latin-pedagogy",
+      "title": "被压迫者教育学",
+      "author": "保罗·弗雷雷",
+      "edition": "WorldCat 书目检索，版本待选 · Paulo Freire Pedagogy of the Oppressed",
+      "url": "https://search.worldcat.org/search?q=Paulo+Freire+Pedagogy+of+the+Oppressed",
+      "role": "核心",
+      "location": "第二章，储蓄式教育与问题式教育",
+      "question": "两种教学情境分别由谁提问？",
+      "test": "核对教师与学生的动作清单。",
+      "terms": [
+        "教育",
+        "对话",
+        "主体"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "latin-ethics",
+      "title": "解放伦理学",
+      "author": "恩里克·杜塞尔",
+      "edition": "杜克大学出版社出版记录",
+      "url": "https://www.dukeupress.edu/ethics-of-liberation",
+      "role": "核心",
+      "location": "第二部分，受害者视角",
+      "question": "章节怎样引入受害者的立场？",
+      "test": "按目录核对伦理原则与批判部分。",
+      "terms": [
+        "解放伦理",
+        "生命",
+        "批判"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "latin-coloniality",
+      "title": "权力的殖民性、欧洲中心主义与拉丁美洲",
+      "author": "阿尼瓦尔·基哈诺",
+      "edition": "杜克大学出版社选集出版记录",
+      "url": "https://www.dukeupress.edu/anibal-quijano",
+      "role": "核心",
+      "location": "同名论文开篇，种族与劳动",
+      "question": "作者怎样排列两种分类的历史？",
+      "test": "查明论文原刊与选集的篇名。",
+      "terms": [
+        "殖民性",
+        "种族",
+        "劳动"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "latin-zeal",
+      "title": "作为哲学本身的美洲哲学",
+      "author": "莱奥波尔多·塞亚",
+      "edition": "WorldCat 书目检索，版本待选 · Leopoldo Zea La filosofia americana como filosofia sin mas",
+      "url": "https://search.worldcat.org/search?q=Leopoldo+Zea+La+filosofia+americana+como+filosofia+sin+mas",
+      "role": "延伸",
+      "location": "开头关于美洲哲学之可能的提问",
+      "question": "原问题中的地域限定作用于哪一个词？",
+      "test": "核对作者转述的不同提问方式。",
+      "terms": [
+        "美洲哲学",
+        "普遍性",
+        "身份"
+      ],
+      "stage": "source",
+      "access": "search"
+    }
+  ]
+}

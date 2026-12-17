@@ -1,0 +1,143 @@
+{
+  "id": "schopenhauer",
+  "name": "叔本华与意志哲学",
+  "focus": "沿充足理由、表象、身体、艺术与同情选读论著，并列辩论术和生活智慧随笔。",
+  "works": [
+    {
+      "id": "schopenhauer-root",
+      "title": "论充足理由律的四重根",
+      "author": "叔本华",
+      "edition": "Project Gutenberg 英文电子书 № 50966（Hillebrand 译）",
+      "url": "https://www.gutenberg.org/ebooks/50966",
+      "role": "核心",
+      "location": "第四至七章，四类对象及其根据",
+      "question": "事件的原因、判断的理由和行动的动机如何区分？",
+      "test": "按四类对象各找一条作者的例证。",
+      "terms": [
+        "充足理由",
+        "因果",
+        "动机"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "schopenhauer-presentation",
+      "title": "作为意志和表象的世界·表象",
+      "author": "叔本华",
+      "edition": "Project Gutenberg 英文电子书 № 38427（该卷译者含 Haldane、Kemp）",
+      "url": "https://www.gutenberg.org/ebooks/38427",
+      "role": "核心",
+      "location": "第一篇第1–4节，主体与客体",
+      "question": "成为表象的对象有哪些共同条件？",
+      "test": "核查空间、时间和因果关系各自涉及的对象。",
+      "terms": [
+        "表象",
+        "主体",
+        "客体"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "schopenhauer-body",
+      "title": "作为意志和表象的世界·身体",
+      "author": "叔本华",
+      "edition": "Project Gutenberg 英文电子书 № 38427（该卷译者含 Haldane、Kemp）",
+      "url": "https://www.gutenberg.org/ebooks/38427",
+      "role": "核心",
+      "location": "第二篇第18节，身体的双重给予",
+      "question": "意愿与身体动作怎样被同一个人认识？",
+      "test": "分录作为表象所见和由内在经验所得。",
+      "terms": [
+        "意志",
+        "身体",
+        "自我认识"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "schopenhauer-art",
+      "title": "作为意志和表象的世界·艺术",
+      "author": "叔本华",
+      "edition": "Project Gutenberg 英文电子书 № 38427（该卷译者含 Haldane、Kemp）",
+      "url": "https://www.gutenberg.org/ebooks/38427",
+      "role": "延伸",
+      "location": "第三篇第52节，音乐",
+      "question": "音乐与其他艺术分别表现什么？",
+      "test": "核查低音、旋律和自然等级的比喻。",
+      "terms": [
+        "音乐",
+        "理念",
+        "审美"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "schopenhauer-denial",
+      "title": "作为意志和表象的世界·否定",
+      "author": "叔本华",
+      "edition": "Project Gutenberg 英文电子书 № 38427（该卷译者含 Haldane、Kemp）",
+      "url": "https://www.gutenberg.org/ebooks/38427",
+      "role": "延伸",
+      "location": "第四篇第68–69节，禁欲与自我否定",
+      "question": "拒绝某种生活与否定生命意志有何差别？",
+      "test": "核对两节中作者分别归给行为者的动机。",
+      "terms": [
+        "禁欲",
+        "生命意志",
+        "否定"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "schopenhauer-compassion",
+      "title": "论道德的基础",
+      "author": "叔本华",
+      "edition": "Project Gutenberg 英文电子书 № 44929（Bullock 译）",
+      "url": "https://www.gutenberg.org/ebooks/44929",
+      "role": "核心",
+      "location": "第三部分第16–18节，同情与两种德性",
+      "question": "同情如何分别进入正义和仁爱的行动？",
+      "test": "对照避免伤害和主动援助两类例子。",
+      "terms": [
+        "同情",
+        "正义",
+        "仁爱"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "schopenhauer-debate",
+      "title": "论辩术",
+      "author": "叔本华",
+      "edition": "Project Gutenberg 英文电子书 № 10731（Saunders 译）",
+      "url": "https://www.gutenberg.org/ebooks/10731",
+      "role": "延伸",
+      "location": "开篇关于争论的目的，接读第一种论辩手法",
+      "question": "一个论题的适用范围怎样在争论中发生变化？",
+      "test": "分别记录原主张与对手所攻击的主张。",
+      "terms": [
+        "论辩",
+        "范围",
+        "反驳"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "schopenhauer-wisdom",
+      "title": "人生的智慧",
+      "author": "叔本华",
+      "edition": "Project Gutenberg 英文电子书 № 10741（Saunders 译）",
+      "url": "https://www.gutenberg.org/ebooks/10741",
+      "role": "延伸",
+      "location": "第一章，人生境遇的三分",
+      "question": "一个人的禀赋、财产和社会评价各属哪一类？",
+      "test": "核对财富与名望的例证是否重叠。",
+      "terms": [
+        "幸福",
+        "禀赋",
+        "名望"
+      ],
+      "stage": "source"
+    }
+  ]
+}

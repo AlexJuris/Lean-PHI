@@ -1,0 +1,211 @@
+{
+  "id": "socratic",
+  "name": "苏格拉底、智者与苏格拉底诸派",
+  "focus": "以色诺芬的对话和传记资料选读苏格拉底、智者、麦加拉派、昔勒尼派和犬儒派。",
+  "works": [
+    {
+      "id": "socratic-memorabilia",
+      "title": "回忆苏格拉底",
+      "author": "色诺芬",
+      "edition": "Project Gutenberg #1177，英译",
+      "url": "https://www.gutenberg.org/cache/epub/1177/pg1177-images.html",
+      "role": "核心",
+      "location": "卷一第 1 章，不敬神的指控",
+      "question": "色诺芬列举哪些公开行为回应指控？",
+      "test": "按控词出现的次序对照祭祀与神示的记述。",
+      "terms": [
+        "苏格拉底",
+        "神示",
+        "指控"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "socratic-apology",
+      "title": "苏格拉底的申辩",
+      "author": "色诺芬",
+      "edition": "Project Gutenberg #1171，英译",
+      "url": "https://www.gutenberg.org/cache/epub/1171/pg1171-images.html",
+      "role": "核心",
+      "location": "开头与赫尔摩根尼的对话",
+      "question": "苏格拉底怎样谈及准备辩词？",
+      "test": "把审判前的对话与庭上发言分别摘录。",
+      "terms": [
+        "申辩",
+        "审判",
+        "见证"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "socratic-economics",
+      "title": "经济论",
+      "author": "色诺芬",
+      "edition": "Project Gutenberg #1173，英译",
+      "url": "https://www.gutenberg.org/cache/epub/1173/pg1173-images.html",
+      "role": "延伸",
+      "location": "第 1 章，家政与财产的对话",
+      "question": "不会使用的东西是否算作财富？",
+      "test": "逐项核对笛子、马和金钱的例子。",
+      "terms": [
+        "家政",
+        "财富",
+        "使用"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "socratic-symposium",
+      "title": "会饮",
+      "author": "色诺芬",
+      "edition": "Project Gutenberg #1181，英译",
+      "url": "https://www.gutenberg.org/cache/epub/1181/pg1181-images.html",
+      "role": "延伸",
+      "location": "第 4 章，安提斯泰尼论富有",
+      "question": "他用什么来衡量自己拥有的财富？",
+      "test": "对读他列举的家产与可支配时间。",
+      "terms": [
+        "财富",
+        "自足",
+        "闲暇"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "socratic-cyrus",
+      "title": "居鲁士的教育",
+      "author": "色诺芬",
+      "edition": "Project Gutenberg #2085，英译",
+      "url": "https://www.gutenberg.org/cache/epub/2085/pg2085-images.html",
+      "role": "延伸",
+      "location": "卷一第 3 章，大小外衣的裁判",
+      "question": "裁判应按合身还是按归属作判断？",
+      "test": "列出少年居鲁士的判词和老师的答复。",
+      "terms": [
+        "正义",
+        "所有",
+        "教育"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "socratic-protagoras",
+      "title": "名哲言行录·普罗泰戈拉传",
+      "author": "第欧根尼·拉尔修所引普罗泰戈拉",
+      "edition": "Project Gutenberg #57342，英译，C. D. Yonge 译《名哲言行录》",
+      "url": "https://www.gutenberg.org/cache/epub/57342/pg57342-images.html#Page_397",
+      "role": "核心",
+      "location": "卷九，尺度说及论神的开篇引文",
+      "question": "两处引文各限定了谁的认识范围？",
+      "test": "标记直接引语终点并另列传记作者的评语。",
+      "terms": [
+        "人是尺度",
+        "智者",
+        "认识"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "socratic-megara",
+      "title": "名哲言行录·欧几里得传",
+      "author": "第欧根尼·拉尔修记麦加拉的欧几里得及后学",
+      "edition": "Project Gutenberg #57342，英译，C. D. Yonge 译《名哲言行录》",
+      "url": "https://www.gutenberg.org/cache/epub/57342/pg57342-images.html#Page_97",
+      "role": "核心",
+      "location": "卷二，善的名称与欧布利德的难题目录",
+      "question": "传记给唯一的善列出哪些名称？",
+      "test": "分清欧几里得的主张与后学难题的归属。",
+      "terms": [
+        "麦加拉派",
+        "善",
+        "名称"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "socratic-cyrene",
+      "title": "名哲言行录·阿里斯提卜传",
+      "author": "第欧根尼·拉尔修记昔勒尼派",
+      "edition": "Project Gutenberg #57342，英译，C. D. Yonge 译《名哲言行录》",
+      "url": "https://www.gutenberg.org/cache/epub/57342/pg57342-images.html#Page_81",
+      "role": "核心",
+      "location": "卷二，阿里斯提卜传内的学派提要",
+      "question": "个别快乐与幸福在提要中如何分别定义？",
+      "test": "并列当下快乐、记忆与期待的表述。",
+      "terms": [
+        "昔勒尼派",
+        "快乐",
+        "幸福"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "socratic-hegesias",
+      "title": "名哲言行录·赫格西亚派",
+      "author": "第欧根尼·拉尔修",
+      "edition": "Project Gutenberg #57342，英译，C. D. Yonge 译《名哲言行录》",
+      "url": "https://www.gutenberg.org/cache/epub/57342/pg57342-images.html#Page_81",
+      "role": "延伸",
+      "location": "卷二，阿里斯提卜传内各支派学说",
+      "question": "赫格西亚派如何陈述生活的目标？",
+      "test": "逐句对照相邻的安尼克里派关于友谊的说法。",
+      "terms": [
+        "赫格西亚",
+        "痛苦",
+        "友谊"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "socratic-antisthenes",
+      "title": "名哲言行录·安提斯泰尼传",
+      "author": "第欧根尼·拉尔修",
+      "edition": "Project Gutenberg #57342，英译，C. D. Yonge 译《名哲言行录》",
+      "url": "https://www.gutenberg.org/cache/epub/57342/pg57342-images.html#Page_217",
+      "role": "核心",
+      "location": "卷六开头，德性与训练的格言",
+      "question": "德性能否传授的问题出现在哪些格言里？",
+      "test": "按言语、行动与训练三个词汇集证言。",
+      "terms": [
+        "犬儒派",
+        "德性",
+        "训练"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "socratic-diogenes",
+      "title": "名哲言行录·第欧根尼传",
+      "author": "第欧根尼·拉尔修记锡诺普的第欧根尼",
+      "edition": "Project Gutenberg #57342，英译，C. D. Yonge 译《名哲言行录》",
+      "url": "https://www.gutenberg.org/cache/epub/57342/pg57342-images.html#Page_224",
+      "role": "核心",
+      "location": "卷六，扔掉杯子与自称世界公民的轶事",
+      "question": "这些言行各在回答怎样的实际问题？",
+      "test": "分别记录器物、提问者和答语，不合并为同一次对话。",
+      "terms": [
+        "犬儒派",
+        "自足",
+        "世界公民"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "socratic-hipparchia",
+      "title": "名哲言行录·希帕基娅传",
+      "author": "第欧根尼·拉尔修",
+      "edition": "Project Gutenberg #57342，英译，C. D. Yonge 译《名哲言行录》",
+      "url": "https://www.gutenberg.org/cache/epub/57342/pg57342-images.html#Page_254",
+      "role": "延伸",
+      "location": "卷六，希帕基娅与忒奥多洛斯的问答",
+      "question": "争论双方怎样分配织布与学习的时间？",
+      "test": "区分引诗、反问与传记者的补述。",
+      "terms": [
+        "犬儒派",
+        "希帕基娅",
+        "女性教育"
+      ],
+      "stage": "source"
+    }
+  ]
+}

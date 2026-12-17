@@ -1,0 +1,274 @@
+{
+  "id": "song",
+  "name": "宋代理学与经世之学",
+  "focus": "按周敦颐、张载、二程和朱熹的著作选读太极、理气、性命与知行，旁及宋人政论。",
+  "works": [
+    {
+      "id": "song-diagram",
+      "title": "太极图说",
+      "author": "周敦颐",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/太極圖說",
+      "role": "核心",
+      "location": "篇首太极动静与五行段",
+      "question": "太极、阴阳和五行在叙述中以何顺序展开？",
+      "test": "照录所链本首句异文，再标明动、静各自的极与复。",
+      "terms": [
+        "太极",
+        "无极",
+        "动静",
+        "阴阳"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "song-sincerity",
+      "title": "通书·诚上",
+      "author": "周敦颐",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/通書",
+      "role": "核心",
+      "location": "诚上第一、诚下第二",
+      "question": "诚的根源与圣人的关系如何由《易》文引出？",
+      "test": "区分所引《易》句和作者解说。",
+      "terms": [
+        "诚",
+        "圣人",
+        "性命"
+      ],
+      "stage": "source",
+      "book": "通书"
+    },
+    {
+      "id": "song-qi",
+      "title": "正蒙·太和",
+      "author": "张载",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/正蒙/01",
+      "role": "核心",
+      "location": "太和篇第一，太虚与气聚散段",
+      "question": "气的聚散与形的有无如何分别表述？",
+      "test": "把太虚、气、客形的用例同冰水譬喻对读。",
+      "terms": [
+        "太虚",
+        "气",
+        "聚散"
+      ],
+      "stage": "source",
+      "book": "正蒙"
+    },
+    {
+      "id": "song-nature",
+      "title": "正蒙·诚明",
+      "author": "张载",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/正蒙/06",
+      "role": "延伸",
+      "location": "诚明篇第六，气质之性段",
+      "question": "天地之性与气质之性的区分如何用于人的差异？",
+      "test": "核对刚柔、缓急与才的举例。",
+      "terms": [
+        "气质之性",
+        "天地之性",
+        "诚明"
+      ],
+      "stage": "source",
+      "book": "正蒙"
+    },
+    {
+      "id": "song-west",
+      "title": "西铭",
+      "author": "张载",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/西銘",
+      "role": "核心",
+      "location": "乾父坤母至民胞物与及后半行事段",
+      "question": "父母、同胞与同类各指向何种范围？",
+      "test": "标出天地、人、物及鳏寡孤独等称谓的先后。",
+      "terms": [
+        "民胞物与",
+        "亲亲",
+        "万物"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "song-cheng",
+      "title": "二程遗书·二先生语一",
+      "author": "程颢、程颐门人记，朱熹编",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/二程遺書/卷01",
+      "role": "核心",
+      "location": "卷一端伯传师说，伯淳与韩持国谈性",
+      "question": "在何种情况下提出敬以治之？",
+      "test": "对照未受污坏与已有污坏的两种说法。",
+      "terms": [
+        "程颢",
+        "道",
+        "性",
+        "敬"
+      ],
+      "stage": "source",
+      "book": "二程遗书"
+    },
+    {
+      "id": "song-benevolence",
+      "title": "二程遗书·二先生语二",
+      "author": "程颢、程颐门人记，朱熹编",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/二程遺書/卷02",
+      "role": "核心",
+      "location": "卷二上，学者须先识仁段",
+      "question": "仁与万物同体的说法如何关联义、礼、知、信？",
+      "test": "记录识仁与诚敬存之的前后文。",
+      "terms": [
+        "识仁",
+        "万物一体",
+        "诚敬"
+      ],
+      "stage": "source",
+      "book": "二程遗书"
+    },
+    {
+      "id": "song-investigate",
+      "title": "近思录·格物穷理",
+      "author": "朱熹、吕祖谦编",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/近思錄/卷03",
+      "role": "核心",
+      "location": "卷三致知，格物诸条",
+      "question": "问学、读书和处事分别如何列作穷理之途？",
+      "test": "按条目注明语录来源，区分编者提要与引语。",
+      "terms": [
+        "程颐",
+        "格物",
+        "穷理"
+      ],
+      "stage": "source",
+      "book": "近思录"
+    },
+    {
+      "id": "song-great",
+      "title": "四书章句集注·大学章句",
+      "author": "朱熹",
+      "edition": "中文维基文库点校本",
+      "url": "https://zh.wikisource.org/wiki/四書章句集註_%28維基文庫點校本%29/大學章句",
+      "role": "核心",
+      "location": "传第五章，格物致知补传",
+      "question": "关于即物穷理的补文始于何处？",
+      "test": "与《礼记·大学》对照，标明补文及其前后边界。",
+      "terms": [
+        "格物",
+        "致知",
+        "补传"
+      ],
+      "stage": "source",
+      "book": "四书章句集注"
+    },
+    {
+      "id": "song-mean",
+      "title": "四书章句集注·中庸章句",
+      "author": "朱熹",
+      "edition": "中文维基文库点校本",
+      "url": "https://zh.wikisource.org/wiki/四書章句集註_%28維基文庫點校本%29/中庸章句",
+      "role": "对读",
+      "location": "第一章，释性、道、教及中和",
+      "question": "朱注怎样对应未发、已发与性情？",
+      "test": "逐句区分经文和朱熹释语。",
+      "terms": [
+        "中庸",
+        "性情",
+        "未发"
+      ],
+      "stage": "source",
+      "book": "四书章句集注"
+    },
+    {
+      "id": "song-principle",
+      "title": "朱子语类·理气上",
+      "author": "朱熹门人记，黎靖德编",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/朱子語類/001",
+      "role": "核心",
+      "location": "卷一太极天地上，首组理气问答",
+      "question": "问者说理先于气时，先字指向何种次序？",
+      "test": "核对未有天地与就事物而言的两类问法。",
+      "terms": [
+        "理气",
+        "太极",
+        "先后"
+      ],
+      "stage": "source",
+      "book": "朱子语类"
+    },
+    {
+      "id": "song-action",
+      "title": "朱子语类·论知行",
+      "author": "朱熹门人记，黎靖德编",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/朱子語類/009",
+      "role": "核心",
+      "location": "卷九学三，论知行首条",
+      "question": "知行的先后与轻重分别怎样设问？",
+      "test": "列出目足的比喻，并注明两种比较的标准。",
+      "terms": [
+        "知行",
+        "先后",
+        "轻重"
+      ],
+      "stage": "source",
+      "book": "朱子语类"
+    },
+    {
+      "id": "song-child",
+      "title": "童蒙须知",
+      "author": "朱熹",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/童蒙須知",
+      "role": "延伸",
+      "location": "开篇所列童蒙学习次序",
+      "question": "衣服、言语和读书如何排入学习次序？",
+      "test": "核对开头总目与后续各节的标题。",
+      "terms": [
+        "蒙学",
+        "习惯",
+        "礼仪"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "song-reform",
+      "title": "答司马谏议书",
+      "author": "王安石",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/答司馬諫議書",
+      "role": "对读",
+      "location": "篇首论名实至逐条答辩",
+      "question": "同一政策行为在来信与答书中各被称作什么？",
+      "test": "对照侵官、生事、征利、拒谏四项及答复。",
+      "terms": [
+        "变法",
+        "名实",
+        "政论"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "song-care",
+      "title": "岳阳楼记",
+      "author": "范仲淹",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/岳陽樓記",
+      "role": "对读",
+      "location": "末段古仁人之心与进退忧乐",
+      "question": "居庙堂和处江湖时所忧对象怎样变化？",
+      "test": "将政治位置、忧虑对象与先后用语并列。",
+      "terms": [
+        "忧乐",
+        "进退",
+        "士大夫"
+      ],
+      "stage": "source"
+    }
+  ]
+}

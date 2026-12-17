@@ -1,0 +1,183 @@
+{
+  "id": "analytic",
+  "name": "分析哲学与维特根斯坦",
+  "focus": "早期分析、指称问题、逻辑图像、日常语言与后续论辩。",
+  "works": [
+    {
+      "id": "analytic-sense",
+      "title": "论意义与指称",
+      "author": "弗雷格",
+      "edition": "WorldCat 书目检索，版本待选 · Frege Sinn Bedeutung 1892",
+      "url": "https://search.worldcat.org/search?q=Frege+Sinn+Bedeutung+1892",
+      "role": "核心",
+      "location": "开篇，同一性与晨星、暮星",
+      "question": "两个同一式在何处被比较？",
+      "test": "分列天文例和几何例。",
+      "terms": [
+        "涵义",
+        "指称",
+        "同一"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "analytic-denote",
+      "title": "论指称",
+      "author": "罗素",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1093/mind/XIV.4.479",
+      "role": "核心",
+      "location": "1905年《心灵》，三项疑难",
+      "question": "法国国王与司各特的例子各针对哪一项疑难？",
+      "test": "核对否定出现的位置。",
+      "terms": [
+        "摹状词",
+        "指称",
+        "存在"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "analytic-referring",
+      "title": "论指称（On Referring）",
+      "author": "斯特劳森",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1093/mind/LIX.235.320",
+      "role": "核心",
+      "location": "1950年《心灵》，第一、二节",
+      "question": "同一句子被不同人使用时要区分哪些对象？",
+      "test": "核查时间和场合词。",
+      "terms": [
+        "使用",
+        "句子",
+        "预设"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "analytic-table",
+      "title": "哲学问题",
+      "author": "罗素",
+      "edition": "Project Gutenberg 英文电子书",
+      "url": "https://www.gutenberg.org/ebooks/5827",
+      "role": "核心",
+      "location": "第一章，现象与实在",
+      "question": "桌子的颜色和形状怎样随视角描述？",
+      "test": "按感官逐一列出观察。",
+      "terms": [
+        "感觉材料",
+        "桌子",
+        "实在"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "analytic-mysticism",
+      "title": "神秘主义与逻辑",
+      "author": "罗素",
+      "edition": "Project Gutenberg 英文电子书",
+      "url": "https://www.gutenberg.org/ebooks/25447",
+      "role": "延伸",
+      "location": "同名文，开头四个问题",
+      "question": "神秘主义的主张怎样化为四个问题？",
+      "test": "按小节标题回查原问题。",
+      "terms": [
+        "时间",
+        "直觉",
+        "善恶"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "analytic-tractatus",
+      "title": "逻辑哲学论",
+      "author": "维特根斯坦",
+      "edition": "马萨诸塞大学 Klement 并列版本",
+      "url": "https://people.umass.edu/klement/tlp/",
+      "role": "核心",
+      "location": "命题1–2.225，世界、事实和图像",
+      "question": "图像与所描画者需要哪些共同点？",
+      "test": "按命题号对照德文与两个英译。",
+      "terms": [
+        "事实",
+        "图像",
+        "对象"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "analytic-lecture",
+      "title": "哲学讲演录",
+      "author": "维特根斯坦，安布罗斯编",
+      "edition": "MIA 英文选读 · Lectures on Philosophy",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/at/wittgens.htm",
+      "role": "核心",
+      "location": "1932至1933年课堂笔记开头",
+      "question": "讲课怎样提出哲学的任务？",
+      "test": "核查笔记中的例子和编辑符号表。",
+      "terms": [
+        "语法",
+        "哲学",
+        "解释"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "analytic-games",
+      "title": "哲学研究",
+      "author": "维特根斯坦",
+      "edition": "WorldCat 书目检索，版本待选 · Wittgenstein Philosophical Investigations Anscombe Hacker Schulte",
+      "url": "https://search.worldcat.org/search?q=Wittgenstein+Philosophical+Investigations+Anscombe+Hacker+Schulte",
+      "role": "核心",
+      "location": "第一部第1–23节",
+      "question": "建筑工人的语言有哪些不同扩展？",
+      "test": "按节号登记指令、动作和新增词汇。",
+      "terms": [
+        "语言游戏",
+        "训练",
+        "指示"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "analytic-rules",
+      "title": "哲学研究·遵守规则",
+      "author": "维特根斯坦",
+      "edition": "WorldCat 书目检索，版本待选 · Wittgenstein Philosophical Investigations rule following",
+      "url": "https://search.worldcat.org/search?q=Wittgenstein+Philosophical+Investigations+rule+following",
+      "role": "延伸",
+      "location": "第一部第185–202节",
+      "question": "学生在何处改变数列写法？",
+      "test": "标出教师的要求和学生的回答。",
+      "terms": [
+        "规则",
+        "数列",
+        "解释"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "analytic-hinge",
+      "title": "论确定性",
+      "author": "维特根斯坦",
+      "edition": "WorldCat 书目检索，版本待选 · Wittgenstein On Certainty",
+      "url": "https://search.worldcat.org/search?q=Wittgenstein+On+Certainty",
+      "role": "延伸",
+      "location": "第1–22节",
+      "question": "哪些例子取自摩尔？",
+      "test": "核对括号中的提示和作者追问。",
+      "terms": [
+        "知道",
+        "怀疑",
+        "确定"
+      ],
+      "stage": "source",
+      "access": "search"
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "id": "yogacara",
+  "name": "瑜伽行派与唯识",
+  "focus": "五蕴、三性、识转变与唯识论辩，区分颂本和注本。",
+  "works": [
+    {
+      "id": "yogacara-twenty",
+      "title": "唯识二十论",
+      "author": "世亲",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/vasvvmsu.htm",
+      "role": "核心",
+      "location": "开篇外境问难及释",
+      "question": "反对者提出哪几项限制？",
+      "test": "按问难次序寻找每一项的例子。",
+      "terms": [
+        "唯识",
+        "梦",
+        "时处"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "yogacara-thirty",
+      "title": "唯识三十颂",
+      "author": "世亲",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/bsa018_u.htm",
+      "role": "核心",
+      "location": "第1–4颂，识转变",
+      "question": "开头列出几种转变？",
+      "test": "核实各颂的起止与代词所指。",
+      "terms": [
+        "识转变",
+        "异熟",
+        "我法"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "yogacara-sthira",
+      "title": "唯识三十颂释",
+      "author": "安慧",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/sthtvbhu.htm",
+      "role": "延伸",
+      "location": "首颂释",
+      "question": "注释如何拆解首颂的复合词？",
+      "test": "区分本颂出现的词与释文增列的词。",
+      "terms": [
+        "假说",
+        "能取",
+        "所取"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "yogacara-nature",
+      "title": "三性论",
+      "author": "传世亲",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/bsa019_u.htm",
+      "role": "核心",
+      "location": "前三颂及所举譬喻",
+      "question": "三性如何依次被点名？",
+      "test": "逐项核对譬喻所在颂。",
+      "terms": [
+        "遍计所执",
+        "依他起",
+        "圆成实"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "yogacara-aggregate",
+      "title": "大乘五蕴论",
+      "author": "世亲",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/bsa065_u.htm",
+      "role": "核心",
+      "location": "开篇色蕴、受蕴",
+      "question": "两蕴定义下各列几项？",
+      "test": "分列总名、分项和例示。",
+      "terms": [
+        "五蕴",
+        "色",
+        "受"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "yogacara-middle",
+      "title": "辨中边论释",
+      "author": "世亲释",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/buddh/vmvkbh_u.htm",
+      "role": "核心",
+      "location": "第一品首二颂及释",
+      "question": "各句中存在与不存在的主语是谁？",
+      "test": "对照颂文和释句的主语。",
+      "terms": [
+        "虚妄分别",
+        "空性",
+        "中道"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "yogacara-ornament",
+      "title": "大乘庄严经论",
+      "author": "传统归于弥勒、无著一系，附释",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/4_rellit/buddh/asmahsbu.htm",
+      "role": "延伸",
+      "location": "开篇庄严之喻",
+      "question": "起首诸喻分别说明何事？",
+      "test": "核对譬喻在颂与释中的对应关系。",
+      "terms": [
+        "大乘",
+        "庄严",
+        "譬喻"
+      ],
+      "stage": "source"
+    }
+  ]
+}

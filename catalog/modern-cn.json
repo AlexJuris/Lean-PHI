@@ -1,0 +1,187 @@
+{
+  "id": "modern-cn",
+  "name": "现代新儒家与中国哲学新体系",
+  "focus": "从文化比较、体用论、新理学到现代认识论选取原著，先按书目确定版本。",
+  "works": [
+    {
+      "id": "modern-cn-liang",
+      "title": "东西文化及其哲学",
+      "author": "梁漱溟",
+      "edition": "商务印书馆精装本书目及目录，需另取正文",
+      "url": "https://www.cp.com.cn/book/6723d100-3.html",
+      "role": "核心",
+      "location": "第四章西洋中国印度三方哲学之比较",
+      "question": "三方文化各用哪些例子说明生活态度？",
+      "test": "按所据版本分列文化、哲学和意欲三组用语。",
+      "terms": [
+        "文化哲学",
+        "意欲",
+        "路向"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "modern-cn-xiong",
+      "title": "新唯识论",
+      "author": "熊十力",
+      "edition": "商务印书馆书目，需另取正文并核定版本",
+      "url": "https://www.cp.com.cn/book/978-7-100-07454-4_50.html",
+      "role": "核心",
+      "location": "讨论体用与翕辟成变的段落",
+      "question": "翕和辟各怎样用来说明变化？",
+      "test": "先核文言、语体版本及篇章对应，再查体与用的搭配。",
+      "terms": [
+        "新儒家",
+        "体用不二",
+        "翕辟"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "modern-cn-principle",
+      "title": "新理学",
+      "author": "冯友兰",
+      "edition": "商务印书馆《贞元六书》上册目录，需另取正文",
+      "url": "https://www.cp.com.cn/book/ab14f6d4-1.html",
+      "role": "核心",
+      "location": "第一章理、太极",
+      "question": "说明理时怎样引入一类事物与个别事物的关系？",
+      "test": "将同类实例、理及太极的用语分栏。",
+      "terms": [
+        "新理学",
+        "理",
+        "太极"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "modern-cn-realms",
+      "title": "新原人",
+      "author": "冯友兰",
+      "edition": "商务印书馆《贞元六书》下册目录，需另取正文",
+      "url": "https://www.cp.com.cn/book/ab14f6d4-1.html",
+      "role": "核心",
+      "location": "第一章觉解与第三章境界",
+      "question": "区分人生境界时，觉解如何进入比较？",
+      "test": "选同一种行为，核对几个境界所举的理由。",
+      "terms": [
+        "人生境界",
+        "觉解",
+        "道德"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "modern-cn-method",
+      "title": "新知言",
+      "author": "冯友兰",
+      "edition": "商务印书馆《贞元六书》下册目录，需另取正文",
+      "url": "https://www.cp.com.cn/book/ab14f6d4-1.html",
+      "role": "对读",
+      "location": "第三章斯宾诺莎的反观法与第六章新理学的方法",
+      "question": "评述斯宾诺莎时所用的方法名称在自述中是否重现？",
+      "test": "并列两章方法名称与各自引用的论证。",
+      "terms": [
+        "哲学方法",
+        "反观法",
+        "斯宾诺莎"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "modern-cn-mou",
+      "title": "现象与物自身",
+      "author": "牟宗三",
+      "edition": "WorldCat 书目检索（牟宗三 現象與物自身），待选版本",
+      "url": "https://search.worldcat.org/search?q=%E7%89%9F%E5%AE%97%E4%B8%89+%E7%8F%BE%E8%B1%A1%E8%88%87%E7%89%A9%E8%87%AA%E8%BA%AB",
+      "role": "延伸",
+      "location": "论康德的物自身与智的直觉诸段",
+      "question": "智的直觉是否涉及一般人的认识能力？",
+      "test": "分开记录康德引文、译名及牟宗三自己的设问。",
+      "terms": [
+        "智的直觉",
+        "康德",
+        "物自身"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "modern-cn-tang",
+      "title": "生命存在与心灵境界",
+      "author": "唐君毅",
+      "edition": "WorldCat 书目检索（唐君毅 生命存在與心靈境界），待选版本",
+      "url": "https://search.worldcat.org/search?q=%E5%94%90%E5%90%9B%E6%AF%85+%E7%94%9F%E5%91%BD%E5%AD%98%E5%9C%A8%E8%88%87%E5%BF%83%E9%9D%88%E5%A2%83%E7%95%8C",
+      "role": "延伸",
+      "location": "导论及心灵九境总述",
+      "question": "九境的划分如何说明认识活动与对象的关系？",
+      "test": "先核篇目所列九境的次序，再查各境首个例证。",
+      "terms": [
+        "九境论",
+        "心灵",
+        "新儒家"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "modern-cn-jin",
+      "title": "论道",
+      "author": "金岳霖",
+      "edition": "WorldCat 书目检索（金岳霖 论道），待选版本",
+      "url": "https://search.worldcat.org/search?q=%E9%87%91%E5%B2%B3%E9%9C%96+%E8%AE%BA%E9%81%93",
+      "role": "延伸",
+      "location": "开篇关于式、能与道的命题组",
+      "question": "式与能各自在何种命题中被界定？",
+      "test": "依原书编号核对定义、解释和例证。",
+      "terms": [
+        "式",
+        "能",
+        "形而上学"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "modern-cn-epistemology",
+      "title": "知识论",
+      "author": "金岳霖",
+      "edition": "WorldCat 书目检索（金岳霖 知识论），待选版本",
+      "url": "https://search.worldcat.org/search?q=%E9%87%91%E5%B2%B3%E9%9C%96+%E7%9F%A5%E8%AF%86%E8%AE%BA",
+      "role": "对读",
+      "location": "论所与及感觉材料的段落",
+      "question": "所与和所知在知觉用例中各指什么？",
+      "test": "查定版本后并列感觉材料与对象的称谓。",
+      "terms": [
+        "知识论",
+        "所与",
+        "知觉"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "modern-cn-zhang",
+      "title": "认识论",
+      "author": "张东荪",
+      "edition": "WorldCat 书目检索（张东荪 认识论），待选版本",
+      "url": "https://search.worldcat.org/search?q=%E5%BC%A0%E4%B8%9C%E8%8D%AA+%E8%AE%A4%E8%AF%86%E8%AE%BA",
+      "role": "延伸",
+      "location": "论多元认识论的章节",
+      "question": "描述知识形成时列出哪些参与因素？",
+      "test": "核对感觉、形式与外界等名称的具体用例。",
+      "terms": [
+        "多元认识论",
+        "经验",
+        "形式"
+      ],
+      "stage": "source",
+      "access": "search"
+    }
+  ]
+}

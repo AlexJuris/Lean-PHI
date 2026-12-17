@@ -1,0 +1,97 @@
+{
+  "id": "wangchong",
+  "name": "王充与《论衡》",
+  "focus": "围绕《论衡》所引人性说、圣人之知及自然与鬼神问题选篇。",
+  "works": [
+    {
+      "id": "wangchong-nature",
+      "title": "论衡·本性篇",
+      "author": "王充",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/論衡/13",
+      "role": "核心",
+      "location": "第十三篇，诸家论性及篇末评议",
+      "question": "诸家对性情的判断分别涉及哪些人群？",
+      "test": "按所引人名登记立场与王充随后的评语。",
+      "terms": [
+        "人性",
+        "善恶",
+        "性情"
+      ],
+      "stage": "source",
+      "book": "论衡"
+    },
+    {
+      "id": "wangchong-questions",
+      "title": "论衡·问孔篇",
+      "author": "王充",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/論衡/28",
+      "role": "核心",
+      "location": "第二十八篇，篇首信师是古与问难段",
+      "question": "何时允许对传来的圣人言说提出疑问？",
+      "test": "区分篇首自述、所引孔子语和后来追问。",
+      "terms": [
+        "问孔",
+        "师说",
+        "权威"
+      ],
+      "stage": "source",
+      "book": "论衡"
+    },
+    {
+      "id": "wangchong-natureway",
+      "title": "论衡·自然篇",
+      "author": "王充",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/論衡/54",
+      "role": "核心",
+      "location": "第五十四篇，篇首天地合气与夫妇生子段",
+      "question": "天地生物与专为人用的说法各需什么依据？",
+      "test": "并读万物自生与衣食用途的例子。",
+      "terms": [
+        "自然",
+        "合气",
+        "目的"
+      ],
+      "stage": "source",
+      "book": "论衡"
+    },
+    {
+      "id": "wangchong-ghosts",
+      "title": "论衡·订鬼篇",
+      "author": "王充",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/論衡/65",
+      "role": "延伸",
+      "location": "第六十五篇，篇首病、恐惧与见鬼段",
+      "question": "见闻者的状态如何进入鬼怪叙述？",
+      "test": "分辨病中所见、所闻与旁人转述。",
+      "terms": [
+        "鬼神",
+        "知觉",
+        "恐惧"
+      ],
+      "stage": "source",
+      "book": "论衡"
+    },
+    {
+      "id": "wangchong-knowledge",
+      "title": "论衡·实知篇",
+      "author": "王充",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/論衡/78",
+      "role": "对读",
+      "location": "第七十八篇，篇首儒者论圣人前知段",
+      "question": "未经学习与接触而知的主张如何接受诘问？",
+      "test": "列出圣人先前听闻或亲自发问的例子。",
+      "terms": [
+        "先知",
+        "经验",
+        "学习"
+      ],
+      "stage": "source",
+      "book": "论衡"
+    }
+  ]
+}

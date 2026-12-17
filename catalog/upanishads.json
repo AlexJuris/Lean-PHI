@@ -1,0 +1,161 @@
+{
+  "id": "upanishads",
+  "name": "吠陀与奥义书",
+  "focus": "选读创世赞歌、师生问答及关于自我、知识和意识状态的譬喻。",
+  "works": [
+    {
+      "id": "upanishads-creation",
+      "title": "梨俱吠陀·无有歌",
+      "author": "吠陀诗人传统",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/1_rv/rv_hn10u.htm",
+      "role": "核心",
+      "location": "第十卷第129首",
+      "question": "末两颂向谁发问？",
+      "test": "标出关于起源的疑问和末句的语气。",
+      "terms": [
+        "创世",
+        "有",
+        "无"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "upanishads-forest",
+      "title": "广林奥义书",
+      "author": "白夜柔吠陀传统",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/4_upa/brup___u.htm",
+      "role": "核心",
+      "location": "2.4，弥勒伊与耶若婆佉的对话",
+      "question": "财产和不死如何进入同一问答？",
+      "test": "对照4.5的平行段落。",
+      "terms": [
+        "自我",
+        "不死",
+        "财产"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "upanishads-salt",
+      "title": "歌者奥义书",
+      "author": "娑摩吠陀传统",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/4_upa/chup___u.htm",
+      "role": "核心",
+      "location": "6.12–13，种子与盐水",
+      "question": "两次示范要求学生观察什么？",
+      "test": "按动作、感官和回答排列两段。",
+      "terms": [
+        "梵我",
+        "譬喻",
+        "存在"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "upanishads-chariot",
+      "title": "迦陀奥义书",
+      "author": "黑夜柔吠陀传统",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/4_upa/kathop_u.htm",
+      "role": "核心",
+      "location": "第一章第三节，车乘之喻",
+      "question": "御者与缰绳各指什么？",
+      "test": "复原车、马、乘者和道路的对应表。",
+      "terms": [
+        "自我",
+        "理智",
+        "感官"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "upanishads-isa",
+      "title": "伊莎奥义书",
+      "author": "白夜柔吠陀传统",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/4_upa/isup___u.htm",
+      "role": "核心",
+      "location": "第1–2、9–11颂",
+      "question": "关于明与无明的两组句子如何衔接？",
+      "test": "核对成对出现的否定词。",
+      "terms": [
+        "行动",
+        "明",
+        "无明"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "upanishads-four",
+      "title": "曼都迦奥义书",
+      "author": "阿闼婆吠陀传统",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/4_upa/mandup_u.htm",
+      "role": "核心",
+      "location": "第3–7节",
+      "question": "第四项怎样被描述？",
+      "test": "列出前三项的限定词，再查第四项的否定式。",
+      "terms": [
+        "醒",
+        "梦",
+        "熟睡",
+        "第四"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "upanishads-questions",
+      "title": "问奥义书",
+      "author": "阿闼婆吠陀传统",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/4_upa/prasup_u.htm",
+      "role": "核心",
+      "location": "第四问，睡眠与梦",
+      "question": "睡眠时哪些能力仍在运作？",
+      "test": "分开问题清单和回答中的比喻。",
+      "terms": [
+        "梦",
+        "生命气",
+        "感官"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "upanishads-birds",
+      "title": "白骡奥义书",
+      "author": "黑夜柔吠陀传统",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/4_upa/svetu_pu.htm",
+      "role": "延伸",
+      "location": "4.6–7，同树二鸟",
+      "question": "两只鸟的行为如何区分？",
+      "test": "标出食果、旁观与忧愁的主语。",
+      "terms": [
+        "见证",
+        "享用",
+        "自我"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "upanishads-aitareya",
+      "title": "爱多雷耶奥义书",
+      "author": "梨俱吠陀传统",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/4_upa/aitup__u.htm",
+      "role": "延伸",
+      "location": "第三章，认识诸名",
+      "question": "哪些活动被并入同一名称？",
+      "test": "逐项核对认识活动的枚举。",
+      "terms": [
+        "意识",
+        "认识",
+        "梵"
+      ],
+      "stage": "source"
+    }
+  ]
+}

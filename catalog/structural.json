@@ -1,0 +1,109 @@
+{
+  "id": "structural",
+  "name": "结构语言学、符号学与人类学",
+  "focus": "从语音和语言系统到文化分类与神话研究。",
+  "works": [
+    {
+      "id": "structural-course",
+      "title": "第三次普通语言学课程",
+      "author": "索绪尔，学生笔记",
+      "edition": "MIA 英文选读 · Lectures in General Linguistics",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/fr/saussure.htm",
+      "role": "核心",
+      "location": "1910至1911年课程首尾节录",
+      "question": "课首如何划定语言学对象？",
+      "test": "注明笔记版本及节录位置。",
+      "terms": [
+        "语言",
+        "言语",
+        "系统"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "structural-sound",
+      "title": "语音与意义六讲",
+      "author": "雅各布森",
+      "edition": "MIA 英文选读 · Lectures on Sound & Meaning",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/ru/jakobson.htm",
+      "role": "核心",
+      "location": "第一讲与末讲选段",
+      "question": "首讲从哪一项语音问题出发？",
+      "test": "在末讲中定位相关例词。",
+      "terms": [
+        "音位",
+        "意义",
+        "对立"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "structural-kinship",
+      "title": "结构人类学",
+      "author": "列维-斯特劳斯",
+      "edition": "MIA 英文选读 · Structural Anthropology",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/fr/levistra.htm",
+      "role": "核心",
+      "location": "第二章，语言学与人类学中的结构分析",
+      "question": "从语音系统转向亲属关系时借用哪些步骤？",
+      "test": "核实两边的分析单位。",
+      "terms": [
+        "亲属",
+        "结构",
+        "语言学"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "structural-history",
+      "title": "野性的思维",
+      "author": "列维-斯特劳斯",
+      "edition": "MIA 英文选读 · Dialectic and History",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/fr/levi-strauss.htm",
+      "role": "核心",
+      "location": "末章，历史与辩证法",
+      "question": "作者引用萨特的哪些论点？",
+      "test": "记录引语与逐项答复的对应关系。",
+      "terms": [
+        "历史",
+        "分类",
+        "萨特"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "structural-semiology",
+      "title": "符号学原理",
+      "author": "罗兰·巴特",
+      "edition": "MIA 英文选读 · Elements of Semiology",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/fr/barthes.htm",
+      "role": "核心",
+      "location": "导论及第一部分",
+      "question": "时装与饮食的例子各配合哪组区分？",
+      "test": "按系统和使用实例分列。",
+      "terms": [
+        "能指",
+        "所指",
+        "言语"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "structural-language",
+      "title": "语言与心智",
+      "author": "乔姆斯基",
+      "edition": "MIA 英文选读 · Language & Mind",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/us/chomsky.htm",
+      "role": "对读",
+      "location": "语言学对心智研究的贡献，未来篇",
+      "question": "讲者提出哪些有待解释的语言事实？",
+      "test": "按例句核查问题的提出方式。",
+      "terms": [
+        "语言能力",
+        "语法",
+        "心智"
+      ],
+      "stage": "source"
+    }
+  ]
+}

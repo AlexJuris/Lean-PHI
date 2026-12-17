@@ -1,0 +1,144 @@
+{
+  "id": "southeast",
+  "name": "东南亚的伦理、独立与知识传统",
+  "focus": "菲律宾、印度尼西亚和越南的书信、论说及独立文本。",
+  "works": [
+    {
+      "id": "southeast-indolence",
+      "title": "论菲律宾人的懒惰",
+      "author": "黎刹",
+      "edition": "Project Gutenberg 英文电子书",
+      "url": "https://www.gutenberg.org/ebooks/6885",
+      "role": "核心",
+      "location": "第一、二节",
+      "question": "作者如何引述对菲律宾人的判断？",
+      "test": "登记其引用的早期旅行记录。",
+      "terms": [
+        "殖民",
+        "劳动",
+        "归因"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "southeast-future",
+      "title": "百年后的菲律宾",
+      "author": "黎刹",
+      "edition": "Project Gutenberg 英文电子书",
+      "url": "https://www.gutenberg.org/ebooks/35899",
+      "role": "核心",
+      "location": "末篇，关于将来的不同设想",
+      "question": "作者给出了哪些未来情形？",
+      "test": "逐项记录各自的条件句。",
+      "terms": [
+        "民族",
+        "自由",
+        "预测"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "southeast-law",
+      "title": "真正的十诫",
+      "author": "马比尼",
+      "edition": "Project Gutenberg 英文电子书",
+      "url": "https://www.gutenberg.org/ebooks/14660",
+      "role": "核心",
+      "location": "《给菲律宾人的十诫》所收文本",
+      "question": "各诫面向何种对象？",
+      "test": "分开作者原文、译者说明和后附文字。",
+      "terms": [
+        "良知",
+        "祖国",
+        "责任"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "southeast-letters",
+      "title": "爪哇公主书简",
+      "author": "卡蒂妮",
+      "edition": "Project Gutenberg 英文电子书",
+      "url": "https://www.gutenberg.org/ebooks/34647",
+      "role": "核心",
+      "location": "致斯特拉的早期书信",
+      "question": "写信者怎样描述求学机会？",
+      "test": "按日期对照两封信提到的限制。",
+      "terms": [
+        "女性",
+        "教育",
+        "自由"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "southeast-logic",
+      "title": "唯物主义、辩证法与逻辑（Madilog）",
+      "author": "陈马六甲（Tan Malaka）",
+      "edition": "MIA 印度尼西亚文分章本",
+      "url": "https://www.marxists.org/indonesia/archive/malaka/Madilog/index.htm",
+      "role": "核心",
+      "location": "绪论及逻辑相关章节",
+      "question": "作者如何说明书名的构成？",
+      "test": "核对缩写与各部分标题。",
+      "terms": [
+        "唯物主义",
+        "辩证法",
+        "逻辑"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "southeast-religion",
+      "title": "共产主义与泛伊斯兰主义",
+      "author": "陈马六甲",
+      "edition": "MIA 印度尼西亚文",
+      "url": "https://www.marxists.org/indonesia/archive/malaka/1922-PanIslamisme.htm",
+      "role": "延伸",
+      "location": "1922年发言",
+      "question": "发言中怎样使用泛伊斯兰主义这个名称？",
+      "test": "核对所举的地区和组织。",
+      "terms": [
+        "宗教",
+        "民族运动",
+        "联盟"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "southeast-vietnam",
+      "title": "越南独立宣言",
+      "author": "胡志明",
+      "edition": "MIA 英文选读",
+      "url": "https://www.marxists.org/reference/archive/ho-chi-minh/works/1945/declaration-independence.htm",
+      "role": "核心",
+      "location": "开头援引的两份宣言",
+      "question": "个人与民族分别出现在什么句子里？",
+      "test": "核对原引文和扩展陈述。",
+      "terms": [
+        "权利",
+        "平等",
+        "独立"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "southeast-thai",
+      "title": "法的社会主义",
+      "author": "佛使比丘",
+      "edition": "WorldCat 书目检索，版本待选 · Buddhadasa Dhammic Socialism",
+      "url": "https://search.worldcat.org/search?q=Buddhadasa+Dhammic+Socialism",
+      "role": "延伸",
+      "location": "同名讲演集，论共同生活的讲次",
+      "question": "哪些自然界的例子被用来讨论共同生活？",
+      "test": "先核讲演和编者导言的边界。",
+      "terms": [
+        "泰国佛教",
+        "伦理",
+        "社会"
+      ],
+      "stage": "source",
+      "access": "search"
+    }
+  ]
+}

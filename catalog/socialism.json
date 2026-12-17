@@ -1,0 +1,228 @@
+{
+  "id": "socialism",
+  "name": "早期社会主义、互助论与无政府主义",
+  "focus": "选读公有制度、合作社、劳动分配、互助和国家权威的论著及两部社会想象作品。",
+  "works": [
+    {
+      "id": "socialism-code",
+      "title": "自然法典",
+      "author": "摩莱里",
+      "edition": "MIA 英文录文或选段",
+      "url": "https://www.marxists.org/subject/utopian/morelly/code-nature.htm",
+      "role": "延伸",
+      "location": "第四部分，基本法与财产条款节选",
+      "question": "公共所有制度允许哪些个人使用形式？",
+      "test": "分列保管、使用与转让的权限。",
+      "terms": [
+        "公有",
+        "财产",
+        "法律"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "socialism-simon",
+      "title": "一个日内瓦居民给当代人的信",
+      "author": "圣西门",
+      "edition": "MIA 英文录文或选段",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/fr/st-simon.htm",
+      "role": "核心",
+      "location": "卷首纪念牛顿的募捐与推选计划",
+      "question": "谁能出资和推举负责知识事务的人？",
+      "test": "按群体核对出资、投票与被选资格。",
+      "terms": [
+        "科学家",
+        "组织",
+        "选举"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "socialism-fourier",
+      "title": "四种运动和普遍命运的理论",
+      "author": "夏尔·傅立叶",
+      "edition": "MIA 英文录文或选段",
+      "url": "https://www.marxists.org/reference/archive/fourier/index.htm",
+      "role": "核心",
+      "location": "档案目录中的 The Social Destiny of Man，情欲与社会组织的讨论",
+      "question": "情欲的组合在理想社会分工中承担什么作用？",
+      "test": "核查情欲分类与群体编排的对应关系。",
+      "terms": [
+        "情欲",
+        "吸引力",
+        "协作"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "socialism-owen",
+      "title": "新社会观",
+      "author": "罗伯特·欧文",
+      "edition": "MIA 英文录文或选段",
+      "url": "https://www.marxists.org/reference/subject/economics/owen/society/index.htm",
+      "role": "核心",
+      "location": "第一篇，性格形成的原理",
+      "question": "共同体能在多大程度上改变成员的性格？",
+      "test": "核对家庭、学校和工作环境三项条件。",
+      "terms": [
+        "环境",
+        "性格",
+        "教育"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "socialism-factory",
+      "title": "论工厂制度的影响",
+      "author": "罗伯特·欧文",
+      "edition": "MIA 英文录文或选段",
+      "url": "https://www.marxists.org/reference/subject/economics/owen/observations.htm",
+      "role": "延伸",
+      "location": "1817年文本，童工与受教育时间",
+      "question": "工厂生活怎样影响儿童接受教育的机会？",
+      "test": "分录工作时间、年龄和作者提出的限制。",
+      "terms": [
+        "工厂",
+        "童工",
+        "教育"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "socialism-property",
+      "title": "什么是所有权？",
+      "author": "皮埃尔-约瑟夫·蒲鲁东",
+      "edition": "Project Gutenberg 英文电子书 № 360",
+      "url": "https://www.gutenberg.org/ebooks/360",
+      "role": "核心",
+      "location": "第二章，占有与所有权的定义",
+      "question": "先占能推出怎样的持续权利？",
+      "test": "找出使用土地与排斥他人使用的不同条件。",
+      "terms": [
+        "所有权",
+        "占有",
+        "先占"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "socialism-contradictions",
+      "title": "经济矛盾的体系，或贫困的哲学",
+      "author": "蒲鲁东",
+      "edition": "Project Gutenberg 英文电子书 № 444",
+      "url": "https://www.gutenberg.org/ebooks/444",
+      "role": "延伸",
+      "location": "第三章，分工的两面",
+      "question": "分工对生产量和劳动者能力分别有何影响？",
+      "test": "核对作者何处转换了评价主体。",
+      "terms": [
+        "分工",
+        "劳动",
+        "贫困"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "socialism-authority",
+      "title": "上帝与国家",
+      "author": "米哈伊尔·巴枯宁",
+      "edition": "Project Gutenberg 英文电子书 № 36568",
+      "url": "https://www.gutenberg.org/ebooks/36568",
+      "role": "核心",
+      "location": "讨论鞋匠、建筑师与专家意见的段落",
+      "question": "向专家请教与承认其统治权有什么差别？",
+      "test": "追踪咨询者能否更换专家和保留判断。",
+      "terms": [
+        "无政府主义",
+        "权威",
+        "自由"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "socialism-mutual",
+      "title": "互助论",
+      "author": "彼得·克鲁泡特金",
+      "edition": "Project Gutenberg 英文电子书 № 4341",
+      "url": "https://www.gutenberg.org/ebooks/4341",
+      "role": "核心",
+      "location": "前言与前两章，动物中的互助",
+      "question": "作者怎样比较同种个体间的竞争与合作？",
+      "test": "分别登记迁徙与共同防卫的观察材料。",
+      "terms": [
+        "互助",
+        "竞争",
+        "演化"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "socialism-bread",
+      "title": "面包的征服",
+      "author": "彼得·克鲁泡特金",
+      "edition": "Project Gutenberg 英文电子书 № 23428",
+      "url": "https://www.gutenberg.org/ebooks/23428",
+      "role": "延伸",
+      "location": "前两章，共同财富和普遍福利",
+      "question": "多人长期协作的产物应如何确定归属？",
+      "test": "核对既往发明、现有设备和在场劳动者的贡献。",
+      "terms": [
+        "共同财富",
+        "分配",
+        "劳动"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "socialism-leisure",
+      "title": "懒惰权",
+      "author": "保尔·拉法格",
+      "edition": "Project Gutenberg 英文电子书 № 52984（Kerr 译）",
+      "url": "https://www.gutenberg.org/ebooks/52984",
+      "role": "延伸",
+      "location": "同名文章，劳动权与劳动时间段",
+      "question": "工作时间缩减在文中要解决什么矛盾？",
+      "test": "逐项记录生产能力、工时和消费需求的变化。",
+      "terms": [
+        "闲暇",
+        "工时",
+        "生产"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "socialism-bellamy",
+      "title": "回顾：2000至1887年",
+      "author": "爱德华·贝拉米",
+      "edition": "Project Gutenberg 英文电子书 № 624",
+      "url": "https://www.gutenberg.org/ebooks/624",
+      "role": "对读",
+      "location": "第六至九章，产业军与信用制度",
+      "question": "个人怎样取得消费品和选择工作？",
+      "test": "按叙述中的年龄、职业和额度核对规定。",
+      "terms": [
+        "乌托邦",
+        "劳动",
+        "分配"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "socialism-morris",
+      "title": "乌有乡消息",
+      "author": "威廉·莫里斯",
+      "edition": "Project Gutenberg 英文电子书 № 3261",
+      "url": "https://www.gutenberg.org/ebooks/3261",
+      "role": "对读",
+      "location": "第十五章，缺少奖励时的工作问题",
+      "question": "没有工资时，人物列举了哪些劳动动机？",
+      "test": "区分有趣的工作与令人厌烦的工作。",
+      "terms": [
+        "劳动",
+        "需要",
+        "乌托邦"
+      ],
+      "stage": "source"
+    }
+  ]
+}

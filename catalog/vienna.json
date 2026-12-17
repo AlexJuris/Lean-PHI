@@ -1,0 +1,160 @@
+{
+  "id": "vienna",
+  "name": "经验批判、逻辑经验主义与物理哲学",
+  "focus": "感觉、空间、操作、理论术语和量子力学解释。",
+  "works": [
+    {
+      "id": "vienna-sensation",
+      "title": "感觉的分析",
+      "author": "马赫",
+      "edition": "MIA 英文选读 · Analysis of Sensations",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/ge/mach.htm",
+      "role": "核心",
+      "location": "开篇反形而上学的说明",
+      "question": "身体和环境各用哪些字母表示？",
+      "test": "核对分组及其变换。",
+      "terms": [
+        "感觉",
+        "自我",
+        "要素"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "vienna-space",
+      "title": "科学与方法·空间的相对性",
+      "author": "庞加莱",
+      "edition": "MIA 英文选读 · The Relativity of Space",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/fr/poincare.htm",
+      "role": "核心",
+      "location": "第一节，空间的想象",
+      "question": "文中设想怎样改变物体的大小？",
+      "test": "核对观察工具是否也被更改。",
+      "terms": [
+        "空间",
+        "相对性",
+        "运动"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "vienna-schlick",
+      "title": "认识论与现代物理学",
+      "author": "石里克",
+      "edition": "MIA 英文选读 · Epistemology & Modern Physics",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/ge/schlick.htm",
+      "role": "核心",
+      "location": "论文开篇",
+      "question": "作者提出哪些哲学与科学的关系？",
+      "test": "逐一定位所举物理学案例。",
+      "terms": [
+        "认识论",
+        "物理学",
+        "科学"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "vienna-operation",
+      "title": "现代物理学的逻辑",
+      "author": "布里奇曼",
+      "edition": "MIA 英文选读 · The Logic of Modern Physics",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/us/bridgman.htm",
+      "role": "核心",
+      "location": "长度概念与操作",
+      "question": "不同尺度上的长度怎样判定？",
+      "test": "列出对应的测量程序。",
+      "terms": [
+        "操作主义",
+        "长度",
+        "测量"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "vienna-bohr",
+      "title": "与爱因斯坦关于原子物理学认识论问题的讨论",
+      "author": "玻尔",
+      "edition": "MIA 英文选读 · Discussions with Einstein on Epistemology and Physics",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/dk/bohr.htm",
+      "role": "核心",
+      "location": "思想实验及其图示",
+      "question": "图中哪部分充当测量装置？",
+      "test": "核查每个质疑和回应的次序。",
+      "terms": [
+        "互补性",
+        "测量",
+        "观察"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "vienna-einstein",
+      "title": "答我的批评者",
+      "author": "爱因斯坦",
+      "edition": "MIA 英文选读 · Reply to Criticism",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/ge/einstein.htm",
+      "role": "对读",
+      "location": "关于量子理论的答复节录",
+      "question": "答复点名了哪些不同意见？",
+      "test": "分列转述和本人立场的起止。",
+      "terms": [
+        "实在性",
+        "完备性",
+        "物理状态"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "vienna-physics",
+      "title": "物理学和哲学",
+      "author": "海森堡",
+      "edition": "MIA 英文选读 · Physics and Philosophy",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/ge/heisenb2.htm",
+      "role": "延伸",
+      "location": "第三章，哥本哈根解释",
+      "question": "一次观察被分作哪些环节？",
+      "test": "对照各环节中概率的用词。",
+      "terms": [
+        "量子理论",
+        "可能性",
+        "实际"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "vienna-theory",
+      "title": "物理学的哲学基础",
+      "author": "卡尔纳普",
+      "edition": "MIA 英文选读 · The Philosophical Foundations of Physics",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/ge/carnap.htm",
+      "role": "核心",
+      "location": "第23章，理论与不可观察者",
+      "question": "哪些例子被用来区分两类定律？",
+      "test": "记录仪器在例子中的作用。",
+      "terms": [
+        "经验定律",
+        "理论术语",
+        "可观察性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "vienna-dogmas",
+      "title": "经验主义的两个教条",
+      "author": "奎因",
+      "edition": "MIA 英文节录 · The Verification Theory and Reductionism 等末段",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/us/quine.htm",
+      "role": "对读",
+      "location": "末两节，验证论、还原论及其后续",
+      "question": "经验检验所及的单位如何表述？",
+      "test": "核对从单句转到整体的段落。",
+      "terms": [
+        "整体论",
+        "还原论",
+        "经验主义"
+      ],
+      "stage": "source"
+    }
+  ]
+}

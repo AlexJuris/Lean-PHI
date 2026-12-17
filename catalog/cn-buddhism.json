@@ -1,0 +1,183 @@
+{
+  "id": "cn-buddhism",
+  "name": "汉地佛教论辩与三论宗",
+  "focus": "由护教、形神之争进入僧肇与吉藏的论著，另列汉地《起信论》注疏。",
+  "works": [
+    {
+      "id": "cn-buddhism-mou",
+      "title": "弘明集·牟子理惑论",
+      "author": "旧题牟子，僧祐编",
+      "edition": "CBETA《大正藏》T52n2102_p0001a28",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T52n2102_p0001a28",
+      "role": "核心",
+      "location": "卷一，牟子自述及问佛首段",
+      "question": "回答何为佛时如何借用汉地典籍和称谓？",
+      "test": "分列自述中的读书范围及首轮问答引书。",
+      "terms": [
+        "牟子",
+        "理惑",
+        "护教"
+      ],
+      "stage": "source",
+      "book": "弘明集"
+    },
+    {
+      "id": "cn-buddhism-court",
+      "title": "沙门不敬王者论",
+      "author": "慧远，僧祐《弘明集》收",
+      "edition": "CBETA《大正藏》T52n2102_p0030a10",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T52n2102_p0030a10",
+      "role": "核心",
+      "location": "在家第一、出家第二",
+      "question": "两类人的礼敬义务依哪些身份区别而定？",
+      "test": "按在家与出家逐项摘出亲属和君主关系。",
+      "terms": [
+        "沙门",
+        "礼敬",
+        "王权"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "cn-buddhism-spirit",
+      "title": "沙门不敬王者论·形尽神不灭",
+      "author": "慧远，僧祐《弘明集》收",
+      "edition": "CBETA《大正藏》T52n2102_p0031b10",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T52n2102_p0031b10",
+      "role": "核心",
+      "location": "第五篇，形神与薪火的问答",
+      "question": "薪与火的比喻在问答双方各指何物？",
+      "test": "标记前薪、后薪及火在问难和回答中的位置。",
+      "terms": [
+        "形神",
+        "薪火",
+        "神不灭"
+      ],
+      "stage": "source",
+      "book": "沙门不敬王者论"
+    },
+    {
+      "id": "cn-buddhism-fan",
+      "title": "神灭论",
+      "author": "范缜",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/神滅論",
+      "role": "对读",
+      "location": "篇首形神与刀利问答",
+      "question": "刀与利分别对应形神中的哪一项？",
+      "test": "对照质与用的说法，再核问者的诘难。",
+      "terms": [
+        "形神",
+        "质用",
+        "神灭"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "cn-buddhism-motion",
+      "title": "肇论·物不迁论",
+      "author": "僧肇",
+      "edition": "CBETA《大正藏》T45n1858_p0151a08",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T45n1858_p0151a08",
+      "role": "核心",
+      "location": "物不迁论第一，昔物今物段",
+      "question": "向过去和现在求同一物时各用了什么时间限定？",
+      "test": "并列昔不至今、今不往昔一组说法。",
+      "terms": [
+        "物不迁",
+        "时间",
+        "动静"
+      ],
+      "stage": "source",
+      "book": "肇论"
+    },
+    {
+      "id": "cn-buddhism-emptiness",
+      "title": "肇论·不真空论",
+      "author": "僧肇",
+      "edition": "CBETA《大正藏》T45n1858_p0152a01",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T45n1858_p0152a01",
+      "role": "核心",
+      "location": "不真空论第二，心无、即色、本无段",
+      "question": "三种说法各如何表述物与心的关系？",
+      "test": "先记引述的宗旨，再记针对各家的评论。",
+      "terms": [
+        "不真空",
+        "心无",
+        "即色",
+        "本无"
+      ],
+      "stage": "source",
+      "book": "肇论"
+    },
+    {
+      "id": "cn-buddhism-knowledge",
+      "title": "肇论·般若无知论",
+      "author": "僧肇",
+      "edition": "CBETA《大正藏》T45n1858_p0153a07",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T45n1858_p0153a07",
+      "role": "核心",
+      "location": "般若无知论第三，论圣心与照用段",
+      "question": "无知与无所不知各在什么问答中提出？",
+      "test": "核对知、有知和照的宾语。",
+      "terms": [
+        "般若",
+        "圣心",
+        "无知"
+      ],
+      "stage": "source",
+      "book": "肇论"
+    },
+    {
+      "id": "cn-buddhism-three",
+      "title": "三论玄义",
+      "author": "吉藏",
+      "edition": "CBETA《大正藏》T45n1852_p0001a07",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T45n1852_p0001a07",
+      "role": "核心",
+      "location": "总序宗要，通序大归段",
+      "question": "破邪与显正分别列在怎样的论述次序中？",
+      "test": "将两门题名及其所列论敌逐一核对。",
+      "terms": [
+        "三论宗",
+        "破邪",
+        "显正"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "cn-buddhism-truths",
+      "title": "大乘玄论",
+      "author": "题吉藏撰",
+      "edition": "CBETA《大正藏》T45n1853_p0015a10",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T45n1853_p0015a10",
+      "role": "核心",
+      "location": "卷一二谛义，标大意与释名",
+      "question": "真俗二谛在释名时如何使用相待之称？",
+      "test": "核对谛名、所指与言教的不同用例。",
+      "terms": [
+        "二谛",
+        "真俗",
+        "假名"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "cn-buddhism-awakening",
+      "title": "大乘起信论义记",
+      "author": "法藏",
+      "edition": "CBETA《大正藏》T44n1846_p0241b01",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T44n1846_p0241b01",
+      "role": "对读",
+      "location": "卷一，开一心为二门的释义段",
+      "question": "一心、二门、三大分属哪些解释层次？",
+      "test": "按所释论句与法藏注语分开记录。",
+      "terms": [
+        "起信论",
+        "一心二门",
+        "三大"
+      ],
+      "stage": "source"
+    }
+  ]
+}

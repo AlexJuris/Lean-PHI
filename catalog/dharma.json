@@ -1,0 +1,92 @@
+{
+  "id": "dharma",
+  "name": "南亚史诗、法论与治术",
+  "focus": "《薄伽梵歌》、法典、国家治理及泰米尔格言。",
+  "works": [
+    {
+      "id": "dharma-action",
+      "title": "薄伽梵歌·行动瑜伽",
+      "author": "《摩诃婆罗多》传统",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm",
+      "role": "核心",
+      "location": "第三章第1–9颂",
+      "question": "阿周那为何追问行动？",
+      "test": "对照第二章末段与第三章起首。",
+      "terms": [
+        "行动",
+        "不行动",
+        "义务"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "dharma-field",
+      "title": "薄伽梵歌·田与知田者",
+      "author": "《摩诃婆罗多》传统",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/ext/bhgce__u.htm",
+      "role": "延伸",
+      "location": "第十三章开篇",
+      "question": "田与知田者如何分列？",
+      "test": "核对异本是否计入起首问偈。",
+      "terms": [
+        "身体",
+        "知田者",
+        "知识"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "dharma-manu",
+      "title": "摩奴法论",
+      "author": "传摩奴",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/4_dharma/smrti/manu2p_u.htm",
+      "role": "核心",
+      "location": "第二章第6–14颂",
+      "question": "哪些来源可用来确定法？",
+      "test": "按列举顺序核对发生分歧的段落。",
+      "terms": [
+        "正法",
+        "习惯",
+        "权威"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "dharma-state",
+      "title": "政事论",
+      "author": "传统归于考底利耶",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/5_artha/kautil_u.htm",
+      "role": "核心",
+      "location": "第一卷第2–4章",
+      "question": "不同师承各承认几门学问？",
+      "test": "逐项抄录学科名和说话者。",
+      "terms": [
+        "学问",
+        "治术",
+        "论究"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "dharma-kural",
+      "title": "古拉尔箴言",
+      "author": "蒂鲁瓦卢瓦尔",
+      "edition": "GRETIL 泰米尔文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/4_drav/tamil/pm/pm001__u.htm",
+      "role": "核心",
+      "location": "第31–33章，息怒、不害与不杀",
+      "question": "三个相邻章的劝诫各针对什么行为？",
+      "test": "按十联一章核对章界。",
+      "terms": [
+        "泰米尔",
+        "德行",
+        "不害"
+      ],
+      "stage": "source"
+    }
+  ]
+}

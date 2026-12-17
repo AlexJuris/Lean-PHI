@@ -1,0 +1,114 @@
+{
+  "id": "knowledge",
+  "name": "当代知识论与形而上学",
+  "focus": "知识条件、认识不正义、理解、反事实因果和人格同一性。",
+  "works": [
+    {
+      "id": "knowledge-gettier",
+      "title": "得到辩护的真信念是知识吗",
+      "author": "盖梯尔",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1093/analys/23.6.121",
+      "role": "核心",
+      "location": "两则案例，1963年原刊",
+      "question": "两个案例中主体分别相信什么？",
+      "test": "按命题字母核对证据与事实。",
+      "terms": [
+        "知识",
+        "辩护",
+        "真信念"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "knowledge-injustice",
+      "title": "认识不正义",
+      "author": "米兰达·弗里克",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1093/acprof:oso/9780198237907.001.0001",
+      "role": "核心",
+      "location": "第一章，证言不正义",
+      "question": "听者在何处评价说话者的可信度？",
+      "test": "标记例中身份信息出现的时点。",
+      "terms": [
+        "证言",
+        "可信度",
+        "偏见"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "knowledge-understanding",
+      "title": "足够真实（True Enough）",
+      "author": "凯瑟琳·埃尔金",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.7551/mitpress/9780262036535.001.0001",
+      "role": "核心",
+      "location": "开篇，真与理解",
+      "question": "作者用哪些学科中的例子说明理解？",
+      "test": "查明所讨论的简化条件。",
+      "terms": [
+        "理解",
+        "理想化",
+        "真理"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "knowledge-overcome",
+      "title": "克服认识论",
+      "author": "查尔斯·泰勒",
+      "edition": "MIA 英文选读 · Overcoming Epistemology",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/us/taylor.htm",
+      "role": "对读",
+      "location": "同名论文起首",
+      "question": "作者如何交代所要克服的思想传统？",
+      "test": "查明描述的历史范围。",
+      "terms": [
+        "认识论",
+        "表象",
+        "现代性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "knowledge-cause",
+      "title": "因果性",
+      "author": "戴维·刘易斯",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.2307/2025310",
+      "role": "核心",
+      "location": "1973年论文，因果依赖部分",
+      "question": "事实之间的依赖如何表述？",
+      "test": "核对直接依赖和因果链的定义。",
+      "terms": [
+        "反事实",
+        "因果链",
+        "依赖"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "knowledge-identity",
+      "title": "理由与人格",
+      "author": "帕菲特",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1093/019824908X.001.0001",
+      "role": "核心",
+      "location": "第三部，远距离传送",
+      "question": "传送情境有哪几种结果？",
+      "test": "逐项核对原身体与复制者的去向。",
+      "terms": [
+        "人格同一",
+        "心理连续",
+        "生存"
+      ],
+      "stage": "source",
+      "access": "record"
+    }
+  ]
+}

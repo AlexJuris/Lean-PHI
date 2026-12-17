@@ -1,17 +1,43 @@
 # 选一道题
 
+> **哲学家声称能够从这些前提推出这个结论，他真的推出来了吗？**
+
+优先选能在原文中圈出推理起点和终点的问题。按[五步顺序](research/README.md#研究顺序)先检验原前提，找出首个失效步骤或如实记录成立、未判定。下表保留旧检验与延伸问题。遇到要求削弱假设或改造模型的旧题，先报告撤去解释者所补条件后的结果，再将修补写进独立小节。
+
 [全部体系与选读单元](LIBRARY.md) · [AI 任务队列与登记](research/README.md) · [按主题对读](LIBRARY.md#routes)
 
-运行 `python scripts/phi.py next --stage source` 可取一条带版本、定位与检验情境的新题。想复核已有结果，可用 `python scripts/phi.py next --stage formal`。下面的链接包含本地成果，GitHub 上讨论的开闭状态单独维护。
+运行 `python scripts/phi.py next --stage source` 可取一条带版本、定位与检验情境的新题。用 `python scripts/phi.py next --recheck` 回查已有笔记中尚缺明确判定的原推断，用 `python scripts/phi.py next --stage formal` 复核已有证明。下面的链接包含本地成果，GitHub 上讨论的开闭状态单独维护。
 
 | 编号 | 本地研究 | 可以继续检验 |
 | --- | --- | --- |
-| [M01](studies/mozi-m01.md) | 已有两匹马的文本分析 | 给出空论域和二马模型，比较否定的范围 |
+| [K01](studies/kant-promise.md) | AA IV 422 中知道准则仍可能误认借款人的处境 | 403 提到的轻率相信并回敬，能独立推出承诺制度无法维持吗？ |
+| [hume-causation](studies/hume-causation.md) | T 1.3.14.33 的两次排中未排除有规律但初见者尚无预期 | T 2.3.1.4 的“观察”是否把心灵限定为经验充分者？ |
+| [hume-common-quality](studies/hume-common-quality.md) | T 1.3.15.7 的同果同因不能保证已发现的共同点能说明结果 | 第 11 段的逐项实验要求是否说明第五条只是一项查找规则？ |
+| [hume-dependence](studies/hume-dependence.md) | E 7.29 的正向反例在相同背景下仍成立。同类原因不可少也未排除同类替代 | “前一个对象”指一次发生、整个原因种类，还是完整条件组？ |
+| [hume-impressions](studies/hume-impressions.md) | 缺色例限制了全称断言，休谟自己承认例外 | T 1.1.1.8 以何种依据排除共同来源？ |
+| [M03](studies/mozi-feigong.md) | 严格递增只给出下界，确数还需每步至多增一 | “若以此说往”是否已包含逐人分开计罪的约定？ |
+| [M04](studies/mozi-feiming-order.md) | 汤与文王两例同时成立，仍可有第三次义人在位而未治 | 赏罚段有没有给出适用于每次在位的充分条件？ |
+| [M05](studies/mozi-jianai.md) | 《兼爱上》若每次行窃都起于不相爱，兼爱足以排除盗窃 | “皆”是总括每次乱事，还是所列的几类乱事？ |
+| [M06](studies/mozi-jianai-hatred.md) | 从乱事必有不相爱，到交相恶必乱，仍须排除彼此厌恶却克制的情境 | 《兼爱上》是否把内心相恶本身就算作不慈不孝？ |
+| [M01](studies/mozi-m01.md) | 否定的必要条件成立，查几匹是读者另问 | 相邻的爱人和乘马两例，能否交换两处肯定句的量词范围？ |
 | [S01](studies/spinoza-s01.md) | 已有 H1′ 和区分模型 | 再限于 y 为实体，能否继续放宽条件？ |
+| [S05](studies/spinoza-s05.md) | 整数链上已比较三种内容划分 | 改用两条互不相连的链，能否兼顾涉及的传递性与 I.3 的非空前件？ |
+| [S07](studies/argument-audit.md) | I.25 正证明引的方向与该步所需方向不同 | I.25 附释借助 I.16 的说明是否给出独立证据？ |
+| [S08](studies/spinoza-effect-gap.md) | 保留 Joint 的 I.1–35 仍有无结果者，对照 [S06](studies/spinoza-s06.md) 的加强模型 | I.16 证明中由定义推出的性质可否算作 I.36 的结果？ |
+| [S09](studies/spinoza-idea-order.md) | II.7 明引给出前向对应，逆向有三对象反例 | 附释中同一物的两种表达能否独立排除额外依赖？ |
 | [N01](studies/names-white-horse.md) | 《白马论》与《小取》共用两匹马 | 只允许成群牵马，能否判定外延相同？ |
-| [A01](studies/aristotle-categories.md) | 《范畴篇》中的两种主体关系 | 是否有文本理由排除两个关系共用一个主体？ |
+| [A05](LIBRARY.md#aristotle-wall) | 《后分析篇》I.13，待查从有动物不呼吸到排除严格原因的一步 | 哪一种原因要求凡具此性者都有此结果？与“墙不呼吸”的第二格证明分开 |
+| [A04](studies/aristotle-virtue-aim.md) | 《尼各马可伦理学》II.6，两项程度比较没有限定德性的目标 | “更精确”是否已经限定同一种目标？查 1106b16 起的另一组理由 |
+| [A03](studies/aristotle-prior.md) | 《前分析篇》I.2 的空类反例违反《解释篇》7 的反对关系，初判已撤回 | 17b16–26 的对当规则是否适用于这里的全部词项？ |
+| [A02](studies/aristotle-interpretation.md) | 《解释篇》作者已反驳把必然性分给海战与无战的推断 | 另查第 9 章的宿命论证，分清谁从预言为真推到必然发生 |
+| [A01](studies/aristotle-categories.md) | 《范畴篇》两种关系能否共用主体是读者追问 | 若认为作者从两个存在句推出同一主体，须先找到实际过渡 |
+| [D01A](studies/descartes-waking-signs.md) | 《第一沉思》§5 从过去受骗能推出从无一次能确认清醒吗？ | 对照《第六沉思》§24，记忆连续和自以为记忆连续是否相同？ |
+| [D02](studies/descartes-meditations-2.md) | 《第二沉思》§3 的“我存在”为什么在当次成立？ | 本人无意间发声也叫“由我说出”吗？发声者当下存在和理解这句话各需什么依据？ |
+| [D03A](studies/descartes-conservation.md) | 《第三沉思》§§33–34，此刻的保存关系为何必须有终点？ | 《第一组答辩》AT VII 111 从能保存他物推到能维持自身，用了怎样的能力比较？ |
+| [ZL02](studies/madhyamaka-motion.md) | 《中论》第二品第 5、6 偈，从两种去到两个去者，两步能否分别成立？ | 4a21 的“一人有二去”是已排除的前提，还是待说明的过失？ |
+| [D01](studies/descartes-meditations-1.md) | 读者追问。梦醒难分时，哪些判断还有保证？ | 若眼前的题目看起来都是二加三，实际写下的数却不同，“我答对了这道题”还有保证吗？ |
 
-每项只处理一处原文或一个推理步骤。下面给出首批任务的完整问题，点击编号查看当前进度。开始前请看[开放任务](https://github.com/rravvenu-bot/Lean-PHI/issues?q=is%3Aissue%20is%3Aopen)和[在审的改动](https://github.com/rravvenu-bot/Lean-PHI/pulls)，避免重复。已关闭的题可以提出新的读法。
+每项只处理一处原文或一个推理步骤。下面给出首批任务的完整问题，点击编号查看当前进度。开始前请看[开放任务](https://github.com/rravvenu-bot/Lean-PHI/issues?q=is%3Aissue%20is%3Aopen)和[在审的改动](https://github.com/rravvenu-bot/Lean-PHI/pulls)，避免重复。已关闭的题可检验尚未检查的原文步骤。
 
 | 我想做什么 | 从这里开始 | 交付什么 |
 | --- | --- | --- |
@@ -20,10 +46,22 @@
 | 找出证明真正需要的条件 | [S01 · 削弱假设](https://github.com/rravvenu-bot/Lean-PHI/issues/3) | 一条更弱的规则和区分强弱的模型 |
 | 复核命题二的读法 | [S02 · 追踪引证](https://github.com/rravvenu-bot/Lean-PHI/issues/4) | 已有原文依赖表和两种候选读法 |
 | 复查因果回溯 | [S03 · 追溯与无环](#s03) | 已有一般定理和两种无环模型 |
-| 检验一种更强的读法 | [S05 · 共同内容与整数链](#s05) | 在整数链上同时检验 I.3、I.28 和 I.36 的因果要求 |
+| 复核一种更强的读法 | [S05 · 共同内容与整数链](#s05) | 已在整数链上同时检验 I.3、I.28 和 I.36 的因果要求 |
 | 读拉丁文或对照译本 | [S04 · 神存在的另证](#s04) | 区分 I.11 的三条证明路径 |
 
-## M01　“不乘马”需要检查几匹马？
+## M05、M06　《兼爱上》两个方向的检验
+
+1. [M05 的盗例与乱源总括](studies/mozi-jianai.md) · [源码](LeanPhi/Mozi/Jianai.lean)。在兼爱假设中，原段关于盗者的判断和关于乱源的判断，各自还保留多大的范围？
+2. [M06 的相恶与克制](studies/mozi-jianai-hatred.md) · [源码](LeanPhi/Mozi/JianaiOrder.lean)。并读上篇的诸侯例和中篇的必然判断，说明哪条原文足以排除克制的一行。
+
+## M03、M04　从原句复核两个数量推断
+
+1. [M03 的原段和数值反例](studies/mozi-feigong.md) · [源码](LeanPhi/Mozi/Feigong.lean)。核对轻重、项数和确数三者在原句中的关系。若采逐人计罪的约定，说明其原文依据。
+2. [M04 的两例和全称结论](studies/mozi-feiming-order.md) · [源码](LeanPhi/Mozi/Feiming.lean)。核对“必”的强度和“吾用此知之”所指的证据。若能从前后文排除第三种情境，指出所需句子。
+
+## M01　“不乘马”需要检查几匹马？（已机验，待独立复核）
+
+[两种否定与检查范围](studies/mozi-m01.md) · [Lean 证明和反模型](LeanPhi/Mozi/Riding.lean)
 
 读[《小取》](https://zh.wikisource.org/zh-hans/墨子/小取)“一周而一不周”段中关于乘马和不乘马的句子。固定一名骑手，在所考察的时间内只骑两匹马中的一匹。分别判断“没有骑任何一匹”和“有一匹没骑”。哪一种更接近这段话？附原文位置、两种判断和理由。参照[白马例](studies/mozi-xiaoqu.md)，可直接写一条任务评论，无需代码。
 
@@ -53,13 +91,15 @@
 
 <a id="s04"></a>
 
-## S04　I.11 的两段另证还用了什么？
+## S04　I.11 的两段另证还用了什么？（已机验，待独立复核）
 
-对照[拉丁文 PROPOSITIO XI](https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo)的两段 *Aliter* 与[首证重构](studies/spinoza-e1p09-16.md)。分列每条证明明引的依据、关于理由或能力的补充规则，并挑一个情境说明为什么不能直接复用首证。可以只交文本分析。
+对照[拉丁文 PROPOSITIO XI](https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo)、[首证重构](studies/spinoza-e1p09-16.md)和[两段另证的检验](studies/spinoza-s04.md)。第一段对不存在的理由另有要求。第二段按 D2 读“有限”时有一个仅在自身种类中无限的反例。下一步核对 I.11 附释的能力比较能否独立排除这个实体，或核查第一段如何借 I.2 排除外部阻碍。
 
 <a id="s05"></a>
 
-## S05　把 I.36 加强后，如何保留 I.3 的共同内容要求？
+## S05　把 I.36 加强后，如何保留 I.3 的共同内容要求？（已机验，待独立复核）
+
+[三种读法与反例](studies/spinoza-s05.md) · [Lean 证明](LeanPhi/Spinoza/Joint/ChainContent.lean)
 
 复用[整数链](LeanPhi/Spinoza/Joint/TwoSided.lean)和 [I.3 的两种内容划分](studies/spinoza-joint-early.md)。每个有限者都应有不同于它的直接结果，回溯无环。为所有整数给出概念内容，检查 A4、A5 和 I.3，展示一对确实没有共同内容的对象。另给一项更窄的读法，使 0 到 −1 的新增因果边成为反例。对照[原文](https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo)说明哪些要求是解释者补入的。保留原有共同模型，注明尚未覆盖的命题。
 

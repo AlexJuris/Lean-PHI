@@ -1,0 +1,177 @@
+{
+  "id": "vedanta",
+  "name": "吠檀多诸派",
+  "focus": "从《梵经》到不二论、限定不二论和二元论的注疏。",
+  "works": [
+    {
+      "id": "vedanta-brahma",
+      "title": "梵经",
+      "author": "传统归于跋达罗衍那",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/vedanta/brahmsuu.htm",
+      "role": "核心",
+      "location": "1.1.1–4",
+      "question": "开头四经分别提出什么事项？",
+      "test": "对照经文与各家释题。",
+      "terms": [
+        "梵",
+        "探究",
+        "经典"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "vedanta-advaita",
+      "title": "梵经疏",
+      "author": "商羯罗",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/vedanta/brssbh1u.htm",
+      "role": "核心",
+      "location": "第一章开卷，增益论及首经注",
+      "question": "序论用什么例子介绍增益？",
+      "test": "标出序论转入释经的位置。",
+      "terms": [
+        "增益",
+        "无明",
+        "不二论"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "vedanta-mandukya",
+      "title": "曼都迦颂",
+      "author": "乔荼波陀",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/4_upa/gmandk_u.htm",
+      "role": "核心",
+      "location": "第二篇，梦与醒",
+      "question": "比较梦和醒时选择了哪些共同点？",
+      "test": "核对例子和设问之间的次序。",
+      "terms": [
+        "不实",
+        "梦",
+        "不二"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "vedanta-teacher",
+      "title": "千教颂（Upadeśasāhasrī）",
+      "author": "商羯罗",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/vedanta/samkupad_u.htm",
+      "role": "核心",
+      "location": "散文部师徒问答开头",
+      "question": "教师如何开始询问弟子？",
+      "test": "按问答轮次核对人称。",
+      "terms": [
+        "教授",
+        "弟子",
+        "自我"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "vedanta-brahmasiddhi",
+      "title": "梵成就论",
+      "author": "曼荼那弥湿罗",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/vedanta/mbrahsiu.htm",
+      "role": "延伸",
+      "location": "梵篇开头",
+      "question": "开篇引入哪些经句？",
+      "test": "把引文和作者的解释分别定位。",
+      "terms": [
+        "梵",
+        "语言",
+        "认识"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "vedanta-bhagavad",
+      "title": "薄伽梵歌疏",
+      "author": "商羯罗",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/vedanta/bhgsbh_u.htm",
+      "role": "延伸",
+      "location": "第二章第11颂注",
+      "question": "此处如何回顾第一章的困境？",
+      "test": "核对注中提及的行为与知识。",
+      "terms": [
+        "智",
+        "行",
+        "义务"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "vedanta-ramanuja",
+      "title": "吠陀义集",
+      "author": "罗摩奴阇",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/vedanta/ramvaspu.htm",
+      "role": "核心",
+      "location": "卷首及首组奥义书引文",
+      "question": "作者怎样安排不同类型的经句？",
+      "test": "先查明每则引文的出处。",
+      "terms": [
+        "限定不二论",
+        "梵",
+        "灵魂"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "vedanta-gita",
+      "title": "薄伽梵歌注",
+      "author": "罗摩奴阇",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/vedanta/ramgbhpu.htm",
+      "role": "对读",
+      "location": "第十二章前五颂注",
+      "question": "两类修持者怎样进入问答？",
+      "test": "按偈号区别译名相近的称谓。",
+      "terms": [
+        "虔敬",
+        "修持",
+        "奉爱"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "vedanta-madhva",
+      "title": "随解（Anuvyākhyāna）",
+      "author": "摩陀婆（Madhva）",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/vedanta/madhanuu.htm",
+      "role": "核心",
+      "location": "第一章第一节",
+      "question": "作者引用哪些文献阐释首节？",
+      "test": "记录每则引证前后的主题。",
+      "terms": [
+        "二元论",
+        "梵经",
+        "差别"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "vedanta-dual",
+      "title": "正理甘露（Nyāyasudhā）",
+      "author": "胜渡（Jayatīrtha）",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/vedanta/nysu__1u.htm",
+      "role": "延伸",
+      "location": "第一卷释《随解》起首",
+      "question": "疏如何指认要解释的颂句？",
+      "test": "核对本颂、引经和复注的次序。",
+      "terms": [
+        "二元论",
+        "复注",
+        "待释文"
+      ],
+      "stage": "source"
+    }
+  ]
+}

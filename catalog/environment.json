@@ -1,0 +1,132 @@
+{
+  "id": "environment",
+  "name": "环境伦理、生态思想与技术哲学",
+  "focus": "生态危机、公共资源、地球系统及技术物的政治问题。",
+  "works": [
+    {
+      "id": "environment-roots",
+      "title": "生态危机的历史根源",
+      "author": "林恩·怀特",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1126/science.155.3767.1203",
+      "role": "核心",
+      "location": "1967年论文，技术史与宗教传统",
+      "question": "作者选用哪些历史事例？",
+      "test": "区分事件叙述与价值判断的段落。",
+      "terms": [
+        "技术",
+        "自然",
+        "历史"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "environment-commons",
+      "title": "公地的悲剧",
+      "author": "加勒特·哈丁",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1126/science.162.3859.1243",
+      "role": "核心",
+      "location": "公共牧场的设想",
+      "question": "增加一头牲畜时列出了哪些收益和代价？",
+      "test": "记录各项归属的主体。",
+      "terms": [
+        "公地",
+        "资源",
+        "收益"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "environment-deep",
+      "title": "浅层与深层的长远生态运动",
+      "author": "阿恩·奈斯",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1080/00201747308601682",
+      "role": "核心",
+      "location": "1973年纲要",
+      "question": "列举的各条纲领分别关注哪些尺度？",
+      "test": "核对开头两类运动的定义。",
+      "terms": [
+        "深层生态",
+        "关系",
+        "多样性"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "environment-gaia",
+      "title": "盖娅，地球生命的新视野",
+      "author": "洛夫洛克",
+      "edition": "MIA 英文选读 · Gaia: A new look at life on Earth",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/us/gaia.htm",
+      "role": "核心",
+      "location": "导论，地外生命探测",
+      "question": "探测其他行星生命的设想如何引出地球？",
+      "test": "按先后列出比较对象。",
+      "terms": [
+        "盖娅",
+        "大气",
+        "生命"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "environment-land",
+      "title": "沙乡年鉴",
+      "author": "奥尔多·利奥波德",
+      "edition": "WorldCat 书目检索，版本待选 · Aldo Leopold A Sand County Almanac Land Ethic",
+      "url": "https://search.worldcat.org/search?q=Aldo+Leopold+A+Sand+County+Almanac+Land+Ethic",
+      "role": "核心",
+      "location": "土地伦理一篇",
+      "question": "共同体的边界如何列举？",
+      "test": "记录文中不同成员的名称。",
+      "terms": [
+        "共同体",
+        "土地",
+        "环境伦理"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "environment-artifact",
+      "title": "技术物有政治性吗",
+      "author": "兰登·温纳",
+      "edition": "WorldCat 书目检索，版本待选 · Langdon Winner Do Artifacts Have Politics Daedalus",
+      "url": "https://search.worldcat.org/search?q=Langdon+Winner+Do+Artifacts+Have+Politics+Daedalus",
+      "role": "核心",
+      "location": "桥梁与交通的例子",
+      "question": "关于桥高的例子涉及哪些使用者？",
+      "test": "记录作者注明的史料出处。",
+      "terms": [
+        "技术物",
+        "设计",
+        "政治"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "environment-question",
+      "title": "技术的追问",
+      "author": "海德格尔",
+      "edition": "WorldCat 书目检索，版本待选 · Martin Heidegger The Question Concerning Technology",
+      "url": "https://search.worldcat.org/search?q=Martin+Heidegger+The+Question+Concerning+Technology",
+      "role": "延伸",
+      "location": "开头关于手段与目的的讨论",
+      "question": "银杯例子引出哪些原因？",
+      "test": "逐项核对所用希腊词与译名。",
+      "terms": [
+        "技术",
+        "原因",
+        "解蔽"
+      ],
+      "stage": "source",
+      "access": "search"
+    }
+  ]
+}

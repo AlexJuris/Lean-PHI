@@ -1,0 +1,147 @@
+{
+  "id": "aesthetics",
+  "name": "近现代艺术哲学与美学",
+  "focus": "从艺术的定义、表现与形式读到审美经验、符号系统和艺术界。",
+  "works": [
+    {
+      "id": "aesthetics-tolstoy",
+      "title": "艺术是什么？",
+      "author": "列夫·托尔斯泰",
+      "edition": "Project Gutenberg #64908，英译本",
+      "url": "https://www.gutenberg.org/cache/epub/64908/pg64908-images.html#chap05",
+      "role": "核心",
+      "location": "第五章，艺术与情感传达",
+      "question": "叙述一次过去的恐惧何时算作艺术活动？",
+      "test": "对照讲述者、听众与所传感情的三个位置。",
+      "terms": [
+        "艺术定义",
+        "感染",
+        "情感"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "aesthetics-croce",
+      "title": "美学原理",
+      "author": "贝内代托·克罗齐",
+      "edition": "Project Gutenberg #54618，英译本",
+      "url": "https://www.gutenberg.org/cache/epub/54618/pg54618-images.html#Page_1",
+      "role": "核心",
+      "location": "理论部分第一章，直觉与表现",
+      "question": "作者给直觉和概念分别举了哪些例子？",
+      "test": "核对视觉形象、言词和表达活动的用法。",
+      "terms": [
+        "直觉",
+        "表现",
+        "美学"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "aesthetics-bell",
+      "title": "艺术",
+      "author": "克莱夫·贝尔",
+      "edition": "Project Gutenberg #16917，英文版",
+      "url": "https://www.gutenberg.org/cache/epub/16917/pg16917-images.html#Page_3",
+      "role": "核心",
+      "location": "第一章第一节，审美假说",
+      "question": "有意味的形式与审美情感各怎样被引入？",
+      "test": "将线条、色彩与题材的例子分栏摘录。",
+      "terms": [
+        "形式主义",
+        "有意味的形式",
+        "审美情感"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "aesthetics-richards",
+      "title": "文学批评原理",
+      "author": "艾·阿·瑞恰兹",
+      "edition": "Project Gutenberg #73827，英文版",
+      "url": "https://www.gutenberg.org/cache/epub/73827/pg73827-images.html#chap02",
+      "role": "延伸",
+      "location": "第二章，所谓特殊审美状态",
+      "question": "把审美经验单列为一种状态的根据有哪些？",
+      "test": "核对被引用的批评术语与作者的提问。",
+      "terms": [
+        "文学批评",
+        "审美经验",
+        "心理学"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "aesthetics-collingwood",
+      "title": "艺术原理",
+      "author": "罗宾·乔治·科林伍德",
+      "edition": "WorldCat 作者与书名检索，版本待选",
+      "url": "https://search.worldcat.org/search?q=Collingwood+The+Principles+of+Art",
+      "access": "search",
+      "role": "核心",
+      "location": "第一编第二章，艺术与技艺",
+      "question": "制作之前能否清楚说出最终成品的样子？",
+      "test": "比较材料与成品、计划与实施的两组区分。",
+      "terms": [
+        "技艺",
+        "计划",
+        "表现"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "aesthetics-dewey",
+      "title": "艺术即经验",
+      "author": "约翰·杜威",
+      "edition": "WorldCat 作者与书名检索，版本待选",
+      "url": "https://search.worldcat.org/search?q=John+Dewey+Art+as+Experience",
+      "access": "search",
+      "role": "核心",
+      "location": "第三章 Having an Experience",
+      "question": "何时能将前后相连的活动称作一次完整的经验？",
+      "test": "对照一顿饭、一次交谈等日常经验及其中断情形。",
+      "terms": [
+        "实用主义",
+        "经验",
+        "完整性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "aesthetics-danto",
+      "title": "艺术界",
+      "author": "阿瑟·丹托",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.2307/2022937",
+      "access": "record",
+      "role": "核心",
+      "location": "1964 年论文末段，布里洛包装箱的例子",
+      "question": "外观相似的包装箱如何分别被谈论为商品和作品？",
+      "test": "标出关于陈列地点、艺术史与理论的语句。",
+      "terms": [
+        "艺术界",
+        "艺术品",
+        "辨识"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "aesthetics-goodman",
+      "title": "艺术的语言",
+      "author": "纳尔逊·古德曼",
+      "edition": "WorldCat 作者与书名检索，版本待选",
+      "url": "https://search.worldcat.org/search?q=Nelson+Goodman+Languages+of+Art",
+      "access": "search",
+      "role": "核心",
+      "location": "第一章 Reality Remade，开头论相似与再现",
+      "question": "相似关系和图像再现具有相同的方向性吗？",
+      "test": "核对对象、画像及其所指之间的关系。",
+      "terms": [
+        "符号",
+        "再现",
+        "相似"
+      ],
+      "stage": "source"
+    }
+  ]
+}

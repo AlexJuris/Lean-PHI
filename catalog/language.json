@@ -1,0 +1,115 @@
+{
+  "id": "language",
+  "name": "语言哲学与语用学",
+  "focus": "言语行为、意义与意向、专名、外在论和行动解释。",
+  "works": [
+    {
+      "id": "language-actions",
+      "title": "如何以言行事",
+      "author": "奥斯汀",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1093/acprof:oso/9780198245537.001.0001",
+      "role": "核心",
+      "location": "第一、二讲",
+      "question": "仪式中的言说何时失效？",
+      "test": "对照婚礼和命名的例子。",
+      "terms": [
+        "施为句",
+        "合适条件",
+        "言语行为"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "language-meaning",
+      "title": "意义",
+      "author": "格赖斯",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.2307/2182440",
+      "role": "核心",
+      "location": "1957年论文开篇",
+      "question": "斑点和铃声的例子怎样成对出现？",
+      "test": "对照各自能否接续的句式。",
+      "terms": [
+        "自然意义",
+        "意向",
+        "交流"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "language-proper",
+      "title": "命名与必然性",
+      "author": "克里普克",
+      "edition": "WorldCat 书目检索，版本待选 · Saul Kripke Naming and Necessity",
+      "url": "https://search.worldcat.org/search?q=Saul+Kripke+Naming+and+Necessity",
+      "role": "核心",
+      "location": "第一讲，专名与摹状词",
+      "question": "关于亚里士多德的反事实设想改变了什么？",
+      "test": "核对例中保持的名称。",
+      "terms": [
+        "专名",
+        "必然性",
+        "严格指示"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "language-water",
+      "title": "“意义”的意义",
+      "author": "普特南",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1017/CBO9780511625251.014",
+      "role": "核心",
+      "location": "孪生地球思想实验",
+      "question": "两个地球上的说话者各掌握哪些信息？",
+      "test": "记录先后两个历史时点。",
+      "terms": [
+        "外在论",
+        "自然种类",
+        "语言分工"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "language-arthritis",
+      "title": "个人主义与心灵",
+      "author": "伯奇",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1111/j.1475-4975.1979.tb00374.x",
+      "role": "核心",
+      "location": "关节炎与语言共同体的设想",
+      "question": "反事实情境改变了哪项共同体惯例？",
+      "test": "逐项登记人物和环境条件。",
+      "terms": [
+        "社会外在论",
+        "信念",
+        "共同体"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "language-reason",
+      "title": "行动、理由与原因",
+      "author": "戴维森",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.2307/2023177",
+      "role": "核心",
+      "location": "开篇，开灯的例子",
+      "question": "同一行为可以列出几种描述？",
+      "test": "按描述核对行动者的理由。",
+      "terms": [
+        "行动",
+        "理由",
+        "原因"
+      ],
+      "stage": "source",
+      "access": "record"
+    }
+  ]
+}

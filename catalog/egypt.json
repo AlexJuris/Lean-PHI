@@ -1,0 +1,109 @@
+{
+  "id": "egypt",
+  "name": "古埃及智慧文学",
+  "focus": "中古埃及语训诫、王权及官职文本，沿用伦敦大学学院的作品分篇。",
+  "works": [
+    {
+      "id": "egypt-ptah",
+      "title": "普塔霍特普训诫",
+      "author": "传普塔霍特普",
+      "edition": "UCL Digital Egypt 作品页",
+      "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/ptahhotep.html",
+      "role": "核心",
+      "location": "开篇及与人争辩的告诫",
+      "question": "争论者的身份如何分列？",
+      "test": "核对不同身份相应的言行要求。",
+      "terms": [
+        "智慧",
+        "倾听",
+        "身份"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "egypt-king",
+      "title": "给梅里卡拉王的训诫",
+      "author": "古埃及王室训诫传统",
+      "edition": "UCL Digital Egypt 作品页",
+      "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/merykara.html",
+      "role": "核心",
+      "location": "论发言与治理的训诫",
+      "question": "统治者被劝告怎样使用言辞？",
+      "test": "标出与武力并举的位置。",
+      "terms": [
+        "君主",
+        "言辞",
+        "治理"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "egypt-trust",
+      "title": "阿蒙涅姆赫特一世训诫",
+      "author": "托名阿蒙涅姆赫特一世",
+      "edition": "UCL Digital Egypt 文本目录",
+      "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/teachingamenemhati-index.html",
+      "role": "核心",
+      "location": "开篇信任之诫与遇袭叙述",
+      "question": "先王怎样向继承人讲述遇袭？",
+      "test": "定位诫语转入回忆之处。",
+      "terms": [
+        "信任",
+        "继承",
+        "君权"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "egypt-father",
+      "title": "父训子书",
+      "author": "古埃及训诫传统",
+      "edition": "UCL Digital Egypt 文本目录",
+      "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/manforsonindex.html",
+      "role": "延伸",
+      "location": "卷首父对子所言",
+      "question": "劝告的接受者如何被称呼？",
+      "test": "对照首段的命令与许诺。",
+      "terms": [
+        "教育",
+        "服从",
+        "父子"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "egypt-loyalty",
+      "title": "忠臣训诫",
+      "author": "古埃及训诫传统",
+      "edition": "UCL Digital Egypt 文本目录",
+      "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/loyalist/index.html",
+      "role": "延伸",
+      "location": "前后两部分",
+      "question": "两部分的劝告分别关涉谁？",
+      "test": "核对君王和属员的称谓。",
+      "terms": [
+        "忠诚",
+        "君臣",
+        "劳动"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "egypt-scribe",
+      "title": "赫提训诫",
+      "author": "传赫提",
+      "edition": "UCL Digital Egypt 文本目录",
+      "url": "https://www.ucl.ac.uk/museums-static/digitalegypt/literature/satireindex.html",
+      "role": "延伸",
+      "location": "列举各职业的段落",
+      "question": "书吏与其他职业如何并置？",
+      "test": "逐项标记职业、工作环境和评价词。",
+      "terms": [
+        "书吏",
+        "职业",
+        "教育"
+      ],
+      "stage": "source"
+    }
+  ]
+}

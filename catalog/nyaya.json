@@ -1,0 +1,145 @@
+{
+  "id": "nyaya",
+  "name": "正理派、胜论与新正理",
+  "focus": "知识来源、论辩支分、句义分类及其注疏。",
+  "works": [
+    {
+      "id": "nyaya-sutra",
+      "title": "正理经",
+      "author": "传统归于乔达摩",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/nyaya/gaunys_u.htm",
+      "role": "核心",
+      "location": "1.1.1–8",
+      "question": "四种量如何界定？",
+      "test": "对照总表和各条定义。",
+      "terms": [
+        "十六句义",
+        "四量",
+        "现量"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nyaya-limbs",
+      "title": "正理经疏",
+      "author": "筏蹉衍那",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/nyaya/nysvbh_u.htm",
+      "role": "核心",
+      "location": "释1.1.32–39",
+      "question": "哪些句子分别充当论证的五支？",
+      "test": "标明例句属于经还是疏。",
+      "terms": [
+        "五支论证",
+        "宗",
+        "因",
+        "喻"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nyaya-flowers",
+      "title": "正理花束",
+      "author": "乌陀衍那",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/nyaya/udnyku1u.htm",
+      "role": "核心",
+      "location": "第一束开篇",
+      "question": "作者开篇列出哪些反对意见？",
+      "test": "逐条定位发言者及待答问题。",
+      "terms": [
+        "自在天",
+        "论敌",
+        "推理"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nyaya-jewel",
+      "title": "真理如意珠·声章",
+      "author": "甘格舍",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/nyaya/gangtciu.htm",
+      "role": "核心",
+      "location": "声章起首",
+      "question": "言语知识的讨论从什么疑难开始？",
+      "test": "标出引述和自说的边界。",
+      "terms": [
+        "新正理",
+        "语言",
+        "证言"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nyaya-category",
+      "title": "胜论经",
+      "author": "传统归于迦那陀",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/vaisesik/vaisessu.htm",
+      "role": "核心",
+      "location": "1.1 开篇",
+      "question": "开篇哪些词属于分类总目？",
+      "test": "核对实、德、业的分项。",
+      "terms": [
+        "胜论",
+        "法",
+        "句义"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nyaya-collection",
+      "title": "句义法纲要",
+      "author": "胜论师钵罗奢悉多波陀",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/vaisesik/paddhs_u.htm",
+      "role": "核心",
+      "location": "卷首六句义总论",
+      "question": "总论列出哪些共通性质？",
+      "test": "对照六类的单独说明。",
+      "terms": [
+        "实",
+        "德",
+        "业",
+        "和合"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nyaya-digest",
+      "title": "思择纲要及灯释",
+      "author": "安南跋吒",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/nyaya/antsdi_u.htm",
+      "role": "延伸",
+      "location": "开篇七句义与九实",
+      "question": "第七项如何接入分类？",
+      "test": "与六句义总目逐项核名。",
+      "terms": [
+        "无",
+        "实体",
+        "正理胜论"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nyaya-sceptic",
+      "title": "真理颠覆论（Tattvopaplavasimha）",
+      "author": "阇耶罗施",
+      "edition": "GRETIL 梵文转写本",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/3_phil/jaytuppu.htm",
+      "role": "对读",
+      "location": "开篇及对现量定义的诘难",
+      "question": "被逐项质疑的是哪一条定义？",
+      "test": "核对引述与反驳的交替位置。",
+      "terms": [
+        "怀疑",
+        "现量",
+        "顺世论"
+      ],
+      "stage": "source"
+    }
+  ]
+}

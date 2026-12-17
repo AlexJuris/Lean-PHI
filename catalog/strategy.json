@@ -1,0 +1,150 @@
+{
+  "id": "strategy",
+  "name": "兵家与纵横家",
+  "focus": "按决策、用人、战争伦理及游说问题选读传世兵书与出土文献。",
+  "works": [
+    {
+      "id": "strategy-plan",
+      "title": "孙子兵法·计",
+      "author": "旧题孙武",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/孫子兵法",
+      "role": "核心",
+      "location": "第一篇，五事七计与庙算",
+      "question": "两方胜负的比较使用哪些可列举的项目？",
+      "test": "把道、天、地、将、法与后面的比较问句对照。",
+      "terms": [
+        "五事",
+        "七计",
+        "庙算"
+      ],
+      "stage": "source",
+      "book": "孙子兵法"
+    },
+    {
+      "id": "strategy-whole",
+      "title": "孙子兵法·谋攻",
+      "author": "旧题孙武",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/孫子兵法",
+      "role": "核心",
+      "location": "第三篇，全与破的序列及伐谋段",
+      "question": "评量一次胜利时，何处涉及保存对方的程度？",
+      "test": "依国、军、旅等层级核对全与破的先后。",
+      "terms": [
+        "全胜",
+        "伐谋",
+        "不战"
+      ],
+      "stage": "source",
+      "book": "孙子兵法"
+    },
+    {
+      "id": "strategy-ground",
+      "title": "孙膑兵法",
+      "author": "孙膑学派",
+      "edition": "中文维基文库简牍释文，含缺字与校补",
+      "url": "https://zh.wikisource.org/wiki/孫臏兵法",
+      "role": "延伸",
+      "location": "田忌问孙子患兵、困敌等六事段",
+      "question": "地势和险阻分别出现在哪一问中？",
+      "test": "按六个问句核录答语，保留残缺符号。",
+      "terms": [
+        "田忌",
+        "地势",
+        "银雀山"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "strategy-wu",
+      "title": "吴子·图国",
+      "author": "旧题吴起",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/吳子",
+      "role": "核心",
+      "location": "首篇吴起见魏文侯段",
+      "question": "治内与备外分别列出何种条件？",
+      "test": "按文侯的提问次序标出文武用语。",
+      "terms": [
+        "图国",
+        "文武",
+        "吴起"
+      ],
+      "stage": "source",
+      "book": "吴子"
+    },
+    {
+      "id": "strategy-sima",
+      "title": "司马法·仁本",
+      "author": "旧题司马穰苴",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/司馬法",
+      "role": "核心",
+      "location": "仁本篇开头，杀人、攻国、止战三例",
+      "question": "什么目的会被用来说明战争的正当性？",
+      "test": "逐例比对行为、受益者及文中评语。",
+      "terms": [
+        "仁义",
+        "止战",
+        "战争伦理"
+      ],
+      "stage": "source",
+      "book": "司马法"
+    },
+    {
+      "id": "strategy-tao",
+      "title": "六韬·文韬",
+      "author": "旧题吕望",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/六韜",
+      "role": "延伸",
+      "location": "文韬中天下与一人、同利与擅利的问答",
+      "question": "共享利益和独占利益各怎样用于解释天下归属？",
+      "test": "对照问者所求与回答所列的得失。",
+      "terms": [
+        "天下",
+        "同利",
+        "君民"
+      ],
+      "stage": "source",
+      "book": "六韬"
+    },
+    {
+      "id": "strategy-brief",
+      "title": "三略·上略",
+      "author": "旧题黄石公",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/三略",
+      "role": "延伸",
+      "location": "上略，柔刚与弱强段",
+      "question": "柔、刚、弱、强是否分别有合用的时机？",
+      "test": "把各词的配对及单独使用的后果并列。",
+      "terms": [
+        "刚柔",
+        "强弱",
+        "权变"
+      ],
+      "stage": "source",
+      "book": "三略"
+    },
+    {
+      "id": "strategy-guigu",
+      "title": "鬼谷子·捭阖",
+      "author": "旧题鬼谷子",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/鬼谷子/卷01",
+      "role": "对读",
+      "location": "卷上第一篇，开闭与言默段",
+      "question": "开合如何分别用于试探对方与表达自身？",
+      "test": "标明说者和听者各自的言默位置。",
+      "terms": [
+        "纵横家",
+        "捭阖",
+        "言默"
+      ],
+      "stage": "source",
+      "book": "鬼谷子"
+    }
+  ]
+}

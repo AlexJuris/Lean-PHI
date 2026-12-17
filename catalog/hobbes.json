@@ -1,0 +1,160 @@
+{
+  "id": "hobbes",
+  "name": "霍布斯与近代自然法",
+  "focus": "选读格劳秀斯、霍布斯有关海洋、战争、自然状态、契约与授权的原典。",
+  "works": [
+    {
+      "id": "hobbes-war",
+      "title": "战争与和平法",
+      "author": "格劳秀斯",
+      "edition": "Project Gutenberg 英文电子书 № 46564（Campbell 译）",
+      "url": "https://www.gutenberg.org/ebooks/46564",
+      "role": "核心",
+      "location": "第一卷第一章，战争与法的含义",
+      "question": "战争一词是否要求公共权力介入？",
+      "test": "分别找出私人武力冲突与国家战争的分类条款。",
+      "terms": [
+        "正义战争",
+        "自然法",
+        "权利"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hobbes-seas",
+      "title": "海洋自由论",
+      "author": "格劳秀斯",
+      "edition": "Project Gutenberg 英文电子书 № 75962（Magoffin 译）",
+      "url": "https://www.gutenberg.org/ebooks/75962",
+      "role": "延伸",
+      "location": "第五章，海洋的占有",
+      "question": "航线的发现或长期使用可以产生排他权吗？",
+      "test": "把对海岸的占有和对公海的航行分别列出。",
+      "terms": [
+        "公海",
+        "占有",
+        "通商"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hobbes-body",
+      "title": "论物体",
+      "author": "托马斯·霍布斯",
+      "edition": "Project Gutenberg 英文电子书 № 73877",
+      "url": "https://www.gutenberg.org/ebooks/73877",
+      "role": "延伸",
+      "location": "《英文著作集》第一卷，第一部第二章，名称",
+      "question": "通名能否指称一个独立的普遍物？",
+      "test": "核对同一名称用于许多个体时的定义。",
+      "terms": [
+        "唯名论",
+        "通名",
+        "物体"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hobbes-citizen",
+      "title": "论公民",
+      "author": "托马斯·霍布斯",
+      "edition": "Project Gutenberg 英文电子书 № 73906",
+      "url": "https://www.gutenberg.org/ebooks/73906",
+      "role": "核心",
+      "location": "《英文著作集》第二卷，第一章，自然状况",
+      "question": "共同生活的起点在文中有哪些候选动机？",
+      "test": "区分因相互恐惧结盟与为荣誉交往的例子。",
+      "terms": [
+        "公民",
+        "自然状态",
+        "恐惧"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hobbes-state",
+      "title": "利维坦·自然状态",
+      "author": "托马斯·霍布斯",
+      "edition": "Project Gutenberg 英文电子书 № 3207",
+      "url": "https://www.gutenberg.org/ebooks/3207",
+      "role": "核心",
+      "location": "第十三章，争斗原因与战争定义",
+      "question": "没有实际交战的时期也能算战争吗？",
+      "test": "按原文天气比喻核对零星冲突和持续敌意。",
+      "terms": [
+        "战争",
+        "自然状态",
+        "安全"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hobbes-covenant",
+      "title": "利维坦·契约",
+      "author": "托马斯·霍布斯",
+      "edition": "Project Gutenberg 英文电子书 № 3207",
+      "url": "https://www.gutenberg.org/ebooks/3207",
+      "role": "核心",
+      "location": "第十四至十五章，契约履行与愚人之问",
+      "question": "谁先履约会影响契约的约束力吗？",
+      "test": "区分即时交换、约定延期和缺乏担保的情况。",
+      "terms": [
+        "契约",
+        "信守",
+        "自然法"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hobbes-authority",
+      "title": "利维坦·人格与授权",
+      "author": "托马斯·霍布斯",
+      "edition": "Project Gutenberg 英文电子书 № 3207",
+      "url": "https://www.gutenberg.org/ebooks/3207",
+      "role": "核心",
+      "location": "第十六至十七章，代表者与国家的建立",
+      "question": "一个人的行动何以归于多人？",
+      "test": "核对演员、授权人和被代表者各自的权限。",
+      "terms": [
+        "人工人格",
+        "授权",
+        "代表"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hobbes-liberty",
+      "title": "利维坦·臣民的自由",
+      "author": "托马斯·霍布斯",
+      "edition": "Project Gutenberg 英文电子书 № 3207",
+      "url": "https://www.gutenberg.org/ebooks/3207",
+      "role": "延伸",
+      "location": "第二十一章，法律沉默与自卫",
+      "question": "服从义务在什么情形下中止？",
+      "test": "将法律没有规定与主体生命受到威胁分列。",
+      "terms": [
+        "自由",
+        "自卫",
+        "服从"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hobbes-necessity",
+      "title": "论自由与必然",
+      "author": "托马斯·霍布斯",
+      "edition": "Project Gutenberg 英文电子书 № 74236",
+      "url": "https://www.gutenberg.org/ebooks/74236",
+      "role": "对读",
+      "location": "《英文著作集》第四卷，Of Liberty and Necessity 中自愿行动段",
+      "question": "一个选择出于恐惧时还可称为自愿吗？",
+      "test": "核查关于外在阻碍与在场动机的用例。",
+      "terms": [
+        "自由意志",
+        "必然",
+        "自愿"
+      ],
+      "stage": "source"
+    }
+  ]
+}

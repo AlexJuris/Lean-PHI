@@ -1,0 +1,177 @@
+{
+  "id": "sentiments",
+  "name": "英国道德感学派与伦理争论",
+  "focus": "选读沙夫茨伯里、曼德维尔、巴特勒、哈奇森、普赖斯、亚当·斯密和德·格鲁希的道德心理学。",
+  "works": [
+    {
+      "id": "sentiments-virtue",
+      "title": "德性或功绩研究",
+      "author": "沙夫茨伯里",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/shaftesbury1711.pdf",
+      "role": "核心",
+      "location": "第一卷，情感与反思",
+      "question": "仅仅有利于同类是否足以称为有德？",
+      "test": "对照动物本能和对自身情感作判断的事例。",
+      "terms": [
+        "德性",
+        "反思",
+        "道德感"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "sentiments-wit",
+      "title": "论机智与幽默的自由",
+      "author": "沙夫茨伯里",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/shaftesbury1709a.pdf",
+      "role": "延伸",
+      "location": "第一部分，交谈和嘲讽",
+      "question": "什么条件下玩笑能成为检验意见的方式？",
+      "test": "找出自由交谈与禁止嘲笑两种场合。",
+      "terms": [
+        "幽默",
+        "真理",
+        "交谈"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "sentiments-bees",
+      "title": "蜜蜂的寓言",
+      "author": "曼德维尔",
+      "edition": "Project Gutenberg 英文电子书 № 57260",
+      "url": "https://www.gutenberg.org/ebooks/57260",
+      "role": "对读",
+      "location": "卷首诗，蜂群要求诚实以前和以后",
+      "question": "蜂群的繁荣与每只蜜蜂的品行怎样同时变化？",
+      "test": "并列诗中行业、需求与劳动人数的描述。",
+      "terms": [
+        "私人恶德",
+        "公共利益",
+        "奢侈"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "sentiments-butler",
+      "title": "论人性讲道集",
+      "author": "约瑟夫·巴特勒",
+      "edition": "Project Gutenberg 英文电子书 № 3150",
+      "url": "https://www.gutenberg.org/ebooks/3150",
+      "role": "核心",
+      "location": "前三篇论人性的讲道，良心与自爱",
+      "question": "一种动机力量最大能否说明它有权支配行动？",
+      "test": "对照良心的权威和其他情感的强度。",
+      "terms": [
+        "良心",
+        "自爱",
+        "权威"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "sentiments-hutcheson",
+      "title": "论德性或道德善观念的起源",
+      "author": "弗朗西斯·哈奇森",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/hutcheson1725b.pdf",
+      "role": "核心",
+      "location": "第一节，赞许和自身利益",
+      "question": "人凭什么称赞与自己利益无关的善行？",
+      "test": "核对行动者、受益者和旁观者的区分。",
+      "terms": [
+        "道德感",
+        "仁爱",
+        "赞许"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "sentiments-beauty",
+      "title": "论美、秩序、和谐与设计观念的起源",
+      "author": "弗朗西斯·哈奇森",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/hutcheson1725a.pdf",
+      "role": "延伸",
+      "location": "第二节，原初美",
+      "question": "一致性与多样性怎样进入美的比较？",
+      "test": "选取两个规则图形，核对作者比较时固定了什么。",
+      "terms": [
+        "内感",
+        "美",
+        "多样统一"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "sentiments-price",
+      "title": "道德主要问题评论",
+      "author": "理查德·普赖斯",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/price1758.pdf",
+      "role": "对读",
+      "location": "第一章，是非观念的起源",
+      "question": "理解一项行动为正当与喜欢它有何关系？",
+      "test": "对照作者给理解力和感受各分配的工作。",
+      "terms": [
+        "道德理性主义",
+        "正当性",
+        "理解力"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "sentiments-smith",
+      "title": "道德情操论·同感",
+      "author": "亚当·斯密",
+      "edition": "Project Gutenberg 英文电子书 № 67363",
+      "url": "https://www.gutenberg.org/ebooks/67363",
+      "role": "核心",
+      "location": "第一部第一篇第一章",
+      "question": "旁观者怎样体会别人的痛苦？",
+      "test": "记录旁观者面对受伤者时想象了谁的处境。",
+      "terms": [
+        "同感",
+        "想象",
+        "旁观者"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "sentiments-spectator",
+      "title": "道德情操论·自我判断",
+      "author": "亚当·斯密",
+      "edition": "Project Gutenberg 英文电子书 № 67363",
+      "url": "https://www.gutenberg.org/ebooks/67363",
+      "role": "核心",
+      "location": "第三部第一至二章，自我赞许",
+      "question": "获得称赞与值得称赞何时会分离？",
+      "test": "分别查作者讨论误解和无人知晓的行为之处。",
+      "terms": [
+        "公正旁观者",
+        "称赞",
+        "良心"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "sentiments-grouchy",
+      "title": "论同情书简",
+      "author": "索菲·德·格鲁希",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/degrouchy1798.pdf",
+      "role": "对读",
+      "location": "第一封信，身体疼痛与同情",
+      "question": "自己受痛的经验怎样参与对他人痛苦的感受？",
+      "test": "标出记忆、想象和当下身体反应的次序。",
+      "terms": [
+        "同情",
+        "疼痛",
+        "记忆"
+      ],
+      "stage": "source"
+    }
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "id": "huayan",
+  "name": "华严宗与法界论",
+  "focus": "由一乘、五教读至金师子譬喻、法界观门及宗密的三教论述。",
+  "works": [
+    {
+      "id": "huayan-one",
+      "title": "华严一乘教义分齐章",
+      "author": "法藏",
+      "edition": "CBETA《大正藏》T45n1866_p0477a08",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T45n1866_p0477a08",
+      "role": "核心",
+      "location": "卷一建立一乘第一",
+      "question": "同教一乘与别教一乘分别在哪些经例中出现？",
+      "test": "核对两项标题和各自援引的譬喻。",
+      "terms": [
+        "一乘",
+        "五教",
+        "同教",
+        "别教"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "huayan-contemplation",
+      "title": "华严五教止观",
+      "author": "旧题杜顺",
+      "edition": "CBETA《大正藏》T45n1867_p0511b04",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T45n1867_p0511b04",
+      "role": "核心",
+      "location": "第三事理圆融观",
+      "question": "心真如门与心生灭门在此怎样分说？",
+      "test": "记录两门各自的释句及其后的相互说明。",
+      "terms": [
+        "事理圆融",
+        "真如",
+        "生灭"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "huayan-gold",
+      "title": "金师子章云间类解",
+      "author": "法藏原章，净源述解",
+      "edition": "CBETA《大正藏》T45n1880_p0663c09",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T45n1880_p0663c09",
+      "role": "核心",
+      "location": "明缘起第一、辨色空第二",
+      "question": "金、工匠和师子相各在比喻中担当什么角色？",
+      "test": "将原章短句与夹入的解释分开。",
+      "terms": [
+        "金狮子",
+        "缘起",
+        "色空"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "huayan-world",
+      "title": "华严法界玄镜",
+      "author": "澄观",
+      "edition": "CBETA《大正藏》T45n1883_p0672c12",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T45n1883_p0672c12",
+      "role": "核心",
+      "location": "卷上四种法界段",
+      "question": "四法界的列举与下文三观怎样对应？",
+      "test": "依次标出事、理及两种无碍的释语。",
+      "terms": [
+        "四法界",
+        "理事无碍",
+        "事事无碍"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "huayan-empty",
+      "title": "注华严法界观门",
+      "author": "宗密注",
+      "edition": "CBETA《大正藏》T45n1884_p0684c25",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T45n1884_p0684c25",
+      "role": "延伸",
+      "location": "真空观第一，四句十门",
+      "question": "会色归空与明空即色两项怎样分别展开？",
+      "test": "核对四句的标题及其下所分各门数量。",
+      "terms": [
+        "真空观",
+        "华严",
+        "色空"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "huayan-origin",
+      "title": "原人论",
+      "author": "宗密",
+      "edition": "CBETA《大正藏》T45n1886_p0708a12",
+      "url": "https://cbetaonline.dila.edu.tw/zh/T45n1886_p0708a12",
+      "role": "对读",
+      "location": "序，论三教与本源段",
+      "question": "用于治世与推究本源时，三教各受何种评价？",
+      "test": "标记两种提问的范围及其所及学说。",
+      "terms": [
+        "三教",
+        "本源",
+        "人性"
+      ],
+      "stage": "source"
+    }
+  ]
+}

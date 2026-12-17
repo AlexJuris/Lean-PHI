@@ -1,0 +1,187 @@
+{
+  "id": "africa",
+  "name": "非洲哲学、贤哲传统与知识史",
+  "focus": "埃塞俄比亚的探究文本、口述访谈、语言哲学、共同体与知识史。",
+  "works": [
+    {
+      "id": "africa-zera",
+      "title": "探究·泽拉·雅各布篇",
+      "author": "传统署名泽拉·雅各布，作者问题待核",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1515/9783110781922",
+      "role": "核心",
+      "location": "《哈塔塔探究》第一篇，退居期间的发问",
+      "question": "叙述者怎样比较不同教导？",
+      "test": "区分作品的自述与编者对成书的说明。",
+      "terms": [
+        "埃塞俄比亚",
+        "理性",
+        "信仰"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "africa-walda",
+      "title": "探究·瓦尔达·海沃特篇",
+      "author": "传统署名瓦尔达·海沃特",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1515/9783110781922",
+      "role": "核心",
+      "location": "《哈塔塔探究》第二篇，人与人相处的训诫",
+      "question": "哪些训诫涉及交换处境？",
+      "test": "核对第二篇单独的章号和署名。",
+      "terms": [
+        "探究",
+        "伦理",
+        "相互性"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "africa-bantu",
+      "title": "班图哲学",
+      "author": "普拉西德·唐普勒，外来观察者记录",
+      "edition": "WorldCat 书目检索，版本待选 · Placide Tempels Bantu Philosophy",
+      "url": "https://search.worldcat.org/search?q=Placide+Tempels+Bantu+Philosophy",
+      "role": "核心",
+      "location": "第二章，存在论",
+      "question": "哪些内容属于记述者自己的概括？",
+      "test": "将转述、术语译法和原语事例分栏。",
+      "terms": [
+        "生命力",
+        "观察者",
+        "本体论"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "africa-critique",
+      "title": "非洲哲学，神话与现实",
+      "author": "保兰·洪通吉",
+      "edition": "印第安纳大学出版社出版记录，第二版",
+      "url": "https://iupress.org/9780253210968/african-philosophy-second-edition/",
+      "role": "核心",
+      "location": "第一部分，民族哲学批判",
+      "question": "哪些著作被归入民族哲学？",
+      "test": "查明文中是由谁把观点归给群体。",
+      "terms": [
+        "民族哲学",
+        "批判",
+        "作者"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "africa-sages",
+      "title": "贤哲哲学",
+      "author": "亨利·奥德拉·奥鲁卡主编，含多位受访者",
+      "edition": "WorldCat 书目检索，版本待选 · Henry Odera Oruka Sage Philosophy Kenya",
+      "url": "https://search.worldcat.org/search?q=Henry+Odera+Oruka+Sage+Philosophy+Kenya",
+      "role": "核心",
+      "location": "方法说明与一篇具名访谈",
+      "question": "访谈中谁提出区分性问题？",
+      "test": "记录受访者、提问者、语言和译者。",
+      "terms": [
+        "肯尼亚",
+        "口述",
+        "访谈"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "africa-language",
+      "title": "文化普遍性与特殊性",
+      "author": "夸西·维雷杜",
+      "edition": "印第安纳大学出版社出版记录",
+      "url": "https://iupress.org/9780253210807/cultural-universals-and-particulars/",
+      "role": "核心",
+      "location": "论概念去殖民化的篇章",
+      "question": "哪些哲学问题被移至阿肯语中表达？",
+      "test": "对照作者所列词组。",
+      "terms": [
+        "阿肯语",
+        "翻译",
+        "概念"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "africa-archive",
+      "title": "非洲的发明",
+      "author": "瓦伦丁·穆丁贝",
+      "edition": "印第安纳大学出版社出版记录",
+      "url": "https://iupress.org/9780253204684/the-invention-of-africa/",
+      "role": "核心",
+      "location": "导论与首章，知识秩序",
+      "question": "作者列举了哪些知识生产者？",
+      "test": "逐项追溯所引材料的出处。",
+      "terms": [
+        "知识史",
+        "非洲",
+        "表述"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "africa-ubuntu",
+      "title": "透过乌班图理解非洲哲学",
+      "author": "莫戈贝·拉莫塞",
+      "edition": "WorldCat 书目检索，版本待选 · Mogobe Ramose African Philosophy through Ubuntu",
+      "url": "https://search.worldcat.org/search?q=Mogobe+Ramose+African+Philosophy+through+Ubuntu",
+      "role": "核心",
+      "location": "关于 ubuntu 词形与存在的段落",
+      "question": "作者怎样处理词的各组成部分？",
+      "test": "核对连字符和译文是否保留分词。",
+      "terms": [
+        "乌班图",
+        "人格",
+        "关系"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "africa-gender",
+      "title": "女性的发明",
+      "author": "奥耶龙克·奥耶武米",
+      "edition": "明尼苏达大学出版社出版记录",
+      "url": "https://www.upress.umn.edu/9780816624416/invention-of-women/",
+      "role": "核心",
+      "location": "开篇，身体与社会分类",
+      "question": "文中比较哪些社会分类用语？",
+      "test": "记录原词及其英译。",
+      "terms": [
+        "约鲁巴",
+        "性别",
+        "长幼"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "africa-death",
+      "title": "死亡政治",
+      "author": "阿希尔·姆本贝",
+      "edition": "杜克大学出版社出版记录",
+      "url": "https://www.dukeupress.edu/necropolitics",
+      "role": "延伸",
+      "location": "书中同名章，主权问题",
+      "question": "作者列举哪些行使主权的场所？",
+      "test": "区分原刊论文与书中章次。",
+      "terms": [
+        "主权",
+        "生命",
+        "死亡"
+      ],
+      "stage": "source",
+      "access": "record"
+    }
+  ]
+}

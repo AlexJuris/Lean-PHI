@@ -4,6 +4,8 @@
 
 [拉丁文原典](https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo) · [首轮引证与自译](spinoza-e1p27-36.md) · [共同模型中的反例](spinoza-joint-late.md) · [本次 Lean 证明](../LeanPhi/Spinoza/Joint/TwoSided.lean)
 
+[后续检验 S05](spinoza-s05.md) 在同一条整数链上加入 A4、A5 和 I.3，比较三种概念内容的划分。
+
 ## 从原句到检验条件
 
 请在《伦理学》第一部定位 *PROPOSITIO XXVIII* 和 *XXXVI* 及其证明。下列中文为自译节意。

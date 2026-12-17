@@ -1,0 +1,112 @@
+{
+  "id": "hermeneutics",
+  "name": "解释学与哲学对话",
+  "focus": "人文科学、历史理解、文本诠释与对话关系。",
+  "works": [
+    {
+      "id": "hermeneutics-dilthey",
+      "title": "精神科学引论",
+      "author": "狄尔泰",
+      "edition": "MIA 英文选读 · Introduction to the Human Sciences",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/ge/dilthey.htm",
+      "role": "核心",
+      "location": "选段开篇，精神科学的范围",
+      "question": "哪些学科被列入研究范围？",
+      "test": "核对各自的研究对象。",
+      "terms": [
+        "精神科学",
+        "历史",
+        "理解"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hermeneutics-kojeve",
+      "title": "黑格尔导读",
+      "author": "科耶夫",
+      "edition": "MIA 英文选读 · The Phenomenological Method in Hegel",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/fr/kojeve.htm",
+      "role": "核心",
+      "location": "英译选本末章",
+      "question": "末章援引哪些黑格尔原句？",
+      "test": "区分所引原句和讲演者的重新表述。",
+      "terms": [
+        "黑格尔",
+        "时间",
+        "概念"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hermeneutics-logic",
+      "title": "逻辑与实存",
+      "author": "伊波利特",
+      "edition": "MIA 英文选读 · Logic & Existence",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/fr/hyppolit.htm",
+      "role": "延伸",
+      "location": "逻辑学的组织一章",
+      "question": "逻辑学的编排次序如何重述？",
+      "test": "核对三编的题名和过渡句。",
+      "terms": [
+        "逻辑",
+        "存在",
+        "本质"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "hermeneutics-truth",
+      "title": "真理与方法",
+      "author": "伽达默尔",
+      "edition": "WorldCat 书目检索，版本待选 · Hans Georg Gadamer Truth and Method",
+      "url": "https://search.worldcat.org/search?q=Hans+Georg+Gadamer+Truth+and+Method",
+      "role": "核心",
+      "location": "第二部分，理解的历史性",
+      "question": "作者从哪些例子谈到前见？",
+      "test": "记录各例的历史距离。",
+      "terms": [
+        "视域",
+        "前见",
+        "效果历史"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "hermeneutics-time",
+      "title": "时间与叙事",
+      "author": "利科",
+      "edition": "WorldCat 书目检索，版本待选 · Paul Ricoeur Time and Narrative Volume 1",
+      "url": "https://search.worldcat.org/search?q=Paul+Ricoeur+Time+and+Narrative+Volume+1",
+      "role": "核心",
+      "location": "第一卷第三章，三重模仿",
+      "question": "三次模仿各关联哪些活动？",
+      "test": "按小节对照读者和行动者的位置。",
+      "terms": [
+        "叙事",
+        "时间",
+        "模仿"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "hermeneutics-thou",
+      "title": "我与你",
+      "author": "布伯",
+      "edition": "WorldCat 书目检索，版本待选 · Martin Buber Ich und Du",
+      "url": "https://search.worldcat.org/search?q=Martin+Buber+Ich+und+Du",
+      "role": "核心",
+      "location": "第一部开篇",
+      "question": "两组基本词中说话者怎样自称？",
+      "test": "查找树的例子中相继出现的视角。",
+      "terms": [
+        "关系",
+        "对话",
+        "你"
+      ],
+      "stage": "source",
+      "access": "search"
+    }
+  ]
+}

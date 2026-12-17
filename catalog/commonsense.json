@@ -1,0 +1,109 @@
+{
+  "id": "commonsense",
+  "name": "苏格兰常识哲学与社会史",
+  "focus": "从里德的知觉、记忆和行动能力，延伸到弗格森的社会制度与斯密的科学史。",
+  "works": [
+    {
+      "id": "commonsense-mind",
+      "title": "依常识原理探究人类心灵",
+      "author": "托马斯·里德",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/reid1764.pdf",
+      "role": "核心",
+      "location": "第二章，嗅觉",
+      "question": "闻到气味和相信有外物发出气味如何区分？",
+      "test": "核对第一次闻到玫瑰与再次闻到的描述。",
+      "terms": [
+        "常识",
+        "感觉",
+        "知觉"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "commonsense-memory",
+      "title": "人的理智能力论·记忆",
+      "author": "托马斯·里德",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/reid1785essay3.pdf",
+      "role": "核心",
+      "location": "第三篇第六章，勇敢军官例",
+      "question": "依靠记忆认定人格同一会遇到什么传递问题？",
+      "test": "按少年、军官、将军三阶段逐对核查记忆。",
+      "terms": [
+        "人格同一",
+        "记忆",
+        "传递性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "commonsense-judgment",
+      "title": "人的理智能力论·判断",
+      "author": "托马斯·里德",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/reid1785essay6.pdf",
+      "role": "核心",
+      "location": "第六篇第四至六章，第一原理",
+      "question": "偶然真理和必然真理的第一原理按什么标准分类？",
+      "test": "把记忆可信与数学公理放回各自清单。",
+      "terms": [
+        "判断",
+        "第一原理",
+        "常识"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "commonsense-active",
+      "title": "人的行动能力论",
+      "author": "托马斯·里德",
+      "edition": "Early Modern Texts 现代英语改写本（有编订删节）",
+      "url": "https://earlymoderntexts.com/assets/pdfs/reid1788essay4.pdf",
+      "role": "延伸",
+      "location": "第四篇，道德行动者的自由",
+      "question": "行动者要对一件事负责，能否没有不做它的能力？",
+      "test": "查找有关动机与行动者自身力量的例子。",
+      "terms": [
+        "自由",
+        "道德责任",
+        "能力"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "commonsense-civil",
+      "title": "文明社会史论",
+      "author": "亚当·弗格森",
+      "edition": "Project Gutenberg 英文电子书 № 8646",
+      "url": "https://www.gutenberg.org/ebooks/8646",
+      "role": "对读",
+      "location": "第三部第二节，政治制度史",
+      "question": "没有共同设计的行动如何形成持久制度？",
+      "test": "找出作者并列的行动目的与社会后果。",
+      "terms": [
+        "制度",
+        "市民社会",
+        "历史"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "commonsense-astronomy",
+      "title": "天文学史",
+      "author": "亚当·斯密",
+      "edition": "Project Gutenberg 英文电子书 № 58559",
+      "url": "https://www.gutenberg.org/ebooks/58559",
+      "role": "延伸",
+      "location": "《文集》所收天文学史，关于惊讶与惊奇的开篇",
+      "question": "陌生现象怎样促使观察者寻找解释？",
+      "test": "对照意外出现的熟悉事物和从未见过的事物。",
+      "terms": [
+        "惊奇",
+        "惊讶",
+        "科学史"
+      ],
+      "stage": "source"
+    }
+  ]
+}

@@ -1,0 +1,127 @@
+{
+  "id": "tibet",
+  "name": "藏传佛教诸学统",
+  "focus": "选读噶当修心、格鲁道次第、宁玛宗义与噶举大手印文献。",
+  "works": [
+    {
+      "id": "tibet-mind",
+      "title": "修心八颂",
+      "author": "朗日塘巴",
+      "edition": "Lotsawa House 英译",
+      "url": "https://www.lotsawahouse.org/tibetan-masters/geshe-langri-thangpa/eight-verses-training-mind",
+      "role": "核心",
+      "location": "第五至第八颂",
+      "question": "面对损害时各颂分别提出何种愿望？",
+      "test": "逐颂核对说话对象。",
+      "terms": [
+        "噶当",
+        "修心",
+        "自他"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "tibet-path",
+      "title": "三主要道",
+      "author": "宗喀巴",
+      "edition": "Lotsawa House 英译",
+      "url": "https://www.lotsawahouse.org/tibetan-masters/tsongkhapa/three-principal-aspects",
+      "role": "核心",
+      "location": "中段至末段",
+      "question": "三项修学如何依次引出？",
+      "test": "对照各段所列达成标志。",
+      "terms": [
+        "格鲁",
+        "出离心",
+        "菩提心",
+        "正见"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "tibet-snake",
+      "title": "黑蛇喻说",
+      "author": "荣宗却吉桑波",
+      "edition": "Lotsawa House 英译",
+      "url": "https://www.lotsawahouse.org/tibetan-masters/rongzom-chokyi-zangpo/black-snake-discourse",
+      "role": "核心",
+      "location": "蛇喻及各层解释",
+      "question": "同一条蛇在不同叙述中如何被认取？",
+      "test": "按原文出场顺序列举观察者。",
+      "terms": [
+        "宁玛",
+        "宗义",
+        "譬喻"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "tibet-view",
+      "title": "中观见甚深教言",
+      "author": "米旁",
+      "edition": "Lotsawa House 英译",
+      "url": "https://www.lotsawahouse.org/tibetan-masters/mipham/profound-instruction-view-middle-way",
+      "role": "核心",
+      "location": "分析诸法至结尾",
+      "question": "文中要求观察哪些对象？",
+      "test": "按提问次序追踪从个别到一般的表述。",
+      "terms": [
+        "中观",
+        "现空",
+        "观察"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "tibet-seal",
+      "title": "大手印前行、正行与结行",
+      "author": "蒋贡康楚",
+      "edition": "Lotsawa House 英译",
+      "url": "https://www.lotsawahouse.org/tibetan-masters/jamgon-kongtrul/mahamudra-preliminaries-main-part-conclusion",
+      "role": "核心",
+      "location": "正行与结行的交界",
+      "question": "三部分各在何处转换？",
+      "test": "核对译文小标题与正文用词。",
+      "terms": [
+        "噶举",
+        "大手印",
+        "心性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "tibet-schools",
+      "title": "四宗义种子",
+      "author": "堪钦阿旺华桑",
+      "edition": "Lotsawa House 英译",
+      "url": "https://www.lotsawahouse.org/tibetan-masters/khenchen-ngawang-palzang/seeds-of-philosophical-schools",
+      "role": "延伸",
+      "location": "四宗义分列处",
+      "question": "四宗各以何语概括？",
+      "test": "核实名称的藏文转写和英译。",
+      "terms": [
+        "宗义",
+        "见地",
+        "四宗"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "tibet-essence",
+      "title": "应成中观精要",
+      "author": "蒋扬钦哲却吉罗卓",
+      "edition": "Lotsawa House 英译",
+      "url": "https://www.lotsawahouse.org/tibetan-masters/jamyang-khyentse-chokyi-lodro/essence-of-middle-way",
+      "role": "延伸",
+      "location": "全篇短颂",
+      "question": "颂中如何提及宗喀巴的传承？",
+      "test": "定位所称论师与所据论典。",
+      "terms": [
+        "应成派",
+        "二谛",
+        "缘起"
+      ],
+      "stage": "source"
+    }
+  ]
+}

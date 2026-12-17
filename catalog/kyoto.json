@@ -1,0 +1,179 @@
+{
+  "id": "kyoto",
+  "name": "京都学派与近代日本哲学",
+  "focus": "选读西田几多郎、田边元、三木清的论著，并列九鬼周造与和辻哲郎的相关研究。",
+  "works": [
+    {
+      "id": "kyoto-experience",
+      "title": "善的研究",
+      "author": "西田几多郎",
+      "edition": "青空文库日文录文",
+      "url": "https://www.aozora.gr.jp/cards/000182/files/946_74853.html",
+      "role": "核心",
+      "location": "第一编第一章纯粹经验",
+      "question": "判断形成之前，颜色与声音的经验如何描述？",
+      "test": "核对开篇两组知觉用例及主客的称谓。",
+      "terms": [
+        "纯粹经验",
+        "主客",
+        "西田哲学"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "kyoto-identity",
+      "title": "绝对矛盾的自我同一",
+      "author": "西田几多郎",
+      "edition": "青空文库日文录文",
+      "url": "https://www.aozora.gr.jp/cards/000182/files/1755_53374.html",
+      "role": "核心",
+      "location": "第一节，现实世界与物物相互作用段",
+      "question": "相互作用的叙述如何提出一与多的问题？",
+      "test": "分别记录个物、关系和世界的用词。",
+      "terms": [
+        "自我同一",
+        "矛盾",
+        "一多"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "kyoto-descartes",
+      "title": "论笛卡尔哲学",
+      "author": "西田几多郎",
+      "edition": "青空文库日文录文",
+      "url": "https://www.aozora.gr.jp/cards/000182/files/3216_16432.html",
+      "role": "对读",
+      "location": "第一节，康德以后对笛卡尔的评价段",
+      "question": "从认识论与形而上学两面如何提出笛卡尔问题？",
+      "test": "区分作者转述的评价和他自己的设问。",
+      "terms": [
+        "笛卡尔",
+        "认识论",
+        "形而上学"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "kyoto-death",
+      "title": "勿忘死",
+      "author": "田边元",
+      "edition": "青空文库日文录文",
+      "url": "https://www.aozora.gr.jp/cards/001599/files/53761_72639.html",
+      "role": "核心",
+      "location": "第一节，拉丁语 Memento mori 的解说",
+      "question": "提醒人记住死亡的图像与格言各怎样使用？",
+      "test": "先列篇首骷髅等例，再核对后续生死用语。",
+      "terms": [
+        "田边元",
+        "生死",
+        "宗教哲学"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "kyoto-miki",
+      "title": "哲学入门",
+      "author": "三木清",
+      "edition": "青空文库日文录文",
+      "url": "https://www.aozora.gr.jp/cards/000218/files/43023_26592.html",
+      "role": "核心",
+      "location": "序论第四至七节，从经验到哲学",
+      "question": "常识、科学与哲学各怎样使用经验一词？",
+      "test": "按四个小节列出同一问题的不同问法。",
+      "terms": [
+        "经验",
+        "常识",
+        "科学",
+        "哲学"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "kyoto-history",
+      "title": "历史哲学",
+      "author": "三木清",
+      "edition": "青空文库日文录文",
+      "url": "https://www.aozora.gr.jp/cards/000218/files/46593_71695.html",
+      "role": "核心",
+      "location": "第一章历史的概念、第二章存在的历史性",
+      "question": "历史一词如何用于事件与关于事件的叙述？",
+      "test": "对照前两章中历史、存在与认识的语境。",
+      "terms": [
+        "历史性",
+        "历史认识",
+        "三木清"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "kyoto-life",
+      "title": "人生论笔记",
+      "author": "三木清",
+      "edition": "青空文库日文录文",
+      "url": "https://www.aozora.gr.jp/cards/000218/files/1914_63525.html",
+      "role": "延伸",
+      "location": "论幸福、论成功两篇",
+      "question": "描写幸福与评价成功时分别参照谁的判断？",
+      "test": "分列两篇中个人体验与外在评价的例子。",
+      "terms": [
+        "幸福",
+        "成功",
+        "人生论"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "kyoto-iki",
+      "title": "“粹”的构造",
+      "author": "九鬼周造",
+      "edition": "青空文库日文录文",
+      "url": "https://www.aozora.gr.jp/cards/000065/files/393_1765.html",
+      "role": "对读",
+      "location": "第二节「いき」的内涵结构与后文艺术表现段",
+      "question": "用来划分「いき」的几个要素如何在艺术中举例？",
+      "test": "保留日文原词，核对直线、曲线和衣饰纹样。",
+      "terms": [
+        "いき",
+        "粹",
+        "美学",
+        "九鬼周造"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "kyoto-confucius",
+      "title": "孔子",
+      "author": "和辻哲郎",
+      "edition": "青空文库日文录文",
+      "url": "https://www.aozora.gr.jp/cards/001395/files/49890_48110.html",
+      "role": "对读",
+      "location": "第三章《论语》的原典批判",
+      "question": "如何区分用作孔子传记与用作语录的材料？",
+      "test": "标明所引《论语》篇名及各条的取舍理由。",
+      "terms": [
+        "和辻哲郎",
+        "文献批判",
+        "孔子"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "kyoto-spirit",
+      "title": "日本精神史研究",
+      "author": "和辻哲郎",
+      "edition": "青空文库日文录文",
+      "url": "https://www.aozora.gr.jp/cards/001395/files/49905_63366.html",
+      "role": "对读",
+      "location": "推古时代接受佛教的方式一篇",
+      "question": "论佛教传入时如何区分不同群体的回应？",
+      "test": "登记作者使用的史料、人物与时代范围。",
+      "terms": [
+        "思想史",
+        "佛教接受",
+        "推古时代"
+      ],
+      "stage": "source"
+    }
+  ]
+}

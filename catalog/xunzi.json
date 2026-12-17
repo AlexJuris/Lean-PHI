@@ -1,0 +1,151 @@
+{
+  "id": "xunzi",
+  "name": "荀子与礼法儒学",
+  "focus": "选列《荀子》有关学习、分群、天人、认知与名实的篇章。",
+  "works": [
+    {
+      "id": "xunzi-learning",
+      "title": "荀子·劝学",
+      "author": "荀况及后学",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/荀子/勸學篇",
+      "role": "核心",
+      "location": "篇首青冰之喻至善假于物段",
+      "question": "改变材料与借助器物的例子各指向哪种学习活动？",
+      "test": "对照木受绳、登高和乘舟三例。",
+      "terms": [
+        "劝学",
+        "积累",
+        "善假于物"
+      ],
+      "stage": "source",
+      "book": "荀子"
+    },
+    {
+      "id": "xunzi-schools",
+      "title": "荀子·非十二子",
+      "author": "荀况及后学",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/荀子/非十二子篇",
+      "role": "延伸",
+      "location": "批评子思、孟轲的段落",
+      "question": "文中以哪些标准评价五行之说？",
+      "test": "分列被评论者的主张与荀子的评语。",
+      "terms": [
+        "子思",
+        "孟子",
+        "五行"
+      ],
+      "stage": "source",
+      "book": "荀子"
+    },
+    {
+      "id": "xunzi-society",
+      "title": "荀子·王制",
+      "author": "荀况及后学",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/荀子/王制篇",
+      "role": "核心",
+      "location": "人与牛马比较及能群问答",
+      "question": "群、分、义在问答中分别解释什么？",
+      "test": "从人力与牛马的比较向下逐问定位。",
+      "terms": [
+        "群",
+        "分",
+        "义"
+      ],
+      "stage": "source",
+      "book": "荀子"
+    },
+    {
+      "id": "xunzi-heaven",
+      "title": "荀子·天论",
+      "author": "荀况及后学",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/荀子/天論篇",
+      "role": "核心",
+      "location": "篇首天行有常与应治应乱段",
+      "question": "相同天时之下，哪些政事列入吉凶判断？",
+      "test": "对应列出治与乱两组关于水旱、饥寒的句子。",
+      "terms": [
+        "天人之分",
+        "天行有常",
+        "治乱"
+      ],
+      "stage": "source",
+      "book": "荀子"
+    },
+    {
+      "id": "xunzi-rites",
+      "title": "荀子·礼论",
+      "author": "荀况及后学",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/荀子/禮論篇",
+      "role": "核心",
+      "location": "篇首礼起于何也问答",
+      "question": "制礼与欲、物之间的关系怎样表述？",
+      "test": "按欲、求、争及制礼后的安排核对先后。",
+      "terms": [
+        "欲",
+        "礼",
+        "分界"
+      ],
+      "stage": "source",
+      "book": "荀子"
+    },
+    {
+      "id": "xunzi-mind",
+      "title": "荀子·解蔽",
+      "author": "荀况及后学",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/荀子/解蔽篇",
+      "role": "核心",
+      "location": "心何以知与虚壹而静段",
+      "question": "虚、壹、静分别针对什么认知困难？",
+      "test": "查对心有所藏、并知与动的例子。",
+      "terms": [
+        "虚壹而静",
+        "心",
+        "解蔽"
+      ],
+      "stage": "source",
+      "book": "荀子"
+    },
+    {
+      "id": "xunzi-names",
+      "title": "荀子·正名",
+      "author": "荀况及后学",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/荀子/正名篇",
+      "role": "核心",
+      "location": "制名以指实及约定俗成段",
+      "question": "名称的宜与实的同异各以什么为据？",
+      "test": "将共名、别名与约定的用例分类。",
+      "terms": [
+        "正名",
+        "名实",
+        "约定俗成"
+      ],
+      "stage": "source",
+      "book": "荀子"
+    },
+    {
+      "id": "xunzi-nature",
+      "title": "荀子·性恶",
+      "author": "荀况及后学",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/荀子/性惡篇",
+      "role": "核心",
+      "location": "篇首性伪之辨与涂之人可以为禹段",
+      "question": "可以为禹和实际成为禹之间提出哪些条件？",
+      "test": "核对可、能、为三字并将注文另列。",
+      "terms": [
+        "性恶",
+        "化性起伪",
+        "师法"
+      ],
+      "stage": "source",
+      "book": "荀子"
+    }
+  ]
+}

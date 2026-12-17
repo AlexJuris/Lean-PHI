@@ -1,0 +1,317 @@
+{
+  "id": "republic",
+  "name": "新文化运动与现代中国社会思想",
+  "focus": "选读民国以来关于民权、科学、教育、家庭伦理、实验主义和马克思主义的论述。",
+  "works": [
+    {
+      "id": "republic-people",
+      "title": "三民主义·民族主义",
+      "author": "孙文",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/三民主義/民族主義第一講",
+      "role": "核心",
+      "location": "民族主义第一讲，家族与国族段",
+      "question": "民族、国族与宗族分别用什么群体举例？",
+      "test": "核对各处族字所指向的归属范围。",
+      "terms": [
+        "民族",
+        "家族",
+        "国族"
+      ],
+      "stage": "source",
+      "book": "三民主义"
+    },
+    {
+      "id": "republic-power",
+      "title": "三民主义·民权主义",
+      "author": "孙文",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/三民主義/民權主義第一講",
+      "role": "核心",
+      "location": "民权主义第一讲，释民、权、政治",
+      "question": "从民与权的释名到政治力量，中间提出哪些问题？",
+      "test": "按提问顺序核录各词定义。",
+      "terms": [
+        "民权",
+        "政治",
+        "人民"
+      ],
+      "stage": "source",
+      "book": "三民主义"
+    },
+    {
+      "id": "republic-livelihood",
+      "title": "三民主义·民生主义",
+      "author": "孙文",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/三民主義/民生主義第一講",
+      "role": "延伸",
+      "location": "民生主义第一讲，民生的定义及外来译名",
+      "question": "民生的日常用法与社会经济用法怎样分别界定？",
+      "test": "并读国计民生、社会问题与大同等用语。",
+      "terms": [
+        "民生",
+        "社会主义",
+        "大同"
+      ],
+      "stage": "source",
+      "book": "三民主义"
+    },
+    {
+      "id": "republic-youth",
+      "title": "敬告青年",
+      "author": "陈独秀",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/敬告青年",
+      "role": "核心",
+      "location": "开篇细胞譬喻及六项青年要求",
+      "question": "新陈代谢的比喻如何引入对青年自主的要求？",
+      "test": "把人身与社会两组用语同第一项要求对照。",
+      "terms": [
+        "青年",
+        "自主",
+        "科学"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "republic-education",
+      "title": "今日之教育方针",
+      "author": "陈独秀",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/今日之教育方針",
+      "role": "延伸",
+      "location": "教育之对象、方针、方法三分段",
+      "question": "教育目标与教育手段各按什么划分？",
+      "test": "将欧洲中世与斯巴达的例子分栏。",
+      "terms": [
+        "教育",
+        "目的",
+        "个性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "republic-ethics",
+      "title": "吾人最后之觉悟",
+      "author": "陈独秀",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/吾人最後之覺悟",
+      "role": "延伸",
+      "location": "篇末政治与伦理觉悟段",
+      "question": "伦理与政治分别涉及何种生活关系？",
+      "test": "核对论三纲与共和的用语及篇末次序。",
+      "terms": [
+        "伦理觉悟",
+        "共和",
+        "三纲"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "republic-pragmatism",
+      "title": "实验主义",
+      "author": "胡适",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/實驗主義",
+      "role": "核心",
+      "location": "第一节引论，译名及各支派段",
+      "question": "皮尔士与詹姆斯用名的区别如何被介绍？",
+      "test": "逐一核对所列英文术语与中文译名。",
+      "terms": [
+        "实用主义",
+        "皮尔士",
+        "詹姆斯"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "republic-problems",
+      "title": "多研究些问题，少谈些主义",
+      "author": "胡适",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/多研究些問題，少談些主義",
+      "role": "核心",
+      "location": "篇首议论界的危险及后文问题举例",
+      "question": "抽象主张与社会需要如何分别用例说明？",
+      "test": "将文中提到的具体问题配回所举学说。",
+      "terms": [
+        "问题与主义",
+        "实地考察",
+        "胡适"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "republic-trend",
+      "title": "新思潮的意义",
+      "author": "胡适",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/新思潮的意義",
+      "role": "延伸",
+      "location": "篇末整理国故、再造文明段",
+      "question": "文明改造如何被分解为可研究的问题？",
+      "test": "核对制度、思想和个人三类改造对象。",
+      "terms": [
+        "整理国故",
+        "新思潮",
+        "再造文明"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "republic-tolerance",
+      "title": "容忍与自由",
+      "author": "胡适",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/容忍與自由",
+      "role": "对读",
+      "location": "文中回顾早年论禁毁异说与自我检讨段",
+      "question": "相信自己正确时，容忍异说的困难如何出现？",
+      "test": "将青年时期的主张和后来反省分开。",
+      "terms": [
+        "自由",
+        "容忍",
+        "异说"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "republic-marx",
+      "title": "我的马克思主义观",
+      "author": "李大钊",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/我的馬克思主義觀",
+      "role": "核心",
+      "location": "上篇开头论著作范围及学说分部段",
+      "question": "介绍马克思学说时，哪些文献和版本问题被单独提出？",
+      "test": "区分作者自述、引述及分部介绍。",
+      "terms": [
+        "马克思主义",
+        "唯物史观",
+        "译介"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "republic-civilizations",
+      "title": "东西文明根本之异点",
+      "author": "李大钊",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/東西文明根本之異點",
+      "role": "对读",
+      "location": "正文论动静与东西文明的对举段",
+      "question": "将动静用作分类时，列举了哪些社会生活方面？",
+      "test": "按原文列出比较项及相应地域指称。",
+      "terms": [
+        "文明比较",
+        "动静",
+        "东西方"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "republic-family",
+      "title": "我们现在怎样做父亲",
+      "author": "鲁迅",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/我們現在怎樣做父親",
+      "role": "核心",
+      "location": "论父母对幼者的理解、指导和解放段",
+      "question": "父母承担的职责如何随子女成长而变化？",
+      "test": "把三个要求分别配回文中叙述的家庭事例。",
+      "terms": [
+        "家庭伦理",
+        "儿童",
+        "代际"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "republic-nora",
+      "title": "娜拉走后怎样",
+      "author": "鲁迅",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/娜拉走後怎樣",
+      "role": "延伸",
+      "location": "演讲中娜拉出走后可能的处境与经济权段",
+      "question": "离家后持续独立需要哪些物质条件？",
+      "test": "核对演讲中所举的几种去向及经济要求。",
+      "terms": [
+        "女性",
+        "自由",
+        "经济权"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "republic-chastity",
+      "title": "我之节烈观",
+      "author": "鲁迅",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/我之節烈觀",
+      "role": "延伸",
+      "location": "正文追问节烈标准与社会责任段",
+      "question": "同一种行为在男女双方是否受到相同评价？",
+      "test": "对照被要求守节者和提出要求者的身份。",
+      "terms": [
+        "节烈",
+        "性别",
+        "伦理"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "republic-confidence",
+      "title": "中国人失掉自信力了吗",
+      "author": "鲁迅",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/中國人失掉自信力了嗎",
+      "role": "核心",
+      "location": "篇末论一部分人与全体中国人段",
+      "question": "判断失去自信力时，主语的范围如何变化？",
+      "test": "核对前文证据所涉人群与末段所举人物。",
+      "terms": [
+        "自信力",
+        "全称",
+        "以偏概全"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "republic-practice",
+      "title": "实践论",
+      "author": "毛泽东",
+      "edition": "马克思主义文库中文录文",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193707.htm",
+      "role": "核心",
+      "location": "认识过程中感性与理性阶段及返回实践段",
+      "question": "从观察到概念，再到实践检验分别举了哪些事例？",
+      "test": "按认识者接触对象的先后标出各阶段。",
+      "terms": [
+        "认识论",
+        "实践",
+        "感性",
+        "理性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "republic-contradiction",
+      "title": "矛盾论",
+      "author": "毛泽东",
+      "edition": "马克思主义文库中文录文",
+      "url": "https://www.marxists.org/chinese/maozedong/marxist.org-chinese-mao-193708.htm",
+      "role": "核心",
+      "location": "第四节，主要矛盾和主要的矛盾方面",
+      "question": "两个主要所比较的对象分别是什么？",
+      "test": "把多组矛盾之间的比较与同组两方面的比较分列。",
+      "terms": [
+        "辩证法",
+        "主要矛盾",
+        "矛盾方面"
+      ],
+      "stage": "source"
+    }
+  ]
+}

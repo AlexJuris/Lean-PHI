@@ -1,0 +1,130 @@
+{
+  "id": "caribbean",
+  "name": "加勒比思想、反殖民与关系诗学",
+  "focus": "从海地革命史到语言、承认、不透明性与殖民批判。",
+  "works": [
+    {
+      "id": "caribbean-revolution",
+      "title": "黑色雅各宾派",
+      "author": "C. L. R. 詹姆斯",
+      "edition": "WorldCat 书目检索，版本待选 · CLR James Black Jacobins Toussaint Louverture",
+      "url": "https://search.worldcat.org/search?q=CLR+James+Black+Jacobins+Toussaint+Louverture",
+      "role": "核心",
+      "location": "序言与末章，海地革命",
+      "question": "序言如何提出个人与群众的关系问题？",
+      "test": "核对不同版次附录的范围。",
+      "terms": [
+        "海地",
+        "自由",
+        "群众"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "caribbean-discourse",
+      "title": "论殖民主义",
+      "author": "艾梅·塞泽尔",
+      "edition": "Monthly Review Press 出版记录",
+      "url": "https://monthlyreview.org/9781583670255/",
+      "role": "核心",
+      "location": "篇首关于文明的判断",
+      "question": "作者列出哪些关于文明的判断条件？",
+      "test": "区分原文和编者导言。",
+      "terms": [
+        "殖民",
+        "文明",
+        "人道主义"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "caribbean-language",
+      "title": "黑皮肤，白面具",
+      "author": "弗朗茨·法农",
+      "edition": "WorldCat 书目检索，版本待选 · Frantz Fanon Black Skin White Masks",
+      "url": "https://search.worldcat.org/search?q=Frantz+Fanon+Black+Skin+White+Masks",
+      "role": "核心",
+      "location": "第一章，语言",
+      "question": "说话者的场所和听众怎样变化？",
+      "test": "核对安的列斯与法国的例子。",
+      "terms": [
+        "殖民语言",
+        "承认",
+        "身份"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "caribbean-nation",
+      "title": "全世界受苦的人·民族意识的困境",
+      "author": "弗朗茨·法农",
+      "edition": "MIA 英文选读",
+      "url": "https://www.marxists.org/subject/africa/fanon/pitfalls-national.htm",
+      "role": "核心",
+      "location": "民族意识的困境一章",
+      "question": "作者按哪些群体叙述独立后的变化？",
+      "test": "逐项记录各自的职能。",
+      "terms": [
+        "民族意识",
+        "独立",
+        "阶级"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "caribbean-congress",
+      "title": "民族文化和自由斗争的相互基础",
+      "author": "弗朗茨·法农",
+      "edition": "MIA 英文选读 · National Culture & Fight for Freedom",
+      "url": "https://www.marxists.org/subject/africa/fanon/national-culture.htm",
+      "role": "延伸",
+      "location": "1959年作家与艺术家大会讲话",
+      "question": "讲话中口头叙事的听众如何出现？",
+      "test": "核对演讲与后收入书本的版本。",
+      "terms": [
+        "民族文化",
+        "艺术",
+        "创造"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "caribbean-relation",
+      "title": "关系诗学",
+      "author": "爱德华·格利桑",
+      "edition": "密歇根大学出版社出版记录",
+      "url": "https://press.umich.edu/Books/P/Poetics-of-Relation2",
+      "role": "核心",
+      "location": "论不透明性一篇",
+      "question": "提出理解他人的要求时使用哪些空间譬喻？",
+      "test": "对照透明和不透明的相关段落。",
+      "terms": [
+        "不透明性",
+        "关系",
+        "差异"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "caribbean-cuba",
+      "title": "古巴的社会主义和人",
+      "author": "切·格瓦拉",
+      "edition": "MIA 英文选读",
+      "url": "https://www.marxists.org/archive/guevara/1965/03/man-socialism.htm",
+      "role": "延伸",
+      "location": "1965年致基哈诺的信",
+      "question": "写信者讨论哪些激励方式？",
+      "test": "查明每种方式所针对的行动者。",
+      "terms": [
+        "激励",
+        "个体",
+        "社会"
+      ],
+      "stage": "source"
+    }
+  ]
+}

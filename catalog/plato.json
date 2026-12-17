@@ -1,0 +1,517 @@
+{
+  "id": "plato",
+  "name": "柏拉图与学园对话",
+  "focus": "按对话篇检索伦理、认识、语言、存在和城邦问题，通行页码供跨版本定位，英译网页可按人物与情节查找。",
+  "works": [
+    {
+      "id": "plato-apology",
+      "title": "申辩篇",
+      "author": "柏拉图",
+      "edition": "MIT Internet Classics Archive 英译，B. Jowett 译",
+      "url": "https://classics.mit.edu/Plato/apology.html",
+      "role": "核心",
+      "location": "20c–23c，神谕与对智慧的考问",
+      "question": "苏格拉底向哪三类人询问智慧？",
+      "test": "逐类列出自认知道与被问及的事项。",
+      "terms": [
+        "苏格拉底",
+        "智慧",
+        "无知"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-euthyphro",
+      "title": "游叙弗伦篇",
+      "author": "柏拉图",
+      "edition": "MIT Internet Classics Archive 英译，B. Jowett 译",
+      "url": "https://classics.mit.edu/Plato/euthyfro.html",
+      "role": "核心",
+      "location": "9e–11b，虔敬与神所喜爱",
+      "question": "被神喜爱和虔敬的说法能否对换？",
+      "test": "核查被携带、被看见和被爱的例子。",
+      "terms": [
+        "虔敬",
+        "原因",
+        "定义"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-crito",
+      "title": "克里同篇",
+      "author": "柏拉图",
+      "edition": "MIT Internet Classics Archive 英译，B. Jowett 译",
+      "url": "https://classics.mit.edu/Plato/crito.html",
+      "role": "核心",
+      "location": "49a–54d，报复与拟人化的法律",
+      "question": "法律向准备离开雅典的人提出哪些要求？",
+      "test": "分列苏格拉底的承诺与法律的发言。",
+      "terms": [
+        "法律",
+        "同意",
+        "服从"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-laches",
+      "title": "拉刻斯篇",
+      "author": "柏拉图",
+      "edition": "MIT Internet Classics Archive 英译，B. Jowett 译",
+      "url": "https://classics.mit.edu/Plato/laches.html",
+      "role": "核心",
+      "location": "190e–194b，坚守与勇敢",
+      "question": "留在原地是否足以界定勇敢？",
+      "test": "对照步兵、骑兵及海上危险的例子。",
+      "terms": [
+        "勇敢",
+        "定义",
+        "坚持"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-charmides",
+      "title": "卡尔米德篇",
+      "author": "柏拉图",
+      "edition": "MIT Internet Classics Archive 英译，B. Jowett 译",
+      "url": "https://classics.mit.edu/Plato/charmides.html",
+      "role": "核心",
+      "location": "166c–169c，知识的知识",
+      "question": "认识自身的能力怎样被提出？",
+      "test": "核对视觉、听觉和大小关系的类比。",
+      "terms": [
+        "节制",
+        "自知",
+        "自指"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-lysis",
+      "title": "吕西斯篇",
+      "author": "柏拉图",
+      "edition": "MIT Internet Classics Archive 英译，B. Jowett 译",
+      "url": "https://classics.mit.edu/Plato/lysis.html",
+      "role": "延伸",
+      "location": "214a–216b，相似者与友爱",
+      "question": "相似是否构成结为朋友的条件？",
+      "test": "对读善者之间和恶者之间的两个例子。",
+      "terms": [
+        "友爱",
+        "相似",
+        "善"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-ion",
+      "title": "伊安篇",
+      "author": "柏拉图",
+      "edition": "MIT Internet Classics Archive 英译，B. Jowett 译",
+      "url": "https://classics.mit.edu/Plato/ion.html",
+      "role": "核心",
+      "location": "533d–536d，磁石与铁环",
+      "question": "朗诵者何以擅长评说某位诗人？",
+      "test": "按磁石意象逐一列出诗人、朗诵者与听众。",
+      "terms": [
+        "技艺",
+        "灵感",
+        "诗"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-protagoras",
+      "title": "普罗泰戈拉篇",
+      "author": "柏拉图",
+      "edition": "Project Gutenberg #1591，英译，B. Jowett 译",
+      "url": "https://www.gutenberg.org/cache/epub/1591/pg1591-images.html",
+      "role": "核心",
+      "location": "320c–328d，普罗泰戈拉的神话与申论",
+      "question": "公民德性如何分给众人？",
+      "test": "核对宙斯分配的能力与各门技艺的分配办法。",
+      "terms": [
+        "德性",
+        "教育",
+        "城邦"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-gorgias",
+      "title": "高尔吉亚篇",
+      "author": "柏拉图",
+      "edition": "Project Gutenberg #1672，英译，B. Jowett 译",
+      "url": "https://www.gutenberg.org/cache/epub/1672/pg1672-images.html",
+      "role": "核心",
+      "location": "454b–455a，说服与教导",
+      "question": "两种说服分别让人获得什么？",
+      "test": "将法庭说服与算术教学的问答并置。",
+      "terms": [
+        "修辞",
+        "信念",
+        "知识"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-meno",
+      "title": "美诺篇",
+      "author": "柏拉图",
+      "edition": "MIT Internet Classics Archive 英译，B. Jowett 译",
+      "url": "https://classics.mit.edu/Plato/meno.html",
+      "role": "核心",
+      "location": "80d–86c，探究的疑难和几何问答",
+      "question": "探究尚未知道的事如何可能？",
+      "test": "依次记录男孩对正方形边长的几次回答。",
+      "terms": [
+        "回忆",
+        "探究",
+        "几何"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-euthydemus",
+      "title": "欧绪德谟篇",
+      "author": "柏拉图",
+      "edition": "Project Gutenberg #1598，英译，B. Jowett 译",
+      "url": "https://www.gutenberg.org/cache/epub/1598/pg1598-images.html",
+      "role": "延伸",
+      "location": "275d–278e，谁在学习的两轮问难",
+      "question": "两次问答用到的“学习”含义是否相同？",
+      "test": "对照字母听写和获得新知识的例子。",
+      "terms": [
+        "诡辩",
+        "歧义",
+        "学习"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-cratylus",
+      "title": "克拉底鲁篇",
+      "author": "柏拉图",
+      "edition": "Project Gutenberg #1616，英译，B. Jowett 译",
+      "url": "https://www.gutenberg.org/cache/epub/1616/pg1616-images.html",
+      "role": "核心",
+      "location": "383a–390e，名字与命名者",
+      "question": "名称是否像工具一样有适用条件？",
+      "test": "从梭子的制作读到对立法者的追问。",
+      "terms": [
+        "名称",
+        "约定",
+        "自然"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-phaedo",
+      "title": "斐多篇",
+      "author": "柏拉图",
+      "edition": "Project Gutenberg #1658，英译，B. Jowett 译",
+      "url": "https://www.gutenberg.org/cache/epub/1658/pg1658-images.html",
+      "role": "核心",
+      "location": "72e–77a，相等物与相等自身",
+      "question": "由相等的木石如何引出回忆问题？",
+      "test": "区分看到木石、比较相等与回想的叙述次序。",
+      "terms": [
+        "相等",
+        "理式",
+        "回忆"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-symposium",
+      "title": "会饮篇",
+      "author": "柏拉图",
+      "edition": "MIT Internet Classics Archive 英译，B. Jowett 译",
+      "url": "https://classics.mit.edu/Plato/symposium.html",
+      "role": "核心",
+      "location": "210a–212a，狄奥提玛的上升次序",
+      "question": "所爱的对象按何种次序扩展？",
+      "test": "按身体、灵魂、制度和知识标记转折点。",
+      "terms": [
+        "爱欲",
+        "美",
+        "狄奥提玛"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-phaedrus",
+      "title": "斐德若篇",
+      "author": "柏拉图",
+      "edition": "MIT Internet Classics Archive 英译，B. Jowett 译",
+      "url": "https://classics.mit.edu/Plato/phaedrus.html",
+      "role": "核心",
+      "location": "274c–277a，文字发明的故事",
+      "question": "文字对记忆和提醒各有什么作用？",
+      "test": "并排抄录发明者和国王对同一发明的评价。",
+      "terms": [
+        "书写",
+        "记忆",
+        "对话"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-republic",
+      "title": "理想国·正义",
+      "author": "柏拉图",
+      "edition": "MIT Internet Classics Archive 英译，B. Jowett 译",
+      "url": "https://classics.mit.edu/Plato/republic.html",
+      "role": "核心",
+      "location": "卷二 357a–362c，古各斯的戒指",
+      "question": "格劳孔要求怎样比较正义者与不义者？",
+      "test": "分别标记获得隐身能力和失去好名声的设定。",
+      "terms": [
+        "正义",
+        "动机",
+        "声誉"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-republic-line",
+      "title": "理想国·线喻",
+      "author": "柏拉图",
+      "edition": "MIT Internet Classics Archive 英译，B. Jowett 译",
+      "url": "https://classics.mit.edu/Plato/republic.html",
+      "role": "延伸",
+      "location": "卷六 509d–511e，分线段落",
+      "question": "四段各对应什么对象和认识活动？",
+      "test": "绘出分割顺序并核对假设出现的位置。",
+      "terms": [
+        "线喻",
+        "理智",
+        "假设"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-republic-cave",
+      "title": "理想国·洞喻",
+      "author": "柏拉图",
+      "edition": "MIT Internet Classics Archive 英译，B. Jowett 译",
+      "url": "https://classics.mit.edu/Plato/republic.html",
+      "role": "延伸",
+      "location": "卷七 514a–521b，出洞与返回",
+      "question": "回到洞穴的要求在何时提出？",
+      "test": "按转身、上行和返回列出视力变化的叙述。",
+      "terms": [
+        "洞喻",
+        "教育",
+        "统治"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-parmenides",
+      "title": "巴门尼德篇",
+      "author": "柏拉图",
+      "edition": "Project Gutenberg #1687，英译，B. Jowett 译",
+      "url": "https://www.gutenberg.org/cache/epub/1687/pg1687-images.html",
+      "role": "核心",
+      "location": "130a–133a，分有与大的理式",
+      "question": "一个理式如何与多个事物发生关系？",
+      "test": "分别核对帆布比喻和再次提出大的段落。",
+      "terms": [
+        "分有",
+        "理式",
+        "第三人"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-theaetetus",
+      "title": "泰阿泰德篇",
+      "author": "柏拉图",
+      "edition": "Project Gutenberg #1726，英译，B. Jowett 译",
+      "url": "https://www.gutenberg.org/cache/epub/1726/pg1726-images.html",
+      "role": "核心",
+      "location": "201c–210b，真意见与说明",
+      "question": "给真意见加上说明有哪些可能方式？",
+      "test": "逐项查找音节、车与辨识个人的例子。",
+      "terms": [
+        "知识",
+        "真意见",
+        "说明"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-sophist",
+      "title": "智者篇",
+      "author": "柏拉图",
+      "edition": "Project Gutenberg #1735，英译，B. Jowett 译",
+      "url": "https://www.gutenberg.org/cache/epub/1735/pg1735-images.html",
+      "role": "核心",
+      "location": "257b–263d，异与假陈述",
+      "question": "说某物不是某物时，否定涉及什么？",
+      "test": "对照泰阿泰德坐着和飞翔的两个句子。",
+      "terms": [
+        "非存在",
+        "他异",
+        "假陈述"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-statesman",
+      "title": "政治家篇",
+      "author": "柏拉图",
+      "edition": "Project Gutenberg #1738，英译，B. Jowett 译",
+      "url": "https://www.gutenberg.org/cache/epub/1738/pg1738-images.html",
+      "role": "核心",
+      "location": "283c–285c，两种衡量",
+      "question": "过与不及可以相对于哪些标准衡量？",
+      "test": "标记相互比较和相对适度的不同措辞。",
+      "terms": [
+        "尺度",
+        "适度",
+        "技艺"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-philebus",
+      "title": "斐勒布篇",
+      "author": "柏拉图",
+      "edition": "Project Gutenberg #1744，英译，B. Jowett 译",
+      "url": "https://www.gutenberg.org/cache/epub/1744/pg1744-images.html",
+      "role": "核心",
+      "location": "20b–23b，纯粹生活与混合生活",
+      "question": "仅有快乐或仅有理智的生活怎样设想？",
+      "test": "按记忆、感知和预期核查各方案的条件。",
+      "terms": [
+        "快乐",
+        "理智",
+        "混合"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-timaeus",
+      "title": "蒂迈欧篇",
+      "author": "柏拉图",
+      "edition": "MIT Internet Classics Archive 英译，B. Jowett 译",
+      "url": "https://classics.mit.edu/Plato/timaeus.html",
+      "role": "核心",
+      "location": "27d–30c，范型与宇宙的生成",
+      "question": "关于范型和摹本的叙述各要求什么程度的确定性？",
+      "test": "标出或然叙述的限定语及其所指。",
+      "terms": [
+        "宇宙",
+        "范型",
+        "或然"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-critias",
+      "title": "克里提亚篇",
+      "author": "柏拉图",
+      "edition": "MIT Internet Classics Archive 英译，B. Jowett 译",
+      "url": "https://classics.mit.edu/Plato/critias.html",
+      "role": "延伸",
+      "location": "109b–112e，古雅典的土地与制度",
+      "question": "古雅典的地貌和生活条件如何被重述？",
+      "test": "按今昔对照核查土地、泉水和居民的描述。",
+      "terms": [
+        "记忆",
+        "城邦",
+        "土地"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-laws",
+      "title": "法律篇",
+      "author": "柏拉图",
+      "edition": "MIT Internet Classics Archive 英译，B. Jowett 译",
+      "url": "https://classics.mit.edu/Plato/laws.html",
+      "role": "核心",
+      "location": "卷四 719e–723d，自由人与奴隶的医生",
+      "question": "法律的序言承担什么任务？",
+      "test": "将两位医生的做法与两种婚姻法令对读。",
+      "terms": [
+        "立法",
+        "序言",
+        "说服"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-letter",
+      "title": "第七封信",
+      "author": "传为柏拉图，作者归属有争议",
+      "edition": "MIT Internet Classics Archive 英译，J. Harward 译",
+      "url": "https://classics.mit.edu/Plato/seventh_letter.html",
+      "role": "延伸",
+      "location": "342a–344d，以圆为例的认识条件",
+      "question": "名称、说明、图像与认识各处于什么位置？",
+      "test": "对照画出的圆与所讨论的圆，保留作者归属问题。",
+      "terms": [
+        "书信",
+        "圆",
+        "认识"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-menexenus",
+      "title": "美涅克塞努篇",
+      "author": "柏拉图",
+      "edition": "Project Gutenberg #1682，英译，B. Jowett 译",
+      "url": "https://www.gutenberg.org/cache/epub/1682/pg1682-images.html",
+      "role": "延伸",
+      "location": "234a–236d，葬礼演说的开场对话",
+      "question": "苏格拉底如何谈论演说对听众的影响？",
+      "test": "区分开场对话、阿斯帕西娅的归名与随后演说。",
+      "terms": [
+        "演说",
+        "赞颂",
+        "归名"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-hippias",
+      "title": "小希庇阿斯篇",
+      "author": "柏拉图",
+      "edition": "Project Gutenberg #1673，英译，B. Jowett 译",
+      "url": "https://www.gutenberg.org/cache/epub/1673/pg1673-images.html",
+      "role": "延伸",
+      "location": "365d–369b，真假话与算术能力",
+      "question": "有能力算对的人在何种意义上也能答错？",
+      "test": "对照自愿答错与不会计算的问答。",
+      "terms": [
+        "能力",
+        "自愿",
+        "谎言"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "plato-alcibiades",
+      "title": "阿尔基比亚德前篇",
+      "author": "传为柏拉图，作者归属有争议",
+      "edition": "Project Gutenberg #1676，英译",
+      "url": "https://www.gutenberg.org/cache/epub/1676/pg1676-images.html",
+      "role": "延伸",
+      "location": "128e–133c，照管自身和眼睛的类比",
+      "question": "照管自己与照管自己的所有物如何区分？",
+      "test": "逐处核对工具、身体和使用者的称谓。",
+      "terms": [
+        "自知",
+        "照管",
+        "灵魂"
+      ],
+      "stage": "source"
+    }
+  ]
+}

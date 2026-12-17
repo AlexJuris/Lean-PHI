@@ -1,0 +1,212 @@
+{
+  "id": "falsafa",
+  "name": "阿拉伯语哲学与安达卢斯传统",
+  "focus": "肯迪、法拉比、伊本·西那、伊本·鲁世德及其前后诸家。",
+  "works": [
+    {
+      "id": "falsafa-kindi",
+      "title": "论第一哲学",
+      "author": "肯迪",
+      "edition": "WorldCat 书目检索，版本待选 · Al Kindi On First Philosophy Ivry",
+      "url": "https://search.worldcat.org/search?q=Al+Kindi+On+First+Philosophy+Ivry",
+      "role": "核心",
+      "location": "现存第一部分开篇",
+      "question": "作者如何说明向前人求学的态度？",
+      "test": "逐项定位定义、引述和致谢。",
+      "terms": [
+        "真理",
+        "哲学",
+        "原因"
+      ],
+      "stage": "source",
+      "access": "search"
+    },
+    {
+      "id": "falsafa-city",
+      "title": "善城居民意见书",
+      "author": "法拉比",
+      "edition": "Safahat 阿拉伯文电子书",
+      "url": "https://www.safahat.org/books/97152818/",
+      "role": "核心",
+      "location": "第一存在与城邦的论述",
+      "question": "两处使用哪些关于等级的词？",
+      "test": "按章节查找城邦和身体的比喻。",
+      "terms": [
+        "第一因",
+        "完善",
+        "城邦"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "falsafa-plato",
+      "title": "柏拉图与亚里士多德的哲学",
+      "author": "法拉比",
+      "edition": "Islamic Philosophy Online 合刊",
+      "url": "https://muslimphilosophy.com/books/farabi-pl-aris.pdf",
+      "role": "延伸",
+      "location": "柏拉图哲学部分起首",
+      "question": "论述从哪些关于人的问题开始？",
+      "test": "核对各问题与对话篇名的对应。",
+      "terms": [
+        "幸福",
+        "探究",
+        "柏拉图"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "falsafa-brethren",
+      "title": "清净兄弟会书简·数学卷",
+      "author": "清净兄弟会",
+      "edition": "Safahat 阿拉伯文电子书",
+      "url": "https://www.safahat.org/books/95926405/",
+      "role": "核心",
+      "location": "第一卷，数论书简开头",
+      "question": "数列的起点怎样表述？",
+      "test": "核对一与其他各数的称谓。",
+      "terms": [
+        "数",
+        "一",
+        "多"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "falsafa-animal",
+      "title": "清净兄弟会书简·自然卷",
+      "author": "清净兄弟会",
+      "edition": "Safahat 阿拉伯文电子书",
+      "url": "https://www.safahat.org/books/74715296/",
+      "role": "延伸",
+      "location": "第二卷，动物与人的争辩",
+      "question": "不同动物派谁陈词？",
+      "test": "记录各方申述的理由和听众。",
+      "terms": [
+        "动物",
+        "人",
+        "优越性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "falsafa-soul",
+      "title": "治疗书·灵魂篇",
+      "author": "伊本·西那（阿维森纳）",
+      "edition": "Islamic Philosophy Online 阿拉伯文",
+      "url": "https://muslimphilosophy.com/books/shifa2.pdf",
+      "role": "核心",
+      "location": "第一卷第一章，悬空人设想",
+      "question": "设想中哪些感觉条件被撤去？",
+      "test": "依原文顺序列出仍被询问的事项。",
+      "terms": [
+        "灵魂",
+        "自觉",
+        "身体"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "falsafa-being",
+      "title": "指示与提醒·形而上学",
+      "author": "伊本·西那",
+      "edition": "Islamic Philosophy Online 阿拉伯文第三册",
+      "url": "https://muslimphilosophy.com/books/isharat-v3.pdf",
+      "role": "核心",
+      "location": "第四模式，存在及其原因",
+      "question": "考察存在者时先列出哪些情形？",
+      "test": "分开本文提示与注家说明。",
+      "terms": [
+        "可能",
+        "必然",
+        "原因"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "falsafa-love",
+      "title": "论爱",
+      "author": "伊本·西那",
+      "edition": "Fackenheim 英译",
+      "url": "https://muslimphilosophy.com/sina/works/avicenna-love.pdf",
+      "role": "延伸",
+      "location": "开篇及论无生命事物的爱",
+      "question": "文中把爱归于哪些种类的存在者？",
+      "test": "按章节核对例子。",
+      "terms": [
+        "爱",
+        "完善",
+        "倾向"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "falsafa-island",
+      "title": "哈义·本·叶格赞",
+      "author": "伊本·图斐利",
+      "edition": "Hindawi 阿拉伯文合集，选伊本·图斐利篇",
+      "url": "https://downloads.hindawi.org/books/90463596.pdf",
+      "role": "核心",
+      "location": "哈义与羚羊的故事",
+      "question": "哈义关于生命的发问如何开始？",
+      "test": "区分叙述者介绍的两种身世。",
+      "terms": [
+        "经验",
+        "生命",
+        "独处"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "falsafa-discourse",
+      "title": "决定性论说",
+      "author": "伊本·鲁世德（阿威罗伊）",
+      "edition": "Islamic Philosophy Online 阿拉伯文",
+      "url": "https://muslimphilosophy.com/ir/works/ir-fslmql-97.pdf",
+      "role": "核心",
+      "location": "开篇论哲学活动的法度",
+      "question": "探究活动有哪些可能的法律评价？",
+      "test": "核对设问中列举的选项。",
+      "terms": [
+        "哲学",
+        "律法",
+        "论证"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "falsafa-reply",
+      "title": "驳斥之驳斥",
+      "author": "伊本·鲁世德",
+      "edition": "Islamic Philosophy Online 英译目录",
+      "url": "https://muslimphilosophy.com/ir/tt/index.html",
+      "role": "对读",
+      "location": "第十七论，因果问题",
+      "question": "哪些语句引自安萨里？",
+      "test": "在同一个火与棉的例子旁标出答语。",
+      "terms": [
+        "因果",
+        "习惯",
+        "论辩"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "falsafa-methods",
+      "title": "揭示信条的证明方法",
+      "author": "伊本·鲁世德",
+      "edition": "Islamic Philosophy Online 阿拉伯文",
+      "url": "https://muslimphilosophy.com/ir/works/ir-kshf-98.pdf",
+      "role": "延伸",
+      "location": "论神存在的论证",
+      "question": "作者怎样引出天意与创造两条途径？",
+      "test": "核对各自援引的经文。",
+      "terms": [
+        "天意",
+        "创造",
+        "方法"
+      ],
+      "stage": "source"
+    }
+  ]
+}

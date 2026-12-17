@@ -1,0 +1,162 @@
+{
+  "id": "japan-buddhism",
+  "name": "日本真言、净土、禅与日莲诸宗",
+  "focus": "选读空海、法然、亲鸾、道元与日莲的教义著作，按所链英译选集核查篇名。",
+  "works": [
+    {
+      "id": "japan-buddhism-body",
+      "title": "即身成佛义",
+      "author": "空海",
+      "edition": "BDK America 英译本，书页提供 PDF 下载",
+      "url": "https://www.bdkamerica.org/product/shingon-texts/",
+      "role": "核心",
+      "location": "《Shingon Texts》所收即身成佛义，六大、四曼、三密偈",
+      "question": "即身成佛的偈颂如何区分体、相、用？",
+      "test": "逐句对照颂文与其后的散文解释。",
+      "terms": [
+        "真言宗",
+        "六大",
+        "三密"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "japan-buddhism-word",
+      "title": "声字实相义",
+      "author": "空海",
+      "edition": "BDK America 英译本，书页提供 PDF 下载",
+      "url": "https://www.bdkamerica.org/product/shingon-texts/",
+      "role": "核心",
+      "location": "《Shingon Texts》所收声字实相义，释题及五大偈",
+      "question": "声、字和实相分别怎样关联可听与可见之物？",
+      "test": "核查英译 Sound、Sign、Reality 各自所指。",
+      "terms": [
+        "真言宗",
+        "声字",
+        "实相"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "japan-buddhism-esoteric",
+      "title": "辨显密二教论",
+      "author": "空海",
+      "edition": "BDK America 英译本，书页提供 PDF 下载",
+      "url": "https://www.bdkamerica.org/product/shingon-texts/",
+      "role": "延伸",
+      "location": "《Shingon Texts》首篇，卷首显密二教之分",
+      "question": "区分显教与密教时怎样说明说法者和听众？",
+      "test": "分别摘录两类说法的主语、对象和引经。",
+      "terms": [
+        "显密二教",
+        "空海",
+        "佛身"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "japan-buddhism-honen",
+      "title": "选择本愿念佛集",
+      "author": "法然",
+      "edition": "BDK America 英译本，书页提供 PDF 下载",
+      "url": "https://www.bdkamerica.org/product/senchaku-hongan-nembutsu-shu-a-collection-of-passages-on-the-nembutsu/",
+      "role": "核心",
+      "location": "第一章圣道、净土二门及第二章正杂二行",
+      "question": "区分法门和区分修行各用什么标准？",
+      "test": "标明道绰、善导引文及法然的私释。",
+      "terms": [
+        "法然",
+        "净土宗",
+        "念佛"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "japan-buddhism-shinran",
+      "title": "教行信证",
+      "author": "亲鸾",
+      "edition": "BDK America 英译本，书页提供 PDF 下载",
+      "url": "https://www.bdkamerica.org/product/kyogyoshinsho-on-teaching-practice-faith-and-enlightenment/",
+      "role": "核心",
+      "location": "教卷与行卷各自开篇",
+      "question": "教与行的说明各先引出哪一部经或哪一愿？",
+      "test": "核对作者提纲和所引经论的边界。",
+      "terms": [
+        "净土真宗",
+        "本愿",
+        "教行信证"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "japan-buddhism-dogen",
+      "title": "正法眼藏·现成公案",
+      "author": "道元",
+      "edition": "BDK America 英译本，书页提供 PDF 下载",
+      "url": "https://www.bdkamerica.org/product/shobogenzo-the-true-dharma-eye-treasury-volume-i/",
+      "role": "核心",
+      "location": "英译第一册 Genjō-kōan，薪与灰段",
+      "question": "薪、灰与春、夏在时间例证中分别怎样使用？",
+      "test": "并排核对两组事物的先后表述及译者注。",
+      "terms": [
+        "曹洞宗",
+        "时间",
+        "现成公案"
+      ],
+      "stage": "source",
+      "book": "正法眼藏"
+    },
+    {
+      "id": "japan-buddhism-time",
+      "title": "正法眼藏·有时",
+      "author": "道元",
+      "edition": "BDK America 英译本，书页提供 PDF 下载",
+      "url": "https://www.bdkamerica.org/product/shobogenzo-the-true-dharma-eye-treasury-volume-i/",
+      "role": "延伸",
+      "location": "英译第一册 Uji，篇首古佛偈与释语",
+      "question": "有时在偈语和解释中分别如何断读？",
+      "test": "按所举山顶、海底等例对照译文与原题。",
+      "terms": [
+        "有时",
+        "存在",
+        "时间"
+      ],
+      "stage": "source",
+      "book": "正法眼藏"
+    },
+    {
+      "id": "japan-buddhism-nichiren",
+      "title": "立正安国论",
+      "author": "日莲",
+      "edition": "BDK America 英译本，书页提供 PDF 下载",
+      "url": "https://www.bdkamerica.org/product/two-nichiren-texts/",
+      "role": "核心",
+      "location": "《Two Nichiren Texts》首篇，旅客问灾异与主人初答",
+      "question": "客与主人对灾异原因各提出何种疑问和证据？",
+      "test": "把问答中的现实叙述和所引经文分开。",
+      "terms": [
+        "日莲宗",
+        "安国",
+        "灾异"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "japan-buddhism-zen",
+      "title": "僧堂教育论",
+      "author": "铃木大拙",
+      "edition": "青空文库日文录文",
+      "url": "https://www.aozora.gr.jp/cards/001833/files/58059_61996.html",
+      "role": "对读",
+      "location": "开篇关于禅僧的社会形象及僧堂教育段",
+      "question": "关于禅僧的传闻和实际教育要求怎样分别提出？",
+      "test": "对照篇首的传说、逸事与作者对训练的叙述。",
+      "terms": [
+        "近代禅",
+        "教育",
+        "铃木大拙"
+      ],
+      "stage": "source"
+    }
+  ]
+}

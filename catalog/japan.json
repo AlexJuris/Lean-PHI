@@ -1,0 +1,213 @@
+{
+  "id": "japan",
+  "name": "日本古典、明治启蒙与近代伦理",
+  "focus": "从古代神话、政训及和歌序读至明治时期的学问、议会、个人与国家问题。",
+  "works": [
+    {
+      "id": "japan-myth",
+      "title": "古事记·上卷",
+      "author": "太安万侣编录",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/古事記/上卷",
+      "role": "核心",
+      "location": "上卷序及正文天地初发之时段",
+      "question": "世界发端在序和叙事正文中各怎样表述？",
+      "test": "分开记录序文的宇宙论词汇与正文的神名次序。",
+      "terms": [
+        "神道",
+        "神话",
+        "天地"
+      ],
+      "stage": "source",
+      "book": "古事记"
+    },
+    {
+      "id": "japan-constitution",
+      "title": "十七条宪法",
+      "author": "传统归于圣德太子",
+      "edition": "日文维基文库汉文及训读",
+      "url": "https://ja.wikisource.org/wiki/十七条憲法",
+      "role": "核心",
+      "location": "第一、十、十七条",
+      "question": "和、异见和共同商议各出现于何种处事要求？",
+      "test": "将第一条论和与末条论决事对读。",
+      "terms": [
+        "和",
+        "合议",
+        "政治伦理"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "japan-poetry",
+      "title": "古今和歌集·假名序",
+      "author": "纪贯之",
+      "edition": "日文维基文库录文",
+      "url": "https://ja.wikisource.org/wiki/古今和歌集仮名序",
+      "role": "核心",
+      "location": "序首以人心为种子及所见所闻段",
+      "question": "人心、语言和自然声响如何进入作歌的说明？",
+      "test": "对读草木譬喻与莺、蛙的例子。",
+      "terms": [
+        "和歌",
+        "诗学",
+        "心"
+      ],
+      "stage": "source",
+      "book": "古今和歌集"
+    },
+    {
+      "id": "japan-learning",
+      "title": "劝学篇",
+      "author": "福泽谕吉、小幡笃次郎",
+      "edition": "日文维基文库录文",
+      "url": "https://ja.wikisource.org/wiki/学問のすゝめ",
+      "role": "核心",
+      "location": "初编开篇，人的天赋平等及实学段",
+      "question": "人生来平等与后来地位差异如何先后提出？",
+      "test": "核对篇首判断和紧接的职业、学习例子。",
+      "terms": [
+        "福泽谕吉",
+        "平等",
+        "实学"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "japan-academic",
+      "title": "学问的独立",
+      "author": "福泽谕吉",
+      "edition": "青空文库日文录文",
+      "url": "https://www.aozora.gr.jp/cards/000296/files/46684_26527.html",
+      "role": "延伸",
+      "location": "绪言与正文论学问、政治的关系段",
+      "question": "学问普及与学者独立分别从什么现象考察？",
+      "test": "摘录绪言描述的学校状况及正文论政府的用词。",
+      "terms": [
+        "学术独立",
+        "教育",
+        "政府"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "japan-assembly",
+      "title": "民选议院设立建白书",
+      "author": "板垣退助等",
+      "edition": "日文维基文库录文",
+      "url": "https://ja.wikisource.org/wiki/民撰議院設立建白書",
+      "role": "延伸",
+      "location": "篇首论政权归属与设立民选议院的理由",
+      "question": "设立议院的要求如何联系纳税与议政？",
+      "test": "标出陈情者、纳税者和议政者三类身份。",
+      "terms": [
+        "自由民权",
+        "议院",
+        "代表"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "japan-asia",
+      "title": "脱亚论",
+      "author": "《时事新报》社论，署名问题待核",
+      "edition": "日文维基文库录文",
+      "url": "https://ja.wikisource.org/wiki/脱亜論",
+      "role": "对读",
+      "location": "1885 年 3 月 16 日社论，篇首交通与文明、篇末邻国段",
+      "question": "文明传播的比喻如何引入对邻国关系的讨论？",
+      "test": "分开记录所链页面的版本说明与社论正文。",
+      "terms": [
+        "文明论",
+        "东亚",
+        "明治"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "japan-education",
+      "title": "教育敕语",
+      "author": "明治天皇名义颁布",
+      "edition": "日文维基文库录文",
+      "url": "https://ja.wikisource.org/wiki/教育ニ関スル勅語",
+      "role": "对读",
+      "location": "正文所列亲属、朋友及公共义务段",
+      "question": "家庭德目与国家义务在文中如何排序？",
+      "test": "核对父母、兄弟、朋友与国家各项的谓语。",
+      "terms": [
+        "教育",
+        "伦理",
+        "国家"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "japan-bushido",
+      "title": "武士道",
+      "author": "新渡户稻造",
+      "edition": "Project Gutenberg 英文原著",
+      "url": "https://www.gutenberg.org/ebooks/12096",
+      "role": "核心",
+      "location": "第一、二章，道德体系与思想来源",
+      "question": "作者把哪些思想传统列为武士道的来源？",
+      "test": "核查英文版中佛教、神道与儒学各段举例。",
+      "terms": [
+        "武士道",
+        "比较伦理",
+        "新渡户稻造"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "japan-tea",
+      "title": "茶之书",
+      "author": "冈仓天心",
+      "edition": "Project Gutenberg 英文原著",
+      "url": "https://www.gutenberg.org/ebooks/769",
+      "role": "延伸",
+      "location": "第三章 Taoism and Zennism",
+      "question": "道家与禅的引文分别如何用于解释审美经验？",
+      "test": "对照所引人物、典籍与茶室实例。",
+      "terms": [
+        "茶道",
+        "美学",
+        "禅"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "japan-legacy",
+      "title": "留给后世的最大遗产",
+      "author": "内村鉴三",
+      "edition": "青空文库日文录文",
+      "url": "https://www.aozora.gr.jp/cards/000034/files/519_43561.html",
+      "role": "核心",
+      "location": "夏期演讲第一回、第二回",
+      "question": "留给后人的事物如何逐项比较？",
+      "test": "按讲次分录金钱、事业、思想及生涯的例子。",
+      "terms": [
+        "基督教",
+        "无教会",
+        "遗产"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "japan-individual",
+      "title": "我的个人主义",
+      "author": "夏目漱石",
+      "edition": "青空文库日文录文",
+      "url": "https://www.aozora.gr.jp/cards/000148/files/772_33100.html",
+      "role": "核心",
+      "location": "学习院演讲后段，个性、权力与财力三项",
+      "question": "发展个性时怎样说明对他人的责任？",
+      "test": "分开摘出行使权力和使用金钱所附的要求。",
+      "terms": [
+        "个人主义",
+        "自由",
+        "责任"
+      ],
+      "stage": "source"
+    }
+  ]
+}

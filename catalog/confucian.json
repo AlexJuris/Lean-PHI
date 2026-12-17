@@ -1,0 +1,171 @@
+{
+  "id": "confucian",
+  "name": "孔门与早期儒家",
+  "focus": "从孔门问答接读《礼记》中的大学、中庸两篇及今文《孝经》。",
+  "works": [
+    {
+      "id": "confucian-learning",
+      "title": "论语·学而",
+      "author": "孔子及弟子后学",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/論語/學而第一",
+      "role": "核心",
+      "location": "首章及曾子三省章",
+      "question": "习与省各以何事为对象？",
+      "test": "区分孔子和曾子两段中的学习、交友活动。",
+      "terms": [
+        "学习",
+        "三省",
+        "交友"
+      ],
+      "stage": "source",
+      "book": "论语"
+    },
+    {
+      "id": "confucian-rule",
+      "title": "论语·为政",
+      "author": "孔子及弟子后学",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/論語/爲政第二",
+      "role": "核心",
+      "location": "为政以德、道之以政两章",
+      "question": "两种治民办法各用什么结果来评价？",
+      "test": "分别摘录刑与礼之后关于民的说法。",
+      "terms": [
+        "德治",
+        "礼",
+        "耻"
+      ],
+      "stage": "source",
+      "book": "论语"
+    },
+    {
+      "id": "confucian-loyalty",
+      "title": "论语·里仁",
+      "author": "孔子及弟子后学",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/論語/里仁第四",
+      "role": "延伸",
+      "location": "吾道一以贯之章",
+      "question": "忠恕一语出自谁对谁的说明？",
+      "test": "标出孔子出门前后两次应答的发言人。",
+      "terms": [
+        "一贯",
+        "忠恕",
+        "曾子"
+      ],
+      "stage": "source",
+      "book": "论语"
+    },
+    {
+      "id": "confucian-ren",
+      "title": "论语·颜渊",
+      "author": "孔子及弟子后学",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/論語/顏淵第十二",
+      "role": "核心",
+      "location": "颜渊、仲弓、司马牛问仁三章",
+      "question": "三次问仁各得到哪些行动要求？",
+      "test": "按三位问者分列视听言动、待人与出言的用例。",
+      "terms": [
+        "仁",
+        "克己复礼",
+        "己所不欲"
+      ],
+      "stage": "source",
+      "book": "论语"
+    },
+    {
+      "id": "confucian-names",
+      "title": "论语·子路",
+      "author": "孔子及弟子后学",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/論語/子路第十三",
+      "role": "核心",
+      "location": "子路问卫君待子为政章",
+      "question": "正名与刑罚之间列出了哪些环节？",
+      "test": "逐句追踪名不正到民无所措手足的顺序。",
+      "terms": [
+        "正名",
+        "政治",
+        "礼乐"
+      ],
+      "stage": "source",
+      "book": "论语"
+    },
+    {
+      "id": "confucian-nature",
+      "title": "论语·阳货",
+      "author": "孔子及弟子后学",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/論語/陽貨第十七",
+      "role": "对读",
+      "location": "性相近章与上知下愚章",
+      "question": "相近、相远与不移各指哪些对象？",
+      "test": "先分章抄录，再核对本篇论好学的段落。",
+      "terms": [
+        "人性",
+        "习",
+        "上知下愚"
+      ],
+      "stage": "source",
+      "book": "论语"
+    },
+    {
+      "id": "confucian-great",
+      "title": "礼记·大学",
+      "author": "《礼记》编者",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/禮記/大學",
+      "role": "核心",
+      "location": "首段明明德至修身为本",
+      "question": "从平天下回溯和从物格顺推的次序能否逐项对齐？",
+      "test": "列出两段出现的格物、致知、诚意及其前后项。",
+      "terms": [
+        "格物",
+        "致知",
+        "修身",
+        "大学"
+      ],
+      "stage": "source",
+      "book": "礼记"
+    },
+    {
+      "id": "confucian-mean",
+      "title": "礼记·中庸",
+      "author": "《礼记》编者",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/禮記/中庸",
+      "role": "核心",
+      "location": "首段天命、慎独与喜怒哀乐",
+      "question": "中与和分别在哪个情感阶段出现？",
+      "test": "对照未发及发而中节两处措辞。",
+      "terms": [
+        "天命",
+        "性",
+        "中和",
+        "慎独"
+      ],
+      "stage": "source",
+      "book": "礼记"
+    },
+    {
+      "id": "confucian-filial",
+      "title": "孝经·谏诤章",
+      "author": "《孝经》传本",
+      "edition": "中文维基文库《今文孝经》",
+      "url": "https://zh.wikisource.org/wiki/今文孝經",
+      "role": "延伸",
+      "location": "谏诤章第十五，曾子问从父之令",
+      "question": "何种情形下经文提出子应争于父？",
+      "test": "连读臣争于君与子争于父两例。",
+      "terms": [
+        "孝",
+        "谏诤",
+        "从命"
+      ],
+      "stage": "source",
+      "book": "孝经"
+    }
+  ]
+}

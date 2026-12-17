@@ -1,0 +1,163 @@
+{
+  "id": "feminism",
+  "name": "女性主义哲学与性别理论",
+  "focus": "从主体与他者到再生产、性别表演和交叉性。",
+  "works": [
+    {
+      "id": "feminism-second",
+      "title": "第二性",
+      "author": "波伏瓦",
+      "edition": "MIA 英文选读 · The Second Sex",
+      "url": "https://www.marxists.org/reference/subject/ethics/de-beauvoir/2nd-sex/index.htm",
+      "role": "核心",
+      "location": "第一卷导言",
+      "question": "开篇对女人提出哪些定义问题？",
+      "test": "核查自称与他称的转换。",
+      "terms": [
+        "他者",
+        "主体",
+        "女人"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "feminism-myth",
+      "title": "女性低劣的神话",
+      "author": "伊芙琳·里德",
+      "edition": "MIA 英文选读 · The Myth of Women’s Inferiority",
+      "url": "https://www.marxists.org/archive/reed-evelyn/1954/myth-inferiority.htm",
+      "role": "核心",
+      "location": "1954年论文",
+      "question": "作者复述了哪些关于地位的解释？",
+      "test": "查明文中诉诸的历史例子。",
+      "terms": [
+        "社会地位",
+        "生物差异",
+        "历史"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "feminism-mystique",
+      "title": "女性的奥秘",
+      "author": "贝蒂·弗里丹",
+      "edition": "MIA 英文选读 · The Feminine Mystique",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/us/friedan.htm",
+      "role": "核心",
+      "location": "第五章，弗洛伊德的性别观",
+      "question": "弗洛伊德的哪些命题受到讨论？",
+      "test": "区分引语、转述与批评。",
+      "terms": [
+        "精神分析",
+        "角色",
+        "性别"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "feminism-revolution",
+      "title": "女性，最漫长的革命",
+      "author": "朱丽叶·米切尔",
+      "edition": "MIA 英文选读 · Women: The Longest Revolution",
+      "url": "https://www.marxists.org/subject/women/authors/mitchell-juliet/longest-revolution.htm",
+      "role": "核心",
+      "location": "生产、再生产、性和社会化的分节",
+      "question": "各部分分别取哪些制度为例？",
+      "test": "核对分节及其交叉引用。",
+      "terms": [
+        "再生产",
+        "家庭",
+        "社会化"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "feminism-politics",
+      "title": "性政治",
+      "author": "凯特·米利特",
+      "edition": "MIA 英文选读 · Sexual Politics",
+      "url": "https://www.marxists.org/subject/women/authors/millett-kate/theory.htm",
+      "role": "核心",
+      "location": "第二章，性政治理论",
+      "question": "政治一词的适用范围如何说明？",
+      "test": "标出制度和人际关系的事例。",
+      "terms": [
+        "政治",
+        "权力",
+        "父权制"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "feminism-dialectic",
+      "title": "性的辩证法",
+      "author": "费尔斯通",
+      "edition": "MIA 英文选读 · The Dialectic of Sex",
+      "url": "https://www.marxists.org/subject/women/authors/firestone-shulamith/dialectic-sex.htm",
+      "role": "核心",
+      "location": "第一章开篇",
+      "question": "作者如何借用阶级概念？",
+      "test": "对照文中引用的历史理论与新增术语。",
+      "terms": [
+        "性阶级",
+        "生殖",
+        "历史"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "feminism-perform",
+      "title": "表演行为与性别构成",
+      "author": "朱迪斯·巴特勒",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.2307/3207893",
+      "role": "核心",
+      "location": "1988年论文，身体与重复行为",
+      "question": "文中如何比较舞台行为与日常行为？",
+      "test": "核对两类行为所处的场合。",
+      "terms": [
+        "操演",
+        "性别",
+        "身体"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "feminism-map",
+      "title": "绘制边缘",
+      "author": "金伯利·克伦肖",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.2307/1229039",
+      "role": "核心",
+      "location": "结构性交叉性与政治性交叉性部分",
+      "question": "不同部分采用了哪些个案？",
+      "test": "按制度条件和政治诉求分栏。",
+      "terms": [
+        "交叉性",
+        "种族",
+        "性别"
+      ],
+      "stage": "source",
+      "access": "record"
+    },
+    {
+      "id": "feminism-constructed",
+      "title": "性别与种族是什么、我们希望它们是什么",
+      "author": "萨莉·哈斯兰格",
+      "edition": "DOI 出版记录，全文权限另核",
+      "url": "https://doi.org/10.1111/0029-4624.00201",
+      "role": "延伸",
+      "location": "开篇对研究计划的分类",
+      "question": "不同概念研究的目标怎样区分？",
+      "test": "登记每个问题使用的疑问词。",
+      "terms": [
+        "社会建构",
+        "概念分析",
+        "性别"
+      ],
+      "stage": "source",
+      "access": "record"
+    }
+  ]
+}

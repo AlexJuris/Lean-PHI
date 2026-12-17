@@ -1,5 +1,5 @@
-name: 原文校读、候选论证或反例
-description: 提出一个可以复核的问题。不需要写 Lean。
+name: 检验原典的一步推理
+description: 指出原文给出的前提和结论，检查这一步是否成立。无需写 Lean。
 title: "[研究] "
 labels: [question]
 body:
@@ -13,15 +13,20 @@ body:
   - type: textarea
     id: question
     attributes:
-      label: 原句和你的问题
-      description: 只摘必要的原文。请用自己的话说明要检验哪一步推理。
+      label: 这一步从什么推出什么？
+      description: 只摘必要的原文。说明作者在主张还是反驳这一步，列明前提、引用、目标和段落。暂不增加补充条件。
     validations:
       required: true
   - type: textarea
     id: reading
     attributes:
-      label: 候选读法、隐含条件或具体情境
-      description: 哪些是解释者补充的？有没有两种读法给出不同答案的例子？
+      label: 原前提下的判定与证据
+      description: 哪一步有矛盾、反例、循环论证、概念偷换或缺失前提？反例怎样同时保留前提并否定目标？若成立或尚未判定，请说明理由。
+  - type: textarea
+    id: repair
+    attributes:
+      label: 可选的修补方案
+      description: 另列新增条件及作用，保留原始问题和判定。
   - type: dropdown
     id: verification
     attributes:

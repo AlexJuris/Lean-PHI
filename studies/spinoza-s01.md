@@ -6,6 +6,8 @@
 
 ## 原文与重构
 
+**先撤去补充条件**　若“通过”不必然意味着“需要”，D3 和 D5 无法排除样态并不依赖实体的构想。即使承认这种依赖，仍可反转单独解释的本性先后。参看[原反例](../LeanPhi/Spinoza/E1P1.lean)的 `withoutNecessity` 和 `withoutPriorityBridge`。下面的 H1′ 是检验能怎样补足这一步。I.1 只在[总登记](../LIBRARY.md#findings)记一处。
+
 核对[拉丁语维基文库《伦理学》第一部](https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo)的定义三至五、公理及命题一、二。定义三说实体概念 *non indiget* 他物概念，我译为“无须借助”。定义四转谈属性。定义五把 *in alio est* 和 *per quod etiam concipitur* 连写，我译为“在另一物中，也通过该物被构想”。命题一的证明只点名定义三、五。紧接的命题二另引定义三，讨论不同属性的实体。
 
 取[原案例](../LeanPhi/Spinoza/E1P1.lean)的关系式读法，保留“在其中”“通过它构想”“需要它的概念”三个谓词。假设前两种关系在定义五中指向同一实体 s。下表固定一对实体 s 与其样态 m。

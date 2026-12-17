@@ -1,0 +1,126 @@
+{
+  "id": "tang",
+  "name": "唐代儒学与天人之辩",
+  "focus": "以韩愈、李翱和柳宗元的论说为主，配读有关政治责任的谏疏。",
+  "works": [
+    {
+      "id": "tang-dao",
+      "title": "原道",
+      "author": "韩愈",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/原道",
+      "role": "核心",
+      "location": "篇首释仁、义、道、德及论老子段",
+      "question": "定名与虚位各包括哪两个名称？",
+      "test": "核对君子小人、吉凶两例的修饰对象。",
+      "terms": [
+        "仁义",
+        "道德",
+        "定名"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "tang-teacher",
+      "title": "师说",
+      "author": "韩愈",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/師說",
+      "role": "核心",
+      "location": "篇首从师之义与篇末孔子择师段",
+      "question": "从师的条件如何涉及年龄、地位与所长？",
+      "test": "将总说与孔子所师诸人逐项对照。",
+      "terms": [
+        "师道",
+        "闻道",
+        "专长"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "tang-nature",
+      "title": "复性书",
+      "author": "李翱",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/復性書",
+      "role": "核心",
+      "location": "上篇首段，圣人与常人的性情",
+      "question": "情如何被引入成圣与复性的讨论？",
+      "test": "核读喜怒等情及水、火的譬喻。",
+      "terms": [
+        "复性",
+        "性情",
+        "圣人"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "tang-heaven",
+      "title": "天说",
+      "author": "柳宗元",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/天說",
+      "role": "核心",
+      "location": "韩愈所述人虫之喻及柳子答语",
+      "question": "天能否奖惩人这一问题由谁提出？",
+      "test": "把所引韩愈语和柳宗元答语分列。",
+      "terms": [
+        "天人",
+        "赏罚",
+        "元气"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "tang-reply",
+      "title": "天对",
+      "author": "柳宗元",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/天對",
+      "role": "对读",
+      "location": "首组问答，天地未形与本始段",
+      "question": "面对《天问》所问的传述来源，答语如何回应？",
+      "test": "与《楚辞》首段逐问核对，再记元气一语所在。",
+      "terms": [
+        "天问",
+        "宇宙",
+        "元气"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "tang-feudal",
+      "title": "封建论",
+      "author": "柳宗元",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/封建論_%28柳宗元%29",
+      "role": "核心",
+      "location": "篇首封建起源与秦汉制度段",
+      "question": "解释封建形成时，势和圣人之意各在何处出现？",
+      "test": "对照开篇溯源与秦置郡县的叙述。",
+      "terms": [
+        "封建",
+        "郡县",
+        "势"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "tang-advice",
+      "title": "谏太宗十思疏",
+      "author": "魏徵",
+      "edition": "中文维基文库录文",
+      "url": "https://zh.wikisource.org/wiki/諫太宗十思疏",
+      "role": "延伸",
+      "location": "篇末十思，与篇首木水二喻并读",
+      "question": "君主面对不同处境时被要求反省哪些行为？",
+      "test": "分列见可欲、将有作与念高危三种处境。",
+      "terms": [
+        "谏诤",
+        "君德",
+        "十思"
+      ],
+      "stage": "source"
+    }
+  ]
+}

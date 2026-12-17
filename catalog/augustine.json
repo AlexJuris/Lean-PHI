@@ -1,0 +1,161 @@
+{
+  "id": "augustine",
+  "name": "奥古斯丁",
+  "focus": "选读时间与记忆、语言和符号、心灵与三一、意志及城邦秩序。",
+  "works": [
+    {
+      "id": "augustine-time",
+      "title": "忏悔录·时间",
+      "author": "奥古斯丁",
+      "edition": "New Advent，《教父著作》英译本",
+      "url": "https://www.newadvent.org/fathers/1101.htm",
+      "role": "核心",
+      "location": "卷十一第 14–28 章，三个现在与诵诗",
+      "question": "测量一段已经消逝的声音时所量为何？",
+      "test": "依诵诗前、诵诗中、诵毕整理期待与记忆的用语。",
+      "terms": [
+        "时间",
+        "记忆",
+        "期待"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "augustine-memory",
+      "title": "忏悔录·记忆",
+      "author": "奥古斯丁",
+      "edition": "New Advent，《教父著作》英译本",
+      "url": "https://www.newadvent.org/fathers/1101.htm",
+      "role": "延伸",
+      "location": "卷十第 8–16 章，记忆的宫殿与遗忘",
+      "question": "记起遗忘这一说法引发什么困难？",
+      "test": "对照记忆图像、数和遗忘的段落。",
+      "terms": [
+        "记忆",
+        "遗忘",
+        "图像"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "augustine-will",
+      "title": "忏悔录·意志",
+      "author": "奥古斯丁",
+      "edition": "New Advent，《教父著作》英译本",
+      "url": "https://www.newadvent.org/fathers/1101.htm",
+      "role": "延伸",
+      "location": "卷八第 8–10 章，命令身体与命令自己",
+      "question": "发出命令与服从命令分别由谁承担？",
+      "test": "依次核对移动肢体和要求自己愿意的例子。",
+      "terms": [
+        "意志",
+        "命令",
+        "冲突"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "augustine-signs",
+      "title": "论基督教教义",
+      "author": "奥古斯丁",
+      "edition": "New Advent，《教父著作》英译本",
+      "url": "https://www.newadvent.org/fathers/1202.htm",
+      "role": "核心",
+      "location": "卷二第 1–3 章，自然符号与人为传达的符号",
+      "question": "符号的分类取决于哪些条件？",
+      "test": "对照烟、足迹、面部表情和语词的举例。",
+      "terms": [
+        "符号",
+        "意向",
+        "语言"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "augustine-trinity",
+      "title": "论三位一体",
+      "author": "奥古斯丁",
+      "edition": "New Advent，《教父著作》英译本",
+      "url": "https://www.newadvent.org/fathers/1301.htm",
+      "role": "核心",
+      "location": "卷十第 10–12 章，心灵的自知",
+      "question": "记忆、理解与意志如何彼此述说？",
+      "test": "核对三者指向自身和彼此指向的句子。",
+      "terms": [
+        "自知",
+        "记忆",
+        "理解",
+        "意志"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "augustine-city",
+      "title": "上帝之城·和平",
+      "author": "奥古斯丁",
+      "edition": "New Advent，《教父著作》英译本",
+      "url": "https://www.newadvent.org/fathers/1201.htm",
+      "role": "核心",
+      "location": "卷十九第 12–17 章，家庭和城邦的和平",
+      "question": "不同共同体所寻求的和平有何范围？",
+      "test": "按家庭、地上之城与天上之城列出例子。",
+      "terms": [
+        "和平",
+        "秩序",
+        "城邦"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "augustine-people",
+      "title": "上帝之城·人民",
+      "author": "奥古斯丁",
+      "edition": "New Advent，《教父著作》英译本",
+      "url": "https://www.newadvent.org/fathers/1201.htm",
+      "role": "延伸",
+      "location": "卷十九第 21、24 章，对西塞罗定义的讨论",
+      "question": "人民的定义更换了哪项条件？",
+      "test": "把引述西庇阿的段落和随后自拟的定义写在两栏。",
+      "terms": [
+        "人民",
+        "正义",
+        "共同之爱"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "augustine-evil",
+      "title": "信望爱手册",
+      "author": "奥古斯丁",
+      "edition": "New Advent，《教父著作》英译本",
+      "url": "https://www.newadvent.org/fathers/1302.htm",
+      "role": "核心",
+      "location": "第 10–14 章，损坏与恶",
+      "question": "善的减少在何种情况下终止？",
+      "test": "用文中健康、疾病与创伤的例子核对。",
+      "terms": [
+        "恶",
+        "匮乏",
+        "善"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "augustine-grace",
+      "title": "论恩典与自由意志",
+      "author": "奥古斯丁",
+      "edition": "New Advent，《教父著作》英译本",
+      "url": "https://www.newadvent.org/fathers/1510.htm",
+      "role": "延伸",
+      "location": "第 2–5 章，诫命与责任",
+      "question": "作者在哪些命令里追问选择能力？",
+      "test": "将经文引句和由引句发出的追问分开。",
+      "terms": [
+        "自由意志",
+        "恩典",
+        "责任"
+      ],
+      "stage": "source"
+    }
+  ]
+}

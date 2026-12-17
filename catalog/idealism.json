@@ -1,0 +1,160 @@
+{
+  "id": "idealism",
+  "name": "德国观念论：费希特与谢林",
+  "focus": "选读知识学、自然法、历史教育与先验哲学的主要篇章，另列两位作者对语言和制度的讨论。",
+  "works": [
+    {
+      "id": "idealism-science",
+      "title": "论知识学的概念",
+      "author": "费希特",
+      "edition": "德国文本档案馆，1794年德文版",
+      "url": "https://www.deutschestextarchiv.de/fichte_wissenschaftslehre_1794",
+      "role": "核心",
+      "location": "1794年版第一节，科学一般的概念",
+      "question": "一组命题怎样获得科学体系的统一性？",
+      "test": "核查第一原理、确定性和系统形式的先后关系。",
+      "terms": [
+        "知识学",
+        "第一原理",
+        "体系"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "idealism-outline",
+      "title": "知识学概论",
+      "author": "费希特",
+      "edition": "MIA 英译本，William Smith 译",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/ge/fichte.htm",
+      "role": "核心",
+      "location": "1810年文本第I节",
+      "question": "考察知识本身与研究某种特定知识有什么分别？",
+      "test": "找出作者暂时撇开的知识对象。",
+      "terms": [
+        "知识学",
+        "知识",
+        "反思"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "idealism-vocation",
+      "title": "人的使命",
+      "author": "费希特",
+      "edition": "杜塞尔多夫大学图书馆德文数字本",
+      "url": "https://nbn-resolving.org/urn:nbn:de:hbz:061:1-507127",
+      "role": "核心",
+      "location": "第二卷“知识”与第三卷“信仰”交界处",
+      "question": "对话中的知识为何引出行动问题？",
+      "test": "标出对话结束时的疑问和下一卷的首条要求。",
+      "terms": [
+        "怀疑",
+        "信仰",
+        "行动"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "idealism-right",
+      "title": "自然法权基础",
+      "author": "费希特",
+      "edition": "MIA 英译选段，Michael Baur 译",
+      "url": "https://www.marxists.org/archive/fichte/1796/natural-right.htm",
+      "role": "核心",
+      "location": "第一部分第3节，第二定理",
+      "question": "主体怎样意识到另一个自由行动者？",
+      "test": "追踪召唤、回应与行动空间的措辞。",
+      "terms": [
+        "承认",
+        "召唤",
+        "自由"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "idealism-state",
+      "title": "封闭的商业国",
+      "author": "费希特",
+      "edition": "MIA 英译选段，Fried、Sanders 编",
+      "url": "https://www.marxists.org/archive/fichte/1800/commercial-state.htm",
+      "role": "延伸",
+      "location": "题名解释，法权国家与商业国家",
+      "question": "两种国家边界分别依据什么关系划定？",
+      "test": "核对国内成员和对外贸易的例子。",
+      "terms": [
+        "法权国家",
+        "分工",
+        "贸易"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "idealism-language",
+      "title": "论语言能力和语言的起源",
+      "author": "费希特",
+      "edition": "维基文库德文录文",
+      "url": "https://de.wikisource.org/wiki/Von_der_Sprachfähigkeit_und_dem_Ursprung_der_Sprache",
+      "role": "延伸",
+      "location": "1795年文本第一部分，语言的定义",
+      "question": "哪些外在表现能算作传达思想的符号？",
+      "test": "核对无意流露和有意表示的差异。",
+      "terms": [
+        "语言",
+        "符号",
+        "意图"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "idealism-education",
+      "title": "对德意志民族的演讲",
+      "author": "费希特",
+      "edition": "Project Gutenberg 德文电子书 № 48340",
+      "url": "https://www.gutenberg.org/ebooks/48340",
+      "role": "延伸",
+      "location": "第二讲，新教育的性质",
+      "question": "教育的目标如何从传授知识延伸到塑造意志？",
+      "test": "核查旧教育和新教育的目标清单。",
+      "terms": [
+        "教育",
+        "意志",
+        "民族"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "idealism-transcendental",
+      "title": "先验唯心论体系",
+      "author": "谢林",
+      "edition": "MIA 英译选段，Peter Heath 译",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/ge/schellin.htm",
+      "role": "核心",
+      "location": "导论第1节及第一主要部分，知识的最高原理",
+      "question": "从主体和从客体出发会形成怎样的两类探究？",
+      "test": "按出发点和待说明项核对自然哲学与先验哲学。",
+      "terms": [
+        "先验哲学",
+        "主体",
+        "客体"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "idealism-history",
+      "title": "近代哲学史讲演录",
+      "author": "谢林",
+      "edition": "MIA 英译选段，Andrew Bowie 译",
+      "url": "https://www.marxists.org/reference/subject/philosophy/works/ge/schelli3.htm",
+      "role": "对读",
+      "location": "1833–1834年讲稿中评论黑格尔的选段",
+      "question": "谢林怎样质疑从纯有开始的论证？",
+      "test": "逐项标出对逻辑开端的引述和批评。",
+      "terms": [
+        "黑格尔",
+        "纯有",
+        "逻辑学"
+      ],
+      "stage": "source"
+    }
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "id": "nietzsche",
+  "name": "尼采",
+  "focus": "选读悲剧、历史、知识、价值谱系和自我叙述，从早期著述延伸至晚期作品。",
+  "works": [
+    {
+      "id": "nietzsche-tragedy",
+      "title": "悲剧的诞生",
+      "author": "尼采",
+      "edition": "Project Gutenberg 德文电子书 № 7206",
+      "url": "https://www.gutenberg.org/ebooks/7206",
+      "role": "核心",
+      "location": "正文第1–4节，日神与酒神",
+      "question": "梦和醉各用来说明哪种艺术经验？",
+      "test": "对照个体界限在两种状态中的叙述。",
+      "terms": [
+        "日神",
+        "酒神",
+        "悲剧"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nietzsche-history",
+      "title": "不合时宜的考察·历史对于人生的利弊",
+      "author": "尼采",
+      "edition": "Project Gutenberg 英文电子书 № 38226（Collins 译）",
+      "url": "https://www.gutenberg.org/ebooks/38226",
+      "role": "核心",
+      "location": "第二篇第2–3节，三种历史",
+      "question": "纪念、保存与批判过去分别适合什么需要？",
+      "test": "核对三种历史各自过度使用的情形。",
+      "terms": [
+        "历史",
+        "生命",
+        "遗忘"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nietzsche-human",
+      "title": "人性的，太人性的",
+      "author": "尼采",
+      "edition": "Project Gutenberg 德文电子书 № 7207",
+      "url": "https://www.gutenberg.org/ebooks/7207",
+      "role": "延伸",
+      "location": "第一卷第1–2节，概念和感觉的化学",
+      "question": "对立价值的来源问题为何会引向历史研究？",
+      "test": "逐项核对开篇列出的成对概念。",
+      "terms": [
+        "历史哲学",
+        "价值",
+        "起源"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nietzsche-dawn",
+      "title": "朝霞",
+      "author": "尼采",
+      "edition": "Project Gutenberg 英文电子书 № 39955（Kennedy 译）",
+      "url": "https://www.gutenberg.org/ebooks/39955",
+      "role": "延伸",
+      "location": "第9节，习俗的道德",
+      "question": "一个人为何会因独立行动而被判为不道德？",
+      "test": "记录服从习俗和追求效果两种行动理由。",
+      "terms": [
+        "习俗",
+        "道德",
+        "服从"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nietzsche-madman",
+      "title": "快乐的科学·疯子",
+      "author": "尼采",
+      "edition": "Project Gutenberg 英文电子书 № 52124（该卷译者含 Cohn、Common、Petre）",
+      "url": "https://www.gutenberg.org/ebooks/52124",
+      "role": "核心",
+      "location": "第125节，市场上的疯子",
+      "question": "谁在听疯子说话，听众最初怎样回应？",
+      "test": "标出宣告、反问和关于时机的末段。",
+      "terms": [
+        "上帝之死",
+        "虚无主义",
+        "时间"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nietzsche-return",
+      "title": "快乐的科学·最大的重负",
+      "author": "尼采",
+      "edition": "Project Gutenberg 英文电子书 № 52124（该卷译者含 Cohn、Common、Petre）",
+      "url": "https://www.gutenberg.org/ebooks/52124",
+      "role": "核心",
+      "location": "第341节，恶魔提出的设问",
+      "question": "永远重复的设问要求当事人怎样看待此生？",
+      "test": "分别记录两种反应以及设问保留的生活细节。",
+      "terms": [
+        "永恒轮回",
+        "肯定",
+        "生命"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nietzsche-zarathustra",
+      "title": "查拉图斯特拉如是说",
+      "author": "尼采",
+      "edition": "Project Gutenberg 德文电子书 № 7205",
+      "url": "https://www.gutenberg.org/ebooks/7205",
+      "role": "核心",
+      "location": "第一部，论三种变形",
+      "question": "骆驼、狮子与孩子各自要承担什么任务？",
+      "test": "沿三次变形核对命令、拒绝和创造的意象。",
+      "terms": [
+        "精神",
+        "变形",
+        "创造"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nietzsche-beyond",
+      "title": "善恶的彼岸",
+      "author": "尼采",
+      "edition": "Project Gutenberg 德文电子书 № 7204",
+      "url": "https://www.gutenberg.org/ebooks/7204",
+      "role": "核心",
+      "location": "第一章第1–6节，哲学家的偏见",
+      "question": "追问真理的价值和询问一句话真假有何不同？",
+      "test": "标出开篇质问求真意志的几处主语。",
+      "terms": [
+        "求真意志",
+        "偏见",
+        "价值"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nietzsche-genealogy",
+      "title": "论道德的谱系·善恶与好坏",
+      "author": "尼采",
+      "edition": "Project Gutenberg 英文电子书 № 52319（该卷译者含 Kennedy、Samuel）",
+      "url": "https://www.gutenberg.org/ebooks/52319",
+      "role": "核心",
+      "location": "第一篇第10–11节，怨恨与价值判断",
+      "question": "两种价值判断各从谁的形象出发？",
+      "test": "按评价者、自称与称呼对手的次序列表。",
+      "terms": [
+        "怨恨",
+        "主人道德",
+        "奴隶道德"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nietzsche-debt",
+      "title": "论道德的谱系·负债与罪责",
+      "author": "尼采",
+      "edition": "Project Gutenberg 英文电子书 № 52319（该卷译者含 Kennedy、Samuel）",
+      "url": "https://www.gutenberg.org/ebooks/52319",
+      "role": "延伸",
+      "location": "第二篇第4–8节，债权人与债务人",
+      "question": "债务与罪责的关系借助哪些语言和制度材料提出？",
+      "test": "核对德语词形，另列补偿和惩罚的例子。",
+      "terms": [
+        "债务",
+        "罪责",
+        "惩罚"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nietzsche-idols",
+      "title": "偶像的黄昏",
+      "author": "尼采",
+      "edition": "Project Gutenberg 德文电子书 № 7203",
+      "url": "https://www.gutenberg.org/ebooks/7203",
+      "role": "延伸",
+      "location": "“真实世界”如何终于变成了寓言一节",
+      "question": "六个阶段中“真实世界”被赋予了什么地位？",
+      "test": "按阶段抄录可知性与可达性的变化。",
+      "terms": [
+        "真实世界",
+        "现象",
+        "形而上学"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "nietzsche-ecce",
+      "title": "瞧，这个人",
+      "author": "尼采",
+      "edition": "Project Gutenberg 德文电子书 № 7202",
+      "url": "https://www.gutenberg.org/ebooks/7202",
+      "role": "延伸",
+      "location": "为什么我写出这么好的书一章中回顾《悲剧的诞生》处",
+      "question": "晚年自述怎样为早期著作指定问题？",
+      "test": "与初版开头并读，分别记下写作时点。",
+      "terms": [
+        "自述",
+        "悲剧",
+        "作品解释"
+      ],
+      "stage": "source"
+    }
+  ]
+}

@@ -1,0 +1,313 @@
+[
+  {
+    "id": "ethics-ii-6-aim",
+    "unit": "aristotle-virtue-aim",
+    "location": "II.6，1106b8–16，从比较德性与技艺到断定德性的目标",
+    "step": "各门技艺以适中为目标和标准，德性如同自然，比任何技艺更精确、更好，由此推到德性也以适中为目标。",
+    "gap": "两个严格的程度比较均可成立，技艺的目标和作品标准也可以完全保留，却仍可改变德性是否以适中为目标。比较的两种属性没有限定第三种属性。",
+    "scope": "只检验该条件句能否严格推出结论。若这是类比，反例只说明类比的限度。未检验 1106b16 起关于情感和行动的另一组理由。待独立复核。",
+    "counterexamples": [
+      "LeanPhi/Aristotle/VirtueAim.lean#comparisonCounterexample"
+    ]
+  },
+  {
+    "id": "madhyamaka-2-5-moves",
+    "unit": "madhyamaka-motion",
+    "location": "《中论》第二品第 5 偈及释文，T30.1564.4a13–17",
+    "step": "答者从据去法划定去时、去时中有去，得到二种去，下一偈以二去法为条件。",
+    "gap": "两种描述各有实例，尚不能推出动作数为二。一次过桥可以既划出时段又发生在其中。",
+    "scope": "仅检验从两种描述推到两个不同动作。若只区分说明方式，或论敌已规定两者互斥，此例不反驳该读法。待独立复核。",
+    "counterexamples": [
+      "LeanPhi/Madhyamaka/Motion.lean#oneMoveCounterexample"
+    ]
+  },
+  {
+    "id": "madhyamaka-2-6-walkers",
+    "unit": "madhyamaka-motion",
+    "location": "《中论》第二品第 6 偈及释文，T30.1564.4a18–22",
+    "step": "答者由两个不同的去法及去法不能离开去者，推出两个去者。",
+    "gap": "每个动作恰有一位行者，不能排除两个动作都由甲承担。第二步的反例直接承认有两个动作。",
+    "scope": "按自然人数行者。若 4a21 已明说一人不得有二去，或按动作区分行者身份，该例不适用。待独立复核。",
+    "counterexamples": [
+      "LeanPhi/Madhyamaka/Motion.lean#sharedWalkerCounterexample"
+    ]
+  },
+  {
+    "id": "kant-iv-422",
+    "unit": "kant-groundwork",
+    "location": "AA IV 422.31–36，借款例的普遍化到无人相信",
+    "step": "设想人人在自认为陷入困境时都可以作虚假许诺，由此断言听者不会相信这种承诺。",
+    "gap": "即使人人遵守准则，听者也知道规则，他仍可能把同样说会还钱的困境者当成普通借款人，相信其有意履行并放贷。",
+    "scope": "只检查第二章的条件准则与意图信念。第一章 403.15–17 另提轻率相信和回敬。未处理制度性许诺是否可能。",
+    "counterexamples": [
+      "LeanPhi/Kant/Promise.lean#countermodel"
+    ]
+  },
+  {
+    "id": "descartes-iii-34-present",
+    "unit": "descartes-conservation",
+    "location": "《第三沉思》§33 末至 §34，AT VII 49–50。对读《第一组答辩》AT VII 111",
+    "step": "从每层都有当下的保存者且原因的实在性至少与结果一样多，推到沿这条依赖关系追问必能到达自存者。",
+    "gap": "各层同时成立、每次都能找到不同的合格保存者、路径没有循环，仍不保证追问会停。即使 0 自存，由 1 依次追到 2、3、… 也不会遇到它。",
+    "scope": "只检验终止断言的所给理由。若直接接受 §34 的终止断言，余下的推导成立。《第一组答辩》另加能保存他物就能自存，足以在一步内终止。没有反驳上帝存在。待独立复核。",
+    "counterexamples": [
+      "LeanPhi/Descartes/Conservation.lean#presentCounterexample"
+    ]
+  },
+  {
+    "id": "descartes-i-5-signs",
+    "unit": "descartes-waking-signs",
+    "location": "《第一沉思》§5 末，AT VII 19，第 7–22 行",
+    "step": "从回忆过去在梦中被相似的想法骗过，推到从来不能凭确切标志分辨梦醒。",
+    "gap": "只要有一对经历线索完全相同，就能排除每次都能分对的规则。但即使每一项线索都曾入梦，也没有排除两项同时出现足以在这一次确认清醒。",
+    "scope": "仅检验“从无一次能确认清醒”的读法。若 §5 开头已经承诺每次都可整组重现，或目标只是获得暂缓同意的理由，反例不适用。待独立复核。",
+    "counterexamples": [
+      "LeanPhi/Descartes/WakingSigns.lean#pastCounterexample"
+    ],
+    "implicit": [
+      "在醒睡二分且能穷查记录的范围内，每次清醒的全部可用线索都须能在同一个梦里一起重现。"
+    ]
+  },
+  {
+    "id": "mozi-feigong-count",
+    "unit": "mozi-feigong",
+    "location": "第十七篇第二段，从一人例推到十人、百人",
+    "step": "由亏人越多、罪越重和杀一人有一死罪，推到十人恰有十项、百人恰有百项死罪。",
+    "gap": "即使死罪项数随正人数严格递增，也只保证下界。人数平方满足一人的基准和全部排序，在十人和百人处都超过确数。",
+    "scope": "仅检验由排序和一人基准推出确数的读法。若逐人计罪已是约定，或原句只给下界，反例不适用。未否定攻国不义。",
+    "counterexamples": [
+      "LeanPhi/Mozi/Feigong.lean#squareCounterexample"
+    ],
+    "implicit": [
+      "在上述整数计数下，从一人至百人，每增加一位受害者，死罪项数至多增一。必要性见 totalsIffStepCap。"
+    ]
+  },
+  {
+    "id": "mozi-jianai-hatred",
+    "unit": "mozi-jianai-hatred",
+    "location": "第十四篇，从第二、三段的乱源总括和兼爱设问到末段后一判断",
+    "step": "各乱事皆起于不相爱，兼相爱可以排除诸乱。末段再判定交相恶则乱。",
+    "gap": "即使相恶使各类关系都缺少关爱，有了乱事的必要条件也未必有乱事。保留六类乱事、兼爱而治以及相恶而乱的实例，仍可另有相恶却克制的一行。",
+    "scope": "限于上篇的故字解释所举乱事、相恶指敌意而慈孝按行为判定。若故字给出普遍充分条件、相恶已包含失慈，或采用中篇不相爱必交战的条件，须重新判断。原文归因待独立复核。",
+    "counterexamples": [
+      "LeanPhi/Mozi/JianaiOrder.lean#hatredCounterexample"
+    ]
+  },
+  {
+    "id": "mozi-feiming-cases",
+    "unit": "mozi-feiming-order",
+    "location": "举汤和文王后重申义人在上则天下必治",
+    "step": "以两位义人施政获支持、王天下的事迹，说明义人当政必有治世。",
+    "gap": "承认两次都治，保持两例的一切正面判断不动，另一次义人在位的情境仍可未治。存在实例不足以保证全称判断。",
+    "scope": "只查两例能否演绎地保证无例外。第三种情境是逻辑见证，未断言历史上发生过。经验支持与后文赏罚机制另查。",
+    "counterexamples": [
+      "LeanPhi/Mozi/Feiming.lean#orderCounterexample"
+    ]
+  },
+  {
+    "id": "hume-t-1-3-14-33",
+    "unit": "hume-causation",
+    "location": "T 1.3.14.33，SBN 171，第二条推论",
+    "step": "对象是否恒常结合、心灵是否形成预期各有两种可能，由此断言偶然与绝对必然之间没有中间情形。",
+    "gap": "两次排中没有排除两项不同步。面对同一稳定规律，初见者尚无预期而熟手已有预期。",
+    "scope": "按偶然要求两项皆无、预期针对具体观察者的读法。若偶然只是两项不兼具，二分成立。未把预期强弱当成必然的新种类。",
+    "counterexamples": [
+      "LeanPhi/Hume/Necessity.lean#trainingCounterexample"
+    ],
+    "implicit": [
+      "即使承认没有结合就没有预期，仍须证明凡有恒常结合，所指的观察者当时就一定已形成预期。"
+    ]
+  },
+  {
+    "id": "hume-t-1-3-15-7",
+    "unit": "hume-common-quality",
+    "location": "T 1.3.15.6–7，SBN 173–174，第四条规则到第五条规则",
+    "step": "由相同效果指向同类原因，转到把效果归于我们已经发现的共同性质。",
+    "gap": "同一类内芯稳定产生同一音高，但每张高音卡都有同面低音卡。任何覆盖全部高音卡的图案条件也覆盖全部低音卡。",
+    "scope": "固定读卡器，归因至少要能说明一次高低音之别。只检验凭已有发现作归因的读法。第 11 段要求继续试验，仍有可能找到内芯。两两相似的检验共用这一模型。",
+    "counterexamples": [
+      "LeanPhi/Hume/CommonQuality.lean#cardCounterexample"
+    ],
+    "implicit": [
+      "要凭已知性质至少排除一个不同结果的事例，须有一个对照的已知特征组合在全部目标事例中都没有出现。"
+    ]
+  },
+  {
+    "id": "hume-e-7-29",
+    "unit": "hume-dependence",
+    "location": "E 7.29，第一项因果定义中的“换句话说”",
+    "step": "从本次甲后有乙、同类甲之后总有同类乙，改述为若无这次甲便不会有这次乙。",
+    "gap": "有甲时的规律没有排除撤去甲后乙仍发生。反向也不成立，本次不可少的条件在另一背景中未必足够。",
+    "scope": "固定背景撤去本次甲，同类按事件种类划分。若只比较相同背景，正向仍失败，反向在这个模型中成立。两条未证条件限于原先的比较范围。待独立复核。",
+    "counterexamples": [
+      "LeanPhi/Hume/CausalInference.lean#forwardCounterexample",
+      "LeanPhi/Hume/CausalInference.lean#reverseCounterexample"
+    ],
+    "implicit": [
+      "正向须排除其他独立点灯的途径。已知无脉冲也无提示音时灯灭，须说明消音后单有脉冲也不能点灯。",
+      "反向须说明提示音在其他同类事例中也足以点灯，即撤去背景脉冲仍会亮。"
+    ]
+  },
+  {
+    "id": "hume-t-1-1-1-10",
+    "unit": "hume-impressions",
+    "location": "T 1.1.1.7、10，作者自举的缺色例",
+    "step": "严格命题要求简单观念首次出现前已有对应印象。若观察者成功补出从未见过的蓝色调，此要求失败。",
+    "scope": "仅反驳无例外的全称形式。休谟自己承认例外，不另计论证缺口，也没有证明实际补色能力。",
+    "counterexamples": [
+      "LeanPhi/Hume/MissingShade.lean#compareTrials"
+    ]
+  },
+  {
+    "id": "ethics-i-1",
+    "unit": "spinoza-argument-audit",
+    "location": "I.1 D3、D5 → 实体本性在先",
+    "step": "样态通过实体构想，实体无需他物，因而实体在本性上先于样态。",
+    "gap": "D5 没有明说这种构想不可替代。即便概念依赖单向成立，仍能反转独立的本性优先关系。",
+    "scope": "两个模型都保留一个实体及其样态。只计算同一处证明，区分两种关系取值。",
+    "counterexamples": [
+      "LeanPhi/Spinoza/E1P1.lean#withoutNecessity",
+      "LeanPhi/Spinoza/E1P1.lean#withoutPriorityBridge"
+    ]
+  },
+  {
+    "id": "ethics-i-2",
+    "unit": "spinoza-ethics-i2",
+    "location": "I.2 D3 → 无共同之处",
+    "step": "两个实体各自独立、属性不交，据此断定没有任何共同的概念内容。",
+    "gap": "概念不依赖彼此仍可共享一般内容。取甲只有属性 a，乙只有 b，二者的概念内容都含 a 和 b。",
+    "scope": "采用广义共同内容。若共同之处仅指共享属性，则前件已经给出结论。",
+    "counterexamples": [
+      "LeanPhi/Spinoza/E1Tests.lean#disjointButCommon"
+    ]
+  },
+  {
+    "id": "ethics-i-7",
+    "unit": "spinoza-argument-audit",
+    "location": "I.7 由 I.6 推论转入自因的一句",
+    "step": "排除外在产生者后直接断言实体自因，再引用 D1。",
+    "gap": "令一个实体无外因且非自因，其本质也不蕴含存在。D1 双向成立，外因仍被排除。",
+    "scope": "只检验 I.6 推论和 D1。I.8 附释二第 III、IV 点后来讨论了因由穷尽，不能说全书未提。",
+    "counterexamples": [
+      "LeanPhi/Spinoza/E1Tests.lean#noCauseAtAll"
+    ],
+    "implicit": [
+      "在此步，实体不能既没有外在产生者又非自因。"
+    ]
+  },
+  {
+    "id": "ethics-i-9",
+    "unit": "spinoza-argument-audit",
+    "location": "I.9 证明只引 D4",
+    "step": "从属性的识别条件，推出实在性越多的事物有越多属性。",
+    "gap": "令两物的属性与理智所见完全相同，只有一方多一个实在方面。D4 仍成立。",
+    "scope": "两处的“更多”按严格包含检验。未断定实在性只有这一个度量。",
+    "counterexamples": [
+      "LeanPhi/Spinoza/E1P09_16.lean#d4WithoutComparison"
+    ]
+  },
+  {
+    "id": "ethics-i-10",
+    "unit": "spinoza-argument-audit",
+    "location": "I.10 D4 引至 D3 后的主语变化",
+    "step": "实体经自身构想，构成其本质的每个属性也应经自身构想。",
+    "gap": "一个实体可以不依赖别物，而其一个属性须借另一个属性构想。D3、D4 没有排除这种依赖。",
+    "scope": "把属性和实体分别作构想对象。若二者的构想按定义不可分，需要重查。",
+    "counterexamples": [
+      "LeanPhi/Spinoza/E1P09_16.lean#Test.withoutTransfer"
+    ]
+  },
+  {
+    "id": "ethics-i-11",
+    "unit": "spinoza-argument-audit",
+    "location": "I.11 首证末句，A7 与 I.7",
+    "step": "由不能构想神不存在，推出神在所有情境中存在。",
+    "gap": "一个情境中神存在，另一情境中缺席，缺席不可构想。D6 局部描述、A7 和 I.7 仍成立。",
+    "scope": "限于区分可构想性和情境必然性的读法，另两条证明不在此列。",
+    "counterexamples": [
+      "LeanPhi/Spinoza/E1P09_16.lean#Test.withoutImagination"
+    ],
+    "implicit": [
+      "若有情境使该候选神缺席，就可以构想其不存在。"
+    ]
+  },
+  {
+    "id": "ethics-i-11-power",
+    "unit": "spinoza-aliter",
+    "location": "I.11 第二段 Aliter，从只有有限者的归谬到一无所有或绝对无限者必然存在",
+    "step": "排除必然存在者全都有限，再由我们存在，推出绝对无限者必然存在。",
+    "gap": "在 D2 的有限性读法下，必然存在的实体 k 可以不受同类限制却只有一个属性。有限样态确有实例，k 在两个情境都存在，符合完整神性描述的候选项却都不出现。",
+    "scope": "仅检验第二段另证的分类步骤。采用同情境的 I.5，区分本质判断与情境存在。若有限者覆盖一切非绝对无限者，或能独立证明神至少出现一次，该反例不适用。",
+    "counterexamples": [
+      "LeanPhi/Spinoza/AliterPower.lean#countermodel"
+    ]
+  },
+  {
+    "id": "ethics-i-20",
+    "unit": "spinoza-argument-audit",
+    "location": "I.20 证明末句，同一组属性到同一内容",
+    "step": "依 I.19、D8、D4，同一组属性表达存在和本质，进而认定二者同一。",
+    "gap": "令同一属性表达两项不同内容，即使保留表达闭包也无法排除内容有别。",
+    "scope": "以表达关系检验该步。“构成”若另有更强的同一性条件须再查。",
+    "counterexamples": [
+      "LeanPhi/Spinoza/E1P17_26.lean#sameExpressionDifferentContents"
+    ],
+    "implicit": [
+      "神的存在与本质若由完全相同的属性表达，就不能是两项可区分的内容。"
+    ]
+  },
+  {
+    "id": "ethics-i-25",
+    "unit": "spinoza-argument-audit",
+    "location": "I.25 正证中援引 A4 的一步",
+    "step": "假设神并非本质因，随即说事物本质可脱离神构想，再以 I.15 导出矛盾。",
+    "gap": "A4 给 C → N，不能由 ¬C 得到 ¬N。产物的本质需要通过神构想，神可为其存在因而非本质因。",
+    "scope": "仅检验正证。I.15 已让步至本质层面。I.25 附释援引 I.16 的路线另查。两条新增否定定理复用此例。",
+    "counterexamples": [
+      "LeanPhi/Spinoza/E1P17_26.lean#dependenceWithoutCause"
+    ],
+    "implicit": [
+      "对于该本质，若神不是它的原因，构想它就不需要神。"
+    ]
+  },
+  {
+    "id": "ethics-i-34",
+    "unit": "spinoza-argument-audit",
+    "location": "I.34 I.11、I.16 及推论到原理同一",
+    "step": "自身与万物由神的本质而来，因此神的能力与本质是同一原理。",
+    "gap": "就算两种原理给出相同的所有结果，仍可有两个不同的原理。",
+    "scope": "检验把同一读作对象相等的步骤。只谈结果相同时成立。",
+    "counterexamples": [
+      "LeanPhi/Spinoza/E1P27_36.lean#distinctGrounds"
+    ],
+    "implicit": [
+      "在神的能力与本质这一对原理上，产生结果的范围足以判别原理同一性。"
+    ]
+  },
+  {
+    "id": "ethics-i-36",
+    "unit": "spinoza-argument-audit",
+    "location": "I.36 证明末句从 I.16 到个体作用",
+    "step": "每物表达神的能力，且整体有无限多种结果，由此推到每物各有结果。",
+    "gap": "让甲乙都表达同一能力，方式 n 对应结果 n。甲产生全部结果而乙没有结果。整体的无限与覆盖均保留。",
+    "scope": "S07 只取 I.25 推论、I.34、I.16。S08 另在 Joint 开篇与 I.1–35 下允许任意正长度有限因果路径，间接无限样态和有限端点均无出边。两种模型同查 I.36 末句。",
+    "counterexamples": [
+      "LeanPhi/Spinoza/ArgumentAudit.lean#noIndividualEffect",
+      "LeanPhi/Spinoza/EffectGap.lean#countermodel"
+    ]
+  },
+  {
+    "id": "ethics-ii-7",
+    "unit": "spinoza-ethics-2",
+    "location": "II.7 证明由 I.A4 到两种联系相同",
+    "step": "每个结果的观念依赖对原因的认识，由此断言观念与事物的次序和联系相同。",
+    "gap": "事物侧有甲到乙，观念侧另有丙到乙。两个严格偏序满足前向依赖和涉及，却无法一一配成同一关系。",
+    "scope": "限明引和逐对双向一致的读法。前向保持可证。附释的一物两种表达另作检验。",
+    "counterexamples": [
+      "LeanPhi/Spinoza/IdeaOrder.lean#countermodel"
+    ],
+    "implicit": [
+      "若乙的观念以这里的意义依赖甲的观念，事物甲和乙之间也必有相应的因果联系。"
+    ]
+  }
+]

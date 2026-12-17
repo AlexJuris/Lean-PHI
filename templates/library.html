@@ -22,8 +22,9 @@ h1,h2,h3,p{margin:0}
 h1,h2,h3{font-family:var(--serif);line-height:1.38}
 h1{font-size:clamp(28px,3vw,39px);letter-spacing:.05em}
 small,.muted,footer{color:var(--muted);font-size:13px}
-.stats{display:flex;gap:24px}
-.stat{border-left:1px solid var(--rule);padding:0 7px 0 18px;font-size:13px;color:var(--muted)}
+.stats{display:flex;gap:20px;flex-wrap:wrap}
+.stats .stat{border-left:2px solid var(--rule);padding:3px 8px 3px 12px;font-size:13px;color:var(--muted);text-align:left}
+.stats .stat:hover,.stats .stat[aria-pressed=true]{background:var(--tint);color:var(--teal);border-color:var(--teal)}
 .stat b{display:block;font:31px Georgia,serif;color:var(--ink)}
 input,button,select,textarea{font:inherit;color:inherit;max-width:100%}
 button,select{cursor:pointer}
@@ -34,9 +35,11 @@ button:focus-visible,select:focus-visible,input:focus-visible,a:focus-visible{ou
 .tools input{flex:1;min-width:240px}
 .tools select{max-width:310px}
 #clear{padding:6px 8px;color:var(--rust)}
+.reading{display:inline-flex;align-items:center;gap:8px;color:var(--teal);cursor:pointer;margin-top:8px;font-size:14px}
+.reading input{accent-color:var(--teal);margin:0}
 #guide{background:var(--tint);padding:12px 18px;border-left:3px solid var(--teal)}
 .workspace{display:grid;grid-template-columns:190px minmax(315px,1fr) minmax(380px,1.14fr);gap:24px;align-items:start;margin-top:20px}
-#groups{display:grid;gap:3px}
+#groups{display:grid;gap:3px;max-height:max(460px,calc(100vh - 365px));overflow:auto;scrollbar-width:thin}
 .group{display:flex;gap:10px;align-items:center;padding:8px 10px;border-radius:4px;text-align:left}
 .group small{margin-left:auto;font:13px Georgia;color:inherit}
 .group:hover,.entry:hover{background:#efefe8}
@@ -71,7 +74,7 @@ footer{margin:24px auto 0;padding:16px 0 24px;border-top:1px solid var(--rule)}
 @media(max-width:1040px){
 .workspace{grid-template-columns:minmax(270px,1fr) minmax(330px,1.16fr);gap:16px}
 aside{grid-column:1/-1}
-#groups{display:flex;flex-wrap:wrap;gap:4px}
+#groups{display:flex;flex-wrap:wrap;gap:4px;max-height:142px}
 .group{padding:6px 9px;font-size:14px;border:1px solid var(--rule)}
 aside .eyebrow{display:none}
 .tools select{max-width:265px}
@@ -79,7 +82,8 @@ aside .eyebrow{display:none}
 @media(max-width:720px){
 header{gap:8px;padding:12px 0}
 nav,.stats{gap:14px}
-.stat{padding:0 0 0 10px}
+.stats{gap:8px;width:100%}
+.stats .stat{flex:1;padding:0 3px 0 6px;font-size:12px}
 .stat b{font-size:24px}
 .heading{padding:15px 0}
 .workspace{display:block}
@@ -101,59 +105,98 @@ article{margin-top:18px}
 </header>
 <main>
 <div class="heading">
-<div><h1>哲学原典研究目录</h1><p class="muted">从一处原文出发，比较两种读法，检验一个推论。</p></div>
-<div class="stats" id="stats"></div>
+<div><h1>哲学原典研究目录</h1><p id="question"></p><p class="muted" id="coverage"></p>
+<label class="reading"><input type="checkbox" id="firstRead">先读原典，隐藏旧问题、提示与判定</label></div>
+<div class="stats" id="stats" role="group" aria-label="按已登记的发现筛选"></div>
 </div>
 <div class="tools">
-<input type="search" id="search" aria-label="检索原典" placeholder="搜索书名、概念、案例编号或问题">
+<input type="search" id="search" aria-label="检索原典" placeholder="搜索书名、作者、概念或编号">
+<select id="section" aria-label="分区"><option value="">全部分区</option></select>
+<select id="access" aria-label="资料入口"><option value="">全部资料入口</option></select>
 <select id="route" aria-label="对读路线"><option value="">全部对读路线</option></select>
 <select id="stage" aria-label="研究阶段"><option value="">全部阶段</option></select>
+<select id="verdict" aria-label="推理判定"><option value="">全部判定</option><option value="target">已列前提与结论</option><option value="recheck">回查已有研究</option></select>
 <select id="role" aria-label="选读类型"><option value="">全部类型</option></select>
 <button id="clear">重置</button>
 </div>
 <div id="guide" hidden></div>
 <div class="workspace">
-<aside><div class="eyebrow">哲学体系</div><div id="groups"></div></aside>
+<aside><div class="eyebrow">体系与专题</div><div id="groups"></div></aside>
 <section><div class="eyebrow" id="count" aria-live="polite"></div><div id="list"></div></section>
 <article id="study" aria-live="polite"></article>
 </div>
 </main>
-<footer>统计按选读单元计，同一部作品可有多个问题。星级表示初步选题判断。Lean 检查给定前提下的推导，文本忠实度仍需独立复核。</footer>
+<footer>三项只计逐项登记的发现，范围可重叠。反例包括作者自己举出的例外。旧案例尚未全部回查。<a href="../research/README.md#如何评价研究进度">统计口径</a> · 书目检索和出版记录用于寻书。Lean 检查给定前提下的推导，原文归因仍需独立复核。</footer>
 <script type="application/json" id="data"><!--CATALOG--></script>
 <script>
 "use strict";
-const {groups,routes,stages,repo}=JSON.parse(document.getElementById("data").textContent);
+const {groups,routes,stages,repo,sections,access,question,instructions,actions,findings,counts,verdicts,arguments:targets,checks,rechecks,locate,firstRead}=JSON.parse(document.getElementById("data").textContent);
 const $=id=>document.getElementById(id);
 const byId=new Map(groups.map(g=>[g.id,g]));
-const works=groups.flatMap(g=>g.works.map(w=>({...w,gid:g.id})));
+const areas=new Map(sections.flatMap(s=>s.groups.map(gid=>[gid,s])));
+const works=groups.flatMap(g=>g.works.map(w=>({access:"text",...w,gid:g.id,section:areas.get(g.id).id})));
+const evidence=new Map();
+for(const row of findings){
+  if(!evidence.has(row.unit))evidence.set(row.unit,[]);
+  evidence.get(row.unit).push(row);
+}
+const index=new Map(works.map(w=>[w.id,[areas.get(w.gid).name,byId.get(w.gid).name,w.id,w.case,w.author,w.book,
+  w.title,w.location,w.edition,w.question,w.test,w.summary,w.verdict,targets[w.id],...w.terms,...Object.values(w.proofs||{}).flat(),
+  ...(evidence.get(w.id)||[]).flatMap(r=>Object.values(r).flat())].join(" ").toLowerCase()]));
 const units=new Map(works.map(w=>[w.id,w]));
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const label=w=>`<span class="state ${w.stage}">${esc(stages[w.stage])}</span>`;
-let selected=location.hash.slice(1),group="";
+let selected=location.hash.slice(1),group="",metric="";
 const options=(id,pairs)=>pairs.forEach(([v,name])=>$(id).add(new Option(name,v)));
 options("route",routes.map((r,i)=>[String(i),r.name]));
 options("stage",Object.entries(stages));
+options("verdict",verdicts.map(v=>[v,v]));
 options("role",[...new Set(works.map(w=>w.role))].map(x=>[x,x]));
-$("stats").innerHTML=[[groups.length,"哲学体系"],[works.length,"选读单元"],[routes.length,"对读路线"],[works.filter(w=>w.proofs).length,"有 Lean 证据"]]
-.map(([n,t])=>`<div class="stat"><b>${n}</b>${t}</div>`).join("");
-$("groups").innerHTML=[{id:"",name:"全部体系",works},...groups].map(g=>
-`<button class="group" data-group="${esc(g.id)}">${esc(g.name)}<small>${g.works.length}</small></button>`).join("");
+options("section",sections.map(s=>[s.id,s.name]));
+options("access",Object.entries(access));
+$("question").textContent=question;
+$("coverage").textContent=`${groups.length} 个体系 · ${works.length} 个选读单元 · ${routes.length} 条对读路线 · 点击数字筛选已登记的发现`;
+const fields={"可定位的论证缺口":"gap","机验反例":"counterexamples","未经证明的隐含前提":"implicit"};
+$("stats").innerHTML=Object.entries(counts).map(([label,n])=>
+  `<button class="stat" data-field="${fields[label]}" aria-pressed="false"><b>${n}</b>${esc(label)}</button>`).join("");
+$("stats").onclick=event=>{
+  const b=event.target.closest("button");
+  if(!b)return;
+  const next=metric===b.dataset.field?"":b.dataset.field;
+  reset();metric=next;selected="";render();
+};
 function reset(){
-  group="";
-  for(const key of ["search","route","stage","role"])$(key).value="";
+  group="";metric="";
+  for(const key of ["search","route","stage","role","section","access","verdict"])$(key).value="";
 }
 function render(){
+  for(const b of $("stats").children)b.setAttribute("aria-pressed",b.dataset.field===metric);
   const route=routes[$("route").value];
   const terms=$("search").value.toLowerCase().trim().split(/\s+/);
-  const info=route?.test || byId.get(group)?.focus;
+  const reading=$("firstRead").checked;
+  const info=reading?"":route?.test || byId.get(group)?.focus;
   $("guide").hidden=!info;
   $("guide").textContent=info || "";
-  document.querySelectorAll(".group").forEach(b=>b.setAttribute("aria-pressed",b.dataset.group===group));
-  const items=(route?route.units.map(id=>units.get(id)):works).filter(w=>{
-    if((group&&group!==w.gid)||["stage","role"].some(k=>$(k).value&&$(k).value!==w[k]))return false;
-    const haystack=[byId.get(w.gid).name,w.id,w.case,w.author,w.book,w.title,w.location,w.edition,w.question,w.test,w.summary,...w.terms,...Object.values(w.proofs||{}).flat()].join(" ").toLowerCase();
-    return terms.every(t=>haystack.includes(t));
+  const verdict=$("verdict").value;
+  const matches=(route?route.units.map(id=>units.get(id)):works).filter(w=>{
+    if(verdict==="target" && !w.argument)return false;
+    if(verdict==="recheck" && !rechecks[w.id])return false;
+    if(verdict && verdict!=="target" && verdict!=="recheck" && w.verdict!==verdict)return false;
+    if(metric&&!evidence.get(w.id)?.some(row=>row[metric]))return false;
+    if(["stage","role","section","access"].some(k=>$(k).value&&$(k).value!==w[k]))return false;
+    return terms.every(t=>index.get(w.id).includes(t));
   });
+  const counts=new Map([["",matches.length]]);
+  for(const w of matches)counts.set(w.gid,(counts.get(w.gid)||0)+1);
+  const visible=sections.flatMap(s=>s.groups).filter(id=>counts.has(id)||id===group).map(id=>byId.get(id));
+  $("groups").innerHTML=[{id:"",name:"全部体系"},...visible].map(g=>
+    `<button class="group" data-group="${esc(g.id)}" aria-pressed="${g.id===group}">${esc(g.name)}<small>${counts.get(g.id)||0}</small></button>`).join("");
+  const items=matches.filter(w=>!group||group===w.gid);
+  // An exact case or unit code takes precedence over studies that merely cite it.
+  if(terms.length===1 && terms[0]){
+    const pos=items.findIndex(w=>w.id===terms[0] || w.case?.toLowerCase()===terms[0]);
+    if(pos>0)items.unshift(...items.splice(pos,1));
+  }
   if(!items.some(w=>w.id===selected))selected=items[0]?.id||"";
   if(location.hash && location.hash.slice(1)!==selected){
     history.replaceState(null,"",location.href.split("#")[0]+(selected?"#"+selected:""));
@@ -161,7 +204,7 @@ function render(){
   $("count").textContent="选读单元  /  "+items.length;
   $("list").innerHTML=items.map(w=>`<button class="entry" data-id="${w.id}" aria-current="${selected===w.id}">
     <div class="line"><strong>${esc(w.title)}</strong>${label(w)}</div>
-    <small>${esc(byId.get(w.gid).name)} · ${esc(w.role)} ${esc(w.case||"")}</small><p>${esc(w.question)}</p></button>`).join("")||'<p id="empty">没有匹配项，请更换关键词或重置筛选。</p>';
+    <small>${esc(w.author)} · ${esc(byId.get(w.gid).name)} · ${esc(w.role)} ${esc(w.case||"")}${w.access==="text"?"":" · "+esc(access[w.access])}</small><p>${esc(reading?w.location:w.question)}</p></button>`).join("")||'<p id="empty">没有匹配项，请更换关键词或重置筛选。</p>';
   $("list").scrollTop=0;
   detail();
   const active=$("list").querySelector('[aria-current="true"]');
@@ -173,24 +216,37 @@ function detail(){
   $("study").hidden=!w;
   if(!w)return;
   const g=byId.get(w.gid);
-  const action={source:"核对版本和相邻段落，给出有出处的两种读法，注明文本分析、未机验。",text:"保留原读法，写附显式假设的 Lean 定理和非空模型或反例，每条定理附 #print axioms。",formal:"逐项复核文本与证明的对应，检查前件和反例范围，记录待人核定的意见。",reviewed:"阅读复核记录后，提出一种有新检验情境的读法。"}[w.stage];
-  const prompt=`请参与 ${repo}，先读 AGENTS.md 和 TASKS.md，核查开放任务与 PR。处理 ${w.id}《${w.title}》。${w.edition}，${w.location}，${w.url}。问题为“${w.question}” 检验建议为“${w.test}” ${action} 分开文本依据、重构和补充假设。若有代码，按贡献指南依次构建、审计、内核重放。说明实测结果和局限。资料无法核查就标待核。只交本地成果和提交草稿，不代发。`;
-  const links=[`<a href="${esc(w.url)}" target="_blank" rel="noopener">原文或译本 ↗</a>`];
+  const action=(actions[w.stage]||"阅读复核记录后，提出尚未检验的原文推理步骤。")+(rechecks[w.id]||"");
+  const lookup=w.access==="text"?"":"先取得可核对的原文或译本，注明所用版本。书目入口不能作为原文证据。";
+  const reading=$("firstRead").checked;
+  const prompt=reading
+    ? `${w.id} · ${w.author}《${w.title}》\n${w.edition}，${w.location}\n${w.url}\n${firstRead}`
+    : `请参与 ${repo}，先读 AGENTS.md、TASKS.md 和 research/README.md，核查开放任务与 PR。\n${instructions}\n处理 ${w.id}《${w.title}》。${w.edition}，${w.location}，${w.url}。\n${targets[w.id]||locate}\n问题为“${w.question}” 检验建议为“${w.test}” ${lookup}${action} 分开文本依据、重构和补充假设。若有代码，按贡献指南依次构建、审计、内核重放。说明实测结果和局限。资料无法核查就标待核。只交本地成果和提交草稿，不代发。`+(checks[w.id]?"\n"+checks[w.id]:"");
+  const links=[`<a href="${esc(w.url)}" target="_blank" rel="noopener">${esc(access[w.access])} ↗</a>`];
   if(w.study)links.push(`<a href="../${esc(w.study)}">研读笔记</a>`);
   if(w.issue)links.push(`<a href="${esc(repo)}/issues/${w.issue}" target="_blank" rel="noopener">讨论 #${w.issue} ↗</a>`);
   if(w.review)links.push(`<a href="../${esc(w.review)}">复核记录</a>`);
   $("study").innerHTML=`<div class="line"><span class="id">${esc(w.id)}</span>${label(w)}</div>
   <h2>${esc(w.title)}</h2><p class="muted">${[...new Set([w.author,g.name,w.role])].map(esc).join("　·　")}</p>
   <div class="meta"><p>${esc(w.location)}</p><small>${esc(w.edition)}</small>
-  <div class="links">${links.join("")}</div></div>
+  <div class="links">${reading?links[0]:links.join("")}</div></div>
+  ${reading?`<h3>初读记录</h3>${firstRead.split("\n").slice(1).map(line=>`<p>${esc(line)}</p>`).join("")}`:`
+  ${w.argument?`<h3>${esc(targets[w.id].split("\n")[0])}</h3>${w.argument.premises.map((p,i)=>`<p><strong>P${i+1}</strong>　${esc(p)}</p>`).join("")}<p><strong>C</strong>　${esc(w.argument.conclusion)}</p>`:""}
   <h3>研究问题</h3><p class="key">${esc(w.question)}</p>
-  <h3>检验情境</h3><p>${esc(w.test)}</p>
-  ${w.summary?"<h3>当前读法下的结果</h3><p>"+esc(w.summary)+"</p>":""}
+  <h3>校读与检验提示</h3><p>${esc(w.test)}</p>
+  ${w.summary?"<h3>"+esc(w.verdict||"已有检验")+"</h3><p>"+esc(w.summary)+"</p>":""}
+  ${rechecks[w.id]?"<h3>回查原推断</h3><p>"+esc(rechecks[w.id])+"</p>":""}
+  ${(evidence.get(w.id)||[]).map(r=>`<h3>推理检验 · ${esc(r.location)}</h3><p>${esc(r.step)}</p>
+    ${r.gap?"<p><strong>缺口</strong>　"+esc(r.gap)+"</p>":""}
+    ${(r.counterexamples||[]).map(ref=>{const [path,name]=ref.split("#");return `<p>机验反例　<a href="../${esc(path)}">${esc(name)}</a></p>`}).join("")}
+    ${(r.implicit||[]).map(p=>`<p>未经证明的隐含前提　${esc(p)}</p>`).join("")}
+    <p class="muted">${esc(r.scope)}</p>`).join("")}
   <p class="terms">${w.terms.map(esc).join("　/　")}</p>
-  <small>形式化难度 ${"★".repeat(g.difficulty)}　 研究潜力 ${"★".repeat(g.potential)}</small>
+  ${g.difficulty?`<small>形式化难度 ${"★".repeat(g.difficulty)}　 研究潜力 ${"★".repeat(g.potential)}</small>`:""}
   ${w.proofs?"<h3>Lean 证据</h3>":""}
   ${Object.entries(w.proofs||{}).map(([file,names])=>`<div><a href="../${esc(file)}"><code>${names.map(esc).join(" · ")}</code></a></div>`).join("")}
-  <button class="action" id="copy">复制 AI 任务</button><small id="feedback" role="status"></small>
+  `}
+  <button class="action" id="copy">${reading?"复制初读任务":"复制 AI 任务"}</button><small id="feedback" role="status"></small>
   <details id="manual"><summary>查看任务内容</summary><textarea id="prompt" readonly aria-label="AI 任务内容">${esc(prompt)}</textarea></details>`;
   $("copy").onclick=async()=>{
     try{await navigator.clipboard.writeText(prompt);$("feedback").textContent="任务已复制";}
@@ -200,7 +256,8 @@ function detail(){
 $("groups").onclick=event=>{
   const b=event.target.closest("button");
   if(!b)return;
-  group=b.dataset.group;$("route").value="";selected="";render();
+  group=b.dataset.group;selected="";render();
+  $("groups").querySelector('[aria-pressed="true"]').focus({preventScroll:true});
 };
 $("list").onclick=event=>{
   const b=event.target.closest("button");
@@ -211,10 +268,12 @@ $("list").onclick=event=>{
   if(location.hash!=="#"+selected)location.hash=selected;
   if(matchMedia("(max-width:720px)").matches)$("study").scrollIntoView({block:"start"});
 };
-$("clear").onclick=()=>{reset(); selected=""; render()};
-$("search").oninput=render;
-$("stage").onchange=$("role").onchange=render;
-$("route").onchange=()=>{group=""; selected="";render()};
+$("clear").onclick=()=>{reset(); selected=""; render();$("groups").scrollTo(0,0)};
+$("search").oninput=()=>{selected="";render()};
+$("firstRead").onchange=render;
+$("stage").onchange=$("role").onchange=$("access").onchange=$("verdict").onchange=render;
+$("section").onchange=()=>{group="";$("route").value="";selected="";render();$("groups").scrollTo(0,0)};
+$("route").onchange=()=>{group="";$("section").value="";selected="";render();$("groups").scrollTo(0,0)};
 window.onhashchange=()=>{
   const id=location.hash.slice(1);
   if(units.has(id)&&id!==selected){reset();selected=id;render()}

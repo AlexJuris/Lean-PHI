@@ -1,0 +1,347 @@
+{
+  "id": "peripatetic",
+  "name": "逍遥学派与希腊自然研究",
+  "focus": "补入亚里士多德的自然、灵魂、政治与诗艺著作，以及后继者和其他学科的对读材料。",
+  "works": [
+    {
+      "id": "peripatetic-physics",
+      "title": "物理学",
+      "author": "亚里士多德",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Aristotle/physics.html",
+      "role": "核心",
+      "location": "卷二第 3 章，原因的分类",
+      "question": "同一件器物可以从哪些角度追问原因？",
+      "test": "逐项核对雕像、铜和制作者的例子。",
+      "terms": [
+        "四因",
+        "目的",
+        "自然"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "peripatetic-heavens",
+      "title": "论天",
+      "author": "亚里士多德",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Aristotle/heavens.html",
+      "role": "延伸",
+      "location": "卷一第 2–3 章，简单运动",
+      "question": "直线运动与圆周运动如何分类？",
+      "test": "核对向上、向下和绕中心的定义。",
+      "terms": [
+        "运动",
+        "圆周",
+        "天体"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "peripatetic-generation",
+      "title": "论生成与消灭",
+      "author": "亚里士多德",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Aristotle/gener_corr.html",
+      "role": "延伸",
+      "location": "卷一第 4 章，变化与生成",
+      "question": "何时可以说同一主体仍然保留？",
+      "test": "检查物质转变和性质改变的例子。",
+      "terms": [
+        "生成",
+        "消灭",
+        "质变"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "peripatetic-meteorology",
+      "title": "气象学",
+      "author": "亚里士多德",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Aristotle/meteorology.html",
+      "role": "延伸",
+      "location": "卷一第 1 章，本书的研究对象",
+      "question": "作者如何划分既有研究与尚待解释的现象？",
+      "test": "列出篇首回顾的学科与随后提出的现象。",
+      "terms": [
+        "自然研究",
+        "气象",
+        "学科"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "peripatetic-soul",
+      "title": "论灵魂",
+      "author": "亚里士多德",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Aristotle/soul.html",
+      "role": "核心",
+      "location": "卷二第 1 章，斧与眼的例子",
+      "question": "谈论灵魂时为何区分两种现实性？",
+      "test": "对照知识与运用知识、眼与视觉的例子。",
+      "terms": [
+        "形式",
+        "灵魂",
+        "现实性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "peripatetic-sense",
+      "title": "论感觉与感觉对象",
+      "author": "亚里士多德",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Aristotle/sense.html",
+      "role": "核心",
+      "location": "开篇，动物共同具有的能力",
+      "question": "哪些感觉被分别关联到生存和良好生活？",
+      "test": "核对触觉、味觉与远距离感官的列举。",
+      "terms": [
+        "感知",
+        "感官",
+        "生存"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "peripatetic-memory",
+      "title": "论记忆与回忆",
+      "author": "亚里士多德",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Aristotle/memory.html",
+      "role": "核心",
+      "location": "第 1–2 章，画像与回想的次序",
+      "question": "记住一幅图像和回想它所代表的事物有何差别？",
+      "test": "标记谈图像自身和谈图像所指的句子。",
+      "terms": [
+        "记忆",
+        "回忆",
+        "图像"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "peripatetic-sleep",
+      "title": "论睡眠与清醒",
+      "author": "亚里士多德",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Aristotle/sleep.html",
+      "role": "延伸",
+      "location": "第 1 章，睡眠所属的能力",
+      "question": "睡与醒是否涉及同一种能力？",
+      "test": "核对关于植物和动物的提问。",
+      "terms": [
+        "睡眠",
+        "清醒",
+        "能力"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "peripatetic-dreams",
+      "title": "论梦",
+      "author": "亚里士多德",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Aristotle/dreams.html",
+      "role": "延伸",
+      "location": "第 1 章，梦与感觉、意见",
+      "question": "作者如何询问人在梦中是否判断？",
+      "test": "把梦中显现与醒后回想的例子分开。",
+      "terms": [
+        "梦",
+        "表象",
+        "意见"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "peripatetic-parts",
+      "title": "论动物的部分",
+      "author": "亚里士多德",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Aristotle/parts_animals.html",
+      "role": "核心",
+      "location": "卷一第 1 章，研究动物的方法",
+      "question": "应先逐种研究还是先论共同特征？",
+      "test": "核对呼吸和运动等共有活动的例子。",
+      "terms": [
+        "方法",
+        "分类",
+        "目的"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "peripatetic-history",
+      "title": "动物志",
+      "author": "亚里士多德",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Aristotle/history_anim.html",
+      "role": "延伸",
+      "location": "卷一第 1 章，动物各部分的异同",
+      "question": "相同、程度不同和类比有何不同用法？",
+      "test": "对照羽毛、鳞片等器官的比较。",
+      "terms": [
+        "类比",
+        "物种",
+        "部分"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "peripatetic-motion",
+      "title": "论动物运动",
+      "author": "亚里士多德",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Aristotle/motion_animals.html",
+      "role": "延伸",
+      "location": "第 7 章，行动的前提与结论",
+      "question": "衣服和行走的例子各以哪项行动结束？",
+      "test": "按条件句顺序记录欲望、判断与动作。",
+      "terms": [
+        "实践推理",
+        "欲望",
+        "行动"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "peripatetic-politics",
+      "title": "政治学",
+      "author": "亚里士多德",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Aristotle/politics.html",
+      "role": "核心",
+      "location": "卷三第 1–3 章，公民与城邦",
+      "question": "政制变更后如何判定是否仍是同一城邦？",
+      "test": "分列居民、城墙和政制三种判准。",
+      "terms": [
+        "公民",
+        "政制",
+        "同一性"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "peripatetic-constitution",
+      "title": "雅典政制",
+      "author": "亚里士多德学派",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Aristotle/athenian_const.html",
+      "role": "延伸",
+      "location": "第 42 章，公民登记与资格审查",
+      "question": "谁可以质疑登记为公民的资格？",
+      "test": "按年龄、出身和申诉次序记录程序。",
+      "terms": [
+        "资格",
+        "雅典",
+        "公民"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "peripatetic-rhetoric",
+      "title": "修辞学",
+      "author": "亚里士多德",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Aristotle/rhetoric.html",
+      "role": "核心",
+      "location": "卷一第 2 章，言辞提供的说服方式",
+      "question": "演说者、听众和论证各对应什么说服方式？",
+      "test": "找出按说话者品格和听者情绪分类的两段。",
+      "terms": [
+        "说服",
+        "品格",
+        "情感"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "peripatetic-poetics",
+      "title": "诗学",
+      "author": "亚里士多德",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Aristotle/poetics.html",
+      "role": "核心",
+      "location": "第 9 章，诗人与历史家的区别",
+      "question": "已有事件可否成为诗的对象？",
+      "test": "对照实际发生、可能发生与韵文的讨论。",
+      "terms": [
+        "诗",
+        "普遍",
+        "可能"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "peripatetic-characters",
+      "title": "性格论",
+      "author": "忒奥弗拉斯托斯",
+      "edition": "Project Gutenberg #58242，英译",
+      "url": "https://www.gutenberg.org/cache/epub/58242/pg58242-images.html",
+      "role": "核心",
+      "location": "前两则人物刻画，佯装与谄媚",
+      "question": "性格名称和行为列举如何配合？",
+      "test": "各取一处定义和两项日常行动对照。",
+      "terms": [
+        "性格",
+        "谄媚",
+        "行为"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "peripatetic-ancient",
+      "title": "论古代医学",
+      "author": "《希波克拉底文集》",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Hippocrates/ancimed.html",
+      "role": "对读",
+      "location": "第 1–3 节，对少数几个假设的批评",
+      "question": "作者在什么场合允许从假设出发？",
+      "test": "对照冷热干湿与不可见事物的举例。",
+      "terms": [
+        "假设",
+        "方法",
+        "经验"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "peripatetic-sacred",
+      "title": "论神圣病",
+      "author": "《希波克拉底文集》",
+      "edition": "MIT Internet Classics Archive 英译",
+      "url": "https://classics.mit.edu/Hippocrates/sacred.html",
+      "role": "对读",
+      "location": "开篇，对疾病称谓的质疑",
+      "question": "疾病被称作神圣的理由有哪些？",
+      "test": "标明作者引述的说法及回应起点。",
+      "terms": [
+        "自然",
+        "神圣",
+        "解释"
+      ],
+      "stage": "source"
+    },
+    {
+      "id": "peripatetic-elements",
+      "title": "几何原本",
+      "author": "欧几里得",
+      "edition": "克拉克大学 D. E. Joyce 英文注释本",
+      "url": "https://mathcs.clarku.edu/~djoyce/java/elements/bookI/bookI.html",
+      "role": "对读",
+      "location": "卷一，定义、公设、公理与命题 1",
+      "question": "第一道作图题怎样引用先前的条目？",
+      "test": "核对圆的构作与等长判断各援引的条目。",
+      "terms": [
+        "公设",
+        "证明",
+        "作图"
+      ],
+      "stage": "source"
+    }
+  ]
+}
