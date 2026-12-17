@@ -35,7 +35,9 @@
 | [S08](studies/spinoza-effect-gap.md) | 保留 Joint 的 I.1–35 仍有无结果者，对照 [S06](studies/spinoza-s06.md) 的加强模型 | I.16 证明中由定义推出的性质可否算作 I.36 的结果？ |
 | [S09](studies/spinoza-idea-order.md) | II.7 明引给出前向对应，逆向有三对象反例 | 附释中同一物的两种表达能否独立排除额外依赖？ |
 | [N01](studies/names-white-horse.md) | 《白马论》与《小取》共用两匹马 | 只允许成群牵马，能否判定外延相同？ |
-| [A08](LIBRARY.md#aristotle-topics) | 《论题篇》I.1，待查作者如何证明有些意见只是看似公认 | 100b18–101a5 是否给出了独立于争辩推理定义的实例？多数人的认同能保证真值吗？ |
+| [A10](LIBRARY.md#aristotle-metaphysics) | 《形而上学》IV.3，待查对象的相反属性与人的相反意见 | 1005b19–32 的“相信”和“说出”如何区别？意见相反能否排除同时持有它们？ |
+| [A09](studies/aristotle-refutations.md) | 《辨谬篇》5，作者已反驳由地湿断定下雨。两条前提均可为真且公认 | 第 2 章的前提要求和第 11 章对推理外观的要求是否限于同一种对话？ |
+| [A08](studies/aristotle-topics.md) | 《论题篇》I.1，若有一条实际在用的浅表前提，分类和排除条件足以推出存在例外 | 100b26–101a1 的表象指公认程度还是可接受性？哪一条前提能独立显示这种情形？ |
 | [A07](studies/aristotle-posterior.md) | 《后分析篇》I.13，行星例的两次推理都有效。交换中项无法提供起点或判定原因 | 原文对归纳或感知的说明具体覆盖哪个前提？ |
 | [A06B](studies/aristotle-cause-extent.md) | II.17，若仅凭单向解释要求结果比原因更广，三对象反例成立 | 99a32 的“更广”是否兼指 A 与 B？99a37 以后另一类的互斥原因是否已给定？ |
 | [A06](studies/aristotle-explanation-denial.md) | I.13，“无此因则无此果”需要反向的事实关系。解释规则仍待判定 | 墙例所用规则能否代入已经否定的项，并在解释关系中消去双重否定？ |

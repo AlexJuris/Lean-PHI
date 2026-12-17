@@ -285,7 +285,7 @@
 
 收录 **16 个分区、141 个哲学体系与专题、1342 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
 
-**待校读** 1301 · **待形式化** 0 · **待独立复核** 41 · **已复核** 0
+**待校读** 1299 · **待形式化** 0 · **待独立复核** 43 · **已复核** 0
 
 **原文、译本或选集** 1199 · **出版或馆藏记录** 74 · **书目检索** 69
 
@@ -425,7 +425,7 @@
 | [毕达哥拉斯学派与数论传统](library/classical.md#pythagorean) | [《克塞诺芬尼诗残篇·小犬》](library/classical.md#pythagorean-soul)、[《名哲言行录·毕达哥拉斯传》](library/classical.md#pythagorean-life)、[《毕达哥拉斯派论数的证言》](library/classical.md#pythagorean-number)、[《名哲言行录·菲洛劳斯传》](library/classical.md#pythagorean-philolaus)、[《名哲言行录·阿尔库塔斯传》](library/classical.md#pythagorean-archytas)、[《名哲言行录·欧多克索斯传》](library/classical.md#pythagorean-eudoxus) | 6 | 0 |
 | [苏格拉底、智者与苏格拉底诸派](library/classical.md#socratic) | [《回忆苏格拉底》](library/classical.md#socratic-memorabilia)、[《苏格拉底的申辩》](library/classical.md#socratic-apology)、[《经济论》](library/classical.md#socratic-economics)、[《会饮》](library/classical.md#socratic-symposium)、[《居鲁士的教育》](library/classical.md#socratic-cyrus)、[《名哲言行录·普罗泰戈拉传》](library/classical.md#socratic-protagoras)、[《名哲言行录·欧几里得传》](library/classical.md#socratic-megara)、[《名哲言行录·阿里斯提卜传》](library/classical.md#socratic-cyrene)、[《名哲言行录·赫格西亚派》](library/classical.md#socratic-hegesias)、[《名哲言行录·安提斯泰尼传》](library/classical.md#socratic-antisthenes)、[《名哲言行录·第欧根尼传》](library/classical.md#socratic-diogenes)、[《名哲言行录·希帕基娅传》](library/classical.md#socratic-hipparchia) | 12 | 0 |
 | [柏拉图与学园对话](library/classical.md#plato) | [《申辩篇》](library/classical.md#plato-apology)、[《游叙弗伦篇》](library/classical.md#plato-euthyphro)、[《克里同篇》](library/classical.md#plato-crito)、[《拉刻斯篇》](library/classical.md#plato-laches)、[《卡尔米德篇》](library/classical.md#plato-charmides)、[《吕西斯篇》](library/classical.md#plato-lysis)、[《伊安篇》](library/classical.md#plato-ion)、[《普罗泰戈拉篇》](library/classical.md#plato-protagoras)、[《高尔吉亚篇》](library/classical.md#plato-gorgias)、[《美诺篇》](library/classical.md#plato-meno)、[《欧绪德谟篇》](library/classical.md#plato-euthydemus)、[《克拉底鲁篇》](library/classical.md#plato-cratylus)、[《斐多篇》](library/classical.md#plato-phaedo)、[《会饮篇》](library/classical.md#plato-symposium)、[《斐德若篇》](library/classical.md#plato-phaedrus)、[《理想国·正义》](library/classical.md#plato-republic)、[《理想国·线喻》](library/classical.md#plato-republic-line)、[《理想国·洞喻》](library/classical.md#plato-republic-cave)、[《巴门尼德篇》](library/classical.md#plato-parmenides)、[《泰阿泰德篇》](library/classical.md#plato-theaetetus)、[《智者篇》](library/classical.md#plato-sophist)、[《政治家篇》](library/classical.md#plato-statesman)、[《斐勒布篇》](library/classical.md#plato-philebus)、[《蒂迈欧篇》](library/classical.md#plato-timaeus)、[《克里提亚篇》](library/classical.md#plato-critias)、[《法律篇》](library/classical.md#plato-laws)、[《第七封信》](library/classical.md#plato-letter)、[《美涅克塞努篇》](library/classical.md#plato-menexenus)、[《小希庇阿斯篇》](library/classical.md#plato-hippias)、[《阿尔基比亚德前篇》](library/classical.md#plato-alcibiades) | 30 | 0 |
-| [亚里士多德](#aristotle) | [《工具论》](#aristotle-categories)、[《尼各马可伦理学（技艺与德性）》](#aristotle-virtue-aim)、[《形而上学》](#aristotle-metaphysics)、[《尼各马可伦理学》](#aristotle-ethics) | 12 | 8 |
+| [亚里士多德](#aristotle) | [《工具论》](#aristotle-categories)、[《尼各马可伦理学（技艺与德性）》](#aristotle-virtue-aim)、[《形而上学》](#aristotle-metaphysics)、[《尼各马可伦理学》](#aristotle-ethics) | 12 | 10 |
 | [逍遥学派与希腊自然研究](library/classical.md#peripatetic) | [《物理学》](library/classical.md#peripatetic-physics)、[《论天》](library/classical.md#peripatetic-heavens)、[《论生成与消灭》](library/classical.md#peripatetic-generation)、[《气象学》](library/classical.md#peripatetic-meteorology)、[《论灵魂》](library/classical.md#peripatetic-soul)、[《论感觉与感觉对象》](library/classical.md#peripatetic-sense)、[《论记忆与回忆》](library/classical.md#peripatetic-memory)、[《论睡眠与清醒》](library/classical.md#peripatetic-sleep)、[《论梦》](library/classical.md#peripatetic-dreams)、[《论动物的部分》](library/classical.md#peripatetic-parts)、[《动物志》](library/classical.md#peripatetic-history)、[《论动物运动》](library/classical.md#peripatetic-motion)、[《政治学》](library/classical.md#peripatetic-politics)、[《雅典政制》](library/classical.md#peripatetic-constitution)、[《修辞学》](library/classical.md#peripatetic-rhetoric)、[《诗学》](library/classical.md#peripatetic-poetics)、[《性格论》](library/classical.md#peripatetic-characters)、[《论古代医学》](library/classical.md#peripatetic-ancient)、[《论神圣病》](library/classical.md#peripatetic-sacred)、[《几何原本》](library/classical.md#peripatetic-elements) | 20 | 0 |
 | [伊壁鸠鲁学派](library/classical.md#epicurean) | [《致美诺伊克斯书》](library/classical.md#epicurean-menoeceus)、[《致希罗多德书》](library/classical.md#epicurean-herodotus)、[《致皮托克勒斯书》](library/classical.md#epicurean-pythocles)、[《主要教说》](library/classical.md#epicurean-doctrines)、[《主要教说·快乐的限度》](library/classical.md#epicurean-limits)、[《物性论·微粒与偏斜》](library/classical.md#epicurean-lucretius)、[《物性论·心灵与死亡》](library/classical.md#epicurean-mortality)、[《物性论·语言的起源》](library/classical.md#epicurean-language)、[《论隐居之训》](library/classical.md#epicurean-obscurity) | 9 | 0 |
 | [早期与罗马斯多亚学派](library/classical.md#stoicism) | [《名哲言行录·芝诺传中的逻辑学》](library/classical.md#stoicism-logic)、[《名哲言行录·芝诺传中的伦理学》](library/classical.md#stoicism-ethics)、[《名哲言行录·芝诺传中的物理学》](library/classical.md#stoicism-physics)、[《名哲言行录·阿里斯顿传》](library/classical.md#stoicism-ariston)、[《论天意》](library/classical.md#stoicism-providence)、[《论愤怒》](library/classical.md#stoicism-anger)、[《论幸福生活》](library/classical.md#stoicism-happy)、[《论生命之短暂》](library/classical.md#stoicism-brevity)、[《论恩惠》](library/classical.md#stoicism-benefits)、[《论仁慈》](library/classical.md#stoicism-clemency)、[《自然问题》](library/classical.md#stoicism-nature)、[《手册》](library/classical.md#stoicism-enchiridion)、[《论说集》](library/classical.md#stoicism-discourses)、[《沉思录》](library/classical.md#stoicism-meditations) | 14 | 0 |
@@ -1803,14 +1803,15 @@
 
 ### A08 《工具论·论题篇》
 
-`aristotle-topics` · 核心 · **待校读**
+`aristotle-topics` · 核心 · **待独立复核**
 
-亚里士多德 · [MIT Internet Classics Archive，W. A. Pickard-Cambridge 英译](<https://classics.mit.edu/Aristotle/topics.1.i.html>) · 第一卷第 1 章 100b18–101a5，从公认意见的界定到争辩推理的两种情形
+亚里士多德 · [W. A. Pickard-Cambridge 英译，核对 Aristotle Reader 的 Ross 1958 希腊文](<https://classics.mit.edu/Aristotle/topics.1.i.html>) · 第一卷第 1 章 100b18–101a5，从公认意见的界定到争辩推理的两种情形
 
 **待核原文推断（节述）**
 
-- P1　真正公认的意见没有一个仅凭极浅表的假象取得认同。
-- P2　作者以争辩推理的前提作对照，说其虚假通常很快就能看出。
+- P1　所讨论的争辩推理从公认或看似公认的意见出发。要区分前提仅仅看似公认和推理仅仅看似有效。
+- P2　真正公认的意见，表象没有一个完全浮于表面。
+- P3　作者说争辩论证的前提中有这种浅表假象，接着谈到虚假易被识破。
 - C　并非一切看似公认的意见都真正公认。
 
 **作者凭什么从争辩推理的前提出发，断定存在看似公认而实际不公认的意见？**
@@ -1819,13 +1820,23 @@
 
 关键词　公认意见、辩证推理、证明
 
+**可推出**　若争辩论证中确有一条前提的假象完全浮于表面，结合原文的分类和排除条件，可找出看似公认而实际不公认的意见。只列推理类型不够。前提全公认而推理仅似有效的情形，在《辨谬篇》2 的前提限制下会被漏掉。
+
+[研读笔记](studies/aristotle-topics.md) · [premiseCases / witnessOfSurface / notAllGenuine / firstAlreadySupplies / omittedCaseIff / notAllSurface / surfaceExample / classificationAlone / votesDoNotGuaranteeTruth](LeanPhi/Aristotle/Endoxa.lean)
+
 <a id="aristotle-refutations"></a>
 
-### 《工具论·辨谬篇》
+### A09 《工具论·辨谬篇》
 
-`aristotle-refutations` · 核心 · **待校读**
+`aristotle-refutations` · 核心 · **待独立复核**
 
-亚里士多德 · [MIT Internet Classics Archive，W. A. Pickard-Cambridge 英译](<https://classics.mit.edu/Aristotle/sophist_refut.1.1.html>) · 第 5 章，与语言无关的谬误中关于后件的一段
+亚里士多德 · [W. A. Pickard-Cambridge 英译，核对 Aristotle Reader 的 Ross 1958 希腊文](<https://classics.mit.edu/Aristotle/sophist_refut.1.1.html>) · 第 5 章 167b1–8，后件谬误的雨例。对读第 2 章 165b7–8、第 11 章 171b7–21 和《论题篇》I.1
+
+**待核原文推断（节述）**
+
+- P1　作者举例说明人们怎样把后承关系倒过来。若下过雨，地面就湿。
+- P2　现在地面湿。
+- C　人们据此断定下过雨。作者明确说这个结论并非必然。
 
 **从下雨必使地湿和地湿推出下雨，是否需要排除其他湿地原因？**
 
@@ -1833,17 +1844,27 @@
 
 关键词　后件、谬误、逆命题
 
+**作者已反驳**　下过雨会地湿，地湿却未必下过雨。无雨而洒水的一行使两个前提真、结论假。作者自己否定了这一推断的必然性。若两前提都公认，错误仍可出在推理方式上，正好检验 A08 对读的分类差异。
+
+[研读笔记](studies/aristotle-refutations.md) · [converseIffOtherRequiresRain / converseIffNoExtra / rainCase / overlapCase / classificationTest / sameDialogue](LeanPhi/Aristotle/Consequent.lean)
+
 <a id="aristotle-metaphysics"></a>
 
-### 《形而上学》
+### A10 《形而上学》
 
 `aristotle-metaphysics` · 延伸 · **待校读**
 
-亚里士多德 · [MIT Internet Classics Archive，W. D. Ross 英译](<https://classics.mit.edu/Aristotle/metaphysics.4.iv.html>) · 第四卷第 3 章，同一主体、同一时间和同一方面的限定
+亚里士多德 · [MIT Internet Classics Archive，W. D. Ross 英译](<https://classics.mit.edu/Aristotle/metaphysics.4.iv.html>) · 第四卷第 3 章 1005b19–32，从同一主体、同一时间和同一方面到同一个人的意见
 
-**把时间或考察方面省掉后，不矛盾律会把哪些可以并存的陈述误判为冲突？**
+**待核原文推断（节述）**
 
-同一块板正面白、背面不白，次日又把正面染黑。分别固定和放开时间、板面两个条件。
+- P1　条件一，相反的属性不能在相同时间、相同方面属于同一主体。
+- P2　条件二，互相矛盾的意见彼此相反。
+- C　同一个人不能同时相信同一个事物既如此又不如此。
+
+**作者从相反属性不能共存过渡到同一个人不可能同时持有相互矛盾的意见，这一步用了哪些条件？**
+
+分清对象具有属性、一个人持有意见、同一个人说出两句话。检查意见本身和持有意见这两个判断是否可互换。保留原问题作对照，若省掉时间或考察方面，不矛盾律会误判哪些陈述？同一块板正面白、背面不白，次日又把正面染黑。分别固定和放开时间、板面。
 
 关键词　不矛盾律、同一性、时间、方面
 

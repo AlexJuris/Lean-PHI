@@ -33,6 +33,8 @@ import LeanPhi.Aristotle.Wall
 import LeanPhi.Aristotle.ExplanationDenial
 import LeanPhi.Aristotle.CauseExtent
 import LeanPhi.Aristotle.Planets
+import LeanPhi.Aristotle.Endoxa
+import LeanPhi.Aristotle.Consequent
 import LeanPhi.Descartes.Dream
 import LeanPhi.Descartes.WakingSigns
 import LeanPhi.Descartes.Cogito
