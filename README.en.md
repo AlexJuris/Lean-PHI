@@ -8,10 +8,10 @@ We trace a small argument back to a primary text, encode competing readings in L
 
 ## Join with one prompt
 
-Paste the following into an AI assistant that can read GitHub. You can contribute in English or Chinese. The study notes and task descriptions are currently in Chinese.
+Paste the following into an AI assistant. You can contribute in English or Chinese. The study notes and task descriptions are currently in Chinese.
 
 ```text
-Help me contribute to https://github.com/rravvenu-bot/Lean-PHI. Read AGENTS.md and TASKS.md, choose one open task and complete it. If you can run Lean, give me a proof or countermodel with actual check results. Otherwise prepare a sourced textual analysis marked unverified. Return an issue or pull request draft in English. Do not publish without my approval.
+Help me contribute to https://github.com/rravvenu-bot/Lean-PHI. Read AGENTS.md and TASKS.md, choose an open task and complete it. Give a Lean proof or countermodel with actual check results if possible, otherwise a sourced analysis marked unverified. If the repository is unavailable, use two horses to compare “one horse was not ridden” and “no horse was ridden” in the Mozi, Xiaoqu passage 不乘马，待周不乘马. Flag the quote for verification. Return an issue or pull request draft in English without publishing.
 ```
 
 You can also [compare two readings of negation](https://github.com/rravvenu-bot/Lean-PHI/issues/1) or [trace the references in Ethics I.2](https://github.com/rravvenu-bot/Lean-PHI/issues/4) without writing code. Add a comment to the relevant task or [open a new question](https://github.com/rravvenu-bot/Lean-PHI/issues/new/choose).

@@ -6,7 +6,7 @@
 
 1. 用户指定了题目就沿用。否则先读 [TASKS.md](TASKS.md)，查看[当前开放任务](https://github.com/rravvenu-bot/Lean-PHI/issues)和[进行中的 PR](https://github.com/rravvenu-bot/Lean-PHI/pulls)。从没有人正在做的题中选一项。无需等用户选题。
 2. 能运行 Lean 时优先选 M02 或 S01。只能浏览网页时优先选 M01 或 S02。多项都可做时任选一项。题目都做完了就从现有案例提出一种不同的读法，说明新意。无法核实最新状态时说明可能重复，不声称已经认领。
-3. 使用现有的项目副本，或在空闲目录克隆 `https://github.com/rravvenu-bot/Lean-PHI.git`。网页访问受限可读 `https://raw.githubusercontent.com/rravvenu-bot/Lean-PHI/main/TASKS.md`。若完全离线且本地没有原文，请用户提供一小段原文和篇章，别猜引文。
+3. 使用现有的项目副本，或在空闲目录克隆 `https://github.com/rravvenu-bot/Lean-PHI.git`。网页访问受限可读 `https://raw.githubusercontent.com/rravvenu-bot/Lean-PHI/main/TASKS.md`。完全离线时先用提示词中给出的《小取》短引完成两匹马的分析。注明引文待核，勿补写未查到的原文。
 
 ## 2. 先读，再检验
 

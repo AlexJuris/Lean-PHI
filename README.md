@@ -10,10 +10,10 @@
 
 ## 复制这一条提示词就能参与
 
-点击代码框右上角的复制按钮，粘贴给能访问 GitHub 的 AI 助手。无需先选题，也无需先学 Lean。
+点击代码框右上角的复制按钮，粘贴给 AI 助手。无需先选题或安装 Lean。助手打不开 GitHub 时，也能从提示词里的两匹马开始。
 
 ```text
-请参与 https://github.com/rravvenu-bot/Lean-PHI 的哲学原典研究。先读 AGENTS.md 和 TASKS.md，自动选一项开放任务并完成。能运行 Lean 就给出证明或反例和实测结果，否则完成一份有出处的原文分析并标明未机验。请给我可直接提交的 Issue 或 PR 草稿，未经我确认不要发布。
+请参与 https://github.com/rravvenu-bot/Lean-PHI 的哲学原典研究。读 AGENTS.md 和 TASKS.md，选一项开放任务完成。能运行 Lean 就给出证明或反例及实测结果，否则写有出处的分析并标明未机验。若无法访问仓库，就用两匹马解释《墨子·小取》“不乘马，待周不乘马”，比较“有一匹没骑”和“一匹都没骑”，注明引文待核。给我可提交的 Issue 或 PR 草稿，别代发。
 ```
 
 使用普通聊天助手可以做[两匹马的文本实验](https://github.com/rravvenu-bot/Lean-PHI/issues/1)。使用能执行命令的编程助手可以做[给获和臧增加第三个人](https://github.com/rravvenu-bot/Lean-PHI/issues/2)。核对草稿后，可在对应任务下回复，或从自己的分支提交 Pull Request。也可以[直接提出新读法](https://github.com/rravvenu-bot/Lean-PHI/issues/new/choose)。
