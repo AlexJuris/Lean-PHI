@@ -202,6 +202,94 @@
       "summary": "仅凭每一步都是现在的保存关系和实在性不降，不能排除无穷多层。从 1 出发只会遇到 2、3、…，即使 0 已经自存也到不了它。《第一组答辩》另加能保存他者就能自存，这足以让第一次追问即告结束。"
     },
     {
+      "id": "descartes-keeper",
+      "case": "D03B",
+      "title": "第一组答辩（保存他者与自存）",
+      "book": "第一哲学沉思集",
+      "author": "笛卡尔",
+      "edition": "Adam 与 Tannery 编《笛卡尔全集》卷七（1904），参校法文《第一组答辩》",
+      "url": "https://fr.wikisource.org/wiki/Page:Descartes_-_%C5%92uvres,_%C3%A9d._Adam_et_Tannery,_VII.djvu/141",
+      "role": "核心",
+      "location": "AT VII 111，第 9–19 行。参看第 110、112 页，《第二组答辩》公理 VIII、IX 及《第四组答辩》",
+      "question": "乙有足够的力量维持甲存在，为什么更能凭自身的力量存在？",
+      "argument": {
+        "premises": [
+          "我现在没有维持自身存在的力量，故须由他者维持。",
+          "我的直接保存者有足够的力量维持一个在它之外的事物。"
+        ],
+        "conclusion": "这个保存者更能凭自己的力量维持自身，因而自存。连第二个原因也无须再问。"
+      },
+      "test": "固定同一时刻，要求每位保存者都实际有能力维持其所保存的对象。比较保存两个不同实体的难度，再查从难到易的规则究竟给了哪一个比较。用一条能到头的链排除无穷回溯的干扰。",
+      "terms": [
+        "保存",
+        "自存",
+        "能力",
+        "难易",
+        "第一组答辩"
+      ],
+      "stage": "formal",
+      "study": "studies/descartes-keeper.md",
+      "proofs": {
+        "LeanPhi/Descartes/Keeper.lean": [
+          "comparisonIff",
+          "thresholdIff",
+          "respectsVIII",
+          "byComparison",
+          "chainLocal",
+          "chainFits",
+          "middleCounterexample",
+          "equalDifficulty",
+          "directExample"
+        ]
+      },
+      "verdict": "不能推出",
+      "summary": "乙能维持甲存在，仍可能要靠丙维持自己。追问在丙终止。若要只凭从难到易断定乙自存，还须比较维持乙和维持甲的难度。"
+    },
+    {
+      "id": "descartes-perfections",
+      "case": "D03C",
+      "title": "第二组答辩（保存我的原因与它自己的完满性）",
+      "book": "第一哲学沉思集",
+      "author": "笛卡尔",
+      "edition": "维基文库法文《第二组答辩》，对读 Adam 与 Tannery 编卷七拉丁文",
+      "url": "https://fr.wikisource.org/wiki/M%C3%A9ditations_M%C3%A9taphysiques/R%C3%A9ponses_de_l%E2%80%99auteur_aux_secondes_objections",
+      "role": "核心",
+      "location": "几何式陈述，公理 VII–IX，命题三开头及末段，AT VII 166、168–169",
+      "question": "从维持甲这一实体存在，能推出有能力给乙自己增添它所认识而缺少的完满性吗？",
+      "argument": {
+        "premises": [
+          "直接保存者能够维持我存在，并有对所谈完满性的认识。",
+          "能做更难的事就能做较容易的事。创造或保存实体比创造或保存其属性更难。",
+          "思维者知道自己缺少某种完满性且有能力给自己，就会立即给自己。"
+        ],
+        "conclusion": "我的保存者若缺少这些完满性，就有能力把它们给自己，故不能缺少它已认识的这些完满性。"
+      },
+      "test": "区分我的属性与保存者自己的属性。比较命题三开头和末段对同一公理的使用，分别检验只比较同一实体及其属性、以及允许跨实体比较的读法。",
+      "terms": [
+        "公理九",
+        "完满性",
+        "实体",
+        "属性",
+        "第二组答辩"
+      ],
+      "stage": "formal",
+      "study": "studies/descartes-perfections.md",
+      "proofs": {
+        "LeanPhi/Descartes/Perfections.lean": [
+          "ownStep",
+          "transferIff",
+          "wideStep",
+          "viaSelf",
+          "noLack",
+          "possession",
+          "narrowCounterexample",
+          "changedAttribute"
+        ]
+      },
+      "verdict": "不能推出",
+      "summary": "按谈话记录限定的同一实体读法，命题三开头的能力推断成立，末段却从维持甲转到赋予乙一项属性。若另给跨实体的难易比较，末段才可沿这条路推出。"
+    },
+    {
       "id": "descartes-meditations-4",
       "title": "第一哲学沉思集·第四沉思",
       "author": "笛卡尔",
