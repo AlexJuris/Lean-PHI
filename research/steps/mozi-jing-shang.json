@@ -1,0 +1,59 @@
+[
+  {
+    "id": "mozi-jing-shang-existence",
+    "speaker": "研究者",
+    "attribution": "读者追问",
+    "location": "第四十篇穷与始之间的尽条。参校《经说上》尽条、见条及《墨子閒詁》卷十",
+    "force": "给定没有反例，追问是否保证至少有一个正例",
+    "tags": ["量词", "否定", "存在"],
+    "premises": {
+      "D": {"kind":"明说","text":"《经上》以莫不然释尽。"},
+      "R": {"kind":"解释","text":"只把莫不然读为没有例外。固定圈和时刻，圈外有马，颜色可明确区分白与非白。"},
+      "P": {"kind":"重构","text":"圈中实际没有非白马。"},
+      "E": {"kind":"让步","text":"另有依据保证圈中至少有一匹马。"},
+      "C": {"kind":"重构","text":"圈中至少有一匹白马。"},
+      "T": {"kind":"上下文","text":"《经说上》尽条的两个转录在但和俱上有别。见条以二者说尽。"}
+    },
+    "conclusion": "圈中至少有一匹白马。",
+    "tests": [
+      {"id":"main","kind":"原检","inputs":["D","R","P"],"reading":"空圈与只有白马的圈都无非白马，空圈没有正例。","result":"不能推出","ref":"LeanPhi/Mozi/JingShang.lean#emptyPenCounterexample"},
+      {"id":"inhabited","kind":"补充","base":"main","inputs":["D","R","P","E"],"reading":"先取圈内确有的一匹马，排除非白，在颜色可判定条件下得到正例。","result":"可推出","ref":"LeanPhi/Mozi/JingShang.lean#positiveIffPresent"},
+      {"id":"reverse","kind":"反向","base":"main","inputs":["D","R","C"],"reading":"只知道有白马，不能排除同圈另有黑马。","result":"不能推出","ref":"LeanPhi/Mozi/JingShang.lean#mixedPenCounterexample"},
+      {"id":"presupposition","kind":"回查","base":"main","inputs":["D","T"],"reading":"有对象是肯定句断言的内容、肯否句共有的使用条件，还是全不要求？现有用例没有裁决空类情形。","result":"尚未判定"}
+    ]
+  },
+  {
+    "id": "mozi-jing-shang-not-all",
+    "speaker": "研究者",
+    "attribution": "读者追问",
+    "location": "以《小取》篇首或条对照《经上》尽条",
+    "force": "只查从不尽反推有些的方向",
+    "tags": ["否定", "量词", "方向"],
+    "premises": {
+      "P1": {"kind":"明说","text":"《小取》以不尽说明或。"},
+      "R1": {"kind":"解释","text":"不尽白只指并非全部为白。"},
+      "P2": {"kind":"重构","text":"圈中有马，且并非全部为白。"}
+    },
+    "conclusion": "圈中至少有一匹白马。",
+    "tests": [
+      {"id":"main","kind":"原检","inputs":["P1","R1","P2"],"reading":"全黑与黑白混合均非尽白，只有后者有白马。原文未在此处另立逆向推论。","result":"不能推出","ref":"LeanPhi/Mozi/JingShang.lean#blackPenCounterexample"}
+    ]
+  },
+  {
+    "id": "mozi-jing-shang-unknown-count",
+    "speaker": "研究者",
+    "attribution": "读者追问",
+    "location": "以《经下》不知其数而知其尽及《经说下》问人例对照《经上》尽条",
+    "force": "检验不知确数是否足以决定有无实例",
+    "tags": ["计数", "存在", "量词"],
+    "premises": {
+      "P1": {"kind":"上下文","text":"《经下》把不知其数与知其尽并说。"},
+      "R1": {"kind":"重构","text":"已知没有非白马，不知道圈内马的确数。"}
+    },
+    "conclusion": "不知道确数就一定不能确定圈中有马。",
+    "tests": [
+      {"id":"main","kind":"原检","inputs":["P1","R1"],"reading":"已知有一匹或两匹白马时，尽管不知确数却知道有马。","result":"不能推出","ref":"LeanPhi/Mozi/JingShang.lean#unknownCountWithWitness"},
+      {"id":"possible-zero","kind":"对照","base":"main","inputs":["P1","R1"],"reading":"若只知空圈或一匹白马两者居一，也可以不知道有没有马。","result":"可满足","ref":"LeanPhi/Mozi/JingShang.lean#unknownCountWithZero"}
+    ]
+  }
+]

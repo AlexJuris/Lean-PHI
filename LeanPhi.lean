@@ -10,6 +10,7 @@ import LeanPhi.Mozi.JianaiEase
 import LeanPhi.Mozi.JianaiParents
 import LeanPhi.Mozi.Daqu
 import LeanPhi.Mozi.DaquNecessity
+import LeanPhi.Mozi.JingShang
 import LeanPhi.Spinoza.E1P1
 import LeanPhi.Spinoza.E1P02_08
 import LeanPhi.Spinoza.E1Tests

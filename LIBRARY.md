@@ -369,7 +369,7 @@
 
 收录 **16 个分区、141 个哲学体系与专题、1360 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
 
-**待校读** 1298 · **待形式化** 0 · **待独立复核** 62 · **已复核** 0
+**待校读** 1297 · **待形式化** 0 · **待独立复核** 63 · **已复核** 0
 
 **原文、译本或选集** 1217 · **出版或馆藏记录** 74 · **书目检索** 69
 
@@ -407,7 +407,7 @@
 | [孔门与早期儒家](library/china.md#confucian) | [《论语》](library/china.md#confucian-learning)、[《礼记》](library/china.md#confucian-great)、[《孝经》](library/china.md#confucian-filial) | 9 | 0 |
 | [孟子与思孟传统](library/china.md#mencius) | [《孟子》](library/china.md#mencius-benefit) | 7 | 0 |
 | [荀子与礼法儒学](library/china.md#xunzi) | [《荀子》](library/china.md#xunzi-learning) | 8 | 0 |
-| [墨家](#mozi) | [《小取》](#mozi-xiaoqu)、[《大取》](#mozi-daqu)、[《墨经》](#mozi-jing-shang)、[《兼爱上》](#mozi-jianai)、[《兼爱中》](#mozi-jianai-battle)、[《兼爱下》](#mozi-jianai-parents)、[《非攻上》](#mozi-feigong)、[《非命上》](#mozi-feiming) | 17 | 12 |
+| [墨家](#mozi) | [《小取》](#mozi-xiaoqu)、[《大取》](#mozi-daqu)、[《墨经》](#mozi-jing-shang)、[《兼爱上》](#mozi-jianai)、[《兼爱中》](#mozi-jianai-battle)、[《兼爱下》](#mozi-jianai-parents)、[《非攻上》](#mozi-feigong)、[《非命上》](#mozi-feiming) | 17 | 13 |
 | [名家](#names) | [《公孙龙子》](#names-white-horse)、[《尹文子》](#names-yinwen)、[《邓析子》](#names-dengxi)、[《庄子》](#names-huishi) | 9 | 1 |
 | [道家](#daoism) | [《道德经》](#daoism-laozi-2)、[《庄子》](#daoism-qiwulun)、[《老子（帛书乙本）》](#daoism-silk-b)、[《列子》](#daoism-liezi)、[《淮南子》](#daoism-huainanzi) | 9 | 0 |
 | [庄子内篇与注释传统](library/china.md#zhuang) | [《庄子》](library/china.md#zhuang-fast)、[《世说新语》](library/china.md#zhuang-comparison) | 5 | 0 |
@@ -1069,17 +1069,21 @@
 
 <a id="mozi-jing-shang"></a>
 
-### 《墨子·经上》
+### M12 《墨子·经上》
 
-`mozi-jing-shang` · 核心 · **待校读**
+`mozi-jing-shang` · 核心 · **待独立复核**
 
-墨家 · [维基文库《墨子》简体转换本](<https://zh.wikisource.org/zh-hans/墨子/經上>) · 《墨经》“尽”条，前后接宇、穷、始等条
+墨家 · [维基文库《墨子》简体转换本，版本 2637042。对读《经说上》版本 2637044 与《墨子閒詁》卷十版本 853994](<https://zh.wikisource.org/zh-hans/墨子/經上>) · 第四十篇“尽”条，在穷与始之间。连读宇至化，并对照《经说上》同条与见条
 
 **把“尽”解释为没有反例，是否足以推出至少有一例成立？**
 
-先令圈内没有马，再放入一匹白马。每次分别检验圈内没有非白马与圈内有白马。
+圈外有马。分别令圈内无马、只有白马、只有黑马、白黑各一匹。比较没有非白马、有马和有白马，再查否定整句时是否仍以有马为前提。
 
 关键词　尽、莫不然、空类、存在
+
+**读者追问**　空圈与白马圈都没有非白马，只有后者有白马。已知没有反例且可判色时，有白马与有马等价。形式推断已机验。原句是释义，未见作者从无反例推出存在。“尽”是否以已有对象为使用条件，仍待复核。
+
+[研读笔记](studies/mozi-jing-shang.md) · [noExceptionIff / positiveIffPresent / ruleIffPresent / unrestrictedIffDNE / scopesWithSubjects / scopesWithoutSubjects / outsideAndTestable / emptyPenCounterexample / whitePens / blackPenCounterexample / mixedPenCounterexample / countIffSameSize / unknownCountWithWitness / unknownCountWithZero](LeanPhi/Mozi/JingShang.lean)
 
 <a id="mozi-jing-xia"></a>
 

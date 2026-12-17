@@ -130,23 +130,45 @@
     },
     {
       "id": "mozi-jing-shang",
+      "case": "M12",
       "title": "墨子·经上",
       "chapter": "经上",
       "author": "墨家",
-      "edition": "维基文库《墨子》简体转换本",
+      "edition": "维基文库《墨子》简体转换本，版本 2637042。对读《经说上》版本 2637044 与《墨子閒詁》卷十版本 853994",
       "url": "https://zh.wikisource.org/zh-hans/墨子/經上",
       "role": "核心",
-      "location": "《墨经》“尽”条，前后接宇、穷、始等条",
+      "location": "第四十篇“尽”条，在穷与始之间。连读宇至化，并对照《经说上》同条与见条",
       "question": "把“尽”解释为没有反例，是否足以推出至少有一例成立？",
-      "test": "先令圈内没有马，再放入一匹白马。每次分别检验圈内没有非白马与圈内有白马。",
+      "test": "圈外有马。分别令圈内无马、只有白马、只有黑马、白黑各一匹。比较没有非白马、有马和有白马，再查否定整句时是否仍以有马为前提。",
       "terms": [
         "尽",
         "莫不然",
         "空类",
         "存在"
       ],
-      "stage": "source",
-      "book": "墨经"
+      "stage": "formal",
+      "book": "墨经",
+      "study": "studies/mozi-jing-shang.md",
+      "verdict": "读者追问",
+      "summary": "空圈与白马圈都没有非白马，只有后者有白马。已知没有反例且可判色时，有白马与有马等价。形式推断已机验。原句是释义，未见作者从无反例推出存在。“尽”是否以已有对象为使用条件，仍待复核。",
+      "proofs": {
+        "LeanPhi/Mozi/JingShang.lean": [
+          "noExceptionIff",
+          "positiveIffPresent",
+          "ruleIffPresent",
+          "unrestrictedIffDNE",
+          "scopesWithSubjects",
+          "scopesWithoutSubjects",
+          "outsideAndTestable",
+          "emptyPenCounterexample",
+          "whitePens",
+          "blackPenCounterexample",
+          "mixedPenCounterexample",
+          "countIffSameSize",
+          "unknownCountWithWitness",
+          "unknownCountWithZero"
+        ]
+      }
     },
     {
       "id": "mozi-jing-xia",
