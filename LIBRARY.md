@@ -285,7 +285,7 @@
 
 收录 **16 个分区、141 个哲学体系与专题、1342 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
 
-**待校读** 1301 · **待形式化** 0 · **待独立复核** 41 · **已复核** 0
+**待校读** 1300 · **待形式化** 0 · **待独立复核** 42 · **已复核** 0
 
 **原文、译本或选集** 1199 · **出版或馆藏记录** 74 · **书目检索** 69
 
@@ -454,7 +454,7 @@
 | 体系与专题 | 原典与对读篇目 | 单元 | 有 Lean 证据 |
 | --- | --- | ---: | ---: |
 | [培根与实验哲学](library/early-modern.md#bacon) | [《新工具·四种假象》](library/early-modern.md#bacon-organum)、[《新工具·热的形式》](library/early-modern.md#bacon-heat)、[《学术的进展》](library/early-modern.md#bacon-advancement)、[《新大西岛》](library/early-modern.md#bacon-atlantis)、[《瓦莱里乌斯·特米努斯：论自然的解释》](library/early-modern.md#bacon-terminus)、[《随笔集·论真理》](library/early-modern.md#bacon-truth)、[《怀疑派化学家》](library/early-modern.md#bacon-chymist)、[《关于颜色的实验与思考》](library/early-modern.md#bacon-colours)、[《自然哲学的数学原理》](library/early-modern.md#bacon-principia)、[《光学》](library/early-modern.md#bacon-opticks) | 10 | 0 |
-| [笛卡尔](#descartes) | [《第一哲学沉思集》](#descartes-meditations-1)、[《谈谈方法》](#descartes-method)、[《哲学原理》](#descartes-principles)、[《论灵魂的激情》](#descartes-passions) | 13 | 6 |
+| [笛卡尔](#descartes) | [《第一哲学沉思集》](#descartes-meditations-1)、[《谈谈方法》](#descartes-method)、[《哲学原理》](#descartes-principles)、[《论灵魂的激情》](#descartes-passions) | 13 | 7 |
 | [笛卡尔时代的身心、自然与信仰](library/early-modern.md#cartesians) | [《伊丽莎白与笛卡尔通信》](library/early-modern.md#cartesians-elisabeth)、[《哲学书简》](library/early-modern.md#cartesians-letters)、[《自然哲学的基础》](library/early-modern.md#cartesians-nature)、[《炽焰世界》](library/early-modern.md#cartesians-world)、[《古今哲学原理》](library/early-modern.md#cartesians-conway)、[《论爱上帝》](library/early-modern.md#cartesians-masham)、[《关于德行或基督徒生活的随想》](library/early-modern.md#cartesians-education)、[《形而上学与宗教对话录》](library/early-modern.md#cartesians-malebranche)、[《论幸福》](library/early-modern.md#cartesians-gassendi)、[《思想录》](library/early-modern.md#cartesians-pascal)、[《致外省人书简》](library/early-modern.md#cartesians-provincial) | 11 | 0 |
 | [斯宾诺莎](#spinoza) | [《伦理学》](#spinoza-ethics)、[《知性改进论》](#spinoza-intellect)、[《神学政治论》](#spinoza-theology)、[《政治论》](#spinoza-politics) | 15 | 9 |
 | [莱布尼茨与同时代论辩](library/early-modern.md#leibniz) | [《单子论》](library/early-modern.md#leibniz-monad)、[《形而上学谈话》](library/early-modern.md#leibniz-discourse)、[《论第一真理》](library/early-modern.md#leibniz-truth)、[《论偶然性》](library/early-modern.md#leibniz-contingency)、[《关于知识、真理和观念的沉思》](library/early-modern.md#leibniz-knowledge)、[《人类理智新论》](library/early-modern.md#leibniz-newessays)、[《论事物的终极根源》](library/early-modern.md#leibniz-origin)、[《以理性为基础的自然与恩典的原则》](library/early-modern.md#leibniz-grace)、[《新系统》](library/early-modern.md#leibniz-system)、[《动力学试论》](library/early-modern.md#leibniz-dynamics)、[《神义论》](library/early-modern.md#leibniz-theodicy)、[《莱布尼茨与阿尔诺通信》](library/early-modern.md#leibniz-arnauld)、[《莱布尼茨与贝尔论辩》](library/early-modern.md#leibniz-bayle)、[《莱布尼茨与克拉克通信》](library/early-modern.md#leibniz-clarke) | 14 | 0 |
@@ -1415,9 +1415,9 @@
 
 <a id="descartes-meditations-3"></a>
 
-### 《第一哲学沉思集·第三沉思》
+### D03 《第一哲学沉思集·第三沉思》
 
-`descartes-meditations-3` · 核心 · **待校读**
+`descartes-meditations-3` · 核心 · **待独立复核**
 
 笛卡尔 · [维基文库拉丁文，Adam 与 Tannery 本](<https://la.wikisource.org/wiki/Meditationes_de_prima_philosophia_%28Adam_et_Tannery%29/Meditatio_III>) · 第 13–16 段，尤其第 14 段从一般因果原则到观念的表象内容，AT VII 40–42
 
@@ -1426,13 +1426,18 @@
 - P1　各观念就思维样态看没有显出的等级差异，就所表象的东西看却有客观实在性的差别。
 - P2　完全的动力因至少须有和结果一样多的实在性。笛卡尔把这条原则也用于观念。
 - P3　若观念中有某项在原因中全无，它就来自虚无。但在理智中作为表象而存在并非全无。
+- P4　首要原因仅仅也以该物为表象对象还不够。即使一个观念来自另一个，最终也须追到有原型作原因的最初观念。
 - C　观念之所以含有这种而非另一种客观实在性，须有一个形式实在性至少与之相当的原因。
 
 **从观念所表象的内容并非虚无，怎样推出原因的形式实在性至少要达到该内容的客观实在性？**
 
 把活动的等级和表象的等级分开。令两次同等级的思维分别表象样态和实体，检查只及样态的原因。标出哪一步需要跨两种等级作比较，查第 14 段是论证了这一比较、直接主张它，还是仅排除了无因产生。
 
-关键词　观念、客观实在性、形式实在性、因果
+关键词　观念、客观实在性、形式实在性、因果、因果充分性、卓越地包含
+
+**可推出**　按 §§14–15 逐项追问所表象的完满性，可得原因等级的下界。只排除思维活动来自无，或只保留两组等级各自的次序，都不够。单项且以等级足够解释具有时，缺项条件已与目标等强。§16 另须排除我自身，所得是另一原因存在。
+
+[研读笔记](studies/descartes-adequacy.md) · [cannotLack / itemBound / missingIff / oneItemIff / objectiveBound / forcesIff / traceBound / otherCause / otherByRank / testIff / orderOnly / sameScale / actsOnly / objectiveOnly / finiteCopies / beyondMe / machineExample / machineContrast](LeanPhi/Descartes/Adequacy.lean)
 
 <a id="descartes-conservation"></a>
 

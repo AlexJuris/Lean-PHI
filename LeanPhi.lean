@@ -36,6 +36,7 @@ import LeanPhi.Aristotle.Planets
 import LeanPhi.Descartes.Dream
 import LeanPhi.Descartes.WakingSigns
 import LeanPhi.Descartes.Cogito
+import LeanPhi.Descartes.Adequacy
 import LeanPhi.Descartes.Conservation
 import LeanPhi.Descartes.Keeper
 import LeanPhi.Descartes.Perfections

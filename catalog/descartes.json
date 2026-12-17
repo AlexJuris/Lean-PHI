@@ -129,6 +129,7 @@
     },
     {
       "id": "descartes-meditations-3",
+      "case": "D03",
       "title": "第一哲学沉思集·第三沉思",
       "author": "笛卡尔",
       "edition": "维基文库拉丁文，Adam 与 Tannery 本",
@@ -140,7 +141,8 @@
         "premises": [
           "各观念就思维样态看没有显出的等级差异，就所表象的东西看却有客观实在性的差别。",
           "完全的动力因至少须有和结果一样多的实在性。笛卡尔把这条原则也用于观念。",
-          "若观念中有某项在原因中全无，它就来自虚无。但在理智中作为表象而存在并非全无。"
+          "若观念中有某项在原因中全无，它就来自虚无。但在理智中作为表象而存在并非全无。",
+          "首要原因仅仅也以该物为表象对象还不够。即使一个观念来自另一个，最终也须追到有原型作原因的最初观念。"
         ],
         "conclusion": "观念之所以含有这种而非另一种客观实在性，须有一个形式实在性至少与之相当的原因。"
       },
@@ -149,9 +151,36 @@
         "观念",
         "客观实在性",
         "形式实在性",
-        "因果"
+        "因果",
+        "因果充分性",
+        "卓越地包含"
       ],
-      "stage": "source"
+      "stage": "formal",
+      "study": "studies/descartes-adequacy.md",
+      "proofs": {
+        "LeanPhi/Descartes/Adequacy.lean": [
+          "cannotLack",
+          "itemBound",
+          "missingIff",
+          "oneItemIff",
+          "objectiveBound",
+          "forcesIff",
+          "traceBound",
+          "otherCause",
+          "otherByRank",
+          "testIff",
+          "orderOnly",
+          "sameScale",
+          "actsOnly",
+          "objectiveOnly",
+          "finiteCopies",
+          "beyondMe",
+          "machineExample",
+          "machineContrast"
+        ]
+      },
+      "verdict": "可推出",
+      "summary": "按 §§14–15 逐项追问所表象的完满性，可得原因等级的下界。只排除思维活动来自无，或只保留两组等级各自的次序，都不够。单项且以等级足够解释具有时，缺项条件已与目标等强。§16 另须排除我自身，所得是另一原因存在。"
     },
     {
       "id": "descartes-conservation",
