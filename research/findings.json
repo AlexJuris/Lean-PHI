@@ -182,6 +182,17 @@
     ]
   },
   {
+    "id": "ethics-i-11-power",
+    "unit": "spinoza-aliter",
+    "location": "I.11 第二段 Aliter，从只有有限者的归谬到一无所有或绝对无限者必然存在",
+    "step": "排除必然存在者全都有限，再由我们存在，推出绝对无限者必然存在。",
+    "gap": "在 D2 的有限性读法下，必然存在的实体 k 可以不受同类限制却只有一个属性。有限样态确有实例，k 在两个情境都存在，符合完整神性描述的候选项却都不出现。",
+    "scope": "仅检验第二段另证的分类步骤。采用同情境的 I.5，区分本质判断与情境存在。若有限者覆盖一切非绝对无限者，或能独立证明神至少出现一次，该反例不适用。",
+    "counterexamples": [
+      "LeanPhi/Spinoza/AliterPower.lean#countermodel"
+    ]
+  },
+  {
     "id": "ethics-i-20",
     "unit": "spinoza-argument-audit",
     "location": "I.20 证明末句，同一组属性到同一内容",

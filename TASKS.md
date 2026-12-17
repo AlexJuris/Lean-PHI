@@ -81,9 +81,9 @@
 
 <a id="s04"></a>
 
-## S04　I.11 的两段另证还用了什么？
+## S04　I.11 的两段另证还用了什么？（已机验，待独立复核）
 
-对照[拉丁文 PROPOSITIO XI](https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo)的两段 *Aliter* 与[首证重构](studies/spinoza-e1p09-16.md)。分列每条证明明引的依据、关于理由或能力的补充规则，并挑一个情境说明为什么不能直接复用首证。可以只交文本分析。
+对照[拉丁文 PROPOSITIO XI](https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo)、[首证重构](studies/spinoza-e1p09-16.md)和[两段另证的检验](studies/spinoza-s04.md)。第一段对不存在的理由另有要求。第二段按 D2 读“有限”时有一个仅在自身种类中无限的反例。下一步核对 I.11 附释的能力比较能否独立排除这个实体，或核查第一段如何借 I.2 排除外部阻碍。
 
 <a id="s05"></a>
 

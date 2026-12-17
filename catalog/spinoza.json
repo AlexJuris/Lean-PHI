@@ -269,16 +269,52 @@
       "url": "https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo",
       "role": "延伸",
       "location": "命题 11 的首证、两段 Aliter 及其后的附释",
-      "question": "首证讨论本质，另证转向理由与能力。只保留首证的明引规则，能否复用同一条推理？",
-      "test": "让两个解释对一切本质和可构想性判断相同，仅改变不存在时能否给出阻碍理由。比较首证与第一段另证各能走到哪一步。",
+      "argument": {
+        "premises": [
+          "如果必然存在的只有有限者，有限者便比绝对无限者更有能力。",
+          "有限者比绝对无限者更有能力是荒谬的。",
+          "我们存在，在自身中或在另一个必然存在者中。"
+        ],
+        "conclusion": "所以绝对无限者，也就是神，必然存在。"
+      },
+      "question": "第二段另证排除必然存在者只有有限者之后，如何排除仅在自身种类中无限的实体？首证的明引能否替代第一段另证的理由要求？",
+      "test": "固定首证中的本质和可构想性判断，只改变缺席有无阻碍理由。另设必然存在的实体只有属性 0，有限者在其中存在。分别按 D2 和非绝对无限解释有限者。",
       "terms": [
         "另证",
         "理由",
         "能力",
         "必然存在"
       ],
-      "stage": "source",
-      "case": "S04"
+      "stage": "formal",
+      "case": "S04",
+      "study": "studies/spinoza-s04.md",
+      "verdict": "不能推出",
+      "summary": "第二段另证按 D2 读有限者时，从排除只有有限者到绝对无限者必然存在之间仍有第三种情形。宽读法和至少一次共现的补证另列。第一段另证只作条件检验。",
+      "proofs": {
+        "LeanPhi/Spinoza/AliterReasons.lean": [
+          "byReasons",
+          "sameFirstProof",
+          "unblocked"
+        ],
+        "LeanPhi/Spinoza/AliterPower.lean": [
+          "rejectOnlyFinite",
+          "broadReading",
+          "withDichotomy",
+          "possibleIffNecessary",
+          "overlapControl",
+          "description",
+          "fifth",
+          "located",
+          "finiteMode",
+          "kindOnly",
+          "bound",
+          "comparison",
+          "countermodel",
+          "missingPossibility",
+          "noAbsoluteWitness",
+          "broaderBoundFails"
+        ]
+      }
     },
     {
       "id": "spinoza-chain-content",

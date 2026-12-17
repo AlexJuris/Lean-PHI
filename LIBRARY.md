@@ -8,7 +8,7 @@
 
 ## 原典推理检验
 
-**可定位的论证缺口** 19 · **机验反例** 23 · **未经证明的隐含前提** 10
+**可定位的论证缺口** 20 · **机验反例** 24 · **未经证明的隐含前提** 10
 
 仅计[逐项登记](research/findings.json)的发现，旧案例尚未全部回查。三项可重叠，作者自己提出的反例也可单列。机验覆盖形式推断，原文归因仍需复核。[统计口径](research/README.md#如何评价研究进度)
 
@@ -139,6 +139,14 @@
 - 未经证明的隐含前提　若有情境使该候选神缺席，就可以构想其不存在。
 - 范围　限于区分可构想性和情境必然性的读法，另两条证明不在此列。
 
+### 斯宾诺莎《伦理学·第一部（命题十一的另证）》 · I.11 第二段 Aliter，从只有有限者的归谬到一无所有或绝对无限者必然存在
+
+排除必然存在者全都有限，再由我们存在，推出绝对无限者必然存在。　[原文](<https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo>) · [笔记](studies/spinoza-s04.md) · [单元](#spinoza-aliter)（待独立复核）
+
+- 论证缺口　在 D2 的有限性读法下，必然存在的实体 k 可以不受同类限制却只有一个属性。有限样态确有实例，k 在两个情境都存在，符合完整神性描述的候选项却都不出现。
+- 机验反例　[countermodel](LeanPhi/Spinoza/AliterPower.lean)
+- 范围　仅检验第二段另证的分类步骤。采用同情境的 I.5，区分本质判断与情境存在。若有限者覆盖一切非绝对无限者，或能独立证明神至少出现一次，该反例不适用。
+
 ### 斯宾诺莎《伦理学·第一部（论证逐步复查）》 · I.20 证明末句，同一组属性到同一内容
 
 依 I.19、D8、D4，同一组属性表达存在和本质，进而认定二者同一。　[原文](<https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo>) · [笔记](studies/argument-audit.md) · [单元](#spinoza-argument-audit)（待独立复核）
@@ -188,7 +196,7 @@
 
 收录 **16 个分区、141 个哲学体系与专题、1332 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
 
-**待校读** 1308 · **待形式化** 0 · **待独立复核** 24 · **已复核** 0
+**待校读** 1307 · **待形式化** 0 · **待独立复核** 25 · **已复核** 0
 
 **原文、译本或选集** 1189 · **出版或馆藏记录** 74 · **书目检索** 69
 
@@ -359,7 +367,7 @@
 | [培根与实验哲学](library/early-modern.md#bacon) | [《新工具·四种假象》](library/early-modern.md#bacon-organum)、[《新工具·热的形式》](library/early-modern.md#bacon-heat)、[《学术的进展》](library/early-modern.md#bacon-advancement)、[《新大西岛》](library/early-modern.md#bacon-atlantis)、[《瓦莱里乌斯·特米努斯：论自然的解释》](library/early-modern.md#bacon-terminus)、[《随笔集·论真理》](library/early-modern.md#bacon-truth)、[《怀疑派化学家》](library/early-modern.md#bacon-chymist)、[《关于颜色的实验与思考》](library/early-modern.md#bacon-colours)、[《自然哲学的数学原理》](library/early-modern.md#bacon-principia)、[《光学》](library/early-modern.md#bacon-opticks) | 10 | 0 |
 | [笛卡尔](#descartes) | [《第一哲学沉思集》](#descartes-meditations-1)、[《谈谈方法》](#descartes-method)、[《哲学原理》](#descartes-principles)、[《论灵魂的激情》](#descartes-passions) | 10 | 2 |
 | [笛卡尔时代的身心、自然与信仰](library/early-modern.md#cartesians) | [《伊丽莎白与笛卡尔通信》](library/early-modern.md#cartesians-elisabeth)、[《哲学书简》](library/early-modern.md#cartesians-letters)、[《自然哲学的基础》](library/early-modern.md#cartesians-nature)、[《炽焰世界》](library/early-modern.md#cartesians-world)、[《古今哲学原理》](library/early-modern.md#cartesians-conway)、[《论爱上帝》](library/early-modern.md#cartesians-masham)、[《关于德行或基督徒生活的随想》](library/early-modern.md#cartesians-education)、[《形而上学与宗教对话录》](library/early-modern.md#cartesians-malebranche)、[《论幸福》](library/early-modern.md#cartesians-gassendi)、[《思想录》](library/early-modern.md#cartesians-pascal)、[《致外省人书简》](library/early-modern.md#cartesians-provincial) | 11 | 0 |
-| [斯宾诺莎](#spinoza) | [《伦理学》](#spinoza-ethics)、[《知性改进论》](#spinoza-intellect)、[《神学政治论》](#spinoza-theology)、[《政治论》](#spinoza-politics) | 15 | 8 |
+| [斯宾诺莎](#spinoza) | [《伦理学》](#spinoza-ethics)、[《知性改进论》](#spinoza-intellect)、[《神学政治论》](#spinoza-theology)、[《政治论》](#spinoza-politics) | 15 | 9 |
 | [莱布尼茨与同时代论辩](library/early-modern.md#leibniz) | [《单子论》](library/early-modern.md#leibniz-monad)、[《形而上学谈话》](library/early-modern.md#leibniz-discourse)、[《论第一真理》](library/early-modern.md#leibniz-truth)、[《论偶然性》](library/early-modern.md#leibniz-contingency)、[《关于知识、真理和观念的沉思》](library/early-modern.md#leibniz-knowledge)、[《人类理智新论》](library/early-modern.md#leibniz-newessays)、[《论事物的终极根源》](library/early-modern.md#leibniz-origin)、[《以理性为基础的自然与恩典的原则》](library/early-modern.md#leibniz-grace)、[《新系统》](library/early-modern.md#leibniz-system)、[《动力学试论》](library/early-modern.md#leibniz-dynamics)、[《神义论》](library/early-modern.md#leibniz-theodicy)、[《莱布尼茨与阿尔诺通信》](library/early-modern.md#leibniz-arnauld)、[《莱布尼茨与贝尔论辩》](library/early-modern.md#leibniz-bayle)、[《莱布尼茨与克拉克通信》](library/early-modern.md#leibniz-clarke) | 14 | 0 |
 | [霍布斯与近代自然法](library/early-modern.md#hobbes) | [《战争与和平法》](library/early-modern.md#hobbes-war)、[《海洋自由论》](library/early-modern.md#hobbes-seas)、[《论物体》](library/early-modern.md#hobbes-body)、[《论公民》](library/early-modern.md#hobbes-citizen)、[《利维坦·自然状态》](library/early-modern.md#hobbes-state)、[《利维坦·契约》](library/early-modern.md#hobbes-covenant)、[《利维坦·人格与授权》](library/early-modern.md#hobbes-authority)、[《利维坦·臣民的自由》](library/early-modern.md#hobbes-liberty)、[《论自由与必然》](library/early-modern.md#hobbes-necessity) | 9 | 0 |
 | [洛克与经验论](library/early-modern.md#locke) | [《人类理解论·天赋原则》](library/early-modern.md#locke-innate)、[《人类理解论·观念来源》](library/early-modern.md#locke-ideas)、[《人类理解论·两类性质》](library/early-modern.md#locke-qualities)、[《人类理解论·同一与差异》](library/early-modern.md#locke-person)、[《人类理解论·种名》](library/early-modern.md#locke-language)、[《人类理解论·概率》](library/early-modern.md#locke-probability)、[《论理解力的指导》](library/early-modern.md#locke-conduct)、[《政府论·财产权》](library/early-modern.md#locke-property)、[《政府论·同意》](library/early-modern.md#locke-consent)、[《论宗教宽容》](library/early-modern.md#locke-toleration) | 10 | 0 |
@@ -708,15 +716,26 @@
 
 ### S04 《伦理学·第一部（命题十一的另证）》
 
-`spinoza-aliter` · 延伸 · **待校读**
+`spinoza-aliter` · 延伸 · **待独立复核**
 
 斯宾诺莎 · [维基文库拉丁文，Appuhn 校订本（1913）](<https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo>) · 命题 11 的首证、两段 Aliter 及其后的附释
 
-**首证讨论本质，另证转向理由与能力。只保留首证的明引规则，能否复用同一条推理？**
+**待核原文推断（节述）**
 
-让两个解释对一切本质和可构想性判断相同，仅改变不存在时能否给出阻碍理由。比较首证与第一段另证各能走到哪一步。
+- P1　如果必然存在的只有有限者，有限者便比绝对无限者更有能力。
+- P2　有限者比绝对无限者更有能力是荒谬的。
+- P3　我们存在，在自身中或在另一个必然存在者中。
+- C　所以绝对无限者，也就是神，必然存在。
+
+**第二段另证排除必然存在者只有有限者之后，如何排除仅在自身种类中无限的实体？首证的明引能否替代第一段另证的理由要求？**
+
+固定首证中的本质和可构想性判断，只改变缺席有无阻碍理由。另设必然存在的实体只有属性 0，有限者在其中存在。分别按 D2 和非绝对无限解释有限者。
 
 关键词　另证、理由、能力、必然存在
+
+**不能推出**　第二段另证按 D2 读有限者时，从排除只有有限者到绝对无限者必然存在之间仍有第三种情形。宽读法和至少一次共现的补证另列。第一段另证只作条件检验。
+
+[研读笔记](studies/spinoza-s04.md) · [byReasons / sameFirstProof / unblocked](LeanPhi/Spinoza/AliterReasons.lean) · [rejectOnlyFinite / broadReading / withDichotomy / possibleIffNecessary / overlapControl / description / fifth / located / finiteMode / kindOnly / bound / comparison / countermodel / missingPossibility / noAbsoluteWitness / broaderBoundFails](LeanPhi/Spinoza/AliterPower.lean)
 
 <a id="spinoza-chain-content"></a>
 
