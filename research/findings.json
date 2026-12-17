@@ -83,6 +83,22 @@
     ]
   },
   {
+    "id": "mozi-jianai-battle",
+    "unit": "mozi-jianai-battle",
+    "location": "第十五篇首段，诸侯不惮举国进攻的说明到是故句中的必野战",
+    "step": "国与国相攻起于不相爱。只爱本国的诸侯不惮进攻。由此断定诸侯不相爱就必有野战。",
+    "gap": "即使双方都只顾本国，仍可不惮动兵而达成和议。即使已发动攻伐，也可只有攻城而无野战。两模型分别保留另一步，次段相爱不野战在两者中均成立。",
+    "scope": "限于不惮指态度、野战指攻伐中的野外交战、必指无例外。若不惮已指实际举兵，或野战泛指攻国，对应的反例和条件应撤下。上篇相恶则乱只要推出攻国便有一条依据。",
+    "counterexamples": [
+      "LeanPhi/Mozi/JianaiBattle.lean#pactCounterexample",
+      "LeanPhi/Mozi/JianaiBattle.lean#siegeCounterexample"
+    ],
+    "implicit": [
+      "在诸侯互不关爱的情形下，不惮动兵就至少会实际进攻一次。必要性与范围见 claimIffTwoSteps 的第一项。",
+      "凡有攻国，这段关系中至少会有一次野外交战。限于攻国均起于不相爱且野战属攻伐的读法，见 claimIffTwoSteps 的第二项。"
+    ]
+  },
+  {
     "id": "mozi-jianai-hatred",
     "unit": "mozi-jianai-hatred",
     "location": "第十四篇，从第二、三段的乱源总括和兼爱设问到末段后一判断",

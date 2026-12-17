@@ -8,7 +8,7 @@
 
 ## 原典推理检验
 
-**可定位的论证缺口** 24 · **机验反例** 28 · **未经证明的隐含前提** 12
+**可定位的论证缺口** 25 · **机验反例** 30 · **未经证明的隐含前提** 14
 
 仅计[逐项登记](research/findings.json)的发现，旧案例尚未全部回查。三项可重叠，作者自己提出的反例也可单列。机验覆盖形式推断，原文归因仍需复核。[统计口径](research/README.md#如何评价研究进度)
 
@@ -69,6 +69,17 @@
 - 机验反例　[squareCounterexample](LeanPhi/Mozi/Feigong.lean)
 - 未经证明的隐含前提　在上述整数计数下，从一人至百人，每增加一位受害者，死罪项数至多增一。必要性见 totalsIffStepCap。
 - 范围　仅检验由排序和一人基准推出确数的读法。若逐人计罪已是约定，或原句只给下界，反例不适用。未否定攻国不义。
+
+### 墨家《墨子·兼爱中（诸侯与野战）》 · 第十五篇首段，诸侯不惮举国进攻的说明到是故句中的必野战
+
+国与国相攻起于不相爱。只爱本国的诸侯不惮进攻。由此断定诸侯不相爱就必有野战。　[原文](<https://zh.wikisource.org/zh-hans/墨子/兼愛中>) · [笔记](studies/mozi-jianai-battle.md) · [单元](#mozi-jianai-battle)（待独立复核）
+
+- 论证缺口　即使双方都只顾本国，仍可不惮动兵而达成和议。即使已发动攻伐，也可只有攻城而无野战。两模型分别保留另一步，次段相爱不野战在两者中均成立。
+- 机验反例　[pactCounterexample](LeanPhi/Mozi/JianaiBattle.lean)
+- 机验反例　[siegeCounterexample](LeanPhi/Mozi/JianaiBattle.lean)
+- 未经证明的隐含前提　在诸侯互不关爱的情形下，不惮动兵就至少会实际进攻一次。必要性与范围见 claimIffTwoSteps 的第一项。
+- 未经证明的隐含前提　凡有攻国，这段关系中至少会有一次野外交战。限于攻国均起于不相爱且野战属攻伐的读法，见 claimIffTwoSteps 的第二项。
+- 范围　限于不惮指态度、野战指攻伐中的野外交战、必指无例外。若不惮已指实际举兵，或野战泛指攻国，对应的反例和条件应撤下。上篇相恶则乱只要推出攻国便有一条依据。
 
 ### 墨家《墨子·兼爱上（交相恶则乱）》 · 第十四篇，从第二、三段的乱源总括和兼爱设问到末段后一判断
 
@@ -228,11 +239,11 @@
 
 ## 书目与研究阶段
 
-收录 **16 个分区、141 个哲学体系与专题、1335 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
+收录 **16 个分区、141 个哲学体系与专题、1337 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
 
-**待校读** 1303 · **待形式化** 0 · **待独立复核** 32 · **已复核** 0
+**待校读** 1304 · **待形式化** 0 · **待独立复核** 33 · **已复核** 0
 
-**原文、译本或选集** 1192 · **出版或馆藏记录** 74 · **书目检索** 69
+**原文、译本或选集** 1194 · **出版或馆藏记录** 74 · **书目检索** 69
 
 待校读项只列研究目标，版本、译名和篇章需在研读时复核。书目检索和出版记录用于寻书，全文可能需要另行获取。星级仅沿用首批选题表。有 Lean 证据的单元仍需核对解释。[构建记录](https://github.com/rravvenu-bot/Lean-PHI/actions/workflows/lean.yml)
 
@@ -240,7 +251,7 @@
 
 | 分区 | 体系与专题 | 单元 |
 | --- | ---: | ---: |
-| [先秦诸子与经传](#area-china) | 12 | 105 |
+| [先秦诸子与经传](#area-china) | 12 | 107 |
 | [两汉至清代的经学、玄学与理学](#area-dynasties) | 10 | 96 |
 | [近现代中国、朝鲜半岛、日本与东南亚](#area-east-asia) | 9 | 99 |
 | [南亚诸学派与近现代印度](#area-india) | 9 | 65 |
@@ -268,7 +279,7 @@
 | [孔门与早期儒家](library/china.md#confucian) | [《论语》](library/china.md#confucian-learning)、[《礼记》](library/china.md#confucian-great)、[《孝经》](library/china.md#confucian-filial) | 9 | 0 |
 | [孟子与思孟传统](library/china.md#mencius) | [《孟子》](library/china.md#mencius-benefit) | 7 | 0 |
 | [荀子与礼法儒学](library/china.md#xunzi) | [《荀子》](library/china.md#xunzi-learning) | 8 | 0 |
-| [墨家](#mozi) | [《小取》](#mozi-xiaoqu)、[《大取》](#mozi-daqu)、[《墨经》](#mozi-jing-shang)、[《兼爱上》](#mozi-jianai)、[《非攻上》](#mozi-feigong)、[《非命上》](#mozi-feiming) | 13 | 7 |
+| [墨家](#mozi) | [《小取》](#mozi-xiaoqu)、[《大取》](#mozi-daqu)、[《墨经》](#mozi-jing-shang)、[《兼爱上》](#mozi-jianai)、[《兼爱中》](#mozi-jianai-battle)、[《非攻上》](#mozi-feigong)、[《非命上》](#mozi-feiming) | 15 | 8 |
 | [名家](#names) | [《公孙龙子》](#names-white-horse)、[《尹文子》](#names-yinwen)、[《邓析子》](#names-dengxi)、[《庄子》](#names-huishi) | 9 | 1 |
 | [道家](#daoism) | [《道德经》](#daoism-laozi-2)、[《庄子》](#daoism-qiwulun)、[《老子（帛书乙本）》](#daoism-silk-b)、[《列子》](#daoism-liezi)、[《淮南子》](#daoism-huainanzi) | 9 | 0 |
 | [庄子内篇与注释传统](library/china.md#zhuang) | [《庄子》](library/china.md#zhuang-fast)、[《世说新语》](library/china.md#zhuang-comparison) | 5 | 0 |
@@ -854,9 +865,11 @@
 
 ## 墨家
 
-对照《兼爱上》从乱源到无盗和从相恶到乱的两个方向，再查《非攻上》的确数、《非命上》的全称和《小取》中读者补入的条件。
+对照《兼爱上》的乱源总括和《兼爱中》的必然判断。分开诸侯不惮出兵、实际攻国和发生野战，再查《非攻上》的确数、《非命上》的全称和《小取》中读者补入的条件。
 
 [书目数据](catalog/mozi.json) · [回到总览](#哲学原典研究总览)
+
+[《墨子》研究内容、待办与全书篇目](research/mozi.md)
 
 形式化难度 ★★★ · 研究潜力 ★★★★★
 
@@ -996,6 +1009,50 @@
 **不能推出**　仅按相恶指内心敌意、乱事按行为判断，所列乱事都起于不相爱，并不足以排除彼此敌视却各自克制。若相恶已包含失慈或攻伐必发，反例不适用。
 
 [研读笔记](studies/mozi-jianai-hatred.md) · [lovePreventsEach / orderOfLove / fixedEvidence / hatredCounterexample / oneRuleSuffices / warDirection / warBridge / rulesForceIff](LeanPhi/Mozi/JianaiOrder.lean)
+
+<a id="mozi-jianai-battle"></a>
+
+### M07 《墨子·兼爱中（诸侯与野战）》
+
+`mozi-jianai-battle` · 核心 · **待独立复核**
+
+墨家 · [维基文库《墨子》简体转换本，页面版本 2200469。参校《墨子閒詁》卷四，版本 853988](<https://zh.wikisource.org/zh-hans/墨子/兼愛中>) · 第十五篇首段，从诸侯不惮举国进攻到是故句。对读次段相爱不野战及后文攻城野战
+
+**待核原文推断（节述）**
+
+- P1　国与国相攻是天下之害，文中将这种害归因于不相爱。
+- P2　诸侯只知爱本国、不爱别国，因而不惮举国进攻别国。
+- C　诸侯不相爱，就必定发生野战。
+
+**即使双方都只顾本国且不惮出兵，能否保证一定攻国，并且至少有一次野战？上篇的乱需要推到哪一步？**
+
+先把野战放宽到任何攻国，检验不惮出兵而未攻。再给足实际进攻，检验只有攻城而无野战。查两种情境分别是否仍合原词。
+
+关键词　不惮、攻国、野战、必然性
+
+**不能推出**　把不惮读为不畏用兵、野战限于野外交战，前文尚不能排除和议不攻、攻城无野战。相爱则无野战可以推出。上篇由攻国推出乱只需走到实际进攻。若两处词义已涵盖后一步，则须改判。
+
+[研读笔记](studies/mozi-jianai-battle.md) · [readyOfCold / noFieldOfLove / claimIffTwoSteps / upperOfLaunch / sampleEvidence / pactCounterexample / siegeCounterexample / bothStepsWitness](LeanPhi/Mozi/JianaiBattle.lean)
+
+<a id="mozi-jianai-ease"></a>
+
+### M08 《墨子·兼爱中（兼爱何难）》
+
+`mozi-jianai-ease` · 核心 · **待校读**
+
+墨家 · [维基文库《墨子》简体转换本，页面版本 2200469。参校《墨子閒詁》卷四，版本 853988](<https://zh.wikisource.org/zh-hans/墨子/兼愛中>) · 第十五篇答士君子以兼为难的异议，连读晋文公、楚灵王、越王三例及其后复述
+
+**待核原文推断（节述）**
+
+- P1　君主喜好某些难事时，民众也能做到。文中举恶衣、少食和赴死等例子。
+- P2　兼相爱、交相利有别于所举难事。爱人、利人会得到他人相应的回报。
+- C　据此反问实行兼爱有何难处，并把未实行归因于在上者未用以为政、士未用以为行。
+
+**君主提倡时民众能做难事，加上爱人利人会得到回报，能否推出兼爱容易实行？**
+
+先查对方质疑的是做不到，还是很难做到。保留君主提倡和互惠两条理由，分别检验有人做得到、众人都能做、实行不难。
+
+关键词　兼爱、能与难、互惠、类比
 
 <a id="mozi-feigong"></a>
 
