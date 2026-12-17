@@ -8,7 +8,7 @@
 
 ## 原典推理检验
 
-**可定位的论证缺口** 36 · **机验反例** 40 · **未经证明的隐含前提** 21
+**可定位的论证缺口** 39 · **机验反例** 43 · **未经证明的隐含前提** 23
 
 仅计[逐项登记](research/findings.json)的发现，旧案例尚未全部回查。三项可重叠，作者自己提出的反例也可单列。机验覆盖形式推断，原文归因仍需复核。[统计口径](research/README.md#如何评价研究进度)
 
@@ -227,6 +227,32 @@
 - 机验反例　[compareTrials](LeanPhi/Hume/MissingShade.lean)
 - 范围　仅反驳无例外的全称形式。休谟自己承认例外，不另计论证缺口，也没有证明实际补色能力。
 
+### 休谟《宗教的自然史·信仰的保存》 · N 1.7–8，Bea 36 起
+
+保存比创立容易，同一理由能维持信仰，由此排除大众后来弃一神而信多神。　[原文](<https://davidhume.org/texts/n/1#7>) · [笔记](studies/hume-preservation.md) · [单元](#hume-preservation)（待独立复核）
+
+- 论证缺口　证明和注意能力始终可得，实际投入仍可降到维持所需的量以下。
+- 机验反例　[lapse](LeanPhi/Hume/Preservation.lean)
+- 范围　限第 7 段的能力到必然性。第 8 段的保证已明说，未计为隐含前提。
+
+### 休谟《论灵魂不朽·生前与死后的切身关系》 · IS 6，Mil 592 末句
+
+承认同一灵魂生前已存在，若先前状态与我无涉，便推后来也无涉。　[原文](<https://davidhume.org/texts/is#6>) · [笔记](studies/hume-beforebirth.md) · [单元](#hume-beforebirth)（待独立复核）
+
+- 论证缺口　存在没有中断，传递记忆的条件却可以只在出生时中断。
+- 机验反例　[asymmetricTrace](LeanPhi/Hume/Concern.lean)
+- 未经证明的隐含前提　凡能连接现生与死后的心理延续，也应能连接生前与现生。
+- 范围　限“关乎”指相邻阶段的心理延续。让出不朽者先存的推断，不判定有无来生。
+
+### 休谟《英国史·不列颠部族与首领的权力》 · H 1.3 首句
+
+部族尚武，财产只有武器和牲畜，又已喜爱自由，因而首领不可能确立专制权力。　[原文](<https://davidhume.org/texts/h/1#3>) · [笔记](studies/hume-chiefs.md) · [单元](#hume-chiefs)（待独立复核）
+
+- 论证缺口　两派各有 2 份武力，卫队有 3 份。两派能联合才会在同一场对抗中占优。
+- 机验反例　[separated](LeanPhi/Hume/Chiefs.lean)
+- 未经证明的隐含前提　首领每次施压时，反抗者都能及时动员足以阻止强制的力量。
+- 范围　限直接强制与“不可能”的强读法，不估算古代政体的实际分布。
+
 ### 斯宾诺莎《伦理学·第一部（论证逐步复查）》 · I.1 D3、D5 → 实体本性在先
 
 样态通过实体构想，实体无需他物，因而实体在本性上先于样态。　[原文](<https://la.wikisource.org/wiki/Ethica/Pars_prima_-_De_Deo>) · [笔记](studies/argument-audit.md) · [单元](#spinoza-argument-audit)（待独立复核）
@@ -333,11 +359,11 @@
 
 ## 书目与研究阶段
 
-收录 **16 个分区、141 个哲学体系与专题、1345 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
+收录 **16 个分区、141 个哲学体系与专题、1358 个选读单元**。每项追踪一个问题，同一部书可有多条记录。分区方便查找，传统之间可以交叉。
 
-**待校读** 1290 · **待形式化** 0 · **待独立复核** 55 · **已复核** 0
+**待校读** 1298 · **待形式化** 0 · **待独立复核** 60 · **已复核** 0
 
-**原文、译本或选集** 1202 · **出版或馆藏记录** 74 · **书目检索** 69
+**原文、译本或选集** 1215 · **出版或馆藏记录** 74 · **书目检索** 69
 
 待校读项只列研究目标，版本、译名和篇章需在研读时复核。书目检索和出版记录用于寻书，全文可能需要另行获取。星级仅沿用首批选题表。有 Lean 证据的单元仍需核对解释。[构建记录](https://github.com/rravvenu-bot/Lean-PHI/actions/workflows/lean.yml)
 
@@ -353,7 +379,7 @@
 | [两河、古埃及、伊朗与犹太及伊斯兰思想](#area-west-asia) | 7 | 59 |
 | [古希腊与罗马](#area-classical) | 12 | 162 |
 | [教父、中世纪、文艺复兴与宗教改革](#area-medieval) | 7 | 93 |
-| [欧洲近代理性主义、经验主义与启蒙](#area-early-modern) | 14 | 148 |
+| [欧洲近代理性主义、经验主义与启蒙](#area-early-modern) | 14 | 161 |
 | [德国古典哲学与十九世纪思潮](#area-nineteenth) | 15 | 148 |
 | [马克思主义与批判理论](#area-marxism) | 4 | 37 |
 | [现象学、存在哲学、解释学与结构主义](#area-continental) | 6 | 40 |
@@ -511,7 +537,7 @@
 | [霍布斯与近代自然法](library/early-modern.md#hobbes) | [《战争与和平法》](library/early-modern.md#hobbes-war)、[《海洋自由论》](library/early-modern.md#hobbes-seas)、[《论物体》](library/early-modern.md#hobbes-body)、[《论公民》](library/early-modern.md#hobbes-citizen)、[《利维坦·自然状态》](library/early-modern.md#hobbes-state)、[《利维坦·契约》](library/early-modern.md#hobbes-covenant)、[《利维坦·人格与授权》](library/early-modern.md#hobbes-authority)、[《利维坦·臣民的自由》](library/early-modern.md#hobbes-liberty)、[《论自由与必然》](library/early-modern.md#hobbes-necessity) | 9 | 0 |
 | [洛克与经验论](library/early-modern.md#locke) | [《人类理解论·天赋原则》](library/early-modern.md#locke-innate)、[《人类理解论·观念来源》](library/early-modern.md#locke-ideas)、[《人类理解论·两类性质》](library/early-modern.md#locke-qualities)、[《人类理解论·同一与差异》](library/early-modern.md#locke-person)、[《人类理解论·种名》](library/early-modern.md#locke-language)、[《人类理解论·概率》](library/early-modern.md#locke-probability)、[《论理解力的指导》](library/early-modern.md#locke-conduct)、[《政府论·财产权》](library/early-modern.md#locke-property)、[《政府论·同意》](library/early-modern.md#locke-consent)、[《论宗教宽容》](library/early-modern.md#locke-toleration) | 10 | 0 |
 | [贝克莱与非物质论](library/early-modern.md#berkeley) | [《视觉新论·距离》](library/early-modern.md#berkeley-vision)、[《视觉新论·可见与可触》](library/early-modern.md#berkeley-touch)、[《人类知识原理·抽象》](library/early-modern.md#berkeley-abstraction)、[《人类知识原理·存在》](library/early-modern.md#berkeley-esse)、[《海拉斯与斐洛诺斯的三篇对话》](library/early-modern.md#berkeley-dialogues)、[《提问者》](library/early-modern.md#berkeley-querist) | 6 | 0 |
-| [休谟](#hume) | [《人性论》](#hume-impressions)、[《人类理解研究》](#hume-dependence)、[《道德原则研究》](#hume-justice)、[《自然宗教对话录》](#hume-dialogues) | 12 | 12 |
+| [休谟](#hume) | [《人性论》](#hume-impressions)、[《人类理解研究》](#hume-dependence)、[《道德原则研究》](#hume-justice)、[《自然宗教对话录》](#hume-dialogues)、[《宗教的自然史》](#hume-preservation)、[《论激情》](#hume-mixture)、[《论灵魂不朽》](#hume-beforebirth)、[《英国史》](#hume-chiefs)、[《人性论摘要》](#hume-abstract-custom)、[《一位绅士给爱丁堡友人的信》](#hume-letter-cause)、[《论趣味的标准》](#hume-taste-judge)、[《论原始契约》](#hume-contract-exit)、[《论贸易平衡》](#hume-trade-balance) | 25 | 17 |
 | [英国道德感学派与伦理争论](library/early-modern.md#sentiments) | [《德性或功绩研究》](library/early-modern.md#sentiments-virtue)、[《论机智与幽默的自由》](library/early-modern.md#sentiments-wit)、[《蜜蜂的寓言》](library/early-modern.md#sentiments-bees)、[《论人性讲道集》](library/early-modern.md#sentiments-butler)、[《论德性或道德善观念的起源》](library/early-modern.md#sentiments-hutcheson)、[《论美、秩序、和谐与设计观念的起源》](library/early-modern.md#sentiments-beauty)、[《道德主要问题评论》](library/early-modern.md#sentiments-price)、[《道德情操论·同感》](library/early-modern.md#sentiments-smith)、[《道德情操论·自我判断》](library/early-modern.md#sentiments-spectator)、[《论同情书简》](library/early-modern.md#sentiments-grouchy) | 10 | 0 |
 | [苏格兰常识哲学与社会史](library/early-modern.md#commonsense) | [《依常识原理探究人类心灵》](library/early-modern.md#commonsense-mind)、[《人的理智能力论·记忆》](library/early-modern.md#commonsense-memory)、[《人的理智能力论·判断》](library/early-modern.md#commonsense-judgment)、[《人的行动能力论》](library/early-modern.md#commonsense-active)、[《文明社会史论》](library/early-modern.md#commonsense-civil)、[《天文学史》](library/early-modern.md#commonsense-astronomy) | 6 | 0 |
 | [法国启蒙、百科全书派与唯物论](library/early-modern.md#lumieres) | [《论法的精神》](library/early-modern.md#lumieres-laws)、[《波斯人信札》](library/early-modern.md#lumieres-letters)、[《哲学通信》](library/early-modern.md#lumieres-england)、[《论宽容》](library/early-modern.md#lumieres-tolerance)、[《老实人》](library/early-modern.md#lumieres-candide)、[《百科全书·序论》](library/early-modern.md#lumieres-encyclopedia)、[《关于盲人的信》](library/early-modern.md#lumieres-blind)、[《达朗贝尔的梦》](library/early-modern.md#lumieres-dream)、[《布干维尔航行记补篇》](library/early-modern.md#lumieres-tahiti)、[《感觉论》](library/early-modern.md#lumieres-sensation)、[《人是机器》](library/early-modern.md#lumieres-machine)、[《论精神》](library/early-modern.md#lumieres-interest)、[《自然体系》](library/early-modern.md#lumieres-nature)、[《人类精神进步史表纲要》](library/early-modern.md#lumieres-progress) | 14 | 0 |
@@ -2184,7 +2210,7 @@
 
 ## 休谟
 
-逐步检验休谟从经验到因果、预期或规范的推断。区分作者承认的例外、论证缺口和解释者提出的加强。
+以休谟全集为范围，逐段核对前提能否支持结论。区分作者主张、对话人物、经验报告与读者追问，修补另列。
 
 [书目数据](catalog/hume.json) · [回到总览](#哲学原典研究总览)
 
@@ -2479,6 +2505,238 @@
 **不能推出**　保持人工制品经验不变，世界中同一种功能配合对类人原因的支持可以升高、持平或下降。若接受证据方向可跨域保留，方向才确定。检验的是克里安西斯的类推，未计为休谟本人的缺口。
 
 [研读笔记](studies/hume-dialogues.md) · [direction / threeExtensions / notCertain / notForced / transport / weakerThanMatching](LeanPhi/Hume/Analogy.lean)
+
+<a id="hume-preservation"></a>
+
+### 《宗教的自然史·信仰的保存》
+
+`hume-preservation` · 延伸 · **待独立复核**
+
+休谟 · [Hume Texts Online 英文校订本，1777 年本，按网站段落编号](<https://davidhume.org/texts/n/1#7>) · N 1.7–8，Bea 36 起，连读第 5–6 段，参看 N 8.1–2
+
+**待核原文推断（节述）**
+
+- P1　假定最初人们因考察自然秩序而信奉一位至上者，同一论据明白到足以使大众信服。
+- P2　创立并证明学说比支持和保留它更难。
+- C　在这个起源假设下，人们绝不可能放弃这种信仰而转向多神信仰。
+
+**一条理由容易理解、保存旧说比创立它容易，足以排除原先信服的人后来放弃它吗？**
+
+比较同一论据反复受到注意和后来不再受到注意的情形。单独查第 8 段是否已断言结果。
+
+关键词　保存、理由、注意、模态
+
+**不能推出**　同样的论据足以保留信仰，不能由此排除人们后来改信。第 8 段明确另给浅显论据保证保存的断言，接受它和深奥论据不能普及的分支，条件推理成立。
+
+[研读笔记](studies/hume-preservation.md) · [canKeep / lapse / easeInsufficient / dilemma / sustained](LeanPhi/Hume/Preservation.lean)
+
+<a id="hume-mixture"></a>
+
+### 《论激情·希望与恐惧的组成》
+
+`hume-mixture` · 延伸 · **待独立复核**
+
+休谟 · [Hume Texts Online 英文校订本，1777 年本，按网站段落编号](<https://davidhume.org/texts/p/1#12>) · P 1.8–12、1.21–24，Bea 3–6，尤其第 12 段的棱镜类比
+
+**待核原文推断（节述）**
+
+- P1　对同一事件，想象在正反两面间摆动，分别激起瞬间的喜与悲。
+- P2　增减不利机会时，恐惧和希望的表现随之改变，两端分别趋向纯悲与纯喜。
+- C　第 12 段将这种变化作为希望与恐惧由喜悲混合而成的证据，第 23 段明确主张二者同时在场。
+
+**改变不利机会时，感受从快乐经希望和恐惧转入悲伤，这能单独证明喜悲在同一时刻共存吗？**
+
+让同时混合与先后出现的两种过程产生同样的报告，另查第 10 段的余振说明和第 23 段的共存主张。
+
+关键词　情感、混合、观察、类比
+
+**读者追问**　两种过程可以有相同的喜悲合计，一种交替，另一种共存。把观察限为合计是读者所加，第 10 段还诉诸情感消退较慢，本项不计入发现。
+
+[研读笔记](studies/hume-mixture.md) · [sameReports / apart / indistinguishable / persistence](LeanPhi/Hume/Mixture.lean)
+
+<a id="hume-beforebirth"></a>
+
+### 《论灵魂不朽·生前与死后的切身关系》
+
+`hume-beforebirth` · 延伸 · **待独立复核**
+
+休谟 · [Hume Texts Online 英文校订本，苏格兰国家图书馆藏《四篇论文》校样，按网站段落编号](<https://davidhume.org/texts/is#6>) · IS 6，Mil 592，连读第 4–7 段
+
+**待核原文推断（节述）**
+
+- P1　按自然常程，不假定新的外力干预，休谟主张不灭者也不生成，因而不朽的灵魂在出生前已经存在。
+- P2　假定先前的存在状态与我们毫无关系。
+- C　后来的存在状态也与我们毫无关系。
+
+**即使承认不朽的灵魂先于出生就存在，生前状态与我无涉能推出死后也与我无涉吗？**
+
+保持同一承载者，不改变自然规律，只改变相邻阶段的记忆传递。区分存在与关切。
+
+关键词　不朽、同一、关切、时间
+
+**不能推出**　同一灵魂可以始终存在，心理痕迹只在出生时中断。按心理延续理解关切，生前无涉不能排除死后有涉。
+
+[研读笔记](studies/hume-beforebirth.md) · [asymmetricTrace / existenceInsufficient / matchedResets / bothDisconnected](LeanPhi/Hume/Concern.lean)
+
+<a id="hume-chiefs"></a>
+
+### 《英国史·不列颠部族与首领的权力》
+
+`hume-chiefs` · 延伸 · **待独立复核**
+
+休谟 · [Hume Texts Online 英文校订本，1778 年本，按网站段落编号](<https://davidhume.org/texts/h/1#3>) · H 1.3，连读第 1–5 段，旁参 H App.1 开头
+
+**待核原文推断（节述）**
+
+- P1　不列颠人分成小部族，尚武，财产只有武器和牲畜。
+- P2　休谟把结论限在他们已经爱好自由之后，同段还写到各邦内部有派系。
+- C　在这些条件下，王公或首领不可能在他们之上建立专制权力。
+
+**小部族尚武、财产只有武器和牲畜且喜爱自由，能排除首领建立专制权力的可能吗？**
+
+保持总兵力、财产和自由偏好不变，检验派系能否联合反抗对结论的影响。
+
+关键词　专制、自由、派系、协调
+
+**不能推出**　两派各自持械、愿意反抗，总力也超过卫队。若不能同时出动，首领仍可逐一压服。此例只检验用武力反复迫使各派服从的能力。
+
+[研读笔记](studies/hume-chiefs.md) · [separated / armsInsufficient / united](LeanPhi/Hume/Chiefs.lean)
+
+<a id="hume-exceptions"></a>
+
+### 《宗教的自然史·无宗教民族与无一例外》
+
+`hume-exceptions` · 延伸 · **待独立复核**
+
+休谟 · [Hume Texts Online 英文校订本，1777 年本，按网站段落编号](<https://davidhume.org/texts/n/0#1>) · N 0.1、1.4，Bea 33–34，对读导言与第一节
+
+**待核原文推断（节述）**
+
+- P1　若旅行者和历史学家的记述可信，就有民族没有任何宗教情感。
+- P2　第一节把无一例外的断言用于休谟在美洲、非洲和亚洲点名的一类部族。
+- C　两处话是否矛盾是读者的交叉检验。休谟在导言实际要排除的是宗教观念源于遍及所有民族的原初本能。
+
+**导言有条件地接受无宗教民族的报道，第一节说偶像崇拜无一例外。这两句话是否已经冲突？**
+
+接受报道仍分别测试两种论域。要求给出一个既属于断言范围又没有宗教情感的见证，再判两句冲突。
+
+关键词　矛盾、论域、量词、见证
+
+**读者追问**　报道即便可信，无宗教民族也可能在第一节断言的范围外。一个范围内的无宗教见证才足以给出冲突。这是交叉检验，不计为作者的矛盾。
+
+[研读笔记](studies/hume-exceptions.md) · [compatible / outside / overlapConflict / excludesPrimary](LeanPhi/Hume/Exceptions.lean)
+
+<a id="hume-abstract-custom"></a>
+
+### 《人性论摘要·习惯的唯一性》
+
+`hume-abstract-custom` · 延伸 · **待校读**
+
+休谟 · [Hume Texts Online 英文校订本，1740 年本，按网站段落编号](<https://davidhume.org/texts/a#15>) · A 11–16，SBN 650–652，亚当与台球
+
+**排除演绎和以过去为根据的证明，能排除习惯以外的全部预期来源吗？**
+
+列出实际被排除的机制，检查第 15 段的唯一性。
+
+关键词　习惯、归纳、排他
+
+<a id="hume-letter-cause"></a>
+
+### 《一位绅士给爱丁堡友人的信·驳第二项指控》
+
+`hume-letter-cause` · 延伸 · **待校读**
+
+休谟 · [Hume Texts Online 英文校订本，1745 年本，按网站段落编号](<https://davidhume.org/texts/l#26>) · L 26–29，Nor 426–427
+
+**否认因果原则的某种证明等于否认原则本身吗？这一推断出自谁？**
+
+分开指控与答辩，比较相信原则但不承认其可直观把握的情形。
+
+关键词　因果、证明、归属
+
+<a id="hume-appendix-unity"></a>
+
+### 《人性论·附录中的知觉联系》
+
+`hume-appendix-unity` · 延伸 · **待校读**
+
+休谟 · [Hume Texts Online 英文校订本，1740 年本，按网站段落编号](<https://davidhume.org/texts/t/app#21>) · T App.20–21，SBN 635–636
+
+**知觉各自独立和心灵从未察觉实在联系能同时成立吗？休谟还要求解释什么？**
+
+区分两命题相矛盾与两命题不足以说明统一性。
+
+关键词　同一、知觉、矛盾
+
+<a id="hume-taste-judge"></a>
+
+### 《论趣味的标准·评判者的资格》
+
+`hume-taste-judge` · 延伸 · **待校读**
+
+休谟 · [Hume Texts Online 英文校订本，1777 年本，按网站段落编号](<https://davidhume.org/texts/empl1/st#23>) · ST 23–25，Mil 241–242
+
+**识别合格批评家是否必须先接受由他们裁定的标准？**
+
+逐条回查资格的独立依据。只有出现回到原结论的依赖链才报循环。
+
+关键词　趣味、标准、循环
+
+<a id="hume-contract-exit"></a>
+
+### 《论原始契约·离开的自由》
+
+`hume-contract-exit` · 延伸 · **待校读**
+
+休谟 · [Hume Texts Online 英文校订本，1777 年本，按网站段落编号](<https://davidhume.org/texts/empl2/oc#24>) · OC 23–25，Mil 475 附近
+
+**穷工匠留在本国何时才表示默许？休谟在为谁的推断举反例？**
+
+比较有合法离境权和确有条件移居的两位工匠，注明对手立场。
+
+关键词　同意、自由、反例
+
+<a id="hume-trade-balance"></a>
+
+### 《论贸易平衡·一夜间改变货币量》
+
+`hume-trade-balance` · 延伸 · **待校读**
+
+休谟 · [Hume Texts Online 英文校订本，1777 年本，按网站段落编号](<https://davidhume.org/texts/empl2/bt#9>) · BT 9–11，Mil 311–312
+
+**一次剧烈偏差将被纠正，能推出同一机制会预防逐渐累积的偏差吗？**
+
+构造只在偏差越过门槛后才有反应的贸易流，核对第 11 段的限制语。
+
+关键词　贸易、货币、反事实
+
+<a id="hume-religion-return"></a>
+
+### 《宗教的自然史·信仰的往复》
+
+`hume-religion-return` · 延伸 · **待校读**
+
+休谟 · [Hume Texts Online 英文校订本，1777 年本，按网站段落编号](<https://davidhume.org/texts/n/8#1>) · N 8.1–2，Bea 58 起，对读 N 1.7–8
+
+**从一神信仰回到偶像崇拜的倾向，与第一节的排除判断讨论同一类信仰吗？**
+
+检查从赞颂升格和从自然结构推论两种起源是否重合。
+
+关键词　宗教、论域、矛盾
+
+<a id="hume-dialogues-remote"></a>
+
+### 《自然宗教对话录·遥远的类比》
+
+`hume-dialogues-remote` · 延伸 · **待校读**
+
+休谟 · [Hume Texts Online 英文校订本，1779 年初版，按网站段落编号](<https://davidhume.org/texts/d/12#33>) · D 12.32–34，KS 226–228
+
+**斐洛附条件承认的相似性足够支持克里安西斯在第二部分的具体推断吗？**
+
+保存说话者与条件句，分别检验相似、设计者属性与实际推论。
+
+关键词　类比、宗教、条件
 
 <a id="madhyamaka"></a>
 

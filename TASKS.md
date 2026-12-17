@@ -8,13 +8,18 @@
 
 [亚里士多德研究内容与进度](research/aristotle.md)汇总“亚里士多德”和“逍遥学派与希腊自然研究”两个目录中的本人署名条目，逐题列出段落、待检验的一步或已有判定。
 
-[休谟研究内容与进度](research/hume.md)列出各篇的前提、结论和判定。第一轮的 12 个单元已有 Lean 检验。下表的追问留给复核与后续研究。
+休谟以[全集](research/hume-corpus.md)为目标。首轮 12 题已有 Lean 检验。[逐题研究内容](research/hume.md)列出后续选题、已有判定及复核状态。书信、散篇和异本见[补遗](research/hume-supplements.md)。从[《摘要》A 11–16](https://davidhume.org/texts/a#15)查起，排除几种证明，能否推出只有习惯让人预期未来？用 `python scripts/phi.py next --group hume --stage source` 取得当前待校读题。
 
 运行 `python scripts/phi.py next --stage source` 可取一条带版本、定位与检验情境的新题。用 `python scripts/phi.py next --recheck` 回查已有笔记中尚缺明确判定的原推断，用 `python scripts/phi.py next --stage formal` 复核已有证明。下面的链接包含本地成果，GitHub 上讨论的开闭状态单独维护。
 
 | 编号 | 本地研究 | 可以继续检验 |
 | --- | --- | --- |
 | [K01](studies/kant-promise.md) | AA IV 422 中知道准则仍可能误认借款人的处境 | 403 提到的轻率相信并回敬，能独立推出承诺制度无法维持吗？ |
+| [hume-preservation](studies/hume-preservation.md) | N 1.7 的保存能力不能保证以后仍据此信服 | 第 8 段的浅显与深奥是否穷尽所有传播方式？ |
+| [hume-exceptions](studies/hume-exceptions.md) | N 0.1 与 1.4 可以同时为真，尚缺范围内的无宗教见证 | 原初本能普遍是否意味着处处都有实际信仰？ |
+| [hume-mixture](studies/hume-mixture.md) | P 1.12 的合计读数可来自交替或共存，读者所加的测量限制另列 | 第 10 段如何保证上一次情感尚未消退？ |
+| [hume-beforebirth](studies/hume-beforebirth.md) | IS 6 的同一灵魂可以只在出生时中断心理联系 | 若“关乎”指当下的利害，两个时间方向还对称吗？ |
+| [hume-chiefs](studies/hume-chiefs.md) | H 1.3 中各派持械而不能合力时，首领仍能逐一压服 | 原文是否另有协调反抗的制度条件？ |
 | [hume-identity](studies/hume-identity.md) | T 1.4.6.20 可以承认发生过遗忘的经历，记忆两端未确定中间的具体事件 | 附录第 20–21 段质疑的联系，能否与第 19 段的因果系统区分？ |
 | [hume-motivation](studies/hume-motivation.md) | T 2.3.3.2–4 明列反向冲动条件。纠正手段判断可以让人停手 | 第 8 段以后，如何独立识别平静的欲求？ |
 | [hume-ought](studies/hume-ought.md) | T 3.1.1.27 的观察不能独自排除比较标准。循注 67 回查理性的能力与职权 | T 2.3.3.4 的职分一词是否已经包含可履行的要求？ |
