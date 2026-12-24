@@ -19,7 +19,7 @@
 | H1′ 补充假设 | ∀ x y，x ≠ y → inheres x y → through x y → needs x y | 得到 needs m s，与上一方向的否定合成概念优先 |
 | H2 补充假设 | 对任意对象，概念优先蕴含本性优先 | 仅在目标换为独立关系 prior 时调用 |
 
-原 H1 删去 H1′ 中的 `inheres` 前件，适用范围更广。`restrictRule` 证明 H1 蕴含 H1′。`conceptFromRestricted` 用 D5 中的内在关系满足新增前件。`natureFromRestricted` 再应用一次 H2。原文没有把 H1′ 或 H2 单列为普遍规则。
+原 H1 删去 H1′ 中的 `inheres` 前件，适用范围更广。 `restrictRule` 证明 H1 蕴含 H1′。 `conceptFromRestricted` 用 D5 中的内在关系满足新增前件。 `natureFromRestricted` 再应用一次 H2。原文没有把 H1′ 或 H2 单列为普遍规则。
 
 ## 区分情境
 
@@ -30,7 +30,7 @@
 | m → s | 是 | 是 | 是 | 两条规则均满足，P1 有实际前件 |
 | s → m | 否 | 是 | 否 | H1 失败，H1′ 不适用 |
 
-两条规则都排除自身对。`separation` 同时给出 H1′、旧 H1 的否定、实体、样态、H2 与本性优先版 P1。这里把“可以借助”理解得足够宽，才允许通过 m 理解 s 却不必借助 m。若读者认为这违反定义三的强读法，需把该限制另列为前提。
+两条规则都排除自身对。 `separation` 同时给出 H1′、旧 H1 的否定、实体、样态、H2 与本性优先版 P1。这里把“可以借助”理解得足够宽，才允许通过 m 理解 s 却不必借助 m。若读者认为这违反定义三的强读法，需把该限制另列为前提。
 
 `reversedPriority` 则沿用原案例的另一模型，把本性优先反过来。即便 H1′ 和概念优先都成立，本性优先版 P1 也会失败。这个反例说明需要一些额外联系，尚不能断定 H2 是唯一选择。
 
@@ -45,7 +45,7 @@ Lean 4.33.1 下依次通过 `lake build`、`lake env lean Audit.lean`、`lake en
 
 `H1'' : x ≠ y ∧ Substance(y) ∧ Inheres(x,y) ∧ Through(x,y) → Needs(x,y)`
 
-后，D5 中实体 s 仍然满足这一规则，所以概念优先的推导没有改变。新增模型包含实体 `base`、样态 `mode` 和测试范围的 `ghost)。`ghost` 不是实体，却满足与 `base` 相关的内在和构想关系。它使不加限制的 H1′ 失败，而实体限制仍然成立。
+后，D5 中实体 s 仍然满足这一规则，所以概念优先的推导没有改变。新增模型包含实体 `base`、样态 `mode` 和测试范围的 `ghost`。 `ghost` 不是实体，却满足与 `base` 相关的内在和构想关系。它使不加限制的 H1′ 失败，而实体限制仍然成立。
 
 | 项目 | 模型中的结果 |
 | --- | --- |
