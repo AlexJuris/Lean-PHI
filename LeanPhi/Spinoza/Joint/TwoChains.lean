@@ -93,6 +93,10 @@ theorem crossNoInvolvementReverse (i j : Int) :
     simpa [leftNode, rightNode] using chainEq
   exact chainNe impossible
 
+theorem edgeStep (c : Chain) (n : Int) :
+    edge (⟨c, n + 1⟩ : Node) (⟨c, n⟩ : Node) := by
+  simp [edge]
+
 theorem leftEdge : edge (leftNode (1 : Int)) (leftNode 0) := by
   simp [edge, leftNode]
 
@@ -121,6 +125,7 @@ theorem twoChainWitness :
 #print axioms crossDisjoint
 #print axioms crossNoInvolvement
 #print axioms crossNoInvolvementReverse
+#print axioms edgeStep
 #print axioms leftEdge
 #print axioms rightEdge
 #print axioms twoChainWitness
