@@ -23,6 +23,7 @@ import LeanPhi.Spinoza.E1P27_36
 import LeanPhi.Spinoza.E1Links
 import LeanPhi.Spinoza.Joint.All
 import LeanPhi.Spinoza.Joint.ChainContent
+import LeanPhi.Spinoza.Joint.TwoChains
 import LeanPhi.Spinoza.Strong.Last
 import LeanPhi.Spinoza.Strong.All
 import LeanPhi.Spinoza.EffectGap
