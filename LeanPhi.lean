@@ -30,6 +30,7 @@ import LeanPhi.Spinoza.IdeaOrder
 import LeanPhi.Kant.Promise
 import LeanPhi.Spinoza.ArgumentAudit
 import LeanPhi.Spinoza.RestrictedThrough
+import LeanPhi.Spinoza.RestrictedEntity
 import LeanPhi.Names.WhiteHorse
 import LeanPhi.Aristotle.Categories
 import LeanPhi.Aristotle.SeaBattle
