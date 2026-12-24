@@ -1,6 +1,6 @@
 # S01　“通过”在哪些对象上必须意味着“需要”？
 
-[任务 #3](https://github.com/rravvenu-bot/Lean-PHI/issues/3) · [原读法](spinoza-e1p1.md) · [五条新定理](../LeanPhi/Spinoza/RestrictedThrough.lean) · [原典总览](../LIBRARY.md#spinoza-ethics)
+[任务 #3](https://github.com/rravvenu-bot/Lean-PHI/issues/3) · [原读法](spinoza-e1p1.md) · [原有五条定理](../LeanPhi/Spinoza/RestrictedThrough.lean) · [本次增补](../LeanPhi/Spinoza/RestrictedEntity.lean) · [原典总览](../LIBRARY.md#spinoza-ethics)
 
 **已机验证明与反模型，解释待复核。** 把 H1 限制到不同且有内在关系的对象对，概念优先依旧成立。这条规则严格弱于原规则。若本性上的先后另有含义，仍需说明它与概念依赖的关系。
 
@@ -37,3 +37,23 @@
 ## 复验与开放问题
 
 Lean 4.33.1 下依次通过 `lake build`、`lake env lean Audit.lean`、`lake env leanchecker -v LeanPhi`。本模块五条定理的公理依赖均为空。检验只涉及局部重构。若把 H1′ 再限于 y 是实体的情形，能否用一个非实体作 y 分开这两条规则？
+
+
+## 把被通过的对象限制为实体
+
+任务 #3 的后续问题把 H1′ 再限到“被通过的对象是实体”。定义
+
+`H1'' : x ≠ y ∧ Substance(y) ∧ Inheres(x,y) ∧ Through(x,y) → Needs(x,y)`
+
+后，D5 中实体 s 仍然满足这一规则，所以概念优先的推导没有改变。新增模型包含实体 `base`、样态 `mode` 和测试范围的 `ghost)。`ghost` 不是实体，却满足与 `base` 相关的内在和构想关系。它使不加限制的 H1′ 失败，而实体限制仍然成立。
+
+| 项目 | 模型中的结果 |
+| --- | --- |
+| 实体 | `base` 满足 `Substance` |
+| 样态 | `mode` 满足 `AffectionOf mode base` |
+| 非实体 | `ghost` 不满足 `Substance` |
+| 更窄规则 | 对所有被通过对象为实体的情形成立 |
+| 原规则 | 在 `base` 通过 `ghost` 的情形失败 |
+| P1 | 实际的实体和样态仍使前件可满足，概念优先照样成立 |
+
+[新增 Lean 模块](../LeanPhi/Spinoza/RestrictedEntity.lean)中的 `restrictedToEntityModel`、`unrestrictedFails` 和 `restrictedModel` 分别给出严格弱化、原规则反例和完整模型。原有五条定理与本次增补分开。新增模块的本地环境没有 Lean，等待 GitHub Actions 复验。文本解释仍待独立复核。
